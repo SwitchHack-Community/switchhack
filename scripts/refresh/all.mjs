@@ -1,0 +1,57 @@
+import { logStep, nowIso, snapshotData, writeReview } from "../lib/refresh-utils.mjs";
+import { runProjects } from "./projects.mjs";
+import { runFirmware } from "./firmware.mjs";
+import { runGames } from "./games.mjs";
+import { runPhysical } from "./physical.mjs";
+import { runEmulation } from "./emulation.mjs";
+import { runSources } from "./sources.mjs";
+import { runChanges } from "./changes.mjs";
+
+const steps = [
+  ["projects", runProjects],
+  ["firmware", runFirmware],
+  ["games", runGames],
+  ["physical", runPhysical],
+  ["emulation", runEmulation],
+  ["sources", runSources],
+  ["changes", runChanges],
+];
+
+const arg = process.argv.find((item) => item.startsWith("--only="));
+const only = arg ? new Set(arg.slice("--only=".length).split(",").map((item) => item.trim())) : null;
+
+const main = async () => {
+  const started = Date.now();
+  await snapshotData();
+  logStep(`refresh started${only ? ` (${[...only].join(", ")})` : ""}`);
+
+  const review = [];
+  for (const [name, run] of steps) {
+    if (only && !only.has(name)) continue;
+    const startedStep = Date.now();
+    try {
+      const result = await run();
+      if (Array.isArray(result)) review.push(...result);
+      else if (result && Array.isArray(result.review)) review.push(...result.review);
+    } catch (error) {
+      logStep(`${name} failed: ${error.stack || error.message}`);
+      review.push({
+        kind: "source",
+        title: `${name} step failed`,
+        detail: error.message,
+        url: "/",
+      });
+      if (!only) process.exitCode = 1;
+    }
+    logStep(`${name} done in ${Date.now() - startedStep}ms`);
+  }
+
+  await writeReview(review);
+  logStep(`refresh finished in ${Date.now() - started}ms; ${review.length} review item(s)`);
+  if (review.length) {
+    for (const item of review.slice(0, 12)) console.log(`  • [${item.kind}] ${item.title}${item.detail ? ` — ${item.detail}` : ""}`);
+  }
+  if (!process.exitCode) logStep(`review written at ${nowIso()}`);
+};
+
+await main();

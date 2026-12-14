@@ -1,6 +1,6 @@
 {
   "seed": true,
-  "updatedAt": "2026-12-14T09:12:00Z",
+  "updatedAt": "2026-12-14T15:34:30Z",
   "builds": [
     {
       "id": "eglantine-212",
@@ -18,7 +18,7 @@
         "donkey-kong-bananza": {
           "state": "ingame",
           "fps": "20",
-          "reports": 8,
+          "reports": 18,
           "confidence": "medium"
         },
         "kirby-air-riders": {
@@ -160,6 +160,298 @@
           "url": "https://www.reddit.com/r/switch2hacks/",
           "kind": "report",
           "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-206",
+      "project": "Eglantine",
+      "version": "206",
+      "publishedOn": "2026-11-04",
+      "downloads": 0,
+      "results": {
+        "mario-kart-world": {
+          "state": "playable",
+          "fps": "30–60",
+          "reports": 42,
+          "confidence": "high"
+        },
+        "splatoon-raiders": {
+          "state": "ingame",
+          "fps": "unknown",
+          "reports": 0,
+          "confidence": "unknown"
+        },
+        "fire-emblem-fortunes-weave": {
+          "state": "ingame",
+          "fps": "unknown",
+          "reports": 0,
+          "confidence": "unknown"
+        }
+      },
+      "evidence": [
+        {
+          "id": "eglantine-build-206",
+          "tier": 0,
+          "name": "Eglantine build 206",
+          "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-206",
+          "kind": "release",
+          "observedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-178",
+      "project": "Eglantine",
+      "version": "178",
+      "publishedOn": "2026-11-03",
+      "downloads": 0,
+      "results": {
+        "nintendo-switch-2-welcome-tour": {
+          "state": "nothing",
+          "fps": "unknown",
+          "reports": 0,
+          "confidence": "unknown"
+        }
+      },
+      "evidence": [
+        {
+          "id": "eglantine-build-178",
+          "tier": 0,
+          "name": "Eglantine build 178",
+          "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-178",
+          "kind": "release",
+          "observedOn": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-188",
+      "project": "Eglantine",
+      "version": "188",
+      "publishedOn": "2026-11-04",
+      "downloads": 0,
+      "results": {
+        "pokemon-pokopia": {
+          "state": "ingame",
+          "fps": "unknown",
+          "reports": 0,
+          "confidence": "unknown"
+        }
+      },
+      "evidence": [
+        {
+          "id": "eglantine-build-188",
+          "tier": 0,
+          "name": "Eglantine build 188",
+          "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-188",
+          "kind": "release",
+          "observedOn": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-daily-20261214",
+      "project": "Eglantine",
+      "version": "daily-20261214",
+      "publishedOn": "2026-12-14",
+      "downloads": 1415,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-daily-20261214",
+          "tier": 0,
+          "name": "Eglantine daily-20261214",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261214",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-daily-20261213",
+      "project": "Eglantine",
+      "version": "daily-20261213",
+      "publishedOn": "2026-12-13",
+      "downloads": 5276,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-daily-20261213",
+          "tier": 0,
+          "name": "Eglantine daily-20261213",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261213",
+          "kind": "release",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-daily-20261212",
+      "project": "Eglantine",
+      "version": "daily-20261212",
+      "publishedOn": "2026-12-12",
+      "downloads": 3789,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-daily-20261212",
+          "tier": 0,
+          "name": "Eglantine daily-20261212",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261212",
+          "kind": "release",
+          "observedOn": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-v1.0.1",
+      "project": "Eglantine",
+      "version": "v1.0.1",
+      "publishedOn": "2026-12-11",
+      "downloads": 13674,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-v1.0.1",
+          "tier": 0,
+          "name": "Eglantine v1.0.1",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
+          "kind": "release",
+          "observedOn": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-v0.1.0",
+      "project": "Eglantine",
+      "version": "v0.1.0",
+      "publishedOn": "2026-12-11",
+      "downloads": 3302,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-v0.1.0",
+          "tier": 0,
+          "name": "Eglantine v0.1.0",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v0.1.0",
+          "kind": "release",
+          "observedOn": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-daily-20261211",
+      "project": "Eglantine",
+      "version": "daily-20261211",
+      "publishedOn": "2026-12-11",
+      "downloads": 1732,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-daily-20261211",
+          "tier": 0,
+          "name": "Eglantine daily-20261211",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261211",
+          "kind": "release",
+          "observedOn": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-daily-20261209",
+      "project": "Eglantine",
+      "version": "daily-20261209",
+      "publishedOn": "2026-12-09",
+      "downloads": 11425,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-daily-20261209",
+          "tier": 0,
+          "name": "Eglantine daily-20261209",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209",
+          "kind": "release",
+          "observedOn": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-daily-20261206",
+      "project": "Eglantine",
+      "version": "daily-20261206",
+      "publishedOn": "2026-12-06",
+      "downloads": 11439,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-daily-20261206",
+          "tier": 0,
+          "name": "Eglantine daily-20261206",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261206",
+          "kind": "release",
+          "observedOn": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-daily-20261205",
+      "project": "Eglantine",
+      "version": "daily-20261205",
+      "publishedOn": "2026-12-05",
+      "downloads": 7373,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-daily-20261205",
+          "tier": 0,
+          "name": "Eglantine daily-20261205",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261205",
+          "kind": "release",
+          "observedOn": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-v0.1.0-rc4",
+      "project": "Eglantine",
+      "version": "v0.1.0-rc4",
+      "publishedOn": "2026-11-15",
+      "downloads": 51955,
+      "results": {},
+      "evidence": [
+        {
+          "id": "eglantine-release-v0.1.0-rc4",
+          "tier": 0,
+          "name": "Eglantine v0.1.0-rc4",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v0.1.0-rc4",
+          "kind": "release",
+          "observedOn": "2026-11-15"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-189",
+      "project": "Eglantine",
+      "version": "189",
+      "publishedOn": "2026-11-03",
+      "downloads": 0,
+      "results": {
+        "hyrule-warriors-age-of-imprisonment": {
+          "state": "ingame",
+          "fps": "unknown",
+          "reports": 0,
+          "confidence": "unknown"
+        }
+      },
+      "evidence": [
+        {
+          "id": "eglantine-build-189",
+          "tier": 0,
+          "name": "Eglantine build 189",
+          "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-189",
+          "kind": "release",
+          "observedOn": "2026-11-03"
         }
       ]
     }

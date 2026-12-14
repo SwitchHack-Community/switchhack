@@ -8,12 +8,44 @@ This is a clean-room build. All copy, markup, class names, icons, and art were w
 
 ```bash
 npm run validate   # data-contract checks; exits non-zero on failure
+npm run refresh    # fetch live sources and update data/ (Node-only Tier A)
 npm run build      # renders dist/ from data/
+npm run check:links # verifies every internal link in dist/
 npm run dev        # build, then serve dist/ on http://localhost:4173/
 npm run serve      # serve an existing dist/
 ```
 
 No npm dependencies. Node 20+ (this build was made on Node 25). `npm install` is not required.
+
+## Live data refresh
+
+`scripts/refresh/all.mjs` implements the Tier A ingestion spine. It currently updates:
+
+- project releases, stars, last commit and download counts (GitHub/GitLab);
+- the official Switch 2 firmware version (Nintendo support, with yls8 as fallback);
+- Eglantine wiki compatibility and Eglantine builds;
+- 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything);
+- 40+ game rows, with unverified Switch and PC lanes explicitly marked;
+- `data/source-health.json` and `docs/source-health.md`;
+- `data/changes.json` from the previous snapshot, only when facts changed.
+
+Responses are cached in `.cache/http/` with a last-good fallback. The cache is gitignored. A fetch failure keeps the last good value instead of blanking the page.
+
+`refresh.yml` runs every 30 minutes, commits only when data changed, opens or updates a `[s2-review]` issue for verdict-level changes, and triggers the deploy workflow. `verify.yml` runs the validator, build and internal link check daily. `heartbeat.yml` keeps the schedules alive.
+
+Reddit, GBAtemp thread HTML and eBay sold listings remain browser/OAuth-gated. GBAtemp's forum RSS and the raw compatibility sources are already in the Tier A path. The optional Python helper (`tools/gbatemp.py`) uses the local `curl_cffi` venv for full thread HTML when needed.
+
+## Deploying to switchhack.com
+
+The intended target is the existing `switchhack.com` domain. This repo is self-contained and uses root-absolute paths, so it must deploy at a domain root, not a `/subpath/`.
+
+1. Create or choose the GitHub repository that will own the site.
+2. Set **Settings → Pages → Source** to **GitHub Actions**.
+3. Set the custom domain to `switchhack.com` and keep the `CNAME` file.
+4. Push `main`; `deploy.yml` validates, builds, checks links and deploys `dist/`.
+5. Move the domain at the old repo only after the new site is verified.
+
+`data/site.json` already uses `https://switchhack.com` for canonicals, the sitemap, RSS, badge, status JSON and OG URLs.
 
 ## Output
 
@@ -21,7 +53,7 @@ No npm dependencies. Node 20+ (this build was made on Node 25). `npm install` is
 dist/
   index.html
   games/index.html
-  games/{slug}/index.html         14 games
+  games/{slug}/index.html         73 game pages
   projects/index.html
   projects/{slug}/index.html      8 projects
   check/index.html
@@ -53,7 +85,7 @@ dist/
 
 ## Data
 
-The seed files in `data/` are the only factual source. Unknown stays `unknown` or `null`. The `SEED` tag is shown in the footer and on index/method surfaces. `checkedAt` and evidence travel with every answer surface.
+The files in `data/` are the only factual source. The refresh scripts write live facts into them; unknown stays `unknown` or `null`. The `SEED` tag remains visible until the verdict layer is reviewed. `checkedAt` and evidence travel with every answer surface.
 
 The configured origin is `https://s2signal.example` in `data/site.json`. It is a placeholder for the clean-room shell; replace it with the real domain before deployment. Canonicals, `api/status.json`, `badge.svg`, `feed.xml`, `sitemap.xml` and `robots.txt` all read from that value.
 

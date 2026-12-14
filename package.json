@@ -7,6 +7,12 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "validate": "node scripts/validate.mjs",
+    "refresh": "node scripts/refresh/all.mjs",
+    "refresh:projects": "node scripts/refresh/all.mjs --only=projects",
+    "refresh:firmware": "node scripts/refresh/all.mjs --only=firmware",
+    "refresh:games": "node scripts/refresh/all.mjs --only=games,physical",
+    "refresh:sources": "node scripts/refresh/all.mjs --only=sources",
+    "check:links": "node scripts/check-links.mjs",
     "dev": "node scripts/build.mjs && node scripts/serve.mjs",
     "serve": "node scripts/serve.mjs"
   },

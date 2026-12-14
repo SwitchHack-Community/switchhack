@@ -1,0 +1,104 @@
+name: Refresh data
+
+on:
+  schedule:
+    # Every 30 minutes. GitHub may delay scheduled runs under load.
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Optional comma-separated steps: projects,firmware,games,physical,emulation,sources,changes"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Refresh live sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            npm run refresh -- --only=${{ inputs.only }}
+          else
+            npm run refresh
+          fi
+
+      - name: Validate refreshed data
+        run: npm run validate
+
+      - name: Detect data changes
+        id: diff
+        run: |
+          if git diff --quiet -- data docs; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit refreshed data
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "s2-signal-bot"
+          git config user.email "s2-signal-bot@users.noreply.github.com"
+          git add data docs
+          git commit -m "chore: refresh S2 Signal data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
+      - name: Build review issue body
+        id: review
+        shell: bash
+        run: |
+          node -e '
+            const fs = require("fs");
+            const path = ".cache/review.json";
+            let items = [];
+            try { items = JSON.parse(fs.readFileSync(path, "utf8")).items || []; } catch (e) {}
+            fs.writeFileSync("/tmp/review.md", [
+              "The refresh found facts that need a human or editorial verdict.",
+              "",
+              ...items.map((item) => `- **[${item.kind}] ${item.title}** — ${item.detail || ""}${item.url ? `\n  ${item.url}` : ""}`),
+              "",
+              "Auto-updated facts: releases, downloads, commits, firmware versions, physical lists, and PC lane status from public compatibility pages.",
+              "Verdicts, safe-combo claims, and the homepage answer still need review."
+            ].join("\n"));
+            console.log(`count=${items.length}`);
+          ' >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the review issue
+        if: steps.review.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="[s2-review] Data review"
+          BODY=/tmp/review.md
+          NUMBER=$(gh issue list --state open --limit 100 --search "[s2-review] in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$NUMBER" ]; then
+            gh issue comment "$NUMBER" --body-file "$BODY"
+          else
+            gh issue create --title "$TITLE" --body-file "$BODY"
+          fi
+
+      - name: Deploy when data changed
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main

@@ -1,0 +1,40 @@
+name: Verify
+
+on:
+  schedule:
+    - cron: "43 7 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build
+        run: npm run build
+
+      - name: Validate data contract
+        run: npm run validate
+
+      - name: Check internal links
+        run: npm run check:links
+
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "[verify] S2 Signal check failed $(date -u +%Y-%m-%d)" \
+            --body "The daily validation/build/link check failed. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

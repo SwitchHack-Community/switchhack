@@ -24,11 +24,11 @@
       "latest": {
         "version": "20261201.1",
         "publishedOn": "2026-12-01",
-        "downloads": 4599
+        "downloads": 4607
       },
       "momentum": {
         "stars": 540,
-        "lastCommit": "2026-12-11T20:42:55Z"
+        "lastCommit": "2026-12-11T20:42:54Z"
       },
       "summary": "The public homebrew environment for the current firmware path.",
       "claims": [
@@ -38,7 +38,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T09:12:00Z",
+      "checkedAt": "2026-12-14T15:33:38Z",
       "evidence": [
         {
           "id": "kaihen-releases",
@@ -89,8 +89,8 @@
         "downloads": 9210
       },
       "momentum": {
-        "stars": 812,
-        "lastCommit": "2026-12-08T16:10:00Z"
+        "stars": 129,
+        "lastCommit": "2026-11-16T19:18:55.678Z"
       },
       "summary": "The public entry point behind the 23.0.1 path.",
       "claims": [
@@ -100,7 +100,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T09:12:00Z",
+      "checkedAt": "2026-12-14T15:33:38Z",
       "evidence": [
         {
           "id": "ns2jb-gitlab",
@@ -139,17 +139,17 @@
         "No online safety"
       ],
       "latest": {
-        "version": "2026.12.01",
-        "publishedOn": "2026-12-08",
-        "downloads": 3200
+        "version": "v0.1.16",
+        "publishedOn": "2026-11-28",
+        "downloads": 0
       },
       "momentum": {
-        "stars": 260,
-        "lastCommit": "2026-12-12T09:22:00Z"
+        "stars": 216,
+        "lastCommit": "2026-11-28T19:20:12Z"
       },
       "summary": "A backup loader that pairs with kaiHEN on 23.0.1.",
       "claims": [],
-      "checkedAt": "2026-12-14T09:12:00Z",
+      "checkedAt": "2026-12-14T15:33:39Z",
       "evidence": [
         {
           "id": "nx2-relink-releases",
@@ -166,6 +166,14 @@
           "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
           "kind": "forum",
           "observedOn": "2026-12-14"
+        },
+        {
+          "id": "nx2-relink-repo",
+          "tier": 0,
+          "name": "nx2-relink repository",
+          "url": "https://github.com/Olmectron/nx2-relink",
+          "kind": "repo",
+          "observedOn": "2026-11-28"
         }
       ]
     },
@@ -187,17 +195,17 @@
         "GPU-specific issues"
       ],
       "latest": {
-        "version": "212",
+        "version": "daily-20261214",
         "publishedOn": "2026-12-14",
-        "downloads": 5242
+        "downloads": 1415
       },
       "momentum": {
-        "stars": 6540,
-        "lastCommit": "2026-12-14T07:55:00Z"
+        "stars": 6584,
+        "lastCommit": "2026-12-12T14:05:06Z"
       },
       "summary": "The PC lane. Its stage describes emulator maturity, not console hacking.",
       "claims": [],
-      "checkedAt": "2026-12-14T09:12:00Z",
+      "checkedAt": "2026-12-14T15:33:39Z",
       "evidence": [
         {
           "id": "eglantine-releases",
@@ -222,6 +230,14 @@
           "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
           "kind": "report",
           "observedOn": "2026-12-13"
+        },
+        {
+          "id": "eglantine-repo",
+          "tier": 0,
+          "name": "Eglantine repository",
+          "url": "https://github.com/Eglantine-Community/Eglantine",
+          "kind": "repo",
+          "observedOn": "2026-12-14"
         }
       ]
     },
@@ -242,17 +258,17 @@
         "No public console path"
       ],
       "latest": {
-        "version": "0.8.0",
-        "publishedOn": "2026-11-30",
-        "downloads": 740
+        "version": "nightly",
+        "publishedOn": "2026-12-10",
+        "downloads": 3348
       },
       "momentum": {
-        "stars": 118,
-        "lastCommit": "2026-12-09T12:40:00Z"
+        "stars": 10883,
+        "lastCommit": "2026-12-13T19:34:01Z"
       },
       "summary": "A report layer for emulator compatibility.",
       "claims": [],
-      "checkedAt": "2026-12-14T09:12:00Z",
+      "checkedAt": "2026-12-14T15:33:40Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -269,6 +285,22 @@
           "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
           "kind": "report",
           "observedOn": "2026-12-13"
+        },
+        {
+          "id": "lichii-repo",
+          "tier": 0,
+          "name": "Lichii repository",
+          "url": "https://github.com/zortos293/Lichii",
+          "kind": "repo",
+          "observedOn": "2026-12-14"
+        },
+        {
+          "id": "lichii-release",
+          "tier": 0,
+          "name": "Lichii releases",
+          "url": "https://github.com/zortos293/Lichii/releases",
+          "kind": "release",
+          "observedOn": "2026-12-10"
         }
       ]
     },
@@ -299,7 +331,7 @@
       },
       "summary": "A second emulator lane for games that fight Eglantine.",
       "claims": [],
-      "checkedAt": "2026-12-14T09:12:00Z",
+      "checkedAt": "2026-12-14T15:33:40Z",
       "evidence": [
         {
           "id": "nx2-compat",
@@ -316,6 +348,14 @@
           "url": "https://www.reddit.com/r/switch2hacks/",
           "kind": "report",
           "observedOn": "2026-12-13"
+        },
+        {
+          "id": "orchid-repo",
+          "tier": 0,
+          "name": "Orchid repository",
+          "url": "https://github.com/MythosOfs/Orchid",
+          "kind": "repo",
+          "observedOn": "2026-12-14"
         }
       ]
     },
@@ -336,17 +376,17 @@
         "Few public reports"
       ],
       "latest": {
-        "version": "0.4.1",
-        "publishedOn": "2026-12-05",
-        "downloads": 610
+        "version": "fritchii-v6.5",
+        "publishedOn": "2026-11-21",
+        "downloads": 218865
       },
       "momentum": {
-        "stars": 96,
-        "lastCommit": "2026-12-07T10:05:00Z"
+        "stars": 4559,
+        "lastCommit": "2026-11-06T08:36:35Z"
       },
       "summary": "An experimental emulator used for compatibility checks.",
       "claims": [],
-      "checkedAt": "2026-12-14T09:12:00Z",
+      "checkedAt": "2026-12-14T15:33:41Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -363,6 +403,22 @@
           "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
           "kind": "report",
           "observedOn": "2026-12-13"
+        },
+        {
+          "id": "fritchii-repo",
+          "tier": 0,
+          "name": "Fritchii repository",
+          "url": "https://github.com/Frizti/Fritchii",
+          "kind": "repo",
+          "observedOn": "2026-11-21"
+        },
+        {
+          "id": "fritchii-release",
+          "tier": 0,
+          "name": "Fritchii releases",
+          "url": "https://github.com/Frizti/Fritchii/releases",
+          "kind": "release",
+          "observedOn": "2026-11-21"
         }
       ]
     },
@@ -383,13 +439,13 @@
         "No general game path yet"
       ],
       "latest": {
-        "version": "0.1.0",
-        "publishedOn": "2026-11-22",
-        "downloads": 180
+        "version": "v0.4.1",
+        "publishedOn": "2026-11-10",
+        "downloads": 2366
       },
       "momentum": {
-        "stars": 220,
-        "lastCommit": "2026-12-06T21:30:00Z"
+        "stars": 190,
+        "lastCommit": "2026-11-13T14:13:45Z"
       },
       "summary": "Research toward native recompilation, not emulation.",
       "claims": [
@@ -399,7 +455,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T09:12:00Z",
+      "checkedAt": "2026-12-14T15:33:41Z",
       "evidence": [
         {
           "id": "gbatemp-sw2",
@@ -416,6 +472,22 @@
           "url": "https://www.reddit.com/r/switch2hacks/",
           "kind": "report",
           "observedOn": "2026-12-13"
+        },
+        {
+          "id": "switch2recomp-repo",
+          "tier": 0,
+          "name": "Switch2RECOMP repository",
+          "url": "https://github.com/SwitchRECOMP-Dev/Switch2RECOMP",
+          "kind": "repo",
+          "observedOn": "2026-11-13"
+        },
+        {
+          "id": "switch2recomp-release",
+          "tier": 0,
+          "name": "Switch2RECOMP releases",
+          "url": "https://github.com/SwitchRECOMP-Dev/Switch2RECOMP/releases",
+          "kind": "release",
+          "observedOn": "2026-11-10"
         }
       ]
     }

@@ -107,6 +107,66 @@
       "cadence": "24 h",
       "checkedAt": "2026-12-14T09:12:00Z",
       "ok": true
+    },
+    {
+      "id": "gbatemp-rss",
+      "tier": 1,
+      "name": "GBAtemp Switch 2 forum RSS",
+      "url": "https://gbatemp.net/forums/nintendo-switch-2.776/index.rss",
+      "kind": "forum",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "yls8-reports",
+      "tier": 0,
+      "name": "yls8 update reports",
+      "url": "https://yls8.mtheall.com/ninupdates/reports.php",
+      "kind": "official",
+      "cadence": "daily",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "nintendolife-physical",
+      "tier": 1,
+      "name": "Nintendo Life full-game physical list",
+      "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+      "kind": "news",
+      "cadence": "daily",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "nintendoeverything-keycard",
+      "tier": 1,
+      "name": "Nintendo Everything game-key-card list",
+      "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+      "kind": "news",
+      "cadence": "daily",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "discord-switch2hacks",
+      "tier": 2,
+      "name": "switch2hacks Discord invite",
+      "url": "https://discord.com/api/v9/invites/switch2hacks?with_counts=true",
+      "kind": "report",
+      "cadence": "daily",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "bettergaming-status",
+      "tier": 1,
+      "name": "Better Gaming status cross-check",
+      "url": "https://bettergamingyt.com/switch-2-hack-status",
+      "kind": "news",
+      "cadence": "daily",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
     }
   ]
 }

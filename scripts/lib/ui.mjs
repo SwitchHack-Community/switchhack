@@ -377,6 +377,7 @@ const footer = (ctx) => {
         <nav class="footer-links" aria-label="Footer">
           <a href="/method/#about">About</a>
           <a href="/method/">Method</a>
+          <a href="/physical/">Physical</a>
           <a href="/method/#sources">Sources</a>
           <a href="/method/#legal">Legal</a>
           <a href="/method/#dmca">DMCA</a>
@@ -420,7 +421,10 @@ export const layout = (ctx, options) => {
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${esc(canonical)}">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="${esc(`${site.origin}/og.svg`)}">
+  <meta property="og:image:alt" content="${esc(`${site.name} — ${site.tagline}`)}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${esc(`${site.origin}/og.svg`)}">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="${esc(site.name)} changelog" href="/feed.xml">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -477,7 +481,7 @@ export const projectTile = (project, ctx) => {
     <p class="unlock-line"><span class="mono-label">Unlocks</span><span>${esc(unlocks)}</span></p>
     <p class="blocker-line"><span class="mono-label">Blocker</span><span>${esc(blocker)}</span></p>
     <div class="project-tile-foot">
-      <span>v${esc(project.latest.version)} · ${esc(fmtNumber(project.latest.downloads))} dl<span class="tile-meta">Released ${esc(fmtDate(project.latest.publishedOn))} · changed ${esc(fmtDate(project.momentum.lastCommit))} · checked ${esc(fmtDate(project.checkedAt))}</span></span>
+      <span>${/^v/i.test(String(project.latest.version || "")) ? "" : /^\d/.test(String(project.latest.version || "")) ? "v" : ""}${esc(project.latest.version)} · ${esc(fmtNumber(project.latest.downloads))} dl<span class="tile-meta">Released ${esc(fmtDate(project.latest.publishedOn))} · changed ${esc(fmtDate(project.momentum.lastCommit))} · checked ${esc(fmtDate(project.checkedAt))}</span></span>
       <a class="tile-relative" href="/projects/${esc(project.slug)}/#sources">Evidence</a>
     </div>
   </article>`;

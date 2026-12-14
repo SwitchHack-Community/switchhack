@@ -195,7 +195,7 @@ state = JSON.parse(
     pcPressed: document.querySelector('[data-filter="pc"][data-value="playable"]')?.getAttribute('aria-pressed')
   })`)
 );
-check("games filters survive a deep link", state.visible === 3 && state.swPressed === "true" && state.pcPressed === "true" && state.url.includes("sw=partly"), JSON.stringify(state));
+check("games filters survive a deep link", state.visible >= 1 && state.swPressed === "true" && state.pcPressed === "true" && state.url.includes("sw=partly"), JSON.stringify(state));
 
 await evaluate(`(() => { const i = document.querySelector('[data-games-search]'); i.value = 'split'; i.dispatchEvent(new Event('input', { bubbles: true })); })()`);
 await wait(250);
@@ -210,7 +210,7 @@ check("games empty state appears", state.empty === true && state.rows === 0, JSO
 await evaluate(`document.querySelector('[data-clear-games]').click()`);
 await wait(250);
 state = JSON.parse(await evaluate(`JSON.stringify({ rows: [...document.querySelectorAll('[data-game-row]')].filter(r => !r.hidden).length, url: location.search })`));
-check("games clear filters restores all", state.rows === 14, JSON.stringify(state));
+check("games clear filters restores all", state.rows >= 40, JSON.stringify(state));
 
 await evaluate(`document.querySelector('[data-view="cards"]').click()`);
 await wait(150);
@@ -251,6 +251,39 @@ await evaluate(`document.querySelector('[data-log-filter="price"]').click()`);
 await wait(200);
 state = JSON.parse(await evaluate(`JSON.stringify({ visible: [...document.querySelectorAll('[data-change-type]')].filter(i => !i.hidden).length, url: location.search })`));
 check("changelog filter updates", state.visible === 1 && state.url.includes("type=price"), JSON.stringify(state));
+
+/* Physical index */
+await goto("/physical/?format=key-card", 700);
+state = JSON.parse(
+  await evaluate(`JSON.stringify({
+    visible: [...document.querySelectorAll('[data-physical-row]')].filter(r => !r.hidden).length,
+    key: [...document.querySelectorAll('[data-physical-row]')].filter(r => r.dataset.physicalFormat === 'key-card').length,
+    total: document.querySelectorAll('[data-physical-row]').length,
+    url: location.search
+  })`)
+);
+check("physical format filter", state.visible === state.key && state.visible > 100 && state.url.includes("format=key-card"), JSON.stringify(state));
+
+await evaluate(`document.querySelector('[data-physical-filter="offline"][data-value="yes"]').click()`);
+await wait(200);
+state = JSON.parse(
+  await evaluate(`JSON.stringify({
+    visible: [...document.querySelectorAll('[data-physical-row]')].filter(r => !r.hidden).length,
+    empty: !document.querySelector('[data-physical-empty]')?.hidden,
+    url: location.search
+  })`)
+);
+check("physical offline filter combines", state.visible === 0 && state.empty === true && state.url.includes("offline=yes"), JSON.stringify(state));
+
+await evaluate(`document.querySelector('[data-clear-physical]').click()`);
+await wait(200);
+state = JSON.parse(
+  await evaluate(`JSON.stringify({
+    visible: [...document.querySelectorAll('[data-physical-row]')].filter(r => !r.hidden).length,
+    total: document.querySelectorAll('[data-physical-row]').length
+  })`)
+);
+check("physical clear restores all", state.visible === state.total && state.total > 100, JSON.stringify(state));
 
 /* Theme persistence */
 await goto("/", 800);

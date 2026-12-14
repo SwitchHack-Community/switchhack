@@ -1,6 +1,6 @@
 {
   "seed": true,
-  "updatedAt": "2026-12-14T09:12:00Z",
+  "updatedAt": "2026-12-14T15:34:30Z",
   "games": [
     {
       "slug": "mario-kart-world",
@@ -41,14 +41,14 @@
         "state": "playable",
         "best": {
           "project": "Eglantine",
-          "build": "212",
+          "build": "206",
           "gpu": "NVIDIA",
           "fps": "30–60"
         },
-        "confidence": "medium",
+        "confidence": "high",
         "reports": 42,
         "summary": "Playable on the current public build with an NVIDIA card.",
-        "notes": "Build 206 crashes during play; build 196 is reported stable.",
+        "notes": "Runs at decent to full speed. Crashes during play on build 206, build 196 reported stable (#510); crash after finishing a cup (#442)",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -65,6 +65,14 @@
             "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "eglantine-build-206",
+            "tier": 0,
+            "name": "Eglantine build 206",
+            "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-206",
+            "kind": "release",
+            "observedOn": "2026-11-04"
           }
         ]
       },
@@ -91,7 +99,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:30Z"
     },
     {
       "slug": "donkey-kong-bananza",
@@ -139,7 +147,7 @@
         "confidence": "medium",
         "reports": 18,
         "summary": "Reaches gameplay at about 20 FPS with visual glitches.",
-        "notes": "Shadows and particle effects are the known breakers.",
+        "notes": "Purple screen and freezes fixed in build 206 (#506). In-game fps locked at 20 (#530); crashes on AMD RX 6000 on Windows (#511)",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -156,6 +164,14 @@
             "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "eglantine-build-212",
+            "tier": 0,
+            "name": "Eglantine build 212",
+            "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-212",
+            "kind": "release",
+            "observedOn": "2026-11-04"
           }
         ]
       },
@@ -182,7 +198,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:30Z"
     },
     {
       "slug": "metroid-prime-4-beyond",
@@ -273,7 +289,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:18Z"
     },
     {
       "slug": "pokemon-legends-z-a",
@@ -355,6 +371,14 @@
             "url": "https://doesitplay.org/list?platform=Switch%202",
             "kind": "report",
             "observedOn": "2026-12-12"
+          },
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -364,7 +388,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:18Z"
     },
     {
       "slug": "kirby-air-riders",
@@ -455,7 +479,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:18Z"
     },
     {
       "slug": "zelda-echoes-of-wisdom",
@@ -636,6 +660,14 @@
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
             "observedOn": "2026-12-11"
+          },
+          {
+            "id": "nintendo-everything-key-card-list",
+            "tier": 1,
+            "name": "Nintendo Everything key-card list",
+            "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+            "kind": "news",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -645,7 +677,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:18Z"
     },
     {
       "slug": "cyberpunk-2077-ultimate",
@@ -714,10 +746,10 @@
         ]
       },
       "physical": {
-        "format": "key-card",
-        "offline": false,
+        "format": "complete",
+        "offline": true,
         "downloadSize": "unknown",
-        "firstLaunchOnline": true,
+        "firstLaunchOnline": false,
         "resale": null,
         "evidence": [
           {
@@ -727,6 +759,14 @@
             "url": "https://doesitplay.org/list?platform=Switch%202",
             "kind": "report",
             "observedOn": "2026-12-12"
+          },
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -736,7 +776,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:18Z"
     },
     {
       "slug": "hogwarts-legacy",
@@ -805,7 +845,7 @@
         ]
       },
       "physical": {
-        "format": "download-required",
+        "format": "key-card",
         "offline": false,
         "downloadSize": "unknown",
         "firstLaunchOnline": true,
@@ -818,6 +858,14 @@
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
             "observedOn": "2026-12-11"
+          },
+          {
+            "id": "nintendo-everything-key-card-list",
+            "tier": 1,
+            "name": "Nintendo Everything key-card list",
+            "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+            "kind": "news",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -827,7 +875,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:18Z"
     },
     {
       "slug": "street-fighter-6",
@@ -896,10 +944,10 @@
         ]
       },
       "physical": {
-        "format": "complete",
-        "offline": true,
+        "format": "key-card",
+        "offline": false,
         "downloadSize": null,
-        "firstLaunchOnline": false,
+        "firstLaunchOnline": true,
         "resale": null,
         "evidence": [
           {
@@ -909,6 +957,14 @@
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
             "observedOn": "2026-12-11"
+          },
+          {
+            "id": "nintendo-everything-key-card-list",
+            "tier": 1,
+            "name": "Nintendo Everything key-card list",
+            "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+            "kind": "news",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -918,7 +974,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-14T15:34:18Z"
     },
     {
       "slug": "split-fiction",
@@ -1265,6 +1321,4433 @@
         "pc": "Not applicable."
       },
       "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "the-legend-of-zelda-ocarina-of-time",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "aliases": [],
+      "releasedOn": "2026-11-05",
+      "publisher": "Nintendo",
+      "sales": 5200000,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "unknown",
+        "offline": false,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:33:43Z"
+    },
+    {
+      "slug": "pokemon-pokopia",
+      "name": "Pokémon Pokopia",
+      "aliases": [],
+      "releasedOn": "2026-03-05",
+      "publisher": "The Pokémon Company",
+      "sales": 5180000,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "ingame",
+        "best": {
+          "project": "Eglantine",
+          "build": "188",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Pokémon Pokopia is in-game on Eglantine build 188.",
+        "notes": "Audio becomes robotic over time (#515); crash when using Cut (#214)",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-11-04"
+          },
+          {
+            "id": "eglantine-build-188",
+            "tier": 0,
+            "name": "Eglantine build 188",
+            "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-188",
+            "kind": "release",
+            "observedOn": "2026-11-04"
+          }
+        ]
+      },
+      "physical": {
+        "format": "unknown",
+        "offline": false,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:30Z"
+    },
+    {
+      "slug": "splatoon-raiders",
+      "name": "Splatoon Raiders",
+      "aliases": [],
+      "releasedOn": "2026-07-23",
+      "publisher": "Nintendo",
+      "sales": 2420000,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "ingame",
+        "best": {
+          "project": "Eglantine",
+          "build": "206",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Splatoon Raiders is in-game on Eglantine build 206.",
+        "notes": "Upgrade Tanks menu freezes the game (#174); garbled graphics on AMD with OpenGL (#255)",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-11-04"
+          },
+          {
+            "id": "eglantine-build-206",
+            "tier": 0,
+            "name": "Eglantine build 206",
+            "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-206",
+            "kind": "release",
+            "observedOn": "2026-11-04"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:30Z"
+    },
+    {
+      "slug": "nintendo-switch-2-welcome-tour",
+      "name": "Nintendo Switch 2 Welcome Tour",
+      "aliases": [],
+      "releasedOn": "2025-06-05",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "nothing",
+        "best": {
+          "project": "Eglantine",
+          "build": "178",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Nintendo Switch 2 Welcome Tour is nothing on Eglantine build 178.",
+        "notes": "Crashes right after boot (#450). Only report so far: Linux, Intel integrated graphics",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-11-03"
+          },
+          {
+            "id": "eglantine-build-178",
+            "tier": 0,
+            "name": "Eglantine build 178",
+            "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-178",
+            "kind": "release",
+            "observedOn": "2026-11-03"
+          }
+        ]
+      },
+      "physical": {
+        "format": "unknown",
+        "offline": false,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:30Z"
+    },
+    {
+      "slug": "super-mario-bros-wonder",
+      "name": "Super Mario Bros. Wonder",
+      "aliases": [],
+      "releasedOn": "2023-10-20",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "the-legend-of-zelda-breath-of-the-wild",
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "aliases": [],
+      "releasedOn": "2017-03-03",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "xenoblade-chronicles-2",
+      "name": "Xenoblade Chronicles 2",
+      "aliases": [],
+      "releasedOn": "2017-12-01",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "minecraft",
+      "name": "Minecraft",
+      "aliases": [],
+      "releasedOn": "2017-05-11",
+      "publisher": "Mojang Studios",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "key-card",
+        "offline": false,
+        "downloadSize": null,
+        "firstLaunchOnline": true,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-everything-key-card-list",
+            "tier": 1,
+            "name": "Nintendo Everything key-card list",
+            "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "super-smash-bros-ultimate",
+      "name": "Super Smash Bros. Ultimate",
+      "aliases": [],
+      "releasedOn": "2018-12-07",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "unknown",
+        "offline": false,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "list-of-best-selling-nintendo-switch-2-games",
+            "tier": 1,
+            "name": "List of best-selling Nintendo Switch 2 games",
+            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:33:43Z"
+    },
+    {
+      "slug": "absolum-nintendo-switch-2-edition",
+      "name": "Absolum - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-09-17",
+      "publisher": "Dotemu",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition",
+      "name": "Animal Crossing: New Horizons - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-01-15",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "chromagun-2-dye-hard",
+      "name": "Chromagun 2: Dye Hard",
+      "aliases": [],
+      "releasedOn": "2026-02-12",
+      "publisher": "PM Studios",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "culdcept-begins-nintendo-switch-2-edition",
+      "name": "Culdcept BEGINS - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-07-16",
+      "publisher": "Neos",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "daemon-x-machina-titanic-scion",
+      "name": "Daemon x Machina: Titanic Scion",
+      "aliases": [],
+      "releasedOn": "2025-09-05",
+      "publisher": "Marvelous!",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "eternal-anima",
+      "name": "Eternal Anima",
+      "aliases": [],
+      "releasedOn": "2027-03-04",
+      "publisher": "Marvelous (XSEED)",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "fantasy-life-i-the-girl-who-steals-time-nintendo-switch-2-edition",
+      "name": "Fantasy Life i: The Girl Who Steals Time - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-06-05",
+      "publisher": "Level-5",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "fire-emblem-fortunes-weave",
+      "name": "Fire Emblem: Fortune's Weave",
+      "aliases": [],
+      "releasedOn": "2026-09-17",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "ingame",
+        "best": {
+          "project": "Eglantine",
+          "build": "206",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Fire Emblem: Fortune's Weave is in-game on Eglantine build 206.",
+        "notes": "Crash after defeating Lind when skipping cutscenes (#519); black ground in some battles (#336); low fps in Dagsion (#417)",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-11-04"
+          },
+          {
+            "id": "eglantine-build-206",
+            "tier": 0,
+            "name": "Eglantine build 206",
+            "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-206",
+            "kind": "release",
+            "observedOn": "2026-11-04"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:30Z"
+    },
+    {
+      "slug": "godzilla-destroy-all-monsters-melee-remastered",
+      "name": "Godzilla: Destroy All Monsters Melee Remastered",
+      "aliases": [],
+      "releasedOn": "2026-11-03",
+      "publisher": "Atari",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "hades-ii-nintendo-switch-2-edition",
+      "name": "Hades II - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-09-25",
+      "publisher": "Supergiant Games",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "harvest-moon-echoes-of-teradea-nintendo-switch-2-edition",
+      "name": "Harvest Moon: Echoes of Teradea - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-10-15",
+      "publisher": "Natsume",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "hello-kitty-island-adventure-nintendo-switch-2-edition",
+      "name": "Hello Kitty Island Adventure - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-11-13",
+      "publisher": "Sunblink",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "hollow-knight-silksong-nintendo-switch-2-edition",
+      "name": "Hollow Knight: Silksong - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-09-04",
+      "publisher": "Team Cherry",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "hyrule-warriors-age-of-imprisonment",
+      "name": "Hyrule Warriors: Age of Imprisonment",
+      "aliases": [],
+      "releasedOn": "2025-11-06",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "ingame",
+        "best": {
+          "project": "Eglantine",
+          "build": "189",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Hyrule Warriors: Age of Imprisonment is in-game on Eglantine build 189.",
+        "notes": "Second mission is pitch black, the flashlight doesn't render (#482); crashes in early fights (#484, #487)",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-11-03"
+          },
+          {
+            "id": "eglantine-build-189",
+            "tier": 0,
+            "name": "Eglantine build 189",
+            "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-189",
+            "kind": "release",
+            "observedOn": "2026-11-03"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:30Z"
+    },
+    {
+      "slug": "indiana-jones-and-the-great-circle",
+      "name": "Indiana Jones and the Great Circle",
+      "aliases": [],
+      "releasedOn": "2026-05-12",
+      "publisher": "Bethesda Softworks",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
+      "name": "Kirby and the Forgotten Land - Nintendo Switch 2 Edition + Star-Crossed World",
+      "aliases": [],
+      "releasedOn": "2025-08-28",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "lies-of-p-complete-edition",
+      "name": "Lies of P: Complete Edition",
+      "aliases": [],
+      "releasedOn": "2026-08-06",
+      "publisher": "Neowiz",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "mario-tennis-fever",
+      "name": "Mario Tennis Fever",
+      "aliases": [],
+      "releasedOn": "2026-02-12",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "marvel-cosmic-invasion",
+      "name": "Marvel Cosmic Invasion",
+      "aliases": [],
+      "releasedOn": "2025-12-01",
+      "publisher": "Dotemu",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "metroid-ravenous",
+      "name": "Metroid Ravenous",
+      "aliases": [],
+      "releasedOn": "2027-01-28",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "mio-memories-in-orbit",
+      "name": "MIO: Memories in Orbit",
+      "aliases": [],
+      "releasedOn": "2026-01-20",
+      "publisher": "Focus Entertainment",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "mortal-kombat-legacy-kollection",
+      "name": "Mortal Kombat: Legacy Kollection",
+      "aliases": [],
+      "releasedOn": "2025-10-30",
+      "publisher": "Atari",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "nintendo-switch-sports-resort",
+      "name": "Nintendo Switch Sports Resort",
+      "aliases": [],
+      "releasedOn": "2026-10-22",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "outbound",
+      "name": "Outbound",
+      "aliases": [],
+      "releasedOn": "2026-05-14",
+      "publisher": "Silver Lining Interactive",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "r-type-dimensions-iii",
+      "name": "R-Type Dimensions III",
+      "aliases": [],
+      "releasedOn": "2026-05-19",
+      "publisher": "ININ Games",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "ratatan",
+      "name": "Ratatan",
+      "aliases": [],
+      "releasedOn": "2026-10-14",
+      "publisher": "Game Source Entertainment",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "ravenswatch-nintendo-switch-2-edition",
+      "name": "Ravenswatch - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-11-15",
+      "publisher": "Nacon",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "rune-factory-guardians-of-azuma-nintendo-switch-2-edition",
+      "name": "Rune Factory: Guardians of Azuma - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-06-05",
+      "publisher": "Marvelous!",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack",
+      "name": "Shin chan: Me and the Professor on Summer Vacation - The Endless Seven-Day Journey and Shin chan: Shiro and the Coal Town Double Pack",
+      "aliases": [],
+      "releasedOn": "2027-03-04",
+      "publisher": "Clear River Games",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "shuten-order-nintendo-switch-2-edition",
+      "name": "SHUTEN ORDER - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-11-27",
+      "publisher": "Spike Chunsoft",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "sonic-racing-crossworlds-nintendo-switch-2-edition",
+      "name": "Sonic Racing: CrossWorlds - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-12-04",
+      "publisher": "SEGA",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "star-fox",
+      "name": "Star Fox",
+      "aliases": [],
+      "releasedOn": "2026-06-25",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "stardew-valley-nintendo-switch-2-edition",
+      "name": "Stardew Valley - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-12-25",
+      "publisher": "ConcernedApe",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "steins-gate-re-boot",
+      "name": "STEINS;GATE RE:BOOT",
+      "aliases": [],
+      "releasedOn": "2026-10-29",
+      "publisher": "Spike Chunsoft",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "stellar-blade-complete-edition",
+      "name": "Stellar Blade: Complete Edition",
+      "aliases": [],
+      "releasedOn": "2026-11-05",
+      "publisher": "Shift Up",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition",
+      "name": "Story of Seasons: Grand Bazaar - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-08-27",
+      "publisher": "Marvelous Europe",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
+      "name": "Super Mario Party Jamboree - Nintendo Switch 2 Edition + Jamboree TV",
+      "aliases": [],
+      "releasedOn": "2025-07-24",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition",
+      "name": "Teenage Mutant Ninja Turtles: Splintered Fate - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-12-16",
+      "publisher": "Super Evil Megacorp",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "the-binding-of-isaac-repentance",
+      "name": "The Binding of Isaac: Repentance+",
+      "aliases": [],
+      "releasedOn": "2026-11-19",
+      "publisher": "Nicalis",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "the-disney-afternoon-collection",
+      "name": "The Disney Afternoon Collection",
+      "aliases": [],
+      "releasedOn": "2026-02-26",
+      "publisher": "Atari",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "the-elder-scrolls-iv-oblivion-remastered",
+      "name": "The Elder Scrolls IV: Oblivion Remastered",
+      "aliases": [],
+      "releasedOn": "2026-08-11",
+      "publisher": "Bethesda Softworks",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
+      "name": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2025-06-05",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "thief-the-dark-project-remastered-nintendo-switch-2-edition",
+      "name": "Thief: The Dark Project Remastered - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-12-03",
+      "publisher": "Atari",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition",
+      "name": "Trails in the Sky 2nd Chapter - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-09-17",
+      "publisher": "GungHo Online Entertainment",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "truxton-extreme",
+      "name": "Truxton Extreme",
+      "aliases": [],
+      "releasedOn": "2026-07-30",
+      "publisher": "Clear River Games",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
+      "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-12-03",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
+      "name": "Xenoblade Chronicles X: Definitive Edition - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-02-19",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
+      "name": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition",
+      "aliases": [],
+      "releasedOn": "2026-06-09",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "yooka-replaylee",
+      "name": "Yooka-Replaylee",
+      "aliases": [],
+      "releasedOn": "2025-10-09",
+      "publisher": "PM Studios",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
+    },
+    {
+      "slug": "yoshi-and-the-mysterious-book",
+      "name": "Yoshi and the Mysterious Book",
+      "aliases": [],
+      "releasedOn": "2026-05-21",
+      "publisher": "Nintendo",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-14T15:34:18Z"
     }
   ]
 }

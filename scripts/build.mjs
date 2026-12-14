@@ -54,7 +54,7 @@ const DIST = join(ROOT, "dist");
 const ASSETS = join(ROOT, "assets");
 
 const readJson = async (name) => JSON.parse(await readFile(join(DATA_DIR, `${name}.json`), "utf8"));
-const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, changesDoc, sourcesDoc] = await Promise.all([
+const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, changesDoc, sourcesDoc, physicalDoc] = await Promise.all([
   readJson("site"),
   readJson("answer"),
   readJson("firmware"),
@@ -64,6 +64,7 @@ const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, cha
   readJson("bans"),
   readJson("changes"),
   readJson("sources"),
+  readJson("physical"),
 ]);
 
 const firmware = firmwareDoc.releases || [];
@@ -72,6 +73,7 @@ const games = gamesDoc.games || [];
 const builds = buildsDoc.builds || [];
 const bans = bansDoc.events || [];
 const changes = changesDoc.entries || [];
+const physicalTitles = physicalDoc.titles || [];
 
 /* -------------------------------------------------------------------------
    Deterministic order
@@ -448,6 +450,14 @@ const homeHtml = layout(ctx, {
   description: `A dated answer to “Is the Switch 2 hacked yet?”. Current state: ${answer.label} Best firmware ${answer.bestFirmware}. Checked ${fmtDate(answer.checkedAt)} with ${answer.evidence.length} sources.`,
   path: "/",
   body: homeBody,
+  jsonLd: {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: site.name,
+    url: `${site.origin}/`,
+    description: site.description,
+    publisher: { "@type": "Organization", name: site.name, url: `${site.origin}/` },
+  },
 });
 
 /* -------------------------------------------------------------------------
@@ -494,6 +504,7 @@ const gamesIndexBody = `<div class="page-shell">
             ${filterKey("switch", "yes", "Yes")}
             ${filterKey("switch", "partly", "Partly")}
             ${filterKey("switch", "no", "No")}
+            ${filterKey("switch", "unverified", "Unverified")}
             ${filterKey("switch", "unknown", "Unknown")}
           </div>
         </div>
@@ -561,6 +572,18 @@ const gamesIndexHtml = layout(ctx, {
   description: `Two dated lanes for ${games.length} games: Switch 2 state and PC state, plus physical format and a checked date. Unknown stays unknown.`,
   path: "/games/",
   body: gamesIndexBody,
+  jsonLd: {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Switch 2 game compatibility",
+    numberOfItems: games.length,
+    itemListElement: gamesSorted.slice(0, 100).map((game, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: game.name,
+      url: `${site.origin}/games/${game.slug}/`,
+    })),
+  },
 });
 
 /* -------------------------------------------------------------------------
@@ -926,6 +949,18 @@ const projectsIndexHtml = layout(ctx, {
   description: `Eight projects, eight stages, and a dated public source for every claim. Sorted by demonstrated stage, not by stars.`,
   path: "/projects/",
   body: projectsIndexBody,
+  jsonLd: {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Switch 2 scene projects",
+    numberOfItems: projects.length,
+    itemListElement: projectsSorted.map((project, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: project.name,
+      url: `${site.origin}/projects/${project.slug}/`,
+    })),
+  },
 });
 
 /* -------------------------------------------------------------------------
@@ -1078,7 +1113,7 @@ const projectPage = (project) => {
       <aside class="facts-panel" aria-label="Project facts">
         <div class="facts-block">
           <h3>Latest</h3>
-          <div class="latest-version"><strong>v${esc(project.latest.version)}</strong><span class="mono-meta">${esc(fmtDate(project.latest.publishedOn))}</span></div>
+          <div class="latest-version"><strong>${/^v/i.test(String(project.latest.version || "")) ? "" : /^\d/.test(String(project.latest.version || "")) ? "v" : ""}${esc(project.latest.version)}</strong><span class="mono-meta">${esc(fmtDate(project.latest.publishedOn))}</span></div>
           <div class="latest-meta">
             <span>Downloads</span><span>${esc(fmtNumber(project.latest.downloads))}</span>
             <span>Stars</span><span>${esc(fmtNumber(project.momentum.stars))}</span>
@@ -1285,6 +1320,109 @@ const bansHtml = layout(ctx, {
   description: `${bans.length} dated Switch 2 ban and brick reports with error codes, firmware, scope, and status. Community reports, clearly labelled.`,
   path: "/bans/",
   body: bansBody,
+  jsonLd: {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Switch 2 ban and brick ledger",
+    numberOfItems: bans.length,
+  },
+});
+
+/* -------------------------------------------------------------------------
+   Physical index
+   ------------------------------------------------------------------------- */
+
+const physicalSorted = physicalTitles
+  .slice()
+  .sort((a, b) => a.title.localeCompare(b.title));
+
+const physicalRow = (title) => {
+  const href = title.gameId ? `/games/${title.gameId}/` : null;
+  const row = `<span class="game-main">
+      <span class="game-title">${esc(title.title)}</span>
+      <span class="game-meta">${esc(title.publisher || "Publisher unknown")}${title.releasedOn ? ` · ${esc(fmtYear(title.releasedOn))}` : ""}</span>
+    </span>
+    <span class="game-lane"><span class="cell-label">Format</span>${formatTag(title.format)}</span>
+    <span class="game-lane"><span class="cell-label">Offline</span><span>${title.offline ? "Yes" : "No — download"}</span></span>
+    <span class="game-lane"><span class="cell-label">First launch</span><span>${title.firstLaunchOnline ? "Online" : "Offline"}</span></span>
+    <span class="game-checked"><span>${href ? "Game page" : "No game page"}</span><span>${esc(title.evidence[0]?.name || "Source")}</span></span>`;
+  const attrs = `data-physical-row data-physical-format="${esc(title.format)}" data-physical-offline="${title.offline ? "yes" : "no"}" data-name="${esc(title.title)}"`;
+  return href
+    ? `<a class="game-row" href="${esc(href)}" ${attrs}>${row}</a>`
+    : `<div class="game-row" ${attrs}>${row}</div>`;
+};
+
+const physicalBody = `<div class="page-shell">
+  ${breadcrumb([{ label: "Home", href: "/" }, { label: "Physical" }])}
+  <header class="index-hero">
+    <p class="mono-label">Physical / on the cart</p>
+    <h1 class="page-title">Is the game actually on the card?</h1>
+    <p class="band-intro">A key card needs a download. A complete release plays from the cartridge. ${physicalTitles.length} titles are tracked from public physical-release lists.</p>
+    <div class="index-meta">
+      <span class="mono-meta">${physicalTitles.length} titles</span>
+      <span class="meta-row"><span class="sep"></span>${physicalTitles.filter((item) => item.format === "complete").length} complete · ${physicalTitles.filter((item) => item.format === "key-card").length} key card</span>
+      ${seedTag(site)}
+    </div>
+    <div class="index-rule"></div>
+  </header>
+
+  <div class="index-body" data-physical-index>
+    <div class="filter-rail" role="group" aria-label="Filter physical releases">
+      <div class="rail-group">
+        <span class="rail-label">Format</span>
+        <div class="rail-keys">
+          <button class="rail-key" type="button" data-physical-filter="format" data-value="all" aria-pressed="true">All</button>
+          ${physicalFormats.map((format) => `<button class="rail-key" type="button" data-physical-filter="format" data-value="${esc(format)}" aria-pressed="false">${esc(FORMAT_LABELS[format])}</button>`).join("")}
+        </div>
+      </div>
+      <div class="rail-group">
+        <span class="rail-label">Offline</span>
+        <div class="rail-keys">
+          <button class="rail-key" type="button" data-physical-filter="offline" data-value="all" aria-pressed="true">All</button>
+          <button class="rail-key" type="button" data-physical-filter="offline" data-value="yes" aria-pressed="false">Plays offline</button>
+          <button class="rail-key" type="button" data-physical-filter="offline" data-value="no" aria-pressed="false">Needs download</button>
+        </div>
+      </div>
+      <div class="rail-meta">
+        <span class="result-count" data-physical-count>Showing <strong>${physicalTitles.length}</strong> of ${physicalTitles.length} titles</span>
+      </div>
+    </div>
+
+    <div class="game-table" data-physical-table data-view="rows">
+      <h2 class="visually-hidden">Physical release results</h2>
+      <div class="game-head" aria-hidden="true">
+        <span>Game</span><span>Format</span><span>Offline</span><span>First launch</span><span>Source</span>
+      </div>
+      ${physicalSorted.map((title) => physicalRow(title)).join("")}
+    </div>
+
+    <div class="empty-slab" data-physical-empty hidden>
+      ${icon("search")}
+      <h3>No titles match those filters.</h3>
+      <p>Try another format or show all titles.</p>
+      <button class="button button-secondary" type="button" data-clear-physical>Clear filters</button>
+    </div>
+
+    <p class="source-note">Physical lists are tier-1 sources. A missing title stays missing; it is not guessed. We host no files.</p>
+  </div>
+</div>`;
+
+const physicalHtml = layout(ctx, {
+  title: "Physical releases — is the game on the card? | S2 Signal",
+  description: `A dated index of ${physicalTitles.length} Switch 2 physical releases: full game on the card, Game Key Card, offline play and first-launch status.`,
+  path: "/physical/",
+  body: physicalBody,
+  jsonLd: {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Switch 2 physical releases",
+    numberOfItems: physicalTitles.length,
+    itemListElement: physicalTitles.slice(0, 50).map((title, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: title.title,
+    })),
+  },
 });
 
 /* -------------------------------------------------------------------------
@@ -1344,6 +1482,14 @@ const changelogHtml = layout(ctx, {
   description: `${changesSorted.length} dated Switch 2 scene changes, newest first, with a public source on each entry.`,
   path: "/changelog/",
   body: changelogBody,
+  jsonLd: {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    name: "S2 Signal changelog",
+    description: "Dated Switch 2 firmware, project, game, physical and ban changes with public sources.",
+    url: `${site.origin}/changelog/`,
+    dateModified: answer.checkedAt,
+  },
 });
 
 /* -------------------------------------------------------------------------
@@ -1639,6 +1785,7 @@ const allRoutes = [
   ...projectsSorted.map((project) => `/projects/${project.slug}/`),
   "/check/",
   "/bans/",
+  "/physical/",
   "/changelog/",
   "/method/",
 ];
@@ -1671,6 +1818,17 @@ const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" 
   <rect x="24" y="34" width="20" height="3.5" fill="#c8ff3d"/>
 </svg>`;
 
+const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="${esc(`${site.name} — ${answer.label} Best firmware ${answer.bestFirmware}`)}">
+  <rect width="1200" height="630" fill="#07090b"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#0d1117" stroke="#20262e"/>
+  <rect x="64" y="64" width="10" height="502" rx="5" fill="#c8ff3d"/>
+  <text x="120" y="170" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" letter-spacing="3">S2 SIGNAL / SWITCHHACK.COM</text>
+  <text x="120" y="300" fill="#f4f7fb" font-family="ui-sans-serif, system-ui, sans-serif" font-size="104" font-weight="700">${esc(answer.label)}</text>
+  <text x="120" y="380" fill="#c8ff3d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="42" font-weight="600">Best firmware ${esc(answer.bestFirmware)}</text>
+  <text x="120" y="455" fill="#c3cbd6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30">${esc(answer.headline.slice(0, 82))}${answer.headline.length > 82 ? "…" : ""}</text>
+  <text x="120" y="525" fill="#7d8794" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24">Every answer dated and sourced · No files hosted</text>
+</svg>`;
+
 /* -------------------------------------------------------------------------
    CSS: page-template scoping, variable compaction, minification
    ------------------------------------------------------------------------- */
@@ -1683,6 +1841,7 @@ const templateFor = (route) => {
   if (route.startsWith("/projects/")) return "project";
   if (route === "/check/") return "check";
   if (route === "/bans/") return "bans";
+  if (route === "/physical/") return "physical";
   if (route === "/changelog/") return "changelog";
   if (route === "/method/") return "method";
   return "home";
@@ -1855,6 +2014,7 @@ for (const project of projectsSorted) {
 }
 await writePage("/check/", checkHtml);
 await writePage("/bans/", bansHtml);
+await writePage("/physical/", physicalHtml);
 await writePage("/changelog/", changelogHtml);
 await writePage("/method/", methodHtml);
 
@@ -1865,6 +2025,7 @@ await writeDist("/feed.xml", feedXml);
 await writeDist("/sitemap.xml", sitemapXml);
 await writeDist("/robots.txt", robotsTxt);
 await writeDist("/favicon.svg", faviconSvg);
+await writeDist("/og.svg", ogSvg);
 
 /* Data copies */
 await mkdir(join(DIST, "data"), { recursive: true });

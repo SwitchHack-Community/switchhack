@@ -618,6 +618,66 @@ safe("projects", () => {
 });
 
 /* -------------------------------------------------------------------------
+   Physical index filter
+   ------------------------------------------------------------------------- */
+
+safe("physical", () => {
+  const table = qs("[data-physical-table]");
+  if (!table) return;
+  const rows = qsa("[data-physical-row]", table);
+  const keys = qsa("[data-physical-filter]");
+  const count = qs("[data-physical-count]");
+  const empty = qs("[data-physical-empty]");
+  const params = new URLSearchParams(window.location.search);
+  const state = {
+    format: params.get("format") || "all",
+    offline: params.get("offline") || "all",
+  };
+
+  const apply = () => {
+    let visible = 0;
+    rows.forEach((row) => {
+      const show =
+        (state.format === "all" || row.dataset.physicalFormat === state.format) &&
+        (state.offline === "all" || row.dataset.physicalOffline === state.offline);
+      row.hidden = !show;
+      if (show) visible += 1;
+    });
+    keys.forEach((key) => {
+      key.setAttribute("aria-pressed", String(key.dataset.value === state[key.dataset.physicalFilter]));
+    });
+    if (count) count.innerHTML = `Showing <strong>${visible}</strong> of ${rows.length} titles`;
+    if (empty) empty.hidden = visible !== 0;
+    const query = new URLSearchParams();
+    if (state.format !== "all") query.set("format", state.format);
+    if (state.offline !== "all") query.set("offline", state.offline);
+    const suffix = query.toString();
+    try {
+      window.history.replaceState(null, "", `${window.location.pathname}${suffix ? `?${suffix}` : ""}`);
+    } catch (error) {
+      /* ignore */
+    }
+  };
+
+  keys.forEach((key) => {
+    key.addEventListener("click", () => {
+      state[key.dataset.physicalFilter] = key.dataset.value;
+      apply();
+    });
+  });
+
+  qsa("[data-clear-physical]").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.format = "all";
+      state.offline = "all";
+      apply();
+    });
+  });
+
+  apply();
+});
+
+/* -------------------------------------------------------------------------
    Ban ledger
    ------------------------------------------------------------------------- */
 

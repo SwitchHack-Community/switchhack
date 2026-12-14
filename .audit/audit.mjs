@@ -93,6 +93,7 @@ const pages = [
   { path: "/projects/kaihen/", name: "project", sizes: [[390, 844], [1440, 900]], full: true },
   { path: "/check/", name: "check", sizes: [[390, 844], [768, 1024], [1440, 900]], full: true },
   { path: "/bans/", name: "bans", sizes: [[390, 844]], full: false },
+  { path: "/physical/", name: "physical", sizes: [[390, 844], [1440, 900]], full: false },
   { path: "/changelog/", name: "changelog", sizes: [[390, 844]], full: false },
   { path: "/method/", name: "method", sizes: [[390, 844]], full: false },
 ];

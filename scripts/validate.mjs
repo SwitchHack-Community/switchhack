@@ -11,7 +11,7 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical"];
 const data = {};
 
 for (const name of REQUIRED) {
@@ -200,7 +200,7 @@ else {
    ------------------------------------------------------------------------- */
 
 const games = data.games;
-if (!isArray(games.games) || games.games.length < 10) fail("games.games must contain at least 10 games");
+if (!isArray(games.games) || games.games.length < 40) fail("games.games must contain at least 40 games");
 else {
   const slugs = new Set();
   games.games.forEach((game, index) => {
@@ -253,6 +253,33 @@ else {
     if (["playable", "perfect"].includes(pc?.state) && Number(pc?.reports) < 5 && !evidenceHasTier0(pc.evidence)) {
       fail(`${where}.pcLane: playable/perfect with fewer than 5 reports needs tier-0 evidence`);
     }
+  });
+}
+
+/* -------------------------------------------------------------------------
+   physical.json
+   ------------------------------------------------------------------------- */
+
+const physical = data.physical;
+if (!isArray(physical.titles) || physical.titles.length < 100) fail("physical.titles must contain at least 100 rows");
+else {
+  const slugs = new Set();
+  physical.titles.forEach((title, index) => {
+    const where = `physical.titles[${index}]`;
+    ["slug", "title", "format", "offline", "firstLaunchOnline", "checkedAt", "evidence"].forEach((field) =>
+      requireField(title, field, where)
+    );
+    if (isText(title.slug)) {
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(title.slug)) fail(`${where}: slug must be lowercase kebab-case`);
+      if (slugs.has(title.slug)) fail(`${where}: duplicate physical slug “${title.slug}”`);
+      slugs.add(title.slug);
+    }
+    checkEnum(title.format, PHYSICAL, where, "format");
+    if (typeof title.offline !== "boolean") fail(`${where}: offline must be a boolean`);
+    if (typeof title.firstLaunchOnline !== "boolean") fail(`${where}: firstLaunchOnline must be a boolean`);
+    if (title.releasedOn && !isDate(title.releasedOn)) fail(`${where}: releasedOn is not a parseable date`);
+    if (!isDateTime(title.checkedAt)) fail(`${where}: checkedAt is not a parseable timestamp`);
+    checkEvidence(title.evidence, where);
   });
 }
 
@@ -379,11 +406,12 @@ const counts = {
   builds: builds.builds?.length || 0,
   bans: bans.events?.length || 0,
   sources: sources.registry?.length || 0,
+  physical: physical.titles?.length || 0,
 };
 
 console.log("S2 Signal data check");
 console.log(
-  `  ${counts.games} games · ${counts.projects} projects · ${counts.firmware} firmware rows · ${counts.changes} changes · ${counts.builds} builds · ${counts.bans} ban events · ${counts.sources} sources`
+  `  ${counts.games} games · ${counts.projects} projects · ${counts.firmware} firmware rows · ${counts.changes} changes · ${counts.builds} builds · ${counts.bans} ban events · ${counts.sources} sources · ${counts.physical} physical`
 );
 
 if (warnings.length) {
