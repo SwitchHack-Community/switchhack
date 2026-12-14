@@ -78,6 +78,7 @@ python3 tools/gbatemp.py --thread https://gbatemp.net/threads/...
 - [ ] `/games/`, `/physical/`, `/check/`, `/bans/`, `/changelog/`, `/method/` return 200.
 - [ ] `/api/status.json`, `/badge.svg`, `/feed.xml`, `/sitemap.xml` return 200.
 - [ ] Old routes (`/guide/`, `/directory/`, `/community/`, `/prep/`, `/about/`, `/legal/`, `/builder/`, `/privacy/`) are redirected, archived, or intentionally dropped.
+- [ ] Legacy redirects in `data/redirects.json` point at the right new pages. They are static, noindex redirect pages built into `dist/`.
 - [ ] Search Console and Bing sitemaps submitted.
 - [ ] First `refresh.yml` run is green; `[s2-review]` issue behavior is confirmed.
 

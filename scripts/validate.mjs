@@ -11,7 +11,7 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical", "redirects"];
 const data = {};
 
 for (const name of REQUIRED) {
@@ -280,6 +280,27 @@ else {
     if (title.releasedOn && !isDate(title.releasedOn)) fail(`${where}: releasedOn is not a parseable date`);
     if (!isDateTime(title.checkedAt)) fail(`${where}: checkedAt is not a parseable timestamp`);
     checkEvidence(title.evidence, where);
+  });
+}
+
+/* -------------------------------------------------------------------------
+   redirects.json
+   ------------------------------------------------------------------------- */
+
+const redirects = data.redirects;
+if (!isArray(redirects)) fail("redirects must be an array");
+else {
+  const seen = new Set();
+  redirects.forEach((entry, index) => {
+    const where = `redirects[${index}]`;
+    if (!isText(entry.from) || !entry.from.startsWith("/") || !entry.from.endsWith("/")) {
+      fail(`${where}: from must be a root-relative path ending in /`);
+    }
+    if (!isText(entry.to) || !entry.to.startsWith("/")) fail(`${where}: to must be a root-relative path`);
+    if (isText(entry.from)) {
+      if (seen.has(entry.from)) fail(`${where}: duplicate redirect from ${entry.from}`);
+      seen.add(entry.from);
+    }
   });
 }
 

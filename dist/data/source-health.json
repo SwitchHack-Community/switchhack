@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-14T15:44:29Z",
+  "checkedAt": "2026-12-14T16:16:35Z",
   "summary": {
     "total": 17,
-    "ok": 16,
-    "blocked": 1,
+    "ok": 15,
+    "blocked": 2,
     "failed": 0
   },
   "sources": [
@@ -17,8 +17,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:23Z",
-      "lastSuccess": "2026-12-14T15:44:23Z",
+      "checkedAt": "2026-12-14T16:16:30Z",
+      "lastSuccess": "2026-12-14T16:16:30Z",
       "staleAfterHours": 2
     },
     {
@@ -27,12 +27,12 @@
       "name": "ns2jb",
       "url": "https://gitlab.com/pepsipu/ns2jb",
       "cadence": "daily",
-      "status": 200,
-      "ok": true,
-      "blocked": false,
-      "error": "",
-      "checkedAt": "2026-12-14T15:44:23Z",
-      "lastSuccess": "2026-12-14T15:44:23Z",
+      "status": 429,
+      "ok": false,
+      "blocked": true,
+      "error": "Blocked (HTTP 429) — browser or OAuth needed",
+      "checkedAt": "2026-12-14T16:16:30Z",
+      "lastSuccess": "2026-12-14T16:15:34Z",
       "staleAfterHours": 48
     },
     {
@@ -45,8 +45,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:24Z",
-      "lastSuccess": "2026-12-14T15:44:24Z",
+      "checkedAt": "2026-12-14T16:16:30Z",
+      "lastSuccess": "2026-12-14T16:16:30Z",
       "staleAfterHours": 2
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:24Z",
-      "lastSuccess": "2026-12-14T15:44:24Z",
+      "checkedAt": "2026-12-14T16:16:31Z",
+      "lastSuccess": "2026-12-14T16:16:31Z",
       "staleAfterHours": 2
     },
     {
@@ -73,8 +73,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:25Z",
-      "lastSuccess": "2026-12-14T15:44:25Z",
+      "checkedAt": "2026-12-14T16:16:32Z",
+      "lastSuccess": "2026-12-14T16:16:32Z",
       "staleAfterHours": 48
     },
     {
@@ -87,8 +87,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:26Z",
-      "lastSuccess": "2026-12-14T15:44:26Z",
+      "checkedAt": "2026-12-14T16:16:32Z",
+      "lastSuccess": "2026-12-14T16:16:32Z",
       "staleAfterHours": 12
     },
     {
@@ -101,8 +101,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:26Z",
-      "lastSuccess": "2026-12-14T15:44:26Z",
+      "checkedAt": "2026-12-14T16:16:32Z",
+      "lastSuccess": "2026-12-14T16:16:32Z",
       "staleAfterHours": 6
     },
     {
@@ -111,12 +111,12 @@
       "name": "GBAtemp Switch 2 forum",
       "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
       "cadence": "6 h",
-      "status": 403,
-      "ok": false,
-      "blocked": true,
-      "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-14T15:44:26Z",
-      "lastSuccess": null,
+      "status": 200,
+      "ok": true,
+      "blocked": false,
+      "error": "",
+      "checkedAt": "2026-12-14T16:16:32Z",
+      "lastSuccess": "2026-12-14T16:16:32Z",
       "staleAfterHours": 12
     },
     {
@@ -125,12 +125,12 @@
       "name": "r/switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "cadence": "6 h",
-      "status": 200,
-      "ok": true,
-      "blocked": false,
-      "error": "",
-      "checkedAt": "2026-12-14T15:44:26Z",
-      "lastSuccess": "2026-12-14T15:44:26Z",
+      "status": 403,
+      "ok": false,
+      "blocked": true,
+      "error": "Blocked (HTTP 403) — browser or OAuth needed",
+      "checkedAt": "2026-12-14T16:16:32Z",
+      "lastSuccess": "2026-12-14T16:15:36Z",
       "staleAfterHours": 12
     },
     {
@@ -143,8 +143,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:27Z",
-      "lastSuccess": "2026-12-14T15:44:27Z",
+      "checkedAt": "2026-12-14T16:16:34Z",
+      "lastSuccess": "2026-12-14T16:16:34Z",
       "staleAfterHours": 48
     },
     {
@@ -157,8 +157,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:27Z",
-      "lastSuccess": "2026-12-14T15:44:27Z",
+      "checkedAt": "2026-12-14T16:16:34Z",
+      "lastSuccess": "2026-12-14T16:16:34Z",
       "staleAfterHours": 12
     },
     {
@@ -171,8 +171,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:27Z",
-      "lastSuccess": "2026-12-14T15:44:27Z",
+      "checkedAt": "2026-12-14T16:16:34Z",
+      "lastSuccess": "2026-12-14T16:16:34Z",
       "staleAfterHours": 48
     },
     {
@@ -185,8 +185,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:28Z",
-      "lastSuccess": "2026-12-14T15:44:28Z",
+      "checkedAt": "2026-12-14T16:16:34Z",
+      "lastSuccess": "2026-12-14T16:16:34Z",
       "staleAfterHours": 48
     },
     {
@@ -199,8 +199,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:28Z",
-      "lastSuccess": "2026-12-14T15:44:28Z",
+      "checkedAt": "2026-12-14T16:16:34Z",
+      "lastSuccess": "2026-12-14T16:16:34Z",
       "staleAfterHours": 48
     },
     {
@@ -213,8 +213,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:28Z",
-      "lastSuccess": "2026-12-14T15:44:28Z",
+      "checkedAt": "2026-12-14T16:16:34Z",
+      "lastSuccess": "2026-12-14T16:16:34Z",
       "staleAfterHours": 48
     },
     {
@@ -227,8 +227,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:28Z",
-      "lastSuccess": "2026-12-14T15:44:28Z",
+      "checkedAt": "2026-12-14T16:16:35Z",
+      "lastSuccess": "2026-12-14T16:16:35Z",
       "staleAfterHours": 48
     },
     {
@@ -241,8 +241,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T15:44:29Z",
-      "lastSuccess": "2026-12-14T15:44:29Z",
+      "checkedAt": "2026-12-14T16:16:35Z",
+      "lastSuccess": "2026-12-14T16:16:35Z",
       "staleAfterHours": 2
     }
   ]

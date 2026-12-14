@@ -54,7 +54,7 @@ const DIST = join(ROOT, "dist");
 const ASSETS = join(ROOT, "assets");
 
 const readJson = async (name) => JSON.parse(await readFile(join(DATA_DIR, `${name}.json`), "utf8"));
-const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, changesDoc, sourcesDoc, physicalDoc] = await Promise.all([
+const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, changesDoc, sourcesDoc, physicalDoc, redirectsDoc] = await Promise.all([
   readJson("site"),
   readJson("answer"),
   readJson("firmware"),
@@ -65,6 +65,7 @@ const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, cha
   readJson("changes"),
   readJson("sources"),
   readJson("physical"),
+  readJson("redirects").catch(() => []),
 ]);
 
 const firmware = firmwareDoc.releases || [];
@@ -74,6 +75,7 @@ const builds = buildsDoc.builds || [];
 const bans = bansDoc.events || [];
 const changes = changesDoc.entries || [];
 const physicalTitles = physicalDoc.titles || [];
+const redirects = Array.isArray(redirectsDoc) ? redirectsDoc : [];
 
 /* -------------------------------------------------------------------------
    Deterministic order
@@ -2028,6 +2030,32 @@ await writeDist("/sitemap.xml", sitemapXml);
 await writeDist("/robots.txt", robotsTxt);
 await writeDist("/favicon.svg", faviconSvg);
 await writeDist("/og.svg", ogSvg);
+
+/* Legacy route redirects. */
+for (const entry of redirects) {
+  if (!entry?.from || !entry?.to) continue;
+  const from = entry.from.endsWith("/") ? entry.from : `${entry.from}/`;
+  const target = entry.to.startsWith("/") ? entry.to : `/${entry.to}`;
+  const html = `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta http-equiv="refresh" content="0; url=${esc(target)}">
+  <link rel="canonical" href="${esc(`${site.origin}${target}`)}">
+  <title>Redirecting — ${esc(site.name)}</title>
+  <style>body{font:16px/1.5 ui-sans-serif,system-ui,sans-serif;background:#07090b;color:#f4f7fb;margin:0;display:grid;place-items:center;min-height:100vh}main{max-width:34rem;padding:2rem}a{color:#c8ff3d}</style>
+</head>
+<body>
+  <main>
+    <p>${esc(entry.label || "This page moved.")}</p>
+    <p><a href="${esc(target)}">Continue to ${esc(target)}</a></p>
+  </main>
+</body>
+</html>`;
+  await writeDist(`${from.replace(/^\//, "")}index.html`, html);
+}
 
 /* Data copies */
 await mkdir(join(DIST, "data"), { recursive: true });

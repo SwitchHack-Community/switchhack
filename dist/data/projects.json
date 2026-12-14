@@ -24,10 +24,10 @@
       "latest": {
         "version": "20261201.1",
         "publishedOn": "2026-12-01",
-        "downloads": 4607
+        "downloads": 4611
       },
       "momentum": {
-        "stars": 540,
+        "stars": 541,
         "lastCommit": "2026-12-11T20:42:54Z"
       },
       "summary": "The public homebrew environment for the current firmware path.",
@@ -38,7 +38,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T15:33:38Z",
+      "checkedAt": "2026-12-14T16:14:49Z",
       "evidence": [
         {
           "id": "kaihen-releases",
@@ -100,7 +100,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T15:33:38Z",
+      "checkedAt": "2026-12-14T16:14:49Z",
       "evidence": [
         {
           "id": "ns2jb-gitlab",
@@ -144,12 +144,12 @@
         "downloads": 0
       },
       "momentum": {
-        "stars": 216,
+        "stars": 217,
         "lastCommit": "2026-11-28T19:20:12Z"
       },
       "summary": "A backup loader that pairs with kaiHEN on 23.0.1.",
       "claims": [],
-      "checkedAt": "2026-12-14T15:33:39Z",
+      "checkedAt": "2026-12-14T16:14:50Z",
       "evidence": [
         {
           "id": "nx2-relink-releases",
@@ -197,15 +197,15 @@
       "latest": {
         "version": "daily-20261214",
         "publishedOn": "2026-12-14",
-        "downloads": 1415
+        "downloads": 1633
       },
       "momentum": {
-        "stars": 6584,
+        "stars": 6585,
         "lastCommit": "2026-12-12T14:05:06Z"
       },
       "summary": "The PC lane. Its stage describes emulator maturity, not console hacking.",
       "claims": [],
-      "checkedAt": "2026-12-14T15:33:39Z",
+      "checkedAt": "2026-12-14T16:14:51Z",
       "evidence": [
         {
           "id": "eglantine-releases",
@@ -260,7 +260,7 @@
       "latest": {
         "version": "nightly",
         "publishedOn": "2026-12-10",
-        "downloads": 3348
+        "downloads": 3460
       },
       "momentum": {
         "stars": 10883,
@@ -268,7 +268,7 @@
       },
       "summary": "A report layer for emulator compatibility.",
       "claims": [],
-      "checkedAt": "2026-12-14T15:33:40Z",
+      "checkedAt": "2026-12-14T16:14:52Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -331,7 +331,7 @@
       },
       "summary": "A second emulator lane for games that fight Eglantine. The original GitHub repo currently returns 404; this entry links to the live NX2 project list until the repo is confirmed.",
       "claims": [],
-      "checkedAt": "2026-12-14T15:33:40Z",
+      "checkedAt": "2026-12-14T16:14:53Z",
       "evidence": [
         {
           "id": "nx2-compat",
@@ -355,6 +355,14 @@
           "name": "NX2 Compat project list",
           "url": "https://tom-tour.github.io/forkbay-compat/",
           "kind": "report",
+          "observedOn": "2026-12-14"
+        },
+        {
+          "id": "orchid-repo",
+          "tier": 0,
+          "name": "Orchid repository",
+          "url": "https://github.com/MythosOfs/Orchid",
+          "kind": "repo",
           "observedOn": "2026-12-14"
         }
       ],
@@ -380,15 +388,15 @@
       "latest": {
         "version": "fritchii-v6.5",
         "publishedOn": "2026-11-21",
-        "downloads": 218865
+        "downloads": 218981
       },
       "momentum": {
-        "stars": 4559,
+        "stars": 4558,
         "lastCommit": "2026-11-06T08:36:35Z"
       },
       "summary": "An experimental emulator used for compatibility checks.",
       "claims": [],
-      "checkedAt": "2026-12-14T15:33:41Z",
+      "checkedAt": "2026-12-14T16:14:54Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -443,7 +451,7 @@
       "latest": {
         "version": "v0.4.1",
         "publishedOn": "2026-11-10",
-        "downloads": 2366
+        "downloads": 2367
       },
       "momentum": {
         "stars": 190,
@@ -457,7 +465,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T15:33:41Z",
+      "checkedAt": "2026-12-14T16:14:55Z",
       "evidence": [
         {
           "id": "gbatemp-sw2",
