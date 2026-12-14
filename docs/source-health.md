@@ -2,7 +2,7 @@
 
 Checked: 2026-12-14
 
-**15/16 OK · 1 blocked · 0 failed**
+**16/17 OK · 1 blocked · 0 failed**
 
 | Source | Tier | Status | Last success | Note |
 |---|---:|---|---|---|
@@ -22,6 +22,7 @@ Checked: 2026-12-14
 | Nintendo Everything game-key-card list | 1 | OK (200) | 2026-12-14 | — |
 | switch2hacks Discord invite | 2 | OK (200) | 2026-12-14 | — |
 | Better Gaming status cross-check | 1 | OK (200) | 2026-12-14 | — |
+| Orchid (NX2 project list; original repo 404) | 1 | OK (200) | 2026-12-14 | — |
 
 A blocked source is expected when anonymous requests are refused (Reddit, GBAtemp HTML). A failed Tier 0 source opens a review issue.
 

@@ -1013,7 +1013,9 @@ const projectPage = (project) => {
   ).join("");
 
   const repoUrl =
-    project.host === "gitlab" ? `https://gitlab.com/${project.repo}` : `https://github.com/${project.repo}`;
+    project.repoUrl ||
+    (project.host === "gitlab" ? `https://gitlab.com/${project.repo}` : `https://github.com/${project.repo}`);
+  const repoLabel = project.repoStatus === "moved" ? "Open source list" : "Open repo";
 
   const body = `<div class="page-shell">
     ${breadcrumb([{ label: "Home", href: "/" }, { label: "Scene", href: "/projects/" }, { label: project.name }])}
@@ -1025,7 +1027,7 @@ const projectPage = (project) => {
           <div class="project-hero-meta">
             ${stageTag(project.stage)}
             <span class="mono-meta">${esc(project.repo)}</span>
-            <a class="repo-link" href="${esc(repoUrl)}" target="_blank" rel="noopener">${icon("external", 14)} Open repo<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="repo-link" href="${esc(repoUrl)}" target="_blank" rel="noopener">${icon("external", 14)} ${esc(repoLabel)}<span class="visually-hidden"> (opens in a new tab)</span></a>
             ${checkedLine(project.checkedAt, ctx, { freshnessHours: 24 })}
           </div>
         </div>

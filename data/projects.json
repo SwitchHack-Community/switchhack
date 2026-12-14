@@ -329,7 +329,7 @@
         "stars": 340,
         "lastCommit": "2026-12-13T18:15:00Z"
       },
-      "summary": "A second emulator lane for games that fight Eglantine.",
+      "summary": "A second emulator lane for games that fight Eglantine. The original GitHub repo currently returns 404; this entry links to the live NX2 project list until the repo is confirmed.",
       "claims": [],
       "checkedAt": "2026-12-14T15:33:40Z",
       "evidence": [
@@ -350,14 +350,16 @@
           "observedOn": "2026-12-13"
         },
         {
-          "id": "orchid-repo",
-          "tier": 0,
-          "name": "Orchid repository",
-          "url": "https://github.com/MythosOfs/Orchid",
-          "kind": "repo",
+          "id": "nx2-projects",
+          "tier": 1,
+          "name": "NX2 Compat project list",
+          "url": "https://tom-tour.github.io/forkbay-compat/",
+          "kind": "report",
           "observedOn": "2026-12-14"
         }
-      ]
+      ],
+      "repoUrl": "https://tom-tour.github.io/forkbay-compat/",
+      "repoStatus": "moved"
     },
     {
       "slug": "fritchii",

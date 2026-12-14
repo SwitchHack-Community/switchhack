@@ -6,6 +6,8 @@ import { fetchText, logStep } from "./lib/refresh-utils.mjs";
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const DIST = join(ROOT, "dist");
 const checkExternal = process.argv.includes("--external");
+const site = JSON.parse(await readFile(join(ROOT, "data", "site.json"), "utf8"));
+const origin = String(site.origin || "").replace(/\/$/, "");
 
 const walk = async (dir) => {
   const output = [];
@@ -46,7 +48,11 @@ const main = async () => {
       const href = match[1];
       if (!href || href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("data:")) continue;
       if (href.startsWith("http")) {
-        external.add(href);
+        if (origin && href.startsWith(origin)) {
+          internal.add(href.slice(origin.length) || "/");
+        } else {
+          external.add(href);
+        }
         continue;
       }
       if (!href.startsWith("/")) continue;
