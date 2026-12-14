@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: refresh
@@ -98,3 +99,9 @@ jobs:
           else
             gh issue create --title "$TITLE" --body-file "$BODY"
           fi
+
+      - name: Deploy when data changed
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main
