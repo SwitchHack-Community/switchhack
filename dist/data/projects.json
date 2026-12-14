@@ -1,0 +1,423 @@
+{
+  "seed": true,
+  "updatedAt": "2026-12-14T09:12:00Z",
+  "projects": [
+    {
+      "slug": "kaihen",
+      "name": "kaiHEN",
+      "kind": "homebrew",
+      "repo": "ouncebrew/kaihen",
+      "host": "github",
+      "stage": "backups",
+      "score": 55,
+      "unlocks": [
+        "hbmenu",
+        "NRO homebrew",
+        "LayeredFS mods",
+        "file access"
+      ],
+      "blockers": [
+        "No persistence",
+        "No coldboot",
+        "NAND write risk"
+      ],
+      "latest": {
+        "version": "20261201.1",
+        "publishedOn": "2026-12-01",
+        "downloads": 4599
+      },
+      "momentum": {
+        "stars": 540,
+        "lastCommit": "2026-12-11T20:42:55Z"
+      },
+      "summary": "The public homebrew environment for the current firmware path.",
+      "claims": [
+        {
+          "text": "A future build may survive reboot.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "evidence": [
+        {
+          "id": "kaihen-releases",
+          "tier": 0,
+          "name": "kaiHEN releases",
+          "url": "https://github.com/ouncebrew/kaihen/releases",
+          "kind": "release",
+          "observedOn": "2026-12-01"
+        },
+        {
+          "id": "kaihen-readme",
+          "tier": 0,
+          "name": "kaiHEN README",
+          "url": "https://github.com/ouncebrew/kaihen",
+          "kind": "repo",
+          "observedOn": "2026-12-01"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "ns2jb",
+      "name": "ns2jb",
+      "kind": "exploit",
+      "repo": "pepsipu/ns2jb",
+      "host": "gitlab",
+      "stage": "entry",
+      "score": 25,
+      "unlocks": [
+        "A way into the current firmware",
+        "The first boot chain"
+      ],
+      "blockers": [
+        "Needs a donor game",
+        "Needs a PC",
+        "No userland persistence"
+      ],
+      "latest": {
+        "version": "0.4.2",
+        "publishedOn": "2026-11-28",
+        "downloads": 9210
+      },
+      "momentum": {
+        "stars": 812,
+        "lastCommit": "2026-12-08T16:10:00Z"
+      },
+      "summary": "The public entry point behind the 23.0.1 path.",
+      "claims": [
+        {
+          "text": "A new entry may not need a donor game.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "evidence": [
+        {
+          "id": "ns2jb-gitlab",
+          "tier": 0,
+          "name": "ns2jb on GitLab",
+          "url": "https://gitlab.com/pepsipu/ns2jb",
+          "kind": "repo",
+          "observedOn": "2026-11-28"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "nx2-relink",
+      "name": "nx2-relink",
+      "kind": "backups",
+      "repo": "Olmectron/nx2-relink",
+      "host": "github",
+      "stage": "backups",
+      "score": 55,
+      "unlocks": [
+        "Backup loading",
+        "Game dumps on SD",
+        "Per-game compatibility"
+      ],
+      "blockers": [
+        "Needs kaiHEN",
+        "Needs 23.0.1",
+        "No online safety"
+      ],
+      "latest": {
+        "version": "2026.12.01",
+        "publishedOn": "2026-12-08",
+        "downloads": 3200
+      },
+      "momentum": {
+        "stars": 260,
+        "lastCommit": "2026-12-12T09:22:00Z"
+      },
+      "summary": "A backup loader that pairs with kaiHEN on 23.0.1.",
+      "claims": [],
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "evidence": [
+        {
+          "id": "nx2-relink-releases",
+          "tier": 0,
+          "name": "nx2-relink releases",
+          "url": "https://github.com/Olmectron/nx2-relink/releases",
+          "kind": "release",
+          "observedOn": "2026-12-08"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "eglantine",
+      "name": "Eglantine",
+      "kind": "emulation",
+      "repo": "Eglantine-Community/Eglantine",
+      "host": "github",
+      "stage": "daily",
+      "score": 100,
+      "unlocks": [
+        "Switch 2 games on PC",
+        "A separate performance lane"
+      ],
+      "blockers": [
+        "Not console progress",
+        "Build quality varies by game",
+        "GPU-specific issues"
+      ],
+      "latest": {
+        "version": "212",
+        "publishedOn": "2026-12-14",
+        "downloads": 5242
+      },
+      "momentum": {
+        "stars": 6540,
+        "lastCommit": "2026-12-14T07:55:00Z"
+      },
+      "summary": "The PC lane. Its stage describes emulator maturity, not console hacking.",
+      "claims": [],
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "evidence": [
+        {
+          "id": "eglantine-releases",
+          "tier": 0,
+          "name": "Eglantine releases",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        },
+        {
+          "id": "eglantine-wiki",
+          "tier": 1,
+          "name": "Eglantine compatibility wiki",
+          "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+          "kind": "wiki",
+          "observedOn": "2026-12-10"
+        },
+        {
+          "id": "nx2-compat",
+          "tier": 1,
+          "name": "NX2 Compat data",
+          "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "slug": "lichii",
+      "name": "Lichii",
+      "kind": "emulation",
+      "repo": "zortos293/Lichii",
+      "host": "github",
+      "stage": "proof",
+      "score": 10,
+      "unlocks": [
+        "Community compatibility reports",
+        "A second opinion on builds"
+      ],
+      "blockers": [
+        "Report volume is still low",
+        "No public console path"
+      ],
+      "latest": {
+        "version": "0.8.0",
+        "publishedOn": "2026-11-30",
+        "downloads": 740
+      },
+      "momentum": {
+        "stars": 118,
+        "lastCommit": "2026-12-09T12:40:00Z"
+      },
+      "summary": "A report layer for emulator compatibility.",
+      "claims": [],
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        },
+        {
+          "id": "nx2-compat",
+          "tier": 1,
+          "name": "NX2 Compat data",
+          "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "slug": "orchid",
+      "name": "Orchid",
+      "kind": "emulation",
+      "repo": "MythosOfs/Orchid",
+      "host": "github",
+      "stage": "backups",
+      "score": 55,
+      "unlocks": [
+        "An alternative emulator path",
+        "Different game coverage"
+      ],
+      "blockers": [
+        "Small test pool",
+        "Fewer titles verified"
+      ],
+      "latest": {
+        "version": "0.9.3",
+        "publishedOn": "2026-12-12",
+        "downloads": 1980
+      },
+      "momentum": {
+        "stars": 340,
+        "lastCommit": "2026-12-13T18:15:00Z"
+      },
+      "summary": "A second emulator lane for games that fight Eglantine.",
+      "claims": [],
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "evidence": [
+        {
+          "id": "nx2-compat",
+          "tier": 1,
+          "name": "NX2 Compat data",
+          "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        },
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "slug": "fritchii",
+      "name": "Fritchii",
+      "kind": "emulation",
+      "repo": "Frizti/Fritchii",
+      "host": "github",
+      "stage": "entry",
+      "score": 25,
+      "unlocks": [
+        "Early boot experiments",
+        "A research lane"
+      ],
+      "blockers": [
+        "Mostly in-game",
+        "Few public reports"
+      ],
+      "latest": {
+        "version": "0.4.1",
+        "publishedOn": "2026-12-05",
+        "downloads": 610
+      },
+      "momentum": {
+        "stars": 96,
+        "lastCommit": "2026-12-07T10:05:00Z"
+      },
+      "summary": "An experimental emulator used for compatibility checks.",
+      "claims": [],
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        },
+        {
+          "id": "nx2-compat",
+          "tier": 1,
+          "name": "NX2 Compat data",
+          "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "slug": "switch2recomp",
+      "name": "Switch2RECOMP",
+      "kind": "recomp",
+      "repo": "SwitchRECOMP-Dev/Switch2RECOMP",
+      "host": "github",
+      "stage": "proof",
+      "score": 10,
+      "unlocks": [
+        "A native-code lane",
+        "Long-term preservation"
+      ],
+      "blockers": [
+        "Very early",
+        "No general game path yet"
+      ],
+      "latest": {
+        "version": "0.1.0",
+        "publishedOn": "2026-11-22",
+        "downloads": 180
+      },
+      "momentum": {
+        "stars": 220,
+        "lastCommit": "2026-12-06T21:30:00Z"
+      },
+      "summary": "Research toward native recompilation, not emulation.",
+      "claims": [
+        {
+          "text": "A first game boots natively.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "evidence": [
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        },
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

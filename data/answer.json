@@ -1,0 +1,57 @@
+{
+  "seed": true,
+  "state": "partly",
+  "label": "PARTLY.",
+  "headline": "23.0.1 runs kaiHEN until you reboot. Newer firmware only gets homebrew inside a game.",
+  "catch": "You need a donor game and a PC for the first boot. There is no persistence and no modchip.",
+  "bestFirmware": "23.0.1",
+  "hackedThrough": "23.0.1",
+  "patchedFrom": "23.5.0",
+  "persistence": false,
+  "coldboot": false,
+  "modchip": false,
+  "donorGameRequired": true,
+  "pcRequired": true,
+  "risk": "NAND writes, brick reports, and an online ban risk.",
+  "checkedAt": "2026-12-14T09:12:00Z",
+  "freshnessHours": 12,
+  "facts": {
+    "bestFirmware": "23.0.1",
+    "persistence": "No — reboot clears it",
+    "donorGame": "Yes — for the first boot"
+  },
+  "evidence": [
+    {
+      "id": "kaihen-releases",
+      "tier": 0,
+      "name": "kaiHEN releases",
+      "url": "https://github.com/ouncebrew/kaihen/releases",
+      "kind": "release",
+      "observedOn": "2026-12-01"
+    },
+    {
+      "id": "ns2jb-gitlab",
+      "tier": 0,
+      "name": "ns2jb on GitLab",
+      "url": "https://gitlab.com/pepsipu/ns2jb",
+      "kind": "repo",
+      "observedOn": "2026-11-28"
+    },
+    {
+      "id": "nx2-relink-releases",
+      "tier": 0,
+      "name": "nx2-relink releases",
+      "url": "https://github.com/Olmectron/nx2-relink/releases",
+      "kind": "release",
+      "observedOn": "2026-12-08"
+    },
+    {
+      "id": "gbatemp-sw2",
+      "tier": 1,
+      "name": "GBAtemp Switch 2 forum",
+      "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+      "kind": "forum",
+      "observedOn": "2026-12-14"
+    }
+  ]
+}

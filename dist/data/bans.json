@@ -1,0 +1,106 @@
+{
+  "seed": true,
+  "updatedAt": "2026-12-14T09:12:00Z",
+  "events": [
+    {
+      "id": "2026-12-02-brick",
+      "kind": "brick",
+      "date": "2026-12-02",
+      "code": "unknown",
+      "firmware": "23.5.0",
+      "scope": "isolated",
+      "state": "brick",
+      "summary": "A reported brick during a NAND write on 23.5.0.",
+      "notes": "Community report only; recovery status unknown.",
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-14-2124-4508",
+      "kind": "ban",
+      "date": "2026-11-14",
+      "code": "2124-4508",
+      "firmware": "23.0.1",
+      "scope": "isolated",
+      "state": "active",
+      "summary": "Online-use ban reports after the November wave.",
+      "notes": "Not confirmed as a mass wave.",
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-21-2811-1007",
+      "kind": "warning",
+      "date": "2026-10-21",
+      "code": "2811-1007",
+      "firmware": "23.6.0",
+      "scope": "isolated",
+      "state": "episodic",
+      "summary": "eShop access errors reported after the firmware update.",
+      "notes": "May be unrelated to the hack.",
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-07-2124-4508",
+      "kind": "ban",
+      "date": "2026-09-07",
+      "code": "2124-4508",
+      "firmware": "unknown",
+      "scope": "mass",
+      "state": "reversed",
+      "summary": "An accidental wave; Nintendo reversed it.",
+      "notes": "Community reports only.",
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

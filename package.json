@@ -1,0 +1,16 @@
+{
+  "name": "s2-signal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "S2 Signal — a dated, sourced Switch 2 answer engine. Static build, native Node only.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

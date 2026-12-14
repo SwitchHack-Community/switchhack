@@ -1,0 +1,112 @@
+{
+  "seed": true,
+  "updatedAt": "2026-12-14T09:12:00Z",
+  "tiers": {
+    "0": "Official / primary: Nintendo, project repo, release.",
+    "1": "Project docs, maintainer Discord, release thread.",
+    "2": "Community reports: Reddit, tester form, Discord.",
+    "3": "News, YouTube, social. Discovery only."
+  },
+  "registry": [
+    {
+      "id": "kaihen-releases",
+      "tier": 0,
+      "name": "kaiHEN releases",
+      "url": "https://github.com/ouncebrew/kaihen/releases",
+      "kind": "release",
+      "cadence": "30 min",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "ns2jb-gitlab",
+      "tier": 0,
+      "name": "ns2jb",
+      "url": "https://gitlab.com/pepsipu/ns2jb",
+      "kind": "repo",
+      "cadence": "daily",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "nx2-relink-releases",
+      "tier": 0,
+      "name": "nx2-relink releases",
+      "url": "https://github.com/Olmectron/nx2-relink/releases",
+      "kind": "release",
+      "cadence": "30 min",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "eglantine-releases",
+      "tier": 0,
+      "name": "Eglantine releases",
+      "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+      "kind": "release",
+      "cadence": "30 min",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "nintendo-update",
+      "tier": 0,
+      "name": "Nintendo system update",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473",
+      "kind": "official",
+      "cadence": "daily",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "eglantine-wiki",
+      "tier": 1,
+      "name": "Eglantine compatibility wiki",
+      "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+      "kind": "wiki",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "nx2-compat",
+      "tier": 1,
+      "name": "NX2 Compat data",
+      "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+      "kind": "report",
+      "cadence": "2 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "gbatemp-sw2",
+      "tier": 1,
+      "name": "GBAtemp Switch 2 forum",
+      "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+      "kind": "forum",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "reddit-switch2hacks",
+      "tier": 2,
+      "name": "r/switch2hacks",
+      "url": "https://www.reddit.com/r/switch2hacks/",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "doesitplay-sw2",
+      "tier": 1,
+      "name": "DoesItPlay Switch 2",
+      "url": "https://doesitplay.org/list?platform=Switch%202",
+      "kind": "report",
+      "cadence": "24 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    }
+  ]
+}

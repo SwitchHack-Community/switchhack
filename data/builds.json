@@ -1,0 +1,167 @@
+{
+  "seed": true,
+  "updatedAt": "2026-12-14T09:12:00Z",
+  "builds": [
+    {
+      "id": "eglantine-212",
+      "project": "Eglantine",
+      "version": "212",
+      "publishedOn": "2026-12-14",
+      "downloads": 5242,
+      "results": {
+        "mario-kart-world": {
+          "state": "playable",
+          "fps": "30–60",
+          "reports": 12,
+          "confidence": "medium"
+        },
+        "donkey-kong-bananza": {
+          "state": "ingame",
+          "fps": "20",
+          "reports": 8,
+          "confidence": "medium"
+        },
+        "kirby-air-riders": {
+          "state": "playable",
+          "fps": "30–60",
+          "reports": 11,
+          "confidence": "medium"
+        }
+      },
+      "evidence": [
+        {
+          "id": "eglantine-releases",
+          "tier": 0,
+          "name": "Eglantine releases",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-211",
+      "project": "Eglantine",
+      "version": "211",
+      "publishedOn": "2026-12-08",
+      "downloads": 4890,
+      "results": {
+        "hogwarts-legacy": {
+          "state": "playable",
+          "fps": "30–60",
+          "reports": 14,
+          "confidence": "medium"
+        },
+        "cyberpunk-2077-ultimate": {
+          "state": "playable",
+          "fps": "30–45",
+          "reports": 9,
+          "confidence": "low"
+        },
+        "street-fighter-6": {
+          "state": "perfect",
+          "fps": "60",
+          "reports": 8,
+          "confidence": "low"
+        }
+      },
+      "evidence": [
+        {
+          "id": "eglantine-releases",
+          "tier": 0,
+          "name": "Eglantine releases",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "eglantine-210",
+      "project": "Eglantine",
+      "version": "210",
+      "publishedOn": "2026-11-30",
+      "downloads": 4310,
+      "results": {
+        "metroid-prime-4-beyond": {
+          "state": "playable",
+          "fps": "30–60",
+          "reports": 10,
+          "confidence": "medium"
+        },
+        "elden-ring-tarnished-edition": {
+          "state": "ingame",
+          "fps": "20–30",
+          "reports": 7,
+          "confidence": "low"
+        }
+      },
+      "evidence": [
+        {
+          "id": "eglantine-releases",
+          "tier": 0,
+          "name": "Eglantine releases",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "orchid-0-9-3",
+      "project": "Orchid",
+      "version": "0.9.3",
+      "publishedOn": "2026-12-12",
+      "downloads": 1980,
+      "results": {
+        "split-fiction": {
+          "state": "playable",
+          "fps": "30–60",
+          "reports": 6,
+          "confidence": "low"
+        },
+        "civilization-vii": {
+          "state": "playable",
+          "fps": "30–60",
+          "reports": 5,
+          "confidence": "low"
+        }
+      },
+      "evidence": [
+        {
+          "id": "nx2-compat",
+          "tier": 1,
+          "name": "NX2 Compat data",
+          "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "fritchii-0-4-1",
+      "project": "Fritchii",
+      "version": "0.4.1",
+      "publishedOn": "2026-12-05",
+      "downloads": 610,
+      "results": {
+        "pokemon-legends-z-a": {
+          "state": "intro",
+          "fps": "menus",
+          "reports": 4,
+          "confidence": "unknown"
+        }
+      },
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "seed": true,
+  "updatedAt": "2026-12-14T09:12:00Z",
+  "releases": [
+    {
+      "version": "23.0.1",
+      "releasedOn": "2026-10-01",
+      "state": "yes",
+      "entry": "ns2jb",
+      "homebrew": "kaiHEN",
+      "persistence": false,
+      "coldboot": false,
+      "donorGameRequired": true,
+      "pcRequired": true,
+      "works": "kaiHEN, hbmenu, NRO homebrew, LayeredFS mods and file access.",
+      "needs": "A donor game and a PC for the first boot.",
+      "breaksOnUpdate": "23.5.0 burns a fuse and closes the 23.0.1 path for good.",
+      "risk": "NAND write risk; going online can block the donor game.",
+      "summary": "The current best path. Works until reboot.",
+      "evidence": [
+        {
+          "id": "kaihen-releases",
+          "tier": 0,
+          "name": "kaiHEN releases",
+          "url": "https://github.com/ouncebrew/kaihen/releases",
+          "kind": "release",
+          "observedOn": "2026-12-01"
+        },
+        {
+          "id": "kaihen-readme",
+          "tier": 0,
+          "name": "kaiHEN README",
+          "url": "https://github.com/ouncebrew/kaihen",
+          "kind": "repo",
+          "observedOn": "2026-12-01"
+        },
+        {
+          "id": "ns2jb-gitlab",
+          "tier": 0,
+          "name": "ns2jb on GitLab",
+          "url": "https://gitlab.com/pepsipu/ns2jb",
+          "kind": "repo",
+          "observedOn": "2026-11-28"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "version": "23.5.0",
+      "releasedOn": "2026-11-10",
+      "state": "partly",
+      "entry": "inside a game",
+      "homebrew": "small homebrew",
+      "persistence": false,
+      "coldboot": false,
+      "donorGameRequired": true,
+      "pcRequired": true,
+      "works": "Small homebrew inside a game. No hbmenu and no backup loader.",
+      "needs": "A donor game. The PC path is still required to prepare it.",
+      "breaksOnUpdate": "A fuse is burned; there is no downgrade to 23.0.1.",
+      "risk": "High: a fuse is burned and recovery is limited.",
+      "summary": "Burns a fuse. The full kaiHEN path is gone.",
+      "evidence": [
+        {
+          "id": "nintendo-update",
+          "tier": 0,
+          "name": "Nintendo Switch 2 system update",
+          "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473",
+          "kind": "official",
+          "observedOn": "2026-12-09"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "version": "23.6.0",
+      "releasedOn": "2026-12-09",
+      "state": "partly",
+      "entry": "inside a game",
+      "homebrew": "small homebrew",
+      "persistence": false,
+      "coldboot": false,
+      "donorGameRequired": true,
+      "pcRequired": true,
+      "works": "The same limited inside-game path as 23.5.0.",
+      "needs": "A donor game and patience; public tools still target 23.0.1.",
+      "breaksOnUpdate": "The newest firmware; kaiHEN still needs 23.0.1.",
+      "risk": "High: newest firmware and no public downgrade.",
+      "summary": "Newest firmware. No full entry yet.",
+      "evidence": [
+        {
+          "id": "nintendo-update",
+          "tier": 0,
+          "name": "Nintendo Switch 2 system update",
+          "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473",
+          "kind": "official",
+          "observedOn": "2026-12-09"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

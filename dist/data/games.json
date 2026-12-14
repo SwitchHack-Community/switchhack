@@ -1,0 +1,1270 @@
+{
+  "seed": true,
+  "updatedAt": "2026-12-14T09:12:00Z",
+  "games": [
+    {
+      "slug": "mario-kart-world",
+      "name": "Mario Kart World",
+      "aliases": [
+        "MKW"
+      ],
+      "releasedOn": "2025-06-05",
+      "publisher": "Nintendo",
+      "sales": 16480000,
+      "switchLane": {
+        "state": "yes",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "A backup loader runs it on the 23.0.1 path.",
+        "banRisk": "medium",
+        "notes": "No persistence; reboot clears the environment.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "gbatemp-sw2",
+            "tier": 1,
+            "name": "GBAtemp Switch 2 forum",
+            "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+            "kind": "forum",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "playable",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "NVIDIA",
+          "fps": "30–60"
+        },
+        "confidence": "medium",
+        "reports": 42,
+        "summary": "Playable on the current public build with an NVIDIA card.",
+        "notes": "Build 206 crashes during play; build 196 is reported stable.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "donkey-kong-bananza",
+      "name": "Donkey Kong Bananza",
+      "aliases": [
+        "DKB"
+      ],
+      "releasedOn": "2025-07-17",
+      "publisher": "Nintendo",
+      "sales": 7080000,
+      "switchLane": {
+        "state": "partly",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Loads and runs, but some areas stutter and a few effects break.",
+        "banRisk": "medium",
+        "notes": "Community reports only; no maintainer confirmation yet.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "reddit-switch2hacks",
+            "tier": 2,
+            "name": "r/switch2hacks",
+            "url": "https://www.reddit.com/r/switch2hacks/",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "ingame",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "NVIDIA",
+          "fps": "20"
+        },
+        "confidence": "medium",
+        "reports": 18,
+        "summary": "Reaches gameplay at about 20 FPS with visual glitches.",
+        "notes": "Shadows and particle effects are the known breakers.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "metroid-prime-4-beyond",
+      "name": "Metroid Prime 4: Beyond",
+      "aliases": [
+        "MP4"
+      ],
+      "releasedOn": "2025-12-04",
+      "publisher": "Nintendo",
+      "sales": 3120000,
+      "switchLane": {
+        "state": "yes",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Runs from a backup on the 23.0.1 path.",
+        "banRisk": "medium",
+        "notes": "No persistence.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "gbatemp-sw2",
+            "tier": 1,
+            "name": "GBAtemp Switch 2 forum",
+            "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+            "kind": "forum",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "playable",
+        "best": {
+          "project": "Eglantine",
+          "build": "210",
+          "gpu": "AMD",
+          "fps": "30–60"
+        },
+        "confidence": "medium",
+        "reports": 26,
+        "summary": "Playable on the public build; AMD cards need a newer driver.",
+        "notes": "Some scan visor effects flicker.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "pokemon-legends-z-a",
+      "name": "Pokémon Legends: Z-A",
+      "aliases": [
+        "PLZA"
+      ],
+      "releasedOn": "2025-10-16",
+      "publisher": "Nintendo",
+      "sales": 6820000,
+      "switchLane": {
+        "state": "partly",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Boots from a backup, but some battles fail to load.",
+        "banRisk": "medium",
+        "notes": "Community reports only.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "reddit-switch2hacks",
+            "tier": 2,
+            "name": "r/switch2hacks",
+            "url": "https://www.reddit.com/r/switch2hacks/",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "intro",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "NVIDIA",
+          "fps": "menus"
+        },
+        "confidence": "low",
+        "reports": 9,
+        "summary": "Menus only on the current public build.",
+        "notes": "Crashes at the first battle load.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "doesitplay-sw2",
+            "tier": 1,
+            "name": "DoesItPlay Switch 2 list",
+            "url": "https://doesitplay.org/list?platform=Switch%202",
+            "kind": "report",
+            "observedOn": "2026-12-12"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "kirby-air-riders",
+      "name": "Kirby Air Riders",
+      "aliases": [
+        "KAR"
+      ],
+      "releasedOn": "2025-11-20",
+      "publisher": "Nintendo",
+      "sales": 2440000,
+      "switchLane": {
+        "state": "yes",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Runs from a backup on the 23.0.1 path.",
+        "banRisk": "medium",
+        "notes": "No persistence.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "gbatemp-sw2",
+            "tier": 1,
+            "name": "GBAtemp Switch 2 forum",
+            "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+            "kind": "forum",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "playable",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "NVIDIA",
+          "fps": "30–60"
+        },
+        "confidence": "high",
+        "reports": 31,
+        "summary": "Playable at 30–60 FPS on NVIDIA.",
+        "notes": "Some track textures pop in late.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "zelda-echoes-of-wisdom",
+      "name": "The Legend of Zelda: Echoes of Wisdom",
+      "aliases": [
+        "EOW"
+      ],
+      "releasedOn": "2024-09-26",
+      "publisher": "Nintendo",
+      "sales": 4010000,
+      "switchLane": {
+        "state": "yes",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Runs from a backup on the 23.0.1 path.",
+        "banRisk": "medium",
+        "notes": "No persistence.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "gbatemp-sw2",
+            "tier": 1,
+            "name": "GBAtemp Switch 2 forum",
+            "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+            "kind": "forum",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "perfect",
+        "best": {
+          "project": "Eglantine",
+          "build": "208",
+          "gpu": "NVIDIA",
+          "fps": "60"
+        },
+        "confidence": "high",
+        "reports": 44,
+        "summary": "Holds 60 FPS with no major glitches.",
+        "notes": "A stable reference title for the PC lane.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "elden-ring-tarnished-edition",
+      "name": "Elden Ring: Tarnished Edition",
+      "aliases": [
+        "ER"
+      ],
+      "releasedOn": "2025-10-24",
+      "publisher": "Bandai Namco",
+      "sales": 1210000,
+      "switchLane": {
+        "state": "partly",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Boots from a backup, but open-world streaming stutters.",
+        "banRisk": "medium",
+        "notes": "Community reports only.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "reddit-switch2hacks",
+            "tier": 2,
+            "name": "r/switch2hacks",
+            "url": "https://www.reddit.com/r/switch2hacks/",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "ingame",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "AMD",
+          "fps": "20–30"
+        },
+        "confidence": "medium",
+        "reports": 12,
+        "summary": "Reaches the open world at 20–30 FPS with heavy pop-in.",
+        "notes": "AMD results are worse than NVIDIA at the same build.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "key-card",
+        "offline": false,
+        "downloadSize": "unknown",
+        "firstLaunchOnline": true,
+        "resale": "$37.50 median",
+        "evidence": [
+          {
+            "id": "doesitplay-sw2",
+            "tier": 1,
+            "name": "DoesItPlay Switch 2 list",
+            "url": "https://doesitplay.org/list?platform=Switch%202",
+            "kind": "report",
+            "observedOn": "2026-12-12"
+          },
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "cyberpunk-2077-ultimate",
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "aliases": [
+        "CP2077"
+      ],
+      "releasedOn": "2025-06-05",
+      "publisher": "CD Projekt",
+      "sales": 980000,
+      "switchLane": {
+        "state": "partly",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Runs, but the city is heavy and some effects fail.",
+        "banRisk": "medium",
+        "notes": "Community reports only.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "reddit-switch2hacks",
+            "tier": 2,
+            "name": "r/switch2hacks",
+            "url": "https://www.reddit.com/r/switch2hacks/",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "playable",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "NVIDIA",
+          "fps": "30–45"
+        },
+        "confidence": "medium",
+        "reports": 28,
+        "summary": "Playable at 30–45 FPS with reduced settings.",
+        "notes": "Driving through the city centre is the worst case.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "key-card",
+        "offline": false,
+        "downloadSize": "unknown",
+        "firstLaunchOnline": true,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "doesitplay-sw2",
+            "tier": 1,
+            "name": "DoesItPlay Switch 2 list",
+            "url": "https://doesitplay.org/list?platform=Switch%202",
+            "kind": "report",
+            "observedOn": "2026-12-12"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "hogwarts-legacy",
+      "name": "Hogwarts Legacy",
+      "aliases": [
+        "HL"
+      ],
+      "releasedOn": "2025-06-05",
+      "publisher": "Warner Bros. Games",
+      "sales": 760000,
+      "switchLane": {
+        "state": "partly",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Boots, but loading screens and streaming are rough.",
+        "banRisk": "medium",
+        "notes": "Community reports only.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "reddit-switch2hacks",
+            "tier": 2,
+            "name": "r/switch2hacks",
+            "url": "https://www.reddit.com/r/switch2hacks/",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "playable",
+        "best": {
+          "project": "Eglantine",
+          "build": "211",
+          "gpu": "NVIDIA",
+          "fps": "30–60"
+        },
+        "confidence": "high",
+        "reports": 35,
+        "summary": "Playable with stutter in the castle and outdoors.",
+        "notes": "Build 211 fixes the worst shader stutter.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "download-required",
+        "offline": false,
+        "downloadSize": "unknown",
+        "firstLaunchOnline": true,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "street-fighter-6",
+      "name": "Street Fighter 6",
+      "aliases": [
+        "SF6"
+      ],
+      "releasedOn": "2025-06-05",
+      "publisher": "Capcom",
+      "sales": 640000,
+      "switchLane": {
+        "state": "yes",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Runs from a backup on the 23.0.1 path.",
+        "banRisk": "medium",
+        "notes": "No persistence.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "gbatemp-sw2",
+            "tier": 1,
+            "name": "GBAtemp Switch 2 forum",
+            "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+            "kind": "forum",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "perfect",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "NVIDIA",
+          "fps": "60"
+        },
+        "confidence": "medium",
+        "reports": 22,
+        "summary": "Holds 60 FPS in versus play.",
+        "notes": "World Tour mode is heavier.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "split-fiction",
+      "name": "Split Fiction",
+      "aliases": [
+        "SF"
+      ],
+      "releasedOn": "2025-06-05",
+      "publisher": "Electronic Arts",
+      "sales": 580000,
+      "switchLane": {
+        "state": "partly",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Runs, but co-op sync and some set pieces break.",
+        "banRisk": "medium",
+        "notes": "Community reports only.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "reddit-switch2hacks",
+            "tier": 2,
+            "name": "r/switch2hacks",
+            "url": "https://www.reddit.com/r/switch2hacks/",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "playable",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "NVIDIA",
+          "fps": "30–60"
+        },
+        "confidence": "medium",
+        "reports": 16,
+        "summary": "Playable in single-player; co-op is less stable.",
+        "notes": "Two-player sessions desync in chapter 4.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "key-card",
+        "offline": false,
+        "downloadSize": "unknown",
+        "firstLaunchOnline": true,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "doesitplay-sw2",
+            "tier": 1,
+            "name": "DoesItPlay Switch 2 list",
+            "url": "https://doesitplay.org/list?platform=Switch%202",
+            "kind": "report",
+            "observedOn": "2026-12-12"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "civilization-vii",
+      "name": "Sid Meier's Civilization VII",
+      "aliases": [
+        "Civ VII"
+      ],
+      "releasedOn": "2025-02-11",
+      "publisher": "2K",
+      "sales": 520000,
+      "switchLane": {
+        "state": "yes",
+        "firmware": "23.0.1",
+        "method": "kaiHEN + nx2-relink",
+        "summary": "Runs from a backup on the 23.0.1 path. Also used as a donor game.",
+        "banRisk": "medium",
+        "notes": "No persistence.",
+        "evidence": [
+          {
+            "id": "nx2-relink-releases",
+            "tier": 0,
+            "name": "nx2-relink releases",
+            "url": "https://github.com/Olmectron/nx2-relink/releases",
+            "kind": "release",
+            "observedOn": "2026-12-08"
+          },
+          {
+            "id": "gbatemp-sw2",
+            "tier": 1,
+            "name": "GBAtemp Switch 2 forum",
+            "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+            "kind": "forum",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "playable",
+        "best": {
+          "project": "Eglantine",
+          "build": "212",
+          "gpu": "NVIDIA",
+          "fps": "30–60"
+        },
+        "confidence": "medium",
+        "reports": 19,
+        "summary": "Playable; late-game turns are slower.",
+        "notes": "The late-game map is the stress test.",
+        "evidence": [
+          {
+            "id": "eglantine-wiki",
+            "tier": 1,
+            "name": "Eglantine compatibility wiki",
+            "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+            "kind": "wiki",
+            "observedOn": "2026-12-10"
+          },
+          {
+            "id": "nx2-compat",
+            "tier": 1,
+            "name": "NX2 Compat data",
+            "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+            "kind": "report",
+            "observedOn": "2026-12-13"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Switch recipe being verified.",
+        "pc": "PC recipe being verified."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "smilebasic-4-4-9",
+      "name": "SmileBASIC 4.4.9",
+      "aliases": [
+        "SmileBASIC"
+      ],
+      "releasedOn": "2024-11-28",
+      "publisher": "SmileBoom",
+      "sales": null,
+      "switchLane": {
+        "state": "yes",
+        "firmware": "23.0.1",
+        "method": "Donor game for the first boot",
+        "summary": "Used as a donor game on the 23.0.1 path.",
+        "banRisk": "high",
+        "notes": "Going online can block the donor game.",
+        "evidence": [
+          {
+            "id": "kaihen-readme",
+            "tier": 0,
+            "name": "kaiHEN README",
+            "url": "https://github.com/ouncebrew/kaihen",
+            "kind": "repo",
+            "observedOn": "2026-12-01"
+          },
+          {
+            "id": "gbatemp-sw2",
+            "tier": 1,
+            "name": "GBAtemp Switch 2 forum",
+            "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+            "kind": "forum",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": null,
+          "build": null,
+          "gpu": null,
+          "fps": null
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Not tracked on PC.",
+        "notes": "The value is the console donor path.",
+        "evidence": [
+          {
+            "id": "kaihen-readme",
+            "tier": 0,
+            "name": "kaiHEN README",
+            "url": "https://github.com/ouncebrew/kaihen",
+            "kind": "repo",
+            "observedOn": "2026-12-01"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Donor-game steps being verified.",
+        "pc": "Not applicable."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    },
+    {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "aliases": [],
+      "releasedOn": "2025-04-10",
+      "publisher": "Indie",
+      "sales": null,
+      "switchLane": {
+        "state": "yes",
+        "firmware": "23.0.1",
+        "method": "Donor game for the first boot",
+        "summary": "An alternative donor game on the 23.0.1 path.",
+        "banRisk": "high",
+        "notes": "Going online can block the donor game.",
+        "evidence": [
+          {
+            "id": "kaihen-readme",
+            "tier": 0,
+            "name": "kaiHEN README",
+            "url": "https://github.com/ouncebrew/kaihen",
+            "kind": "repo",
+            "observedOn": "2026-12-01"
+          },
+          {
+            "id": "gbatemp-sw2",
+            "tier": 1,
+            "name": "GBAtemp Switch 2 forum",
+            "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+            "kind": "forum",
+            "observedOn": "2026-12-14"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": null,
+          "build": null,
+          "gpu": null,
+          "fps": null
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Not tracked on PC.",
+        "notes": "The value is the console donor path.",
+        "evidence": [
+          {
+            "id": "kaihen-readme",
+            "tier": 0,
+            "name": "kaiHEN README",
+            "url": "https://github.com/ouncebrew/kaihen",
+            "kind": "repo",
+            "observedOn": "2026-12-01"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendolife-physical",
+            "tier": 1,
+            "name": "Nintendo Life physical release guide",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-11"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "draft",
+        "switch": "Donor-game steps being verified.",
+        "pc": "Not applicable."
+      },
+      "checkedAt": "2026-12-14T09:12:00Z"
+    }
+  ]
+}

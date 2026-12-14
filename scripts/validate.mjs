@@ -1,0 +1,401 @@
+import { readFile, access } from "node:fs/promises";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = fileURLToPath(new URL("..", import.meta.url));
+const DATA = join(ROOT, "data");
+const DIST = join(ROOT, "dist");
+
+const errors = [];
+const warnings = [];
+const fail = (message) => errors.push(message);
+const warn = (message) => warnings.push(message);
+
+const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources"];
+const data = {};
+
+for (const name of REQUIRED) {
+  try {
+    const raw = await readFile(join(DATA, `${name}.json`), "utf8");
+    data[name] = JSON.parse(raw);
+  } catch (error) {
+    fail(`${name}.json: missing or not valid JSON (${error.message})`);
+  }
+}
+
+if (errors.length) {
+  console.error("Data validation failed before shape checks:");
+  errors.forEach((message) => console.error(`  ✗ ${message}`));
+  process.exit(1);
+}
+
+/* -------------------------------------------------------------------------
+   Helpers
+   ------------------------------------------------------------------------- */
+
+const isObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
+const isDate = (value) => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(`${value}T00:00:00Z`));
+const isDateTime = (value) => typeof value === "string" && !Number.isNaN(Date.parse(value));
+const isText = (value) => typeof value === "string" && value.trim().length > 0;
+const isNumber = (value) => typeof value === "number" && Number.isFinite(value);
+const isArray = (value) => Array.isArray(value);
+
+const STATES = new Set(["yes", "partly", "no", "wait", "unverified"]);
+const GAME_STATES = new Set(["perfect", "playable", "ingame", "intro", "loads", "nothing", "unknown"]);
+const PHYSICAL = new Set(["complete", "key-card", "download-required", "unknown"]);
+const CONFIDENCE = new Set(["low", "medium", "high", "unknown"]);
+const KINDS = new Set(["exploit", "homebrew", "backups", "cfw", "modchip", "emulation", "recomp", "other"]);
+const STAGES = new Map([
+  ["announced", 0],
+  ["proof", 10],
+  ["entry", 25],
+  ["homebrew", 40],
+  ["backups", 55],
+  ["persistence", 70],
+  ["coldboot", 85],
+  ["daily", 100],
+]);
+const BAN_KINDS = new Set(["ban", "brick", "warning"]);
+const BAN_SCOPES = new Set(["mass", "isolated", "unknown"]);
+const BAN_STATES = new Set(["active", "reversed", "episodic", "brick"]);
+const CHANGE_TYPES = new Set(["firmware", "project", "game", "ban", "physical", "price", "site"]);
+const RECIPE_STATES = new Set(["verified", "draft", "none"]);
+
+const requireField = (object, key, where) => {
+  if (!isObject(object) || object[key] === undefined || object[key] === null || object[key] === "") {
+    fail(`${where}: missing required field “${key}”`);
+    return false;
+  }
+  return true;
+};
+
+const checkEnum = (value, allowed, where, field) => {
+  if (!allowed.has(value)) fail(`${where}: ${field} “${value}” is outside the allowed set`);
+};
+
+const checkEvidence = (evidence, where, { allowEmpty = false } = {}) => {
+  if (!isArray(evidence)) {
+    fail(`${where}: evidence must be an array`);
+    return;
+  }
+  if (!allowEmpty && evidence.length === 0) fail(`${where}: evidence must contain at least one entry`);
+  evidence.forEach((item, index) => {
+    const at = `${where}.evidence[${index}]`;
+    if (!isObject(item)) {
+      fail(`${at}: evidence entry must be an object`);
+      return;
+    }
+    if (!Number.isInteger(item.tier) || item.tier < 0 || item.tier > 3) fail(`${at}: tier must be 0–3`);
+    if (!isText(item.url) || !item.url.startsWith("https://")) fail(`${at}: URL must start with https://`);
+    if (!isText(item.id)) fail(`${at}: missing id`);
+    if (!isText(item.name)) fail(`${at}: missing name`);
+    if (!isText(item.kind)) fail(`${at}: missing kind`);
+    if (!isDate(item.observedOn)) fail(`${at}: observedOn is not a parseable date`);
+  });
+};
+
+const evidenceHasTier0 = (evidence) => isArray(evidence) && evidence.some((item) => item && item.tier === 0);
+
+/* -------------------------------------------------------------------------
+   site.json
+   ------------------------------------------------------------------------- */
+
+const site = data.site;
+requireField(site, "name", "site");
+requireField(site, "origin", "site");
+requireField(site, "description", "site");
+if (!isText(site.origin) || !site.origin.startsWith("https://")) fail("site.origin must be a non-empty https URL");
+if (!isArray(site.nav) || site.nav.length === 0) fail("site.nav must be a non-empty array");
+else
+  site.nav.forEach((item, index) => {
+    if (!isText(item.label)) fail(`site.nav[${index}]: missing label`);
+    if (!isText(item.href) || !item.href.startsWith("/")) fail(`site.nav[${index}]: href must be root-relative`);
+  });
+
+/* -------------------------------------------------------------------------
+   answer.json
+   ------------------------------------------------------------------------- */
+
+const answer = data.answer;
+["state", "label", "headline", "catch", "bestFirmware", "checkedAt", "evidence"].forEach((field) =>
+  requireField(answer, field, "answer")
+);
+if (answer.state) checkEnum(answer.state, STATES, "answer", "state");
+if (!isDateTime(answer.checkedAt)) fail("answer.checkedAt is not a parseable timestamp");
+if (!isArray(answer.evidence) || answer.evidence.length === 0) fail("answer.evidence must contain at least one entry");
+checkEvidence(answer.evidence, "answer");
+
+const ageHours = (Date.now() - Date.parse(answer.checkedAt)) / 3600000;
+if (Number.isFinite(ageHours) && ageHours > 72) warn(`answer.checkedAt is ${Math.round(ageHours)}h old (warning only)`);
+
+/* -------------------------------------------------------------------------
+   firmware.json
+   ------------------------------------------------------------------------- */
+
+const firmware = data.firmware;
+if (!isArray(firmware.releases) || firmware.releases.length < 3) fail("firmware.releases must contain at least 3 rows");
+else
+  firmware.releases.forEach((release, index) => {
+    const where = `firmware.releases[${index}]`;
+    ["version", "releasedOn", "state", "entry", "homebrew", "works", "needs", "risk", "summary", "evidence"].forEach((field) =>
+      requireField(release, field, where)
+    );
+    if (!isDate(release.releasedOn)) fail(`${where}: releasedOn is not a parseable date`);
+    checkEnum(release.state, STATES, where, "state");
+    checkEvidence(release.evidence, `${where}`);
+  });
+if (isArray(firmware.releases) && !firmware.releases.some((release) => release.version === answer.bestFirmware))
+  fail("answer.bestFirmware does not match any firmware row");
+
+/* -------------------------------------------------------------------------
+   projects.json
+   ------------------------------------------------------------------------- */
+
+const projects = data.projects;
+if (!isArray(projects.projects) || projects.projects.length < 5) fail("projects.projects must contain at least 5 projects");
+else {
+  const slugs = new Set();
+  projects.projects.forEach((project, index) => {
+    const where = `projects.projects[${index}]`;
+    ["slug", "name", "kind", "stage", "score", "unlocks", "blockers", "summary", "checkedAt", "evidence", "latest", "momentum"].forEach(
+      (field) => requireField(project, field, where)
+    );
+    if (isText(project.slug)) {
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(project.slug)) fail(`${where}: slug must be lowercase kebab-case`);
+      if (slugs.has(project.slug)) fail(`${where}: duplicate project slug “${project.slug}”`);
+      slugs.add(project.slug);
+    }
+    checkEnum(project.kind, KINDS, where, "kind");
+    checkEnum(project.stage, new Set(STAGES.keys()), where, "stage");
+    if (!isNumber(project.score)) fail(`${where}: score must be a number`);
+    else {
+      const base = STAGES.get(project.stage);
+      if (typeof base === "number") {
+        const bonus = project.score - base;
+        if (bonus < 0 || bonus > 8) fail(`${where}: score must be the stage value plus at most 8`);
+        if (bonus > 0 && !isText(project.scoreNote)) fail(`${where}: a score bonus requires scoreNote`);
+      }
+    }
+    if (!isArray(project.unlocks) || project.unlocks.length === 0) fail(`${where}: unlocks must be a non-empty array`);
+    if (!isArray(project.blockers)) fail(`${where}: blockers must be an array`);
+    if (!isDateTime(project.checkedAt)) fail(`${where}: checkedAt is not a parseable timestamp`);
+    if (!isDateTime(project.momentum?.lastCommit)) fail(`${where}: momentum.lastCommit is not a parseable timestamp`);
+    if (!isDate(project.latest?.publishedOn)) fail(`${where}: latest.publishedOn is not a parseable date`);
+    if (!isText(project.latest?.version)) fail(`${where}: latest.version is missing`);
+    checkEvidence(project.evidence, where);
+    if (isArray(project.claims)) {
+      project.claims.forEach((claim, claimIndex) => {
+        const at = `${where}.claims[${claimIndex}]`;
+        if (!isText(claim.text)) fail(`${at}: missing text`);
+        checkEnum(claim.state, new Set(["verified", "unverified"]), at, "state");
+        if (!isArray(claim.evidence)) fail(`${at}: evidence must be an array`);
+        else checkEvidence(claim.evidence, at, { allowEmpty: true });
+      });
+    }
+  });
+}
+
+/* -------------------------------------------------------------------------
+   games.json
+   ------------------------------------------------------------------------- */
+
+const games = data.games;
+if (!isArray(games.games) || games.games.length < 10) fail("games.games must contain at least 10 games");
+else {
+  const slugs = new Set();
+  games.games.forEach((game, index) => {
+    const where = `games.games[${index}]`;
+    ["slug", "name", "releasedOn", "publisher", "switchLane", "pcLane", "physical", "checkedAt"].forEach((field) =>
+      requireField(game, field, where)
+    );
+    if (isText(game.slug)) {
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(game.slug)) fail(`${where}: slug must be lowercase kebab-case`);
+      if (slugs.has(game.slug)) fail(`${where}: duplicate game slug “${game.slug}”`);
+      slugs.add(game.slug);
+    }
+    if (!isDate(game.releasedOn)) fail(`${where}: releasedOn is not a parseable date`);
+    if (!isDateTime(game.checkedAt)) fail(`${where}: checkedAt is not a parseable timestamp`);
+
+    const sw = game.switchLane;
+    ["state", "firmware", "method", "summary", "banRisk", "notes", "evidence"].forEach((field) =>
+      requireField(sw, field, `${where}.switchLane`)
+    );
+    checkEnum(sw?.state, STATES, `${where}.switchLane`, "state");
+    checkEvidence(sw?.evidence, `${where}.switchLane`);
+
+    const pc = game.pcLane;
+    ["state", "best", "confidence", "reports", "summary", "notes", "evidence"].forEach((field) =>
+      requireField(pc, field, `${where}.pcLane`)
+    );
+    checkEnum(pc?.state, GAME_STATES, `${where}.pcLane`, "state");
+    checkEnum(pc?.confidence, CONFIDENCE, `${where}.pcLane`, "confidence");
+    if (!isNumber(pc?.reports)) fail(`${where}.pcLane: reports must be a number`);
+    checkEvidence(pc?.evidence, `${where}.pcLane`);
+
+    const physical = game.physical;
+    ["format", "offline", "firstLaunchOnline", "evidence"].forEach((field) =>
+      requireField(physical, field, `${where}.physical`)
+    );
+    checkEnum(physical?.format, PHYSICAL, `${where}.physical`, "format");
+    checkEvidence(physical?.evidence, `${where}.physical`);
+
+    if (!isObject(game.recipe)) fail(`${where}: missing recipe`);
+    else {
+      checkEnum(game.recipe.state, RECIPE_STATES, `${where}.recipe`, "state");
+      if (!isText(game.recipe.switch)) fail(`${where}.recipe: missing switch text`);
+      if (!isText(game.recipe.pc)) fail(`${where}.recipe: missing pc text`);
+    }
+    if (!isArray(game.mods)) fail(`${where}: mods must be an array`);
+
+    if (sw?.state === "yes" && !evidenceHasTier0(sw.evidence)) {
+      fail(`${where}.switchLane: a YES answer needs tier-0 evidence`);
+    }
+    if (["playable", "perfect"].includes(pc?.state) && Number(pc?.reports) < 5 && !evidenceHasTier0(pc.evidence)) {
+      fail(`${where}.pcLane: playable/perfect with fewer than 5 reports needs tier-0 evidence`);
+    }
+  });
+}
+
+/* -------------------------------------------------------------------------
+   builds.json
+   ------------------------------------------------------------------------- */
+
+const builds = data.builds;
+if (!isArray(builds.builds) || builds.builds.length < 5) fail("builds.builds must contain at least 5 builds");
+else
+  builds.builds.forEach((build, index) => {
+    const where = `builds.builds[${index}]`;
+    ["id", "project", "version", "publishedOn", "results", "evidence"].forEach((field) => requireField(build, field, where));
+    if (!isDate(build.publishedOn)) fail(`${where}: publishedOn is not a parseable date`);
+    checkEvidence(build.evidence, where);
+    if (!isObject(build.results)) fail(`${where}: results must be an object`);
+    else
+      Object.keys(build.results).forEach((slug) => {
+        const exists = games.games.some((game) => game.slug === slug);
+        if (!exists) fail(`${where}: results key “${slug}” does not exist in games.json`);
+        const result = build.results[slug];
+        checkEnum(result?.state, GAME_STATES, `${where}.results.${slug}`, "state");
+        if (!isNumber(result?.reports)) fail(`${where}.results.${slug}: reports must be a number`);
+      });
+  });
+
+/* -------------------------------------------------------------------------
+   bans.json
+   ------------------------------------------------------------------------- */
+
+const bans = data.bans;
+if (!isArray(bans.events) || bans.events.length < 4) warn("bans.events has fewer than 4 events");
+if (isArray(bans.events))
+  bans.events.forEach((event, index) => {
+    const where = `bans.events[${index}]`;
+    ["id", "kind", "date", "code", "firmware", "scope", "state", "summary", "notes", "evidence"].forEach((field) =>
+      requireField(event, field, where)
+    );
+    if (!isDate(event.date)) fail(`${where}: date is not a parseable date`);
+    checkEnum(event.kind, BAN_KINDS, where, "kind");
+    checkEnum(event.scope, BAN_SCOPES, where, "scope");
+    checkEnum(event.state, BAN_STATES, where, "state");
+    checkEvidence(event.evidence, where);
+  });
+
+/* -------------------------------------------------------------------------
+   changes.json
+   ------------------------------------------------------------------------- */
+
+const changes = data.changes;
+if (!isArray(changes.entries) || changes.entries.length < 18) fail("changes.entries must contain at least 18 entries");
+else
+  changes.entries.forEach((entry, index) => {
+    const where = `changes.entries[${index}]`;
+    ["date", "type", "title", "diff", "touches", "evidence"].forEach((field) => requireField(entry, field, where));
+    if (!isDate(entry.date)) fail(`${where}: date is not a parseable date`);
+    checkEnum(entry.type, CHANGE_TYPES, where, "type");
+    checkEvidence(entry.evidence, where);
+    if (!isArray(entry.touches) || entry.touches.length === 0) fail(`${where}: touches must be a non-empty array`);
+    else {
+      const evidenceUrls = new Set((entry.evidence || []).map((item) => item.url));
+      entry.touches.forEach((touch, touchIndex) => {
+        const at = `${where}.touches[${touchIndex}]`;
+        if (!isText(touch.label)) fail(`${at}: missing label`);
+        if (!isText(touch.href)) fail(`${at}: missing href`);
+        if (isText(touch.href) && touch.href.startsWith("http") && !evidenceUrls.has(touch.href)) {
+          fail(`${at}: external href is not an evidence link for this entry`);
+        }
+      });
+    }
+  });
+
+/* -------------------------------------------------------------------------
+   sources.json
+   ------------------------------------------------------------------------- */
+
+const sources = data.sources;
+if (!isObject(sources.tiers)) fail("sources.tiers must be an object");
+else
+  ["0", "1", "2", "3"].forEach((tier) => {
+    if (!isText(sources.tiers[tier])) fail(`sources.tiers["${tier}"] is missing`);
+  });
+if (!isArray(sources.registry) || sources.registry.length < 8) warn("sources.registry has fewer than 8 entries");
+else
+  sources.registry.forEach((source, index) => {
+    const where = `sources.registry[${index}]`;
+    ["id", "tier", "name", "url", "kind", "cadence", "checkedAt"].forEach((field) => requireField(source, field, where));
+    if (!Number.isInteger(source.tier) || source.tier < 0 || source.tier > 3) fail(`${where}: tier must be 0–3`);
+    if (!isText(source.url) || !source.url.startsWith("https://")) fail(`${where}: URL must start with https://`);
+    if (!isDateTime(source.checkedAt)) fail(`${where}: checkedAt is not a parseable timestamp`);
+  });
+
+/* -------------------------------------------------------------------------
+   Built output check (only when dist exists)
+   ------------------------------------------------------------------------- */
+
+const statusPath = join(DIST, "api", "status.json");
+try {
+  await access(statusPath);
+  const status = JSON.parse(await readFile(statusPath, "utf8"));
+  if (status.state !== answer.state) fail("api/status.json state does not match answer.json");
+  if (status.label !== answer.label) fail("api/status.json label does not match answer.json");
+  if (status.bestFirmware !== answer.bestFirmware) fail("api/status.json bestFirmware does not match answer.json");
+  if (status.checkedAt !== answer.checkedAt) fail("api/status.json checkedAt does not match answer.json");
+  if (!isDateTime(status.checkedAt)) fail("api/status.json checkedAt is not parseable");
+  if (status.builtAt && Date.parse(status.builtAt) < Date.parse(answer.checkedAt)) {
+    fail("api/status.json is stale relative to the answer date (built before the answer)");
+  }
+  if (status.url !== `${site.origin}/`) fail("api/status.json URL does not match site.origin");
+} catch (error) {
+  if (error.code !== "ENOENT") fail(`api/status.json is not valid JSON (${error.message})`);
+  else warn("dist/api/status.json not built yet (run npm run build)");
+}
+
+/* -------------------------------------------------------------------------
+   Report
+   ------------------------------------------------------------------------- */
+
+const counts = {
+  games: games.games?.length || 0,
+  projects: projects.projects?.length || 0,
+  firmware: firmware.releases?.length || 0,
+  changes: changes.entries?.length || 0,
+  builds: builds.builds?.length || 0,
+  bans: bans.events?.length || 0,
+  sources: sources.registry?.length || 0,
+};
+
+console.log("S2 Signal data check");
+console.log(
+  `  ${counts.games} games · ${counts.projects} projects · ${counts.firmware} firmware rows · ${counts.changes} changes · ${counts.builds} builds · ${counts.bans} ban events · ${counts.sources} sources`
+);
+
+if (warnings.length) {
+  console.log("\nWarnings:");
+  warnings.forEach((message) => console.log(`  ! ${message}`));
+}
+
+if (errors.length) {
+  console.error("\nErrors:");
+  errors.forEach((message) => console.error(`  ✗ ${message}`));
+  console.error(`\nValidation failed: ${errors.length} error${errors.length === 1 ? "" : "s"}.`);
+  process.exit(1);
+}
+
+console.log("\nValidation passed.");

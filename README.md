@@ -1,0 +1,79 @@
+# S2 Signal
+
+A static, mobile-first answer engine for the Switch 2 scene. Dark by default, one acid-lime accent, generated signal-console art, and a dated source on every answer.
+
+This is a clean-room build. All copy, markup, class names, icons, and art were written from the specifications in this directory. No reference implementation file or image was copied.
+
+## Commands
+
+```bash
+npm run validate   # data-contract checks; exits non-zero on failure
+npm run build      # renders dist/ from data/
+npm run dev        # build, then serve dist/ on http://localhost:4173/
+npm run serve      # serve an existing dist/
+```
+
+No npm dependencies. Node 20+ (this build was made on Node 25). `npm install` is not required.
+
+## Output
+
+```
+dist/
+  index.html
+  games/index.html
+  games/{slug}/index.html         14 games
+  projects/index.html
+  projects/{slug}/index.html      8 projects
+  check/index.html
+  bans/index.html
+  changelog/index.html
+  method/index.html
+  data/*.json
+  api/status.json
+  badge.svg
+  feed.xml
+  sitemap.xml
+  robots.txt
+  favicon.svg
+  assets/css/signal.<hash>.css    page-scoped, minified
+  assets/js/signal.<hash>.js
+  assets/fonts/*.woff2
+```
+
+29 HTML pages are generated. The build is deterministic apart from `builtAt`: it uses `SOURCE_DATE_EPOCH` when set, otherwise the current UTC time.
+
+## Architecture
+
+- `scripts/build.mjs` reads `data/*.json`, renders every page, scopes and minifies CSS per page template, writes the status JSON, SVG badge, RSS feed, sitemap, robots file, and copied data.
+- `scripts/validate.mjs` enforces the data contract: required fields, enums, dates, duplicate slugs, evidence tiers and HTTPS URLs, build-result keys, change touch links, minimum counts, and status freshness.
+- `scripts/serve.mjs` is a small Node static server. `/games` redirects to `/games/`; `/games/` serves `games/index.html`. HTML is `no-cache`, hashed assets are immutable.
+- `scripts/lib/ui.mjs` holds the shared shell, icons, evidence drawers, meters, tags, cards, rows, and footer.
+- `assets/css/signal.css` is the readable source stylesheet. The build scopes it to the classes actually used by each page template, compacts variable names, minifies, and hashes the result. Every built stylesheet is 20–39 KB uncompressed and 5–9 KB gzip.
+- `assets/js/signal.js` is a vanilla ES module. It adds theme persistence, firmware switching, game search, URL-backed filters, error-code lookup, changelog filters, meter fills, copy buttons, and small form placeholders. Answers are in the HTML first; JavaScript is an enhancement.
+
+## Data
+
+The seed files in `data/` are the only factual source. Unknown stays `unknown` or `null`. The `SEED` tag is shown in the footer and on index/method surfaces. `checkedAt` and evidence travel with every answer surface.
+
+The configured origin is `https://s2signal.example` in `data/site.json`. It is a placeholder for the clean-room shell; replace it with the real domain before deployment. Canonicals, `api/status.json`, `badge.svg`, `feed.xml`, `sitemap.xml` and `robots.txt` all read from that value.
+
+## Accessibility and motion
+
+- Skip link first, one `h1` per page, visible 3px accent focus ring.
+- Firmware choices use `aria-pressed`; result regions use `aria-live="polite"`.
+- Filters use buttons with `aria-pressed`; disclosures are native `details`/`summary`.
+- `prefers-reduced-motion: reduce` removes entrances, the scan line, and meter animation.
+- Touch targets are 44px where the control is a button or primary link; inline citations keep a larger hit area on coarse pointers.
+- Light and system themes are persisted; dark is the default and is applied before first paint by a tiny inline boot script.
+
+## Fonts
+
+Space Grotesk, Inter, and IBM Plex Mono are self-hosted Latin WOFF2 subsets under `assets/fonts/`. Sources and OFL 1.1 licenses are listed in `assets/fonts/README.md`.
+
+## Audit
+
+`.audit/` contains headless-Chrome screenshots at 390×844, 768×1024, and 1440×900 for the home, game, scene, and check pages, plus a light-mode capture. `.audit/behavior.mjs` exercises hash preselection, deep links, search, filters, empty states, theme persistence, and the failed-index fallback. `.audit/audit.mjs` captures layout metrics and screenshots.
+
+The latest Lighthouse runs (desktop Chrome launched headlessly, Lighthouse connected over CDP) scored **100 performance, 100 accessibility, 100 best practices, 100 SEO** on the mobile home page (LCP 1.4 s, CLS 0) and on the mobile game page (LCP 1.2 s, CLS 0). The earlier one-shot `npx lighthouse` launcher was flaky in this environment; connecting to an already-running headless Chrome was stable.
+
+The independent acceptance pass and intentional differences are recorded in `CLEANROOM-VERIFICATION.md`.

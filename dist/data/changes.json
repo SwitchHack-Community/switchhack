@@ -1,0 +1,452 @@
+{
+  "seed": true,
+  "updatedAt": "2026-12-14T09:12:00Z",
+  "entries": [
+    {
+      "date": "2026-12-10",
+      "type": "firmware",
+      "title": "Firmware 23.6.0 shipped",
+      "diff": "New firmware. kaiHEN still targets 23.0.1.",
+      "touches": [
+        {
+          "label": "Check",
+          "href": "/check/"
+        },
+        {
+          "label": "Answer",
+          "href": "/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendo-update",
+          "tier": 0,
+          "name": "Nintendo Switch 2 system update",
+          "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473",
+          "kind": "official",
+          "observedOn": "2026-12-09"
+        },
+        {
+          "id": "gbatemp-sw2",
+          "tier": 1,
+          "name": "GBAtemp Switch 2 forum",
+          "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "type": "project",
+      "title": "nx2-relink 2026.12.01 is out",
+      "diff": "Backup loader update; no new firmware support.",
+      "touches": [
+        {
+          "label": "nx2-relink",
+          "href": "/projects/nx2-relink/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nx2-relink-releases",
+          "tier": 0,
+          "name": "nx2-relink releases",
+          "url": "https://github.com/Olmectron/nx2-relink/releases",
+          "kind": "release",
+          "observedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "type": "game",
+      "title": "Mario Kart World moves to playable on PC",
+      "diff": "Eglantine 212 holds 30–60 FPS on NVIDIA.",
+      "touches": [
+        {
+          "label": "Mario Kart World",
+          "href": "/games/mario-kart-world/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eglantine-wiki",
+          "tier": 1,
+          "name": "Eglantine compatibility wiki",
+          "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+          "kind": "wiki",
+          "observedOn": "2026-12-10"
+        },
+        {
+          "id": "nx2-compat",
+          "tier": 1,
+          "name": "NX2 Compat data",
+          "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "type": "ban",
+      "title": "Active ban reports after online use",
+      "diff": "Isolated reports, not a confirmed mass wave.",
+      "touches": [
+        {
+          "label": "Bans",
+          "href": "/bans/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "type": "ban",
+      "title": "A 23.5.0 brick report",
+      "diff": "One NAND-write brick; recovery unknown.",
+      "touches": [
+        {
+          "label": "Bans",
+          "href": "/bans/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "type": "project",
+      "title": "kaiHEN 20261201.1 released",
+      "diff": "Backup path still requires 23.0.1.",
+      "touches": [
+        {
+          "label": "kaiHEN",
+          "href": "/projects/kaihen/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "kaihen-releases",
+          "tier": 0,
+          "name": "kaiHEN releases",
+          "url": "https://github.com/ouncebrew/kaihen/releases",
+          "kind": "release",
+          "observedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "type": "project",
+      "title": "ns2jb 0.4.2 released",
+      "diff": "Entry chain update; donor game still required.",
+      "touches": [
+        {
+          "label": "ns2jb",
+          "href": "/projects/ns2jb/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ns2jb-gitlab",
+          "tier": 0,
+          "name": "ns2jb on GitLab",
+          "url": "https://gitlab.com/pepsipu/ns2jb",
+          "kind": "repo",
+          "observedOn": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "type": "physical",
+      "title": "Elden Ring ships as a key card",
+      "diff": "The box contains a download key, not the full game.",
+      "touches": [
+        {
+          "label": "Elden Ring",
+          "href": "/games/elden-ring-tarnished-edition/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "doesitplay-sw2",
+          "tier": 1,
+          "name": "DoesItPlay Switch 2 list",
+          "url": "https://doesitplay.org/list?platform=Switch%202",
+          "kind": "report",
+          "observedOn": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "type": "price",
+      "title": "1TB microSD Express settles at $285–400",
+      "diff": "Street price range from retailer checks.",
+      "touches": [
+        {
+          "label": "Method",
+          "href": "/method/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendolife-physical",
+          "tier": 1,
+          "name": "Nintendo Life physical release guide",
+          "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+          "kind": "news",
+          "observedOn": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "type": "game",
+      "title": "Donkey Kong Bananza reaches in-game on PC",
+      "diff": "About 20 FPS with visual glitches.",
+      "touches": [
+        {
+          "label": "Bananza",
+          "href": "/games/donkey-kong-bananza/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eglantine-wiki",
+          "tier": 1,
+          "name": "Eglantine compatibility wiki",
+          "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+          "kind": "wiki",
+          "observedOn": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "type": "ban",
+      "title": "November ban reports",
+      "diff": "Isolated 2124-4508 reports.",
+      "touches": [
+        {
+          "label": "Bans",
+          "href": "/bans/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "type": "firmware",
+      "title": "Firmware 23.5.0 released",
+      "diff": "Burns a fuse and closes the 23.0.1 path.",
+      "touches": [
+        {
+          "label": "Check",
+          "href": "/check/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendo-update",
+          "tier": 0,
+          "name": "Nintendo Switch 2 system update",
+          "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473",
+          "kind": "official",
+          "observedOn": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "type": "game",
+      "title": "Metroid Prime 4 is playable on PC",
+      "diff": "Eglantine 210, with a driver note for AMD.",
+      "touches": [
+        {
+          "label": "Metroid Prime 4",
+          "href": "/games/metroid-prime-4-beyond/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eglantine-wiki",
+          "tier": 1,
+          "name": "Eglantine compatibility wiki",
+          "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+          "kind": "wiki",
+          "observedOn": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "type": "project",
+      "title": "Eglantine 212 enters testing",
+      "diff": "A public build with broad game coverage.",
+      "touches": [
+        {
+          "label": "Eglantine",
+          "href": "/projects/eglantine/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eglantine-releases",
+          "tier": 0,
+          "name": "Eglantine releases",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "type": "ban",
+      "title": "eShop access errors on 23.6.0",
+      "diff": "Episodic reports; cause unconfirmed.",
+      "touches": [
+        {
+          "label": "Bans",
+          "href": "/bans/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "type": "project",
+      "title": "Orchid 0.9.3 released",
+      "diff": "An alternative emulator path for difficult titles.",
+      "touches": [
+        {
+          "label": "Orchid",
+          "href": "/projects/orchid/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nx2-compat",
+          "tier": 1,
+          "name": "NX2 Compat data",
+          "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "type": "game",
+      "title": "Kirby Air Riders is playable on PC",
+      "diff": "30–60 FPS on NVIDIA; texture pop-in remains.",
+      "touches": [
+        {
+          "label": "Kirby Air Riders",
+          "href": "/games/kirby-air-riders/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eglantine-wiki",
+          "tier": 1,
+          "name": "Eglantine compatibility wiki",
+          "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+          "kind": "wiki",
+          "observedOn": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "type": "firmware",
+      "title": "Firmware 23.0.1 released",
+      "diff": "The current best public path.",
+      "touches": [
+        {
+          "label": "Check",
+          "href": "/check/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendo-update",
+          "tier": 0,
+          "name": "Nintendo Switch 2 system update",
+          "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473",
+          "kind": "official",
+          "observedOn": "2026-12-09"
+        },
+        {
+          "id": "kaihen-releases",
+          "tier": 0,
+          "name": "kaiHEN releases",
+          "url": "https://github.com/ouncebrew/kaihen/releases",
+          "kind": "release",
+          "observedOn": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "type": "ban",
+      "title": "Nintendo reverses a mass ban wave",
+      "diff": "Accidental 2124-4508 wave; accounts restored.",
+      "touches": [
+        {
+          "label": "Bans",
+          "href": "/bans/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "reddit-switch2hacks",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/",
+          "kind": "report",
+          "observedOn": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}
