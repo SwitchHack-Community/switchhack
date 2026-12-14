@@ -29,7 +29,7 @@
         "stars": 542,
         "lastCommit": "2026-12-14T21:05:43Z"
       },
-      "summary": "The public homebrew environment for the current firmware path.",
+      "summary": "Runs homebrew, mods and file access on firmware 23.0.1.",
       "claims": [
         {
           "text": "A future build may survive reboot.",
@@ -91,7 +91,7 @@
         "stars": 129,
         "lastCommit": "2026-11-16T19:18:55.678Z"
       },
-      "summary": "The public entry point behind the 23.0.1 path.",
+      "summary": "The public way in on 23.0.1. It needs a donor game and a PC.",
       "claims": [
         {
           "text": "A new entry may not need a donor game.",
@@ -135,7 +135,7 @@
       "blockers": [
         "Needs kaiHEN",
         "Needs 23.0.1",
-        "No online safety"
+        "Not safe to use online"
       ],
       "latest": {
         "version": "v0.1.16",
@@ -146,7 +146,7 @@
         "stars": 217,
         "lastCommit": "2026-11-28T19:20:12Z"
       },
-      "summary": "A backup loader that pairs with kaiHEN on 23.0.1.",
+      "summary": "Loads game backups through kaiHEN on 23.0.1.",
       "claims": [],
       "checkedAt": "2026-12-14T21:32:23Z",
       "evidence": [
@@ -186,10 +186,10 @@
       "score": 100,
       "unlocks": [
         "Switch 2 games on PC",
-        "A separate performance lane"
+        "Its own compatibility list"
       ],
       "blockers": [
-        "Not console progress",
+        "Doesn’t hack the console",
         "Build quality varies by game",
         "GPU-specific issues"
       ],
@@ -202,7 +202,7 @@
         "stars": 6601,
         "lastCommit": "2026-12-12T14:05:06Z"
       },
-      "summary": "The PC lane. Its stage describes emulator maturity, not console hacking.",
+      "summary": "Plays Switch 2 games on a PC.",
       "claims": [],
       "checkedAt": "2026-12-14T21:32:24Z",
       "evidence": [
@@ -254,7 +254,7 @@
       ],
       "blockers": [
         "Report volume is still low",
-        "No public console path"
+        "Doesn’t run on the console"
       ],
       "latest": {
         "version": "nightly",
@@ -265,7 +265,7 @@
         "stars": 10883,
         "lastCommit": "2026-12-14T18:44:42Z"
       },
-      "summary": "A report layer for emulator compatibility.",
+      "summary": "Collects compatibility reports for emulators.",
       "claims": [],
       "checkedAt": "2026-12-14T21:32:24Z",
       "evidence": [
@@ -328,7 +328,7 @@
         "stars": 340,
         "lastCommit": "2026-12-13T18:15:00Z"
       },
-      "summary": "A second emulator lane for games that fight Eglantine. The original GitHub repo (MythosOfs/Orchid) returns 404, so this entry cites the live NX2 project list until a new repo is confirmed.",
+      "summary": "A second emulator, for games that struggle in Eglantine. Its original repo is gone.",
       "claims": [],
       "checkedAt": "2026-12-14T21:32:25Z",
       "evidence": [
@@ -370,7 +370,7 @@
       "score": 25,
       "unlocks": [
         "Early boot experiments",
-        "A research lane"
+        "Compatibility research"
       ],
       "blockers": [
         "Mostly in-game",
@@ -385,7 +385,7 @@
         "stars": 4555,
         "lastCommit": "2026-11-06T08:36:35Z"
       },
-      "summary": "An experimental emulator used for compatibility checks.",
+      "summary": "An experimental emulator used to check compatibility.",
       "claims": [],
       "checkedAt": "2026-12-14T21:32:25Z",
       "evidence": [
@@ -432,12 +432,12 @@
       "stage": "proof",
       "score": 10,
       "unlocks": [
-        "A native-code lane",
+        "Games as normal PC programs",
         "Long-term preservation"
       ],
       "blockers": [
         "Very early",
-        "No general game path yet"
+        "No general way to run games yet"
       ],
       "latest": {
         "version": "v0.4.1",
@@ -448,7 +448,7 @@
         "stars": 190,
         "lastCommit": "2026-11-13T14:13:45Z"
       },
-      "summary": "Research toward native recompilation, not emulation.",
+      "summary": "Research into turning Switch 2 games into normal PC programs.",
       "claims": [
         {
           "text": "A first game boots natively.",

@@ -3,247 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fritchii — stage Entry | S2 Signal</title>
-  <meta name="description" content="Fritchii: Emulation project at Entry (25/100). An experimental emulator used for compatibility checks.">
+  <title>Fritchii progress | SwitchHack</title>
+  <meta name="description" content="An experimental emulator used to check compatibility. Entry, 25 out of 100.">
   <link rel="canonical" href="https://switchhack.com/projects/fritchii/">
   <meta name="robots" content="index,follow">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#f7f7fb">
   <meta name="color-scheme" content="dark light">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="S2 Signal">
-  <meta property="og:title" content="Fritchii — stage Entry | S2 Signal">
-  <meta property="og:description" content="Fritchii: Emulation project at Entry (25/100). An experimental emulator used for compatibility checks.">
+  <meta property="og:site_name" content="SwitchHack">
+  <meta property="og:title" content="Fritchii progress | SwitchHack">
+  <meta property="og:description" content="An experimental emulator used to check compatibility. Entry, 25 out of 100.">
   <meta property="og:url" content="https://switchhack.com/projects/fritchii/">
-  <meta property="og:image" content="https://switchhack.com/og.svg">
-  <meta property="og:image:alt" content="S2 Signal — Is the Switch 2 hacked yet?">
+  <meta property="og:image" content="https://switchhack.com/og.png">
+  <meta property="og:image:alt" content="SwitchHack: Is the Switch 2 hacked yet?">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://switchhack.com/og.svg">
+  <meta name="twitter:image" content="https://switchhack.com/og.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" type="application/rss+xml" title="S2 Signal changelog" href="/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="SwitchHack news" href="/feed.xml">
   <link rel="preload" href="/assets/fonts/inter-tight-latin-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/signal-project.e2dba4be.css">
+  <link rel="stylesheet" href="/assets/css/site.978d4bf5.css">
   <script>(function(){var d=document.documentElement;try{var p=localStorage.getItem("s2s-theme")||"light";var m=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches;var t=p==="system"?(m?"light":"dark"):p;d.dataset.theme=t;d.dataset.themePref=p;d.style.colorScheme=t;}catch(e){}d.classList.add("js");})();</script>
   
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" data-site-header>
-    <div class="header-inner">
-      <a class="wordmark" href="/" aria-label="S2 Signal home">
-        <span class="wordmark-mark" aria-hidden="true">S2</span>
-        <span class="wordmark-text"><span class="wordmark-name">SIGNAL</span><span class="wordmark-sub">SWITCH 2</span></span>
-      </a>
-      <nav class="nav-rail" aria-label="Primary">
-        <a class="nav-link" href="/games/">Games</a><a class="nav-link" href="/projects/" aria-current="page">Scene</a><a class="nav-link" href="/method/">Method</a>
-      </nav>
-      <div class="header-tools">
-        <span class="freshness" title="Answer updated 2026-12-14 21:38 UTC"><span class="live-dot" aria-hidden="true"></span>Updated under an hour ago</span>
-        <details class="theme-switch" data-theme-switch>
-          <summary aria-label="Choose color theme" title="Choose color theme"><svg class="" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 000-16" fill="currentColor" stroke="none"/></svg></summary>
-          <div class="theme-menu" role="group" aria-label="Color theme">
-            <button class="theme-option" type="button" data-theme-choice="light" aria-pressed="true">Light <span class="tick" aria-hidden="true"></span></button>
-            <button class="theme-option" type="button" data-theme-choice="dark" aria-pressed="false">Dark <span class="tick" aria-hidden="true"></span></button>
-            <button class="theme-option" type="button" data-theme-choice="system" aria-pressed="false">System <span class="tick" aria-hidden="true"></span></button>
-          </div>
-        </details>
-        <a class="button button-primary header-cta" href="/#check"><svg class="" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2.5"/><path d="M7 12h4M9 10v4"/><circle cx="16" cy="11" r=".9" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.2" r=".9" fill="currentColor" stroke="none"/></svg><span class="cta-long">Check my console</span><span class="cta-short">Check</span></a>
-      </div>
-    </div>
-  </header>
+  <header class="top line"><div class="wrap">
+    <a class="wm" href="/">Switch<span>Hack</span></a>
+    <nav aria-label="Primary"><a href="/games/">Games</a><a href="/projects/" aria-current="page">Scene</a><a href="/method/">Method</a></nav>
+    <button class="th" type="button" data-theme-toggle aria-label="Dark theme" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
+  </div></header>
   <main id="main">
-    <noscript><div class="page-shell"><p class="no-script-note">JavaScript is off. The static answers are still readable; filtering, search, and the firmware switcher are disabled.</p></div></noscript>
-    <div class="page-shell">
-    <header class="project-hero">
-      <div class="project-hero-top">
-        <div>
-          <h1>Fritchii</h1>
-          <div class="project-hero-meta">
-            <span class="stage-tag">Entry</span>
-            <span class="mono-meta">Frizti/Fritchii</span>
-            <a class="repo-link" href="https://github.com/Frizti/Fritchii" target="_blank" rel="noopener"><svg class="" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M19 13v5a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2h5"/></svg> Open repo<span class="visually-hidden"> (opens in a new tab)</span></a>
-            <span class="checked-line"><svg class="" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></svg> Updated under an hour ago</span>
-          </div>
-        </div>
-        <div class="project-hero-side">
-          <div class="stage-badge-large">
-            <span class="score-num">25</span>
-            <span class="meta-row">/100</span>
-            <span class="score-word">Entry</span>
-          </div>
-        </div>
-      </div>
-      <p class="band-intro" style="margin-top:18px;max-width:58ch">An experimental emulator used for compatibility checks.</p>
-    </header>
-
-    <div class="stage-wrap">
-      <div class="stage-wrap-head">
-        <span class="mono-label">Stage meter</span>
-        <span class="meter-label-current">Entry · 25/100</span>
-      </div>
-      <div class="meter meter--large" role="img" aria-label="Stage score 25 out of 100">
-    <div class="meter-track"><div class="meter-fill" style="--value:25%"></div></div>
-    <div class="meter-ticks" aria-hidden="true"><span style="left:0%"></span><span style="left:10%"></span><span style="left:25%"></span><span style="left:40%"></span><span style="left:55%"></span><span style="left:70%"></span><span style="left:85%"></span><span style="left:100%"></span></div>
-  </div><div class="meter-labels" aria-hidden="true"><span class="reached" title="Announced 0">Announced</span><span class="reached" title="Proof 10">Proof</span><span class="reached" title="Entry 25">Entry</span><span class="" title="Homebrew 40">Homebrew</span><span class="" title="Backups 55">Backups</span><span class="" title="Persistence 70">Persistence</span><span class="" title="Coldboot 85">Coldboot</span><span class="" title="Daily driver 100">Daily driver</span></div>
-      <p class="source-note" style="margin-top:12px">Score is the stage value from the public rubric. Claims are not added. Stars are not added.</p>
-    </div>
-
-    <div class="split-body" style="margin-top:32px">
-      <div>
-        <section aria-labelledby="timeline-title">
-          <div class="answer-band-head">
-            <h2 class="band-title" id="timeline-title">Timeline</h2>
-            <span class="mono-meta">Newest first</span>
-          </div>
-          <div class="timeline"><article class="timeline-item">
-                      <time class="timeline-date" datetime="2026-12-14">14 Dec<br>2026</time>
-                      <div class="timeline-rule" aria-hidden="true"></div>
-                      <div class="timeline-body">
-                        <span class="type-tag is-change">change</span>
-                        <h3>Fritchii fritchii-v6.5</h3>
-                        <p>Latest release 0.4.1 → fritchii-v6.5; downloads 218865.</p>
-                        <div class="meta-row"><a href="https://www.reddit.com/r/switch2hacks/" target="_blank" rel="noopener">r/switch2hacks<span class="visually-hidden"> (opens in a new tab)</span></a></div>
-                      </div>
-                    </article><article class="timeline-item">
-                      <time class="timeline-date" datetime="2026-12-05">05 Dec<br>2026</time>
-                      <div class="timeline-rule" aria-hidden="true"></div>
-                      <div class="timeline-body">
-                        <span class="type-tag is-build">build</span>
-                        <h3>Fritchii 0.4.1</h3>
-                        <p>1 game results recorded. 610 downloads.</p>
-                        <div class="meta-row"><a href="https://www.reddit.com/r/switch2hacks/" target="_blank" rel="noopener">r/switch2hacks<span class="visually-hidden"> (opens in a new tab)</span></a></div>
-                      </div>
-                    </article><article class="timeline-item">
-                      <time class="timeline-date" datetime="2026-11-21">21 Nov<br>2026</time>
-                      <div class="timeline-rule" aria-hidden="true"></div>
-                      <div class="timeline-body">
-                        <span class="type-tag is-release">release</span>
-                        <h3>Fritchii fritchii-v6.5</h3>
-                        <p>Latest public release. 219,967 downloads.</p>
-                        <div class="meta-row"><a href="https://www.reddit.com/r/switch2hacks/" target="_blank" rel="noopener">r/switch2hacks<span class="visually-hidden"> (opens in a new tab)</span></a></div>
-                      </div>
-                    </article><article class="timeline-item">
-                      <time class="timeline-date" datetime="2026-11-06">06 Nov<br>2026</time>
-                      <div class="timeline-rule" aria-hidden="true"></div>
-                      <div class="timeline-body">
-                        <span class="type-tag is-commit">commit</span>
-                        <h3>Last commit</h3>
-                        <p>The public repo last changed on 06 Nov 2026.</p>
-                        <div class="meta-row"><a href="https://www.reddit.com/r/switch2hacks/" target="_blank" rel="noopener">r/switch2hacks<span class="visually-hidden"> (opens in a new tab)</span></a></div>
-                      </div>
-                    </article></div>
-        </section>
-
-        
-
-        <section id="sources" aria-labelledby="project-sources-title" style="margin-top:36px">
-          <div class="answer-band-head">
-            <h2 class="band-title" id="project-sources-title">Sources</h2>
-            <span class="mono-meta">4 links</span>
-          </div>
-          <div class="sources-grid"><div class="source-group">
-        <h3><span class="tier-badge t0">T0</span> Official / primary: Nintendo, project repo, release.</h3>
-        <ul><li>
-              <span class="tier-badge t0">T0</span>
-              <span>
-                <a href="https://github.com/Frizti/Fritchii/releases" target="_blank" rel="noopener">Fritchii releases<span class="visually-hidden"> (opens in a new tab)</span></a>
-                <span class="src-date">release · observed 21 Nov 2026</span>
-              </span>
-            </li><li>
-              <span class="tier-badge t0">T0</span>
-              <span>
-                <a href="https://github.com/Frizti/Fritchii" target="_blank" rel="noopener">Fritchii repository<span class="visually-hidden"> (opens in a new tab)</span></a>
-                <span class="src-date">repo · observed 21 Nov 2026</span>
-              </span>
-            </li></ul>
-      </div><div class="source-group">
-        <h3><span class="tier-badge t1">T1</span> Project docs, maintainer Discord, release thread.</h3>
-        <ul><li>
-              <span class="tier-badge t1">T1</span>
-              <span>
-                <a href="https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json" target="_blank" rel="noopener">NX2 Compat data<span class="visually-hidden"> (opens in a new tab)</span></a>
-                <span class="src-date">report · observed 13 Dec 2026</span>
-              </span>
-            </li></ul>
-      </div><div class="source-group">
-        <h3><span class="tier-badge t2">T2</span> Community reports: Reddit, tester form, Discord.</h3>
-        <ul><li>
-              <span class="tier-badge t2">T2</span>
-              <span>
-                <a href="https://www.reddit.com/r/switch2hacks/" target="_blank" rel="noopener">r/switch2hacks<span class="visually-hidden"> (opens in a new tab)</span></a>
-                <span class="src-date">report · observed 13 Dec 2026</span>
-              </span>
-            </li></ul>
-      </div></div>
-          <p class="source-note">Every claim links to a source. Last build 2026-12-14 21:40 UTC. <a href="/method/#sources">How sources are tiered</a>. </p>
-        </section>
-      </div>
-
-      <aside class="facts-panel" aria-label="Project facts">
-        <div class="facts-block">
-          <h3>Latest</h3>
-          <div class="latest-version"><strong>fritchii-v6.5</strong><span class="mono-meta">21 Nov 2026</span></div>
-          <div class="latest-meta">
-            <span>Downloads</span><span>219,967</span>
-            <span>Stars</span><span>4,555</span>
-            <span>Last commit</span><span>06 Nov 2026</span>
-            <span>Updated</span><span>14 Dec 2026</span>
-          </div>
-        </div>
-
-        <div class="facts-block">
-          <h3>Unlocks</h3>
-          <ul class="facts-list"><li>Early boot experiments</li><li>A research lane</li></ul>
-        </div>
-
-        <div class="facts-block">
-          <h3>Does not unlock · blockers</h3>
-          <ul class="facts-list is-blocked"><li>Mostly in-game</li><li>Few public reports</li></ul>
-        </div>
-
-        <div class="facts-block">
-          <h3>Follow</h3>
-          <p class="lane-summary">One note when this project crosses a stage. No files, just a link.</p>
-          <div class="action-row" style="margin-top:12px">
-            <button class="button button-primary button-small" type="button" data-alert-toggle aria-controls="project-alert-fritchii" aria-expanded="false"><svg class="" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 1112 0c0 4 1.5 5.5 1.5 5.5h-15S6 13 6 9z"/><path d="M10 18.5a2.2 2.2 0 004 0"/></svg> Notify me</button>
-          </div>
-          <div id="project-alert-fritchii" hidden style="margin-top:10px">
-            <form data-notify-form>
-              <label class="visually-hidden" for="project-email-fritchii">Email for project alerts</label>
-              <input class="search-input" id="project-email-fritchii" type="email" placeholder="you@example.com" autocomplete="email" style="height:44px">
-              <button class="button button-secondary button-small" type="submit" style="margin-top:8px">Save</button>
-              <p class="form-note" data-form-status>Demo shell. Nothing is sent.</p>
-            </form>
-          </div>
-        </div>
-      </aside>
-    </div>
+    <noscript><style>.res{display:block!important}[data-res][hidden]{visibility:visible!important;margin-top:28px}.tools{display:none!important}</style></noscript>
+    <div class="wrap page">
+  <header class="ph">
+    <img class="av" src="/assets/projects/fritchii.png" alt="" width="34" height="34">
+    <div><h1>Fritchii</h1><p class="meta">An experimental emulator used to check compatibility.</p></div>
+    <a class="btn" href="https://github.com/Frizti/Fritchii">Open on GitHub</a>
+  </header>
+  <section class="panel" aria-label="Progress">
+    <p class="big">25<small>/100</small></p>
+    <div class="track" style="--rows:1">
+    
+    <div class="bar" role="img" aria-label="25 out of 100"><i style="width:25%"></i></div>
+    <ol class="ticks" aria-hidden="true"><li class="done" style="left:10%">Proof</li><li class="done now" style="left:25%">Early</li><li style="left:55%">Runs games</li><li class="end" style="left:100%">Daily driver</li></ol>
   </div>
+  </section>
+  <div class="two cards">
+    <section class="cd"><h2>What it does</h2><ul class="dots"><li>Early boot experiments</li><li>Compatibility research</li></ul>
+      <dl class="kv"><div><dt>Latest version</dt><dd>v6.5</dd></div><div><dt>Released</dt><dd>21 Nov</dd></div><div><dt>Downloads</dt><dd>219,967</dd></div><div><dt>Last code change</dt><dd>6 Nov</dd></div></dl>
+    </section>
+    <section class="cd"><h2>Limits</h2><ul class="dots"><li>Mostly in-game</li><li>Few public reports</li></ul>
+      
+    </section>
+  </div>
+  <section class="low" aria-labelledby="news-title"><h2 id="news-title">Updates</h2><ul class="ls"><li><time datetime="2026-11-21">21 Nov</time><div>
+  <strong>Fritchii v6.5 is out</strong>
+</div></li></ul></section>
+  <section class="low" id="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2><ul class="src"><li><a href="https://www.reddit.com/r/switch2hacks/">r/switch2hacks</a><time datetime="2026-12-13">13 Dec</time></li><li><a href="https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json">NX2 Compat data</a><time datetime="2026-12-13">13 Dec</time></li><li><a href="https://github.com/Frizti/Fritchii">Fritchii repository</a><time datetime="2026-11-21">21 Nov</time></li><li><a href="https://github.com/Frizti/Fritchii/releases">Fritchii releases</a><time datetime="2026-11-21">21 Nov</time></li></ul></section>
+</div>
   </main>
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a class="wordmark" href="/" aria-label="S2 Signal home">
-          <span class="wordmark-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none"><path d="M5 4h9l5 5v11H5z" fill="currentColor"/><rect x="8" y="9" width="7" height="1.8" fill="var(--t)"/><rect x="8" y="13" width="10" height="1.8" fill="var(--t)"/></svg></span>
-          <span class="wordmark-text"><span class="wordmark-name">SIGNAL</span><span class="wordmark-sub">SWITCH 2</span></span>
-        </a>
-        <p class="disclaimer">Fan-made tracker. No files hosted. Not affiliated with Nintendo.</p>
-        <p class="no-files">No files hosted. Facts and links only. </p>
-      </div>
-      <div class="footer-meta">
-        <nav class="footer-links" aria-label="Footer">
-          <a href="/games/">Games</a>
-          <a href="/projects/">Scene</a>
-          <a href="/method/">Method</a>
-          <a href="/method/#sources">Sources</a>
-          <a href="/method/#legal">Legal</a>
-          <a href="/api/status.json">API</a>
-          <a href="/feed.xml">RSS</a>
-          <a href="https://github.com/SwitchHack-Community/switchhack" target="_blank" rel="noopener">GitHub</a>
-        </nav>
-        <p class="footer-build">Built 2026-12-14 21:40 UTC<br>Production build · Theme is stored on this device. <a href="/sitemap.xml">Sitemap</a></p>
-      </div>
-    </div>
-  </footer>
-  <script type="module" src="/assets/js/signal.ec68f7ed.js"></script>
+  <footer class="foot"><div class="wrap">
+    <div class="fb"><a class="wm" href="/">Switch<span>Hack</span></a><p>Fan-made tracker. No files hosted. Not affiliated with Nintendo.</p></div>
+    <nav aria-label="Footer">
+      <div><h2>Explore</h2><ul><li><a href="/games/">Games</a></li><li><a href="/projects/">Scene</a></li><li><a href="/method/">Method</a></li></ul></div>
+      <div><h2>About</h2><ul><li><a href="/method/#sources">Sources</a></li><li><a href="/method/#correction">Report a mistake</a></li><li><a href="/method/#legal">Legal</a></li></ul></div>
+      <div><h2>Follow</h2><ul><li><a href="https://github.com/SwitchHack-Community/switchhack">GitHub</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+    </nav>
+  </div></footer>
+  <script type="module" src="/assets/js/site.2af77b75.js"></script>
 </body>
 </html>

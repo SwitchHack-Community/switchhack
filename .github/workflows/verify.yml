@@ -39,5 +39,5 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh issue create \
-            --title "[verify] S2 Signal check failed $(date -u +%Y-%m-%d)" \
+            --title "[verify] SwitchHack check failed $(date -u +%Y-%m-%d)" \
             --body "The daily validation/build/link check failed. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

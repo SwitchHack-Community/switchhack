@@ -1,0 +1,94 @@
+/* SwitchHack: theme toggle, firmware picker, games filter, and reduced motion. */
+
+const root = document.documentElement;
+
+/* Theme. The first paint is set inline in <head>; this only handles the button. */
+const toggle = document.querySelector("[data-theme-toggle]");
+if (toggle) {
+  const sync = () => toggle.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+  sync();
+  toggle.addEventListener("click", () => {
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    root.dataset.themePref = next;
+    root.style.colorScheme = next;
+    try {
+      localStorage.setItem("s2s-theme", next);
+    } catch {
+      /* Private mode: the choice lasts for this page only. */
+    }
+    sync();
+  });
+}
+
+/* Firmware picker. "/#fw=23.0.1" opens the page on that answer. */
+const keys = [...document.querySelectorAll("[data-fw]")];
+const results = [...document.querySelectorAll("[data-res]")];
+const choose = (value) => {
+  if (!keys.some((key) => key.dataset.fw === value)) return false;
+  keys.forEach((key) => key.setAttribute("aria-pressed", String(key.dataset.fw === value)));
+  results.forEach((result) => (result.hidden = result.dataset.res !== value));
+  return true;
+};
+keys.forEach((key) => key.addEventListener("click", () => choose(key.dataset.fw)));
+
+const fromHash = () => {
+  const match = /^#fw=(.+)$/.exec(location.hash);
+  if (match && choose(decodeURIComponent(match[1]))) document.getElementById("check").scrollIntoView();
+  /* A link to a folded section, such as /method/#sources, opens it. */
+  const fold = location.hash && document.getElementById(location.hash.slice(1));
+  if (fold instanceof HTMLDetailsElement) fold.open = true;
+};
+addEventListener("hashchange", fromHash);
+fromHash();
+
+/* Games list: search by name and narrow by platform. */
+const search = document.querySelector("[data-search]");
+if (search) {
+  const games = [...document.querySelectorAll("[data-game]")];
+  const filters = [...document.querySelectorAll("[data-filter]")];
+  const plain = (text) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const matches = {
+    all: () => true,
+    switch: (game) => game.dataset.switch === "yes",
+    pc: (game) => ["playable", "perfect"].includes(game.dataset.pc),
+  };
+  let active = "all";
+  const update = () => {
+    const words = plain(search.value).split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const game of games) {
+      const name = plain(game.dataset.game);
+      game.hidden = !(matches[active](game) && words.every((word) => name.includes(word)));
+      if (!game.hidden) shown += 1;
+    }
+    filters.forEach((filter) => filter.setAttribute("aria-pressed", String(filter.dataset.filter === active)));
+    document.querySelector("[data-none]").hidden = shown > 0;
+    document.querySelector("[data-count]").textContent = `${shown} ${shown === 1 ? "game" : "games"}`;
+  };
+  search.addEventListener("input", update);
+  filters.forEach((filter) => filter.addEventListener("click", () => {
+    active = filter.dataset.filter;
+    update();
+  }));
+  document.querySelector("[data-clear]").addEventListener("click", () => {
+    search.value = "";
+    active = "all";
+    update();
+    search.focus();
+  });
+}
+
+/* Animated art holds its first frame when the visitor prefers reduced motion. */
+const still = matchMedia("(prefers-reduced-motion: reduce)");
+const applyMotion = () =>
+  document.querySelectorAll("video").forEach((video) => {
+    if (still.matches) {
+      video.pause();
+      video.currentTime = 0;
+    } else {
+      video.play().catch(() => {});
+    }
+  });
+still.addEventListener("change", applyMotion);
+applyMotion();

@@ -30,8 +30,8 @@ const nintendolife = ev("nintendolife-physical", 1, "Nintendo Life physical rele
 
 const site = {
   seed: true,
-  name: "S2 Signal",
-  shortName: "S2S",
+  name: "SwitchHack",
+  shortName: "SwitchHack",
   tagline: "Is the Switch 2 hacked yet?",
   origin: "https://s2signal.example",
   description: "A dated, sourced answer engine for the Switch 2 scene.",

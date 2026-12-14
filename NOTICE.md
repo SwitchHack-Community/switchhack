@@ -1,6 +1,6 @@
 # Notice
 
-S2 Signal is a fan-made, informational compatibility tracker for the Nintendo
+SwitchHack is a fan-made, informational compatibility tracker for the Nintendo
 Switch 2 homebrew scene.
 
 - It hosts **no game files, ROMs, keys, executables, patches, or DRM-circumvention

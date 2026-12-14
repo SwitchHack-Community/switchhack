@@ -34,7 +34,7 @@ const MAX_SAMPLES = 4;
 const MAX_FEED = 60;
 
 const CAPTURE_FILE = join(CACHE_DIR, "reddit", `${SUBREDDIT}-posts.json`);
-const USER_AGENT = "S2Signal/1.0 (+https://switchhack.com; community signal)";
+const USER_AGENT = "SwitchHack/1.0 (+https://switchhack.com; community signal)";
 
 /* Short names the subreddit actually uses. Keyed by game slug. */
 const GAME_ALIASES = {

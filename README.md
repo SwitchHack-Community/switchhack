@@ -1,4 +1,4 @@
-# S2 Signal
+# SwitchHack
 
 **Live:** https://switchhack.com  
 **Repo:** https://github.com/SwitchHack-Community/switchhack
@@ -16,7 +16,7 @@ This folder is the live site repository. Documentation is kept locally in
 is `docs/PROJECT-STATE.md`.
 
 ```text
-.                     the S2 Signal site (this repo)
+.                     the SwitchHack site (this repo)
 data/                 live and editorial site data
 scripts/              build, validate, refresh, link-check
 assets/               source CSS, JS, self-hosted fonts, and local game box art
@@ -45,7 +45,7 @@ npm run validate   # data-contract checks; exits non-zero on failure
 npm run refresh    # fetch live sources and update data/ (Node-only Tier A)
 npm run build      # renders dist/ from data/
 npm run check:links # verifies every internal link in dist/
-npm run dev        # build, then serve dist/ on http://localhost:4173/
+npm run dev        # preview with sample numbers, built to .preview/, on http://localhost:4173/
 npm run serve      # serve an existing dist/
 ```
 
@@ -60,7 +60,7 @@ No npm dependencies. Node 22+ (this build was made on Node 25; the browser trans
 - Eglantine wiki compatibility and Eglantine builds;
 - 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything);
 - 73 game rows are collected; the site features the top 20 by popularity, with unverified Switch and PC lanes explicitly marked;
-- `data/community.json` — 30 days of r/switch2hacks threads, matched to indexed games into works/issues/question counts, plus the scene tools the subreddit is actually using;
+- `data/community.json` and `data/gbatemp.json`, on a local run only. They are raw research: gitignored, never pushed, never copied into `dist/`;
 - `data/compat.json` and the Switch lane verdicts — merged from the N Launcher and Kanso maintainer compatibility tables (tier 0), with `data/source-audit.json` recording every endpoint's live status;
 - `data/source-health.json` and the local-only `docs/source-health.md`;
 - `data/changes.json` from the previous snapshot, only when facts changed.
@@ -102,18 +102,8 @@ first two pages of the Switch 2 forum, parsed into `data/gbatemp.json` with a
 30-day thread index and review items for new scene-relevant threads. A sign-in is
 optional for public threads.
 
-On CI there is no signed-in browser, so both steps fall back unless you give the
-runner a session. To close that gap, export the cookies once and store them as a
-repository secret:
-
-```bash
-npm run login            # sign in to Reddit + GBAtemp in the pipeline profile
-npm run cookies:export   # writes .cache/cookies.json
-```
-
-Paste that file's contents into the `S2_COOKIES` repository secret. `refresh.yml`
-passes it to the runner, which replays the cookies into a headless Chrome. Cookies
-expire; re-export when CI starts logging `403` for either source.
+Both steps are skipped on GitHub, because their output stays on this machine. Do not
+store a login cookie as a repository secret: nothing on GitHub uses one.
 
 ```bash
 npm run refresh:community   # refresh data/community.json only
@@ -154,9 +144,11 @@ dist/
   sitemap.xml
   robots.txt
   favicon.svg
-  assets/css/signal.<hash>.css    page-scoped, minified
-  assets/js/signal.<hash>.js
-  assets/fonts/*.woff2
+  404.html
+  og.png
+  assets/css/site.<hash>.css
+  assets/js/site.<hash>.js
+  assets/{fonts,games,hero,projects}/
 ```
 
 32 content pages plus 65 redirect pages (12 legacy routes and 53 removed game
@@ -165,12 +157,12 @@ pages) are generated: 97 HTML files in total. The build is deterministic apart f
 
 ## Architecture
 
-- `scripts/build.mjs` reads `data/*.json`, renders every page, scopes and minifies CSS per page template, writes the status JSON, SVG badge, RSS feed, sitemap, robots file, and copied data.
+- `scripts/build.mjs` reads `data/*.json`, renders every page, minifies the stylesheet, writes the status JSON, SVG badge, RSS feed, sitemap, robots file, and copied data.
 - `scripts/validate.mjs` enforces the data contract: required fields, enums, dates, duplicate slugs, evidence tiers and HTTPS URLs, build-result keys, change touch links, minimum counts, and status freshness.
 - `scripts/serve.mjs` is a small Node static server. `/games` redirects to `/games/`; `/games/` serves `games/index.html`. HTML is `no-cache`, hashed assets are immutable.
-- `scripts/lib/ui.mjs` holds the shared shell, icons, evidence drawers, meters, tags, cards, rows, and footer.
-- `assets/css/signal.css` is the readable source stylesheet. The build scopes it to the classes actually used by each page template, compacts variable names, minifies, and hashes the result. Every built stylesheet is 20–39 KB uncompressed and 5–9 KB gzip.
-- `assets/js/signal.js` is a vanilla ES module. It adds theme persistence, firmware switching, game search, URL-backed filters, error-code lookup, changelog filters, meter fills, copy buttons, and small form placeholders. Answers are in the HTML first; JavaScript is an enhancement.
+- `scripts/pages/` has one module per page type, plus `parts.mjs` for the pieces they share.
+- `scripts/lib/ui.mjs` holds the page shell and formatting helpers; `scripts/lib/frame.mjs` holds the header and footer.
+- `assets/css/site.css` is the only stylesheet and `assets/js/site.js` the only script. The script handles the theme, the firmware picker, the games filter and reduced motion. Every answer is in the HTML first.
 
 ## Data
 
@@ -185,22 +177,13 @@ Canonicals, `api/status.json`, `badge.svg`, `feed.xml`, `sitemap.xml` and
 - Skip link first, one `h1` per page, visible 3px accent focus ring.
 - Firmware choices use `aria-pressed`; result regions use `aria-live="polite"`.
 - Filters use buttons with `aria-pressed`; disclosures are native `details`/`summary`.
-- `prefers-reduced-motion: reduce` removes entrances, the scan line, and meter animation.
+- `prefers-reduced-motion: reduce` pauses the hero animation and stops the hover movement.
 - Touch targets are 44px where the control is a button or primary link; inline citations keep a larger hit area on coarse pointers.
-- Light and system themes are persisted; dark is the default and is applied before first paint by a tiny inline boot script.
+- The chosen theme is remembered; light is the default and is applied before first paint by a tiny inline boot script.
 
 ## Fonts
 
 Inter Tight and Inter are self-hosted Latin WOFF2 subsets under `assets/fonts/`. Sources and OFL 1.1 licenses are listed in `assets/fonts/README.md`.
-
-## Audit
-
-`.audit/` contains headless-Chrome screenshots at 390×844, 768×1024, and 1440×900 for the home, game, scene, and check pages, plus a light-mode capture. `.audit/behavior.mjs` exercises hash preselection, deep links, search, filters, empty states, theme persistence, and the failed-index fallback. `.audit/audit.mjs` captures layout metrics and screenshots.
-
-The latest Lighthouse runs (desktop Chrome launched headlessly, Lighthouse connected over CDP) scored **99 performance, 100 accessibility, 100 best practices, 100 SEO** on the mobile home page (LCP 1.2 s, CLS 0) and **100 / 100 / 100 / 100** on the mobile game page (LCP 1.2 s, CLS 0). The earlier one-shot `npx lighthouse` launcher was flaky in this environment; connecting to an already-running headless Chrome was stable.
-
-The independent acceptance pass and intentional differences are recorded in
-`docs/cleanroom/CLEANROOM-VERIFICATION.md` (local-only).
 
 ## Documentation
 

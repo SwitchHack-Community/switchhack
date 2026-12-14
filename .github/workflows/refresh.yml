@@ -35,7 +35,6 @@ jobs:
       - name: Refresh live sources
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          S2_COOKIES: ${{ secrets.S2_COOKIES }}
         run: |
           if [ -n "${{ inputs.only }}" ]; then
             npm run refresh -- --only=${{ inputs.only }}
@@ -64,7 +63,7 @@ jobs:
           git config user.name "s2-signal-bot"
           git config user.email "s2-signal-bot@users.noreply.github.com"
           git add data
-          git commit -m "chore: refresh S2 Signal data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit -m "chore: refresh SwitchHack data $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
 
       - name: Build review issue body
@@ -81,7 +80,7 @@ jobs:
               "",
               ...items.map((item) => `- **[${item.kind}] ${item.title}** — ${item.detail || ""}${item.url ? `\n  ${item.url}` : ""}`),
               "",
-              "Auto-updated facts: releases, downloads, commits, firmware versions, physical lists, PC lane status from public compatibility pages, and the 30-day r/switch2hacks signal.",
+              "Auto-updated facts: releases, downloads, commits, firmware versions, physical lists, PC lane status from public compatibility pages.",
               "Verdicts, safe-combo claims, and the homepage answer still need review."
             ].join("\n"));
             console.log(`count=${items.length}`);

@@ -90,7 +90,7 @@ export const runSources = async () => {
   await writeJsonIfChanged("source-health", health);
   await mkdir(join(DATA_DIR, "..", "docs"), { recursive: true });
   const lines = [
-    "# S2 Signal source health",
+    "# SwitchHack source health",
     "",
     `Checked: ${health.checkedAt.slice(0, 10)}`,
     "",

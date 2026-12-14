@@ -1,9 +1,9 @@
 {
-  "name": "s2-signal",
+  "name": "switchhack",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "S2 Signal — a dated, sourced Switch 2 answer engine. Static build, native Node only.",
+  "description": "SwitchHack — a dated, sourced Switch 2 answer engine. Static build, native Node only.",
   "scripts": {
     "build": "node scripts/build.mjs",
     "validate": "node scripts/validate.mjs",
@@ -19,7 +19,7 @@
     "audit:sources": "node scripts/audit-sources.mjs",
     "refresh:sources": "node scripts/refresh/all.mjs --only=sources",
     "check:links": "node scripts/check-links.mjs",
-    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "dev": "node scripts/build.mjs --preview && node scripts/serve.mjs --preview",
     "serve": "node scripts/serve.mjs"
   },
   "engines": {

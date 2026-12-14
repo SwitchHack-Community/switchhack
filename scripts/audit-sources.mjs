@@ -17,7 +17,7 @@ import { DATA_DIR, ROOT, fetchText, logStep, nowIso } from "./lib/refresh-utils.
  * Run: npm run audit:sources
  */
 
-const UA = "S2Signal/1.0 (+https://switchhack.com; source audit)";
+const UA = "SwitchHack/1.0 (+https://switchhack.com; source audit)";
 
 const walkJson = async (dir) => {
   const out = [];
@@ -225,7 +225,7 @@ const main = async () => {
   await writeFile(join(DATA_DIR, "source-audit.json"), `${JSON.stringify(doc, null, 2)}\n`, "utf8");
 
   const pad = (value, width) => String(value ?? "").padEnd(width);
-  console.log("\nS2 Signal source audit");
+  console.log("\nSwitchHack source audit");
   console.log(
     `  ${summary.endpoints} endpoints · ${summary.cited} cited · ${summary.citedAndLive} cited + live · ${summary.gated} gated · ${summary.failing} failing · ${summary.notInRegistry} cited but not in sources.json\n`
   );

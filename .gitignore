@@ -2,6 +2,9 @@ node_modules/
 .DS_Store
 .cache/
 
+# npm run dev output, with sample numbers in it
+/.preview/
+
 # Local archive and review pile (outside the site build)
 /archive/
 /_review-delete/

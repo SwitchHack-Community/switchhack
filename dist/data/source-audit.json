@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T21:33:20Z",
+  "generatedAt": "2026-12-14T21:40:17Z",
   "method": "Evidence entries read from data/*.json, endpoints scanned in scripts/, registry from data/sources.json, then probed live.",
   "summary": {
-    "endpoints": 43,
-    "cited": 36,
-    "citedAndLive": 33,
+    "endpoints": 47,
+    "cited": 40,
+    "citedAndLive": 37,
     "gated": 3,
     "failing": 0,
-    "notInRegistry": 16
+    "notInRegistry": 20
   },
   "perFile": {
     "answer.json": {
@@ -36,7 +36,7 @@
       "oldest": null
     },
     "compat.json": {
-      "evidence": 2,
+      "evidence": 3,
       "newest": null,
       "oldest": null
     },
@@ -51,7 +51,7 @@
       "oldest": "2026-11-28"
     },
     "games.json": {
-      "evidence": 346,
+      "evidence": 365,
       "newest": "2026-12-14",
       "oldest": "2026-11-03"
     },
@@ -61,12 +61,12 @@
       "oldest": null
     },
     "physical.json": {
-      "evidence": 183,
+      "evidence": 232,
       "newest": "2026-12-14",
       "oldest": "2026-12-14"
     },
     "projects.json": {
-      "evidence": 28,
+      "evidence": 27,
       "newest": "2026-12-14",
       "oldest": "2026-11-10"
     },
@@ -111,7 +111,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 88,
+      "ms": 355,
       "bytes": 344027,
       "error": null
     },
@@ -133,7 +133,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 143,
+      "ms": 322,
       "bytes": 55962,
       "error": null
     },
@@ -155,7 +155,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 64,
+      "ms": 82,
       "bytes": 2798,
       "error": null
     },
@@ -173,8 +173,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 273,
-      "bytes": 26540,
+      "ms": 212,
+      "bytes": 26484,
       "error": null
     },
     {
@@ -197,7 +197,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 919,
+      "ms": 1565,
       "bytes": 565777,
       "error": null
     },
@@ -221,8 +221,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 1078,
-      "bytes": 127906,
+      "ms": 1126,
+      "bytes": 127882,
       "error": null
     },
     {
@@ -245,7 +245,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 282,
+      "ms": 66,
       "bytes": 171262,
       "error": null
     },
@@ -274,7 +274,7 @@
       "status": 403,
       "gated": true,
       "paused": false,
-      "ms": 302,
+      "ms": 57,
       "bytes": 5466,
       "error": null
     },
@@ -296,7 +296,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 447,
+      "ms": 115,
       "bytes": 45127,
       "error": null
     },
@@ -314,8 +314,8 @@
       "status": 403,
       "gated": true,
       "paused": false,
-      "ms": 111,
-      "bytes": 5370,
+      "ms": 22,
+      "bytes": 5369,
       "error": null
     },
     {
@@ -336,8 +336,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 898,
-      "bytes": 560850,
+      "ms": 924,
+      "bytes": 560844,
       "error": null
     },
     {
@@ -357,8 +357,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 461,
-      "bytes": 319303,
+      "ms": 350,
+      "bytes": 319297,
       "error": null
     },
     {
@@ -382,8 +382,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 26,
-      "bytes": 560850,
+      "ms": 27,
+      "bytes": 560840,
       "error": null
     },
     {
@@ -403,8 +403,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 334,
-      "bytes": 255562,
+      "ms": 386,
+      "bytes": 255517,
       "error": null
     },
     {
@@ -424,8 +424,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 734,
-      "bytes": 480822,
+      "ms": 610,
+      "bytes": 480855,
       "error": null
     },
     {
@@ -433,20 +433,19 @@
       "host": "github.com",
       "tier": 0,
       "name": "Orchid repository",
-      "cited": 2,
+      "cited": 1,
       "usedBy": [
-        "projects",
         "source-audit"
       ],
-      "newest": "2026-12-14",
+      "newest": null,
       "inRegistry": false,
       "inCode": false,
       "inData": true,
       "status": 404,
       "gated": false,
       "paused": false,
-      "ms": 184,
-      "bytes": 224042,
+      "ms": 166,
+      "bytes": 224036,
       "error": null
     },
     {
@@ -466,8 +465,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 353,
-      "bytes": 341751,
+      "ms": 450,
+      "bytes": 341741,
       "error": null
     },
     {
@@ -492,8 +491,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 587,
-      "bytes": 382614,
+      "ms": 475,
+      "bytes": 382647,
       "error": null
     },
     {
@@ -510,8 +509,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 477,
-      "bytes": 265450,
+      "ms": 369,
+      "bytes": 265440,
       "error": null
     },
     {
@@ -531,8 +530,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 445,
-      "bytes": 272791,
+      "ms": 487,
+      "bytes": 272746,
       "error": null
     },
     {
@@ -552,8 +551,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 357,
-      "bytes": 174443,
+      "ms": 294,
+      "bytes": 174441,
       "error": null
     },
     {
@@ -575,8 +574,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 442,
-      "bytes": 305505,
+      "ms": 398,
+      "bytes": 305499,
       "error": null
     },
     {
@@ -596,8 +595,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 636,
-      "bytes": 372176,
+      "ms": 620,
+      "bytes": 372170,
       "error": null
     },
     {
@@ -619,8 +618,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 408,
-      "bytes": 254366,
+      "ms": 326,
+      "bytes": 254360,
       "error": null
     },
     {
@@ -645,8 +644,48 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 579,
-      "bytes": 439011,
+      "ms": 598,
+      "bytes": 439005,
+      "error": null
+    },
+    {
+      "url": "https://github.com/superzeldalink/nx2-over-civ7",
+      "host": "github.com",
+      "tier": 0,
+      "name": "nx2-over-civ7 test list repository",
+      "cited": 5,
+      "usedBy": [
+        "games"
+      ],
+      "newest": "2026-12-14",
+      "inRegistry": false,
+      "inCode": true,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 457,
+      "bytes": 300458,
+      "error": null
+    },
+    {
+      "url": "https://github.com/superzeldalink/nx2-over-civ7/releases",
+      "host": "github.com",
+      "tier": 0,
+      "name": "nx2-over-civ7 test list releases",
+      "cited": 5,
+      "usedBy": [
+        "games"
+      ],
+      "newest": "2026-12-14",
+      "inRegistry": false,
+      "inCode": true,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 323,
+      "bytes": 195348,
       "error": null
     },
     {
@@ -666,8 +705,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 446,
-      "bytes": 281550,
+      "ms": 335,
+      "bytes": 281544,
       "error": null
     },
     {
@@ -687,8 +726,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 509,
-      "bytes": 340493,
+      "ms": 485,
+      "bytes": 340487,
       "error": null
     },
     {
@@ -708,8 +747,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 514,
-      "bytes": 312521,
+      "ms": 445,
+      "bytes": 312515,
       "error": null
     },
     {
@@ -729,8 +768,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 819,
-      "bytes": 558852,
+      "ms": 1089,
+      "bytes": 558846,
       "error": null
     },
     {
@@ -755,8 +794,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 408,
-      "bytes": 52544,
+      "ms": 464,
+      "bytes": 52515,
       "error": null
     },
     {
@@ -780,7 +819,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 466,
+      "ms": 440,
       "bytes": 74976,
       "error": null
     },
@@ -804,8 +843,29 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 53,
+      "ms": 46,
       "bytes": 14739,
+      "error": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/superzeldalink/nx2-over-civ7/main/README.md",
+      "host": "raw.githubusercontent.com",
+      "tier": 0,
+      "name": "nx2-over-civ7 test list",
+      "cited": 6,
+      "usedBy": [
+        "compat",
+        "games"
+      ],
+      "newest": "2026-12-14",
+      "inRegistry": false,
+      "inCode": true,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 13,
+      "bytes": 8942,
       "error": null
     },
     {
@@ -830,7 +890,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 13,
+      "ms": 14,
       "bytes": 5181,
       "error": null
     },
@@ -852,7 +912,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 14,
+      "ms": 39,
       "bytes": 3303,
       "error": null
     },
@@ -885,7 +945,7 @@
       "url": "https://tom-tour.github.io/forkbay-compat",
       "host": "tom-tour.github.io",
       "tier": 1,
-      "name": "NX2 Compat project list",
+      "name": "NX2 Compat project list (Orchid link source)",
       "cited": 4,
       "usedBy": [
         "projects",
@@ -900,8 +960,29 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 131,
+      "ms": 90,
       "bytes": 1770,
+      "error": null
+    },
+    {
+      "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+      "host": "nintendolife.com",
+      "tier": 1,
+      "name": "Nintendo Life key-card list",
+      "cited": 53,
+      "usedBy": [
+        "games",
+        "physical"
+      ],
+      "newest": "2026-12-14",
+      "inRegistry": false,
+      "inCode": true,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 316,
+      "bytes": 379332,
       "error": null
     },
     {
@@ -925,7 +1006,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 592,
+      "ms": 192,
       "bytes": 191654,
       "error": null
     },
@@ -943,7 +1024,7 @@
       "status": 401,
       "gated": false,
       "paused": false,
-      "ms": 78,
+      "ms": 80,
       "bytes": 41,
       "error": null
     },
@@ -961,7 +1042,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 54,
+      "ms": 62,
       "bytes": 8403,
       "error": null
     },
@@ -979,8 +1060,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 285,
-      "bytes": 70241,
+      "ms": 257,
+      "bytes": 70234,
       "error": null
     },
     {
@@ -1005,7 +1086,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 95,
+      "ms": 93,
       "bytes": 8412,
       "error": null
     },
@@ -1027,7 +1108,7 @@
       "status": 403,
       "gated": true,
       "paused": false,
-      "ms": 88,
+      "ms": 87,
       "bytes": 189908,
       "error": null
     },
@@ -1049,7 +1130,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 164,
+      "ms": 186,
       "bytes": 70413,
       "error": null
     }

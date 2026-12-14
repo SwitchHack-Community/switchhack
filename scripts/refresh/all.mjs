@@ -23,6 +23,9 @@ const steps = [
   ["changes", runChanges],
 ];
 
+/* These write private research files that are never pushed, so a CI run would throw the result away. */
+const LOCAL_ONLY = new Set(["community", "gbatemp"]);
+
 const arg = process.argv.find((item) => item.startsWith("--only="));
 const only = arg ? new Set(arg.slice("--only=".length).split(",").map((item) => item.trim())) : null;
 
@@ -34,6 +37,7 @@ const main = async () => {
   const review = [];
   for (const [name, run] of steps) {
     if (only && !only.has(name)) continue;
+    if (process.env.CI && LOCAL_ONLY.has(name)) continue;
     const startedStep = Date.now();
     try {
       const result = await run();

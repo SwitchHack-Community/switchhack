@@ -11,14 +11,17 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical", "featured", "redirects", "community", "compat", "gbatemp"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news"];
+/* Private research: checked when present, absent on GitHub. */
+const OPTIONAL = ["community", "gbatemp"];
 const data = {};
 
-for (const name of REQUIRED) {
+for (const name of [...REQUIRED, ...OPTIONAL]) {
   try {
     const raw = await readFile(join(DATA, `${name}.json`), "utf8");
     data[name] = JSON.parse(raw);
   } catch (error) {
+    if (error.code === "ENOENT" && OPTIONAL.includes(name)) continue;
     fail(`${name}.json: missing or not valid JSON (${error.message})`);
   }
 }
@@ -288,44 +291,46 @@ else {
    community.json — r/switch2hacks signal
    ------------------------------------------------------------------------- */
 
-const community = data.community;
-if (!isDateTime(community.updatedAt)) fail("community.updatedAt is not a parseable timestamp");
-if (!isText(community.subreddit)) fail("community.subreddit is missing");
-if (!isText(community.url) || !community.url.startsWith("https://")) fail("community.url must be an https URL");
-if (!isNumber(community.windowDays) || community.windowDays <= 0) fail("community.windowDays must be a positive number");
-if (!isArray(community.games)) fail("community.games must be an array");
-else {
-  const GAME_SIGNALS = new Set(["works", "issues", "mixed", "asked", "mentioned", "unknown"]);
-  const seenSlugs = new Set();
-  community.games.forEach((entry, index) => {
-    const where = `community.games[${index}]`;
-    ["slug", "name", "signal", "mentions", "works", "issues", "asks", "samples"].forEach((field) =>
-      requireField(entry, field, where)
-    );
-    if (isText(entry.slug)) {
-      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.slug)) fail(`${where}: slug must be lowercase kebab-case`);
-      if (seenSlugs.has(entry.slug)) fail(`${where}: duplicate game slug “${entry.slug}”`);
-      seenSlugs.add(entry.slug);
-      if (!(games.games || []).some((game) => game.slug === entry.slug)) {
-        warn(`${where}: “${entry.slug}” is not in games.json`);
+if (data.community) {
+  const community = data.community;
+  if (!isDateTime(community.updatedAt)) fail("community.updatedAt is not a parseable timestamp");
+  if (!isText(community.subreddit)) fail("community.subreddit is missing");
+  if (!isText(community.url) || !community.url.startsWith("https://")) fail("community.url must be an https URL");
+  if (!isNumber(community.windowDays) || community.windowDays <= 0) fail("community.windowDays must be a positive number");
+  if (!isArray(community.games)) fail("community.games must be an array");
+  else {
+    const GAME_SIGNALS = new Set(["works", "issues", "mixed", "asked", "mentioned", "unknown"]);
+    const seenSlugs = new Set();
+    community.games.forEach((entry, index) => {
+      const where = `community.games[${index}]`;
+      ["slug", "name", "signal", "mentions", "works", "issues", "asks", "samples"].forEach((field) =>
+        requireField(entry, field, where)
+      );
+      if (isText(entry.slug)) {
+        if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.slug)) fail(`${where}: slug must be lowercase kebab-case`);
+        if (seenSlugs.has(entry.slug)) fail(`${where}: duplicate game slug “${entry.slug}”`);
+        seenSlugs.add(entry.slug);
+        if (!(games.games || []).some((game) => game.slug === entry.slug)) {
+          warn(`${where}: “${entry.slug}” is not in games.json`);
+        }
       }
-    }
-    checkEnum(entry.signal, GAME_SIGNALS, where, "signal");
-    ["mentions", "works", "issues", "asks"].forEach((field) => {
-      if (!isNumber(entry[field])) fail(`${where}: ${field} must be a number`);
-    });
-    if (entry.lastSeen && !isDateTime(entry.lastSeen)) fail(`${where}: lastSeen is not a parseable timestamp`);
-    if (!isArray(entry.samples)) fail(`${where}: samples must be an array`);
-    else
-      entry.samples.forEach((sample, sampleIndex) => {
-        const at = `${where}.samples[${sampleIndex}]`;
-        ["id", "title", "url", "createdAt"].forEach((field) => requireField(sample, field, at));
-        if (!isText(sample.url) || !sample.url.startsWith("https://")) fail(`${at}: url must be https`);
-        if (!isDateTime(sample.createdAt)) fail(`${at}: createdAt is not a parseable timestamp`);
+      checkEnum(entry.signal, GAME_SIGNALS, where, "signal");
+      ["mentions", "works", "issues", "asks"].forEach((field) => {
+        if (!isNumber(entry[field])) fail(`${where}: ${field} must be a number`);
       });
-  });
+      if (entry.lastSeen && !isDateTime(entry.lastSeen)) fail(`${where}: lastSeen is not a parseable timestamp`);
+      if (!isArray(entry.samples)) fail(`${where}: samples must be an array`);
+      else
+        entry.samples.forEach((sample, sampleIndex) => {
+          const at = `${where}.samples[${sampleIndex}]`;
+          ["id", "title", "url", "createdAt"].forEach((field) => requireField(sample, field, at));
+          if (!isText(sample.url) || !sample.url.startsWith("https://")) fail(`${at}: url must be https`);
+          if (!isDateTime(sample.createdAt)) fail(`${at}: createdAt is not a parseable timestamp`);
+        });
+    });
+  }
+  if (!isArray(community.feed)) fail("community.feed must be an array");
 }
-if (!isArray(community.feed)) fail("community.feed must be an array");
 
 /* -------------------------------------------------------------------------
    compat.json — maintainer compatibility list
@@ -357,19 +362,21 @@ else {
    gbatemp.json — forum thread index
    ------------------------------------------------------------------------- */
 
-const gbatemp = data.gbatemp;
-if (!isDateTime(gbatemp.updatedAt)) fail("gbatemp.updatedAt is not a parseable timestamp");
-if (!isObject(gbatemp.source) || !isText(gbatemp.source.url)) fail("gbatemp.source must name the forum URL");
-if (!isArray(gbatemp.threads)) fail("gbatemp.threads must be an array");
-else
-  gbatemp.threads.forEach((thread, index) => {
-    const where = `gbatemp.threads[${index}]`;
-    ["id", "title", "url", "replies"].forEach((field) => requireField(thread, field, where));
-    if (!isText(thread.url) || !thread.url.startsWith("https://")) fail(`${where}: url must be https`);
-    if (!isNumber(thread.replies)) fail(`${where}: replies must be a number`);
-    if (thread.startedAt && !isDateTime(thread.startedAt)) fail(`${where}: startedAt is not a parseable timestamp`);
-    if (thread.lastPostAt && !isDateTime(thread.lastPostAt)) fail(`${where}: lastPostAt is not a parseable timestamp`);
-  });
+if (data.gbatemp) {
+  const gbatemp = data.gbatemp;
+  if (!isDateTime(gbatemp.updatedAt)) fail("gbatemp.updatedAt is not a parseable timestamp");
+  if (!isObject(gbatemp.source) || !isText(gbatemp.source.url)) fail("gbatemp.source must name the forum URL");
+  if (!isArray(gbatemp.threads)) fail("gbatemp.threads must be an array");
+  else
+    gbatemp.threads.forEach((thread, index) => {
+      const where = `gbatemp.threads[${index}]`;
+      ["id", "title", "url", "replies"].forEach((field) => requireField(thread, field, where));
+      if (!isText(thread.url) || !thread.url.startsWith("https://")) fail(`${where}: url must be https`);
+      if (!isNumber(thread.replies)) fail(`${where}: replies must be a number`);
+      if (thread.startedAt && !isDateTime(thread.startedAt)) fail(`${where}: startedAt is not a parseable timestamp`);
+      if (thread.lastPostAt && !isDateTime(thread.lastPostAt)) fail(`${where}: lastPostAt is not a parseable timestamp`);
+    });
+}
 
 /* -------------------------------------------------------------------------
    redirects.json
@@ -510,6 +517,16 @@ else
 }
 
 /* -------------------------------------------------------------------------
+   news.json: the hand-picked story in the home page hero
+   ------------------------------------------------------------------------- */
+
+const news = data.news;
+for (const field of ["title", "note"]) if (!isText(news[field])) fail(`news.json: missing ${field}`);
+if (!isDate(news.date)) fail("news.json: date must be YYYY-MM-DD");
+if (!isText(news.href) || !news.href.startsWith("/")) fail("news.json: href must be root-relative");
+if (!isText(news.image) || !news.image.startsWith("/assets/")) fail("news.json: image must be a local /assets/ path");
+
+/* -------------------------------------------------------------------------
    Built output check (only when dist exists)
    ------------------------------------------------------------------------- */
 
@@ -546,7 +563,7 @@ const counts = {
   physical: physical.titles?.length || 0,
 };
 
-console.log("S2 Signal data check");
+console.log("SwitchHack data check");
 console.log(
   `  ${counts.games} games · ${counts.projects} projects · ${counts.firmware} firmware rows · ${counts.changes} changes · ${counts.builds} builds · ${counts.bans} ban events · ${counts.sources} sources · ${counts.physical} physical`
 );

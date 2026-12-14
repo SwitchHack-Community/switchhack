@@ -10,7 +10,7 @@ export const PREVIOUS_DIR = join(CACHE_DIR, "previous");
 export const HTTP_CACHE_DIR = join(CACHE_DIR, "http");
 export const REVIEW_FILE = join(CACHE_DIR, "review.json");
 
-const UA = "S2Signal/1.0 (+https://switchhack.com; data refresh)";
+const UA = "SwitchHack/1.0 (+https://switchhack.com; data refresh)";
 const DAY = 86400000;
 
 export const nowIso = () => new Date().toISOString().replace(/\.\d{3}Z$/, "Z");

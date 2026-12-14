@@ -3,7 +3,7 @@ import { readFile, stat } from "node:fs/promises";
 import { extname, join, normalize, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ROOT = fileURLToPath(new URL("../dist/", import.meta.url));
+const ROOT = fileURLToPath(new URL(process.argv.includes("--preview") ? "../.preview/" : "../dist/", import.meta.url));
 const PORT = Number(process.env.PORT || 4173);
 
 const MIME = {
@@ -21,21 +21,12 @@ const MIME = {
   ".jpg": "image/jpeg",
   ".jpeg": "image/jpeg",
   ".webp": "image/webp",
+  ".mp4": "video/mp4",
   ".ico": "image/x-icon",
   ".webmanifest": "application/manifest+json",
 };
 
-const notFound = `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Not found — S2 Signal</title>
-<style>
-  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#07090b;color:#f4f8f4;font-family:system-ui,sans-serif;padding:24px}
-  .box{max-width:520px;border:1px solid #223039;border-radius:18px;background:#0d1215;padding:32px}
-  p{color:#c3d0cb;line-height:1.6}
-  .tag{font-family:ui-monospace,monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#c8ff3d}
-  a{display:inline-flex;margin-top:14px;min-height:44px;align-items:center;padding:0 18px;border-radius:999px;background:#c8ff3d;color:#0a1000;text-decoration:none;font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
-</style></head>
-<body><main class="box"><p class="tag">404 / signal lost</p><h1>That page is not built.</h1><p>The address resolved to a file that is not in <code>dist/</code>. Try the answer page or the game index.</p><a href="/">Open the answer</a></main></body></html>`;
+const notFound = await readFile(join(ROOT, "404.html"), "utf8").catch(() => "Not found. Run npm run build first.");
 
 const server = createServer(async (request, response) => {
   const started = Date.now();
@@ -108,7 +99,7 @@ server.on("error", (error) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`S2 Signal serving dist/ at http://localhost:${PORT}/`);
+  console.log(`SwitchHack serving dist/ at http://localhost:${PORT}/`);
   console.log("Trailing slashes are handled: /games redirects to /games/, which serves games/index.html.");
 });
 
