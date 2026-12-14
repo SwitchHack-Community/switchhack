@@ -5,12 +5,15 @@
 
 A static, mobile-first answer engine for the Switch 2 scene. Dark by default, one acid-lime accent, generated signal-console art, and a dated source on every answer.
 
-This is a clean-room build. All copy, markup, class names, icons, and art were written from the specifications in this directory. No reference implementation file or image was copied.
+This is a clean-room build. All copy, markup, class names, icons, and art were
+written from the specifications kept locally in `docs/cleanroom/`. No reference
+implementation file or image was copied.
 
 ## Workspace layout
 
-This folder is the live site repository. Old project material is kept outside the
-build:
+This folder is the live site repository. Documentation is kept locally in
+`docs/` and is **gitignored** — start at `docs/README.md`; the current snapshot
+is `docs/PROJECT-STATE.md`.
 
 ```text
 .                     the S2 Signal site (this repo)
@@ -18,16 +21,22 @@ data/                 live and editorial site data
 scripts/              build, validate, refresh, link-check
 assets/               source CSS, JS and self-hosted fonts
 dist/                 generated static output
-docs/                 deployment and source-health notes
-archive/              old SwitchHack repo, research, PortWatch references, notes
-_review-delete/       old node_modules/logs/.DS_Store; delete after review
+docs/                 local-only documentation (gitignored)
+  cleanroom/          specs, acceptance, provenance, verification
+  plans/              product plans and older roadmap docs
+  DEPLOYMENT.md       deploy and cutover notes
+  PROJECT-STATE.md    current state of the project
+  TODO.md             living task list
+archive/              old SwitchHack repo, research, reference clones (local-only)
+.audit/               headless screenshots and behavior checks
 ```
 
 - `archive/legacy-switchhack/` still has the old `.git` history. Use
   `git -C archive/legacy-switchhack log` to inspect it.
 - `archive/research/` has the demand reports and research notes.
 - `archive/reference/` has the two PortWatch reference repos.
-- `_review-delete/` is the only folder intended for deletion. See its README.
+- `archive/` and `docs/` are gitignored and local-only. The plans are organized
+  under `docs/plans/` for local access; they are not pushed to the public repo.
 
 ## Commands
 
@@ -51,7 +60,7 @@ No npm dependencies. Node 20+ (this build was made on Node 25). `npm install` is
 - Eglantine wiki compatibility and Eglantine builds;
 - 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything);
 - 73 game rows, with unverified Switch and PC lanes explicitly marked;
-- `data/source-health.json` and `docs/source-health.md`;
+- `data/source-health.json` and the local-only `docs/source-health.md`;
 - `data/changes.json` from the previous snapshot, only when facts changed.
 
 Responses are cached in `.cache/http/` with a last-good fallback. The cache is gitignored. A fetch failure keeps the last good value instead of blanking the page.
@@ -80,11 +89,13 @@ dist/
   games/index.html
   games/{slug}/index.html         73 game pages
   projects/index.html
-  projects/{slug}/index.html      8 projects
+  projects/{slug}/index.html      8 project pages
+  physical/index.html
   check/index.html
   bans/index.html
   changelog/index.html
   method/index.html
+  {legacy-route}/index.html       8 redirect pages
   data/*.json
   api/status.json
   badge.svg
@@ -97,7 +108,9 @@ dist/
   assets/fonts/*.woff2
 ```
 
-29 HTML pages are generated. The build is deterministic apart from `builtAt`: it uses `SOURCE_DATE_EPOCH` when set, otherwise the current UTC time.
+89 content pages plus 8 legacy redirect pages are generated (97 HTML files in
+total). The build is deterministic apart from `builtAt`: it uses
+`SOURCE_DATE_EPOCH` when set, otherwise the current UTC time.
 
 ## Architecture
 
@@ -112,7 +125,9 @@ dist/
 
 The files in `data/` are the only factual source. The refresh scripts write live facts into them; unknown stays `unknown` or `null`. The `SEED` tag remains visible until the verdict layer is reviewed. `checkedAt` and evidence travel with every answer surface.
 
-The configured origin is `https://s2signal.example` in `data/site.json`. It is a placeholder for the clean-room shell; replace it with the real domain before deployment. Canonicals, `api/status.json`, `badge.svg`, `feed.xml`, `sitemap.xml` and `robots.txt` all read from that value.
+The configured origin is `https://switchhack.com` in `data/site.json`.
+Canonicals, `api/status.json`, `badge.svg`, `feed.xml`, `sitemap.xml` and
+`robots.txt` all read from that value.
 
 ## Accessibility and motion
 
@@ -133,4 +148,15 @@ Space Grotesk, Inter, and IBM Plex Mono are self-hosted Latin WOFF2 subsets unde
 
 The latest Lighthouse runs (desktop Chrome launched headlessly, Lighthouse connected over CDP) scored **99 performance, 100 accessibility, 100 best practices, 100 SEO** on the mobile home page (LCP 1.2 s, CLS 0) and **100 / 100 / 100 / 100** on the mobile game page (LCP 1.2 s, CLS 0). The earlier one-shot `npx lighthouse` launcher was flaky in this environment; connecting to an already-running headless Chrome was stable.
 
-The independent acceptance pass and intentional differences are recorded in `CLEANROOM-VERIFICATION.md`.
+The independent acceptance pass and intentional differences are recorded in
+`docs/cleanroom/CLEANROOM-VERIFICATION.md` (local-only).
+
+## Documentation
+
+The whole `docs/` folder is gitignored and lives only on this machine. Start at
+`docs/README.md`.
+
+- `docs/PROJECT-STATE.md` — what is live and what is next.
+- `docs/TODO.md` — the living task list.
+- `docs/plans/` — the Switch 2 product plan, clean-room plan, and older plans.
+- `docs/cleanroom/` — specs, acceptance, provenance, verification.
