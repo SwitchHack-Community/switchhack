@@ -8,7 +8,7 @@ import {
   todayIso,
   writeJsonIfChanged,
 } from "../lib/refresh-utils.mjs";
-import { fetchFullGameList, fetchKeyCardList, FULL_GAME_URL, KEY_CARD_URL } from "../lib/list-sources.mjs";
+import { fetchFullGameList, fetchKeyCardList, fetchKeyCardListNL, FULL_GAME_URL, KEY_CARD_URL, NL_KEY_CARD_URL } from "../lib/list-sources.mjs";
 
 const WIKI_TOP_SELLERS = "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games";
 
@@ -121,6 +121,13 @@ export const runGames = async () => {
     logStep(`games: parsed ${keyList.length} key-card entries`);
   } catch (error) {
     review.push({ kind: "source", title: "Nintendo Everything key-card list failed", detail: error.message, url: KEY_CARD_URL });
+  }
+  try {
+    const nlKeyList = await fetchKeyCardListNL();
+    logStep(`games: parsed ${nlKeyList.length} Nintendo Life key-card entries`);
+    keyList = [...keyList, ...nlKeyList];
+  } catch (error) {
+    review.push({ kind: "source", title: "Nintendo Life key-card list failed", detail: error.message, url: NL_KEY_CARD_URL });
   }
 
   const fullByKey = new Map(fullList.map((entry) => [normalizeTitle(entry.title), entry]));

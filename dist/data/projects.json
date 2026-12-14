@@ -23,11 +23,11 @@
       "latest": {
         "version": "20261201.1",
         "publishedOn": "2026-12-01",
-        "downloads": 4630
+        "downloads": 4659
       },
       "momentum": {
         "stars": 542,
-        "lastCommit": "2026-12-11T20:42:54Z"
+        "lastCommit": "2026-12-14T21:05:43Z"
       },
       "summary": "The public homebrew environment for the current firmware path.",
       "claims": [
@@ -37,7 +37,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T17:58:47Z",
+      "checkedAt": "2026-12-14T21:32:22Z",
       "evidence": [
         {
           "id": "kaihen-releases",
@@ -99,7 +99,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T17:58:47Z",
+      "checkedAt": "2026-12-14T21:32:23Z",
       "evidence": [
         {
           "id": "ns2jb-gitlab",
@@ -148,7 +148,7 @@
       },
       "summary": "A backup loader that pairs with kaiHEN on 23.0.1.",
       "claims": [],
-      "checkedAt": "2026-12-14T17:58:48Z",
+      "checkedAt": "2026-12-14T21:32:23Z",
       "evidence": [
         {
           "id": "nx2-relink-releases",
@@ -196,15 +196,15 @@
       "latest": {
         "version": "daily-20261214",
         "publishedOn": "2026-12-14",
-        "downloads": 1917
+        "downloads": 2447
       },
       "momentum": {
-        "stars": 6590,
+        "stars": 6601,
         "lastCommit": "2026-12-12T14:05:06Z"
       },
       "summary": "The PC lane. Its stage describes emulator maturity, not console hacking.",
       "claims": [],
-      "checkedAt": "2026-12-14T17:58:49Z",
+      "checkedAt": "2026-12-14T21:32:24Z",
       "evidence": [
         {
           "id": "eglantine-releases",
@@ -259,15 +259,15 @@
       "latest": {
         "version": "nightly",
         "publishedOn": "2026-12-10",
-        "downloads": 3720
+        "downloads": 101
       },
       "momentum": {
-        "stars": 10882,
-        "lastCommit": "2026-12-13T19:34:01Z"
+        "stars": 10883,
+        "lastCommit": "2026-12-14T18:44:42Z"
       },
       "summary": "A report layer for emulator compatibility.",
       "claims": [],
-      "checkedAt": "2026-12-14T17:58:50Z",
+      "checkedAt": "2026-12-14T21:32:24Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -328,9 +328,9 @@
         "stars": 340,
         "lastCommit": "2026-12-13T18:15:00Z"
       },
-      "summary": "A second emulator lane for games that fight Eglantine. The original GitHub repo currently returns 404; this entry links to the live NX2 project list until the repo is confirmed.",
+      "summary": "A second emulator lane for games that fight Eglantine. The original GitHub repo (MythosOfs/Orchid) returns 404, so this entry cites the live NX2 project list until a new repo is confirmed.",
       "claims": [],
-      "checkedAt": "2026-12-14T17:58:50Z",
+      "checkedAt": "2026-12-14T21:32:25Z",
       "evidence": [
         {
           "id": "nx2-compat",
@@ -351,17 +351,9 @@
         {
           "id": "nx2-projects",
           "tier": 1,
-          "name": "NX2 Compat project list",
+          "name": "NX2 Compat project list (Orchid link source)",
           "url": "https://tom-tour.github.io/forkbay-compat/",
           "kind": "report",
-          "observedOn": "2026-12-14"
-        },
-        {
-          "id": "orchid-repo",
-          "tier": 0,
-          "name": "Orchid repository",
-          "url": "https://github.com/MythosOfs/Orchid",
-          "kind": "repo",
           "observedOn": "2026-12-14"
         }
       ],
@@ -387,7 +379,7 @@
       "latest": {
         "version": "fritchii-v6.5",
         "publishedOn": "2026-11-21",
-        "downloads": 219279
+        "downloads": 219967
       },
       "momentum": {
         "stars": 4555,
@@ -395,7 +387,7 @@
       },
       "summary": "An experimental emulator used for compatibility checks.",
       "claims": [],
-      "checkedAt": "2026-12-14T17:58:51Z",
+      "checkedAt": "2026-12-14T21:32:25Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -450,7 +442,7 @@
       "latest": {
         "version": "v0.4.1",
         "publishedOn": "2026-11-10",
-        "downloads": 2371
+        "downloads": 2375
       },
       "momentum": {
         "stars": 190,
@@ -464,7 +456,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-14T17:58:52Z",
+      "checkedAt": "2026-12-14T21:32:26Z",
       "evidence": [
         {
           "id": "gbatemp-sw2",

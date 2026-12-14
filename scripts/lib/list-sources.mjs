@@ -2,6 +2,7 @@ import { fetchText, parseHumanDate } from "./refresh-utils.mjs";
 
 const FULL_GAME_URL = "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart";
 const KEY_CARD_URL = "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/";
+const NL_KEY_CARD_URL = "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release";
 
 const decodeEntities = (value) =>
   String(value || "")
@@ -118,4 +119,37 @@ export const fetchKeyCardList = async () => {
   return entries;
 };
 
-export { FULL_GAME_URL, KEY_CARD_URL };
+export const fetchKeyCardListNL = async () => {
+  const { text, status } = await fetchText(NL_KEY_CARD_URL, {
+    cacheKey: "nintendolife-key-cards",
+    ttlMs: 6 * 60 * 60 * 1000,
+    timeoutMs: 30000,
+  });
+  if (status >= 400) throw new Error(`Nintendo Life returned HTTP ${status}`);
+
+  const lines = htmlToText(text)
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean);
+
+  const entries = [];
+  for (let index = 0; index < lines.length - 1; index += 1) {
+    const line = lines[index];
+    if (!line.endsWith("(Switch 2)")) continue;
+    const title = cleanTitle(line);
+    if (!title || title.length < 2 || title.length > 160) continue;
+    const parts = (lines[index + 1] || "").split("/").map((part) => part.trim());
+    const releasedOn = parseHumanDate(parts[0]);
+    if (!releasedOn) continue;
+    entries.push({
+      title,
+      releasedOn,
+      publisher: parts[1] || "Unknown",
+      sourceUrl: NL_KEY_CARD_URL,
+      sourceName: "Nintendo Life key-card list",
+    });
+  }
+  return entries;
+};
+
+export { FULL_GAME_URL, KEY_CARD_URL, NL_KEY_CARD_URL };

@@ -49,7 +49,7 @@ npm run dev        # build, then serve dist/ on http://localhost:4173/
 npm run serve      # serve an existing dist/
 ```
 
-No npm dependencies. Node 20+ (this build was made on Node 25). `npm install` is not required.
+No npm dependencies. Node 22+ (this build was made on Node 25; the browser transport needs global WebSocket). `npm install` is not required.
 
 ## Live data refresh
 
@@ -60,6 +60,8 @@ No npm dependencies. Node 20+ (this build was made on Node 25). `npm install` is
 - Eglantine wiki compatibility and Eglantine builds;
 - 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything);
 - 73 game rows are collected; the site features the top 20 by popularity, with unverified Switch and PC lanes explicitly marked;
+- `data/community.json` — 30 days of r/switch2hacks threads, matched to indexed games into works/issues/question counts, plus the scene tools the subreddit is actually using;
+- `data/compat.json` and the Switch lane verdicts — merged from the N Launcher and Kanso maintainer compatibility tables (tier 0), with `data/source-audit.json` recording every endpoint's live status;
 - `data/source-health.json` and the local-only `docs/source-health.md`;
 - `data/changes.json` from the previous snapshot, only when facts changed.
 
@@ -68,6 +70,59 @@ Responses are cached in `.cache/http/` with a last-good fallback. The cache is g
 `refresh.yml` runs every 30 minutes, commits only when data changed, opens or updates a `[s2-review]` issue for verdict-level changes, and triggers the deploy workflow. `verify.yml` runs the validator, build and internal link check daily. `heartbeat.yml` keeps the schedules alive.
 
 Reddit, GBAtemp thread HTML and eBay sold listings remain browser/OAuth-gated. GBAtemp's forum RSS and the raw compatibility sources are already in the Tier A path. The optional Python helper (`tools/gbatemp.py`) uses the local `curl_cffi` venv for full thread HTML when needed.
+
+### Gated sources: Reddit and GBAtemp
+
+Both sites answer a plain Node `fetch` with a bot challenge (HTTP 403) and answer a
+real browser normally. `scripts/lib/browser.mjs` drives a local Chrome over the
+DevTools Protocol on port 9222, with a dedicated profile at `.cache/chrome`, so one
+sign-in survives restarts and `npm run refresh` keeps working with no API keys.
+
+The browser starts on demand. To sign in once:
+
+```bash
+npm run refresh:community        # launches Chrome with .cache/chrome if needed
+# sign in to reddit.com and gbatemp.net in that window, then re-run
+```
+
+**r/switch2hacks** tries five transports in order: OAuth (if
+`REDDIT_CLIENT_ID`/`REDDIT_CLIENT_SECRET` exist), public JSON, a signed-in browser
+JSON read, a rendered-page scrape in the browser (no sign-in), then the capture
+file `.cache/reddit/switch2hacks-posts.json`. Posts merge into `data/community.json`
+and roll off after 30 days, so a blocked run never blanks the signal. The
+rendered-page scrape is the default path today: it reads ~250 posts per run
+without any credentials. For the threads that name a tracked game, the step then
+opens each thread's comment JSON and stores the selftext plus the top three
+replies, which is what the verdict classifier reads. Those fetches are throttled
+(six per run) because Reddit rate-limits the JSON endpoints aggressively; the
+stored window accumulates the detail across runs.
+
+**GBAtemp** is read by `scripts/refresh/gbatemp.mjs` through the same browser: the
+first two pages of the Switch 2 forum, parsed into `data/gbatemp.json` with a
+30-day thread index and review items for new scene-relevant threads. A sign-in is
+optional for public threads.
+
+On CI there is no signed-in browser, so both steps fall back unless you give the
+runner a session. To close that gap, export the cookies once and store them as a
+repository secret:
+
+```bash
+npm run login            # sign in to Reddit + GBAtemp in the pipeline profile
+npm run cookies:export   # writes .cache/cookies.json
+```
+
+Paste that file's contents into the `S2_COOKIES` repository secret. `refresh.yml`
+passes it to the runner, which replays the cookies into a headless Chrome. Cookies
+expire; re-export when CI starts logging `403` for either source.
+
+```bash
+npm run refresh:community   # refresh data/community.json only
+npm run refresh:compat      # refresh data/compat.json + Switch lanes only
+npm run refresh:gbatemp     # refresh the GBAtemp thread index
+npm run audit:sources       # probe every source, rewrite data/source-audit.json
+```
+
+`SOURCES.md` is the provenance map: which script writes which file, which source backs which claim, what is gated, and what is still missing.
 
 ## Deploying to switchhack.com
 

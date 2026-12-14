@@ -117,14 +117,16 @@ export const runProjects = async () => {
           stars: Number(meta.stargazers_count ?? project.momentum.stars ?? 0),
           lastCommit,
         };
-        project.evidence = addEvidence(project.evidence, {
-          id: `${project.slug}-repo`,
-          tier: 0,
-          name: `${project.name} repository`,
-          url: repoUrl,
-          kind: "repo",
-          observedOn: (meta.pushed_at || todayIso()).slice(0, 10),
-        });
+        if (project.repoStatus !== "moved") {
+          project.evidence = addEvidence(project.evidence, {
+            id: `${project.slug}-repo`,
+            tier: 0,
+            name: `${project.name} repository`,
+            url: repoUrl,
+            kind: "repo",
+            observedOn: (meta.pushed_at || todayIso()).slice(0, 10),
+          });
+        }
         if (latest) {
           project.evidence = addEvidence(project.evidence, {
             id: `${project.slug}-release`,

@@ -19,7 +19,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Build
         run: npm run build
@@ -29,6 +29,9 @@ jobs:
 
       - name: Check internal links
         run: npm run check:links
+
+      - name: Audit sources
+        run: npm run audit:sources -- --check
 
       - name: Report failure
         if: failure()

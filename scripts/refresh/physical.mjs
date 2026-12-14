@@ -7,7 +7,7 @@ import {
   todayIso,
   writeJsonIfChanged,
 } from "../lib/refresh-utils.mjs";
-import { fetchFullGameList, fetchKeyCardList, FULL_GAME_URL, KEY_CARD_URL } from "../lib/list-sources.mjs";
+import { fetchFullGameList, fetchKeyCardList, fetchKeyCardListNL, FULL_GAME_URL, KEY_CARD_URL, NL_KEY_CARD_URL } from "../lib/list-sources.mjs";
 
 const evidenceFor = (sourceName, url) => ({
   id: url === FULL_GAME_URL ? "nintendolife-physical" : "nintendoeverything-keycard",
@@ -32,6 +32,7 @@ export const runPhysical = async () => {
   const review = [];
   let fullList = [];
   let keyList = [];
+  let nlKeyList = [];
 
   try {
     fullList = await fetchFullGameList();
@@ -42,6 +43,11 @@ export const runPhysical = async () => {
     keyList = await fetchKeyCardList();
   } catch (error) {
     review.push({ kind: "source", title: "Nintendo Everything key-card list failed", detail: error.message, url: KEY_CARD_URL });
+  }
+  try {
+    nlKeyList = await fetchKeyCardListNL();
+  } catch (error) {
+    review.push({ kind: "source", title: "Nintendo Life key-card list failed", detail: error.message, url: NL_KEY_CARD_URL });
   }
 
   const byKey = new Map();
@@ -65,7 +71,7 @@ export const runPhysical = async () => {
     });
   }
 
-  for (const entry of keyList) {
+  for (const entry of [...keyList, ...nlKeyList]) {
     const key = normalizeTitle(entry.title);
     if (byKey.has(key)) continue;
     byKey.set(key, {
@@ -81,7 +87,7 @@ export const runPhysical = async () => {
       gameId: findGameId(games, entry.title),
       notes: entry.notes || "",
       checkedAt: nowIso(),
-      evidence: [evidenceFor("Nintendo Everything key-card list", KEY_CARD_URL)],
+      evidence: [evidenceFor(entry.sourceName || "Nintendo Everything key-card list", entry.sourceUrl || KEY_CARD_URL)],
     });
   }
 
@@ -92,6 +98,7 @@ export const runPhysical = async () => {
     sources: [
       { name: "Nintendo Life full-game list", url: FULL_GAME_URL, tier: 1 },
       { name: "Nintendo Everything key-card list", url: KEY_CARD_URL, tier: 1 },
+      { name: "Nintendo Life key-card list", url: NL_KEY_CARD_URL, tier: 1 },
     ],
     titles,
   };

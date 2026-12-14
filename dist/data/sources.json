@@ -85,17 +85,19 @@
       "kind": "forum",
       "cadence": "6 h",
       "checkedAt": "2026-12-14T09:12:00Z",
-      "ok": true
+      "ok": true,
+      "note": "HTML 403s a plain fetch; read via local Chrome (lib/browser.mjs)"
     },
     {
       "id": "reddit-switch2hacks",
       "tier": 2,
       "name": "r/switch2hacks",
-      "url": "https://www.reddit.com/r/switch2hacks/",
+      "url": "https://www.reddit.com/r/switch2hacks/new.json?limit=5",
       "kind": "report",
       "cadence": "6 h",
       "checkedAt": "2026-12-14T09:12:00Z",
-      "ok": true
+      "ok": true,
+      "note": "JSON listing; Node is bot-gated, so this shows blocked unless OAuth is configured"
     },
     {
       "id": "doesitplay-sw2",
@@ -174,6 +176,36 @@
       "url": "https://tom-tour.github.io/forkbay-compat/",
       "kind": "report",
       "cadence": "30 min",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "nlauncher-compat",
+      "tier": 0,
+      "name": "N Launcher compatibility list",
+      "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+      "kind": "repo",
+      "cadence": "30 min",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "nlauncher-repo",
+      "tier": 0,
+      "name": "N Launcher repository",
+      "url": "https://github.com/davidkalil10/n-launcher",
+      "kind": "repo",
+      "cadence": "daily",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true
+    },
+    {
+      "id": "wiki-best-selling",
+      "tier": 1,
+      "name": "List of best-selling Switch 2 games",
+      "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+      "kind": "wiki",
+      "cadence": "daily",
       "checkedAt": "2026-12-14T09:12:00Z",
       "ok": true
     }

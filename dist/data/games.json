@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:34:30Z",
+  "updatedAt": "2026-12-14T21:38:33Z",
   "games": [
     {
       "slug": "mario-kart-world",
@@ -32,6 +32,54 @@
             "name": "GBAtemp Switch 2 forum",
             "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
             "kind": "forum",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-compat-list",
+            "tier": 0,
+            "name": "Kanso compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-repo",
+            "tier": 0,
+            "name": "Kanso repository",
+            "url": "https://github.com/v0lumehi/kanso",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-releases",
+            "tier": 0,
+            "name": "Kanso releases",
+            "url": "https://github.com/v0lumehi/kanso/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -98,7 +146,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:30Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "donkey-kong-bananza",
@@ -110,12 +158,12 @@
       "publisher": "Nintendo",
       "sales": 7080000,
       "switchLane": {
-        "state": "partly",
+        "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Loads and runs, but some areas stutter and a few effects break.",
+        "method": "N Launcher 0.0.17",
+        "summary": "Donkey Kong Bananza is working on N Launcher 0.0.17.",
         "banRisk": "medium",
-        "notes": "Community reports only; no maintainer confirmation yet.",
+        "notes": "Validated on console after 0-byte NUP entry fix.",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -132,6 +180,54 @@
             "url": "https://www.reddit.com/r/switch2hacks/",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-compat-list",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/superzeldalink/nx2-over-civ7/main/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-repo",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list repository",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-releases",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list releases",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -197,7 +293,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:30Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "metroid-prime-4-beyond",
@@ -230,6 +326,54 @@
             "name": "GBAtemp Switch 2 forum",
             "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
             "kind": "forum",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-compat-list",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/superzeldalink/nx2-over-civ7/main/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-repo",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list repository",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-releases",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list releases",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -288,7 +432,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "pokemon-legends-z-a",
@@ -387,7 +531,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "kirby-air-riders",
@@ -420,6 +564,30 @@
             "name": "GBAtemp Switch 2 forum",
             "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
             "kind": "forum",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -478,7 +646,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "zelda-echoes-of-wisdom",
@@ -511,6 +679,30 @@
             "name": "GBAtemp Switch 2 forum",
             "url": "https://gbatemp.net/forums/nintendo-switch-2.776/",
             "kind": "forum",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -581,12 +773,12 @@
       "publisher": "Bandai Namco",
       "sales": 1210000,
       "switchLane": {
-        "state": "partly",
+        "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Boots from a backup, but open-world streaming stutters.",
+        "method": "N Launcher 0.0.45",
+        "summary": "Elden Ring: Tarnished Edition is working on N Launcher 0.0.45.",
         "banRisk": "medium",
-        "notes": "Community reports only.",
+        "notes": "Community-reported working on console over Cyberpunk 2077: Ultimate Edition, Mario Kart World, and Hogwarts Legacy (SW2 Edition) (0400f5802371e000, v1.0.1) with the v0.0.43 >165 SVC thunk shift (#25, @Etunts) and the v0.0.45 built-in 1-instruction graphics init patch (0x02EF5E90 → 64 MiB, fixes #35 / PR #36 by @fsmirne, validated on MKW & Hogwarts by @yavahe).",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -603,6 +795,30 @@
             "url": "https://www.reddit.com/r/switch2hacks/",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -667,6 +883,14 @@
             "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
             "kind": "news",
             "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-life-key-card-list",
+            "tier": 1,
+            "name": "Nintendo Life key-card list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+            "kind": "news",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -676,7 +900,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "cyberpunk-2077-ultimate",
@@ -688,12 +912,12 @@
       "publisher": "CD Projekt",
       "sales": 980000,
       "switchLane": {
-        "state": "partly",
+        "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Runs, but the city is heavy and some effects fail.",
+        "method": "N Launcher 0.0.39",
+        "summary": "Cyberpunk 2077: Ultimate Edition is working on N Launcher 0.0.39.",
         "banRisk": "medium",
-        "notes": "Community reports only.",
+        "notes": "Community-reported working via Direct Loader over Mario Kart World and Hogwarts Legacy (SW2 Edition) (0400ddb020648000, Automatic memory; thanks to @yavahe) when repacked as LZ4B (or uncompressed .nup) to keep extra RAM free; standard Zstd .nup runs out of memory during NVN init, and requires a host with ≥128 MB Remote Memory / ≥64 MB System Resource.",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -710,6 +934,30 @@
             "url": "https://www.reddit.com/r/switch2hacks/",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -775,7 +1023,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "hogwarts-legacy",
@@ -787,12 +1035,12 @@
       "publisher": "Warner Bros. Games",
       "sales": 760000,
       "switchLane": {
-        "state": "partly",
+        "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Boots, but loading screens and streaming are rough.",
+        "method": "N Launcher 0.0.42",
+        "summary": "Hogwarts Legacy is working on N Launcher 0.0.42.",
         "banRisk": "medium",
-        "notes": "Community reports only.",
+        "notes": "Community-reported working smoothly on console (sustained gameplay, menus and fast loads over The Legend of Zelda: Ocarina of Time; thanks to ExpertPiano2503).",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -809,6 +1057,30 @@
             "url": "https://www.reddit.com/r/switch2hacks/",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -865,6 +1137,14 @@
             "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
             "kind": "news",
             "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-life-key-card-list",
+            "tier": 1,
+            "name": "Nintendo Life key-card list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+            "kind": "news",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -874,7 +1154,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "street-fighter-6",
@@ -973,7 +1253,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "split-fiction",
@@ -1329,12 +1609,12 @@
       "publisher": "Nintendo",
       "sales": 5200000,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.16",
+        "summary": "The Legend of Zelda: Ocarina of Time is working on N Launcher 0.0.16.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Opening cutscene, loading screens, gameplay, audio, saving and loading validated on console (no glitches observed; ZBIC NSO, Split Fiction host, Automatic memory).",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1342,6 +1622,54 @@
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-compat-list",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/superzeldalink/nx2-over-civ7/main/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-repo",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list repository",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-releases",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list releases",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -1392,7 +1720,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:33:43Z"
+      "checkedAt": "2026-12-14T20:36:20Z"
     },
     {
       "slug": "pokemon-pokopia",
@@ -1402,12 +1730,12 @@
       "publisher": "The Pokémon Company",
       "sales": 5180000,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "Kanso 0.2.20",
+        "summary": "Pokémon Pokopia is playable on Kanso 0.2.20.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "60 fps.",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1415,6 +1743,30 @@
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-compat-list",
+            "tier": 0,
+            "name": "Kanso compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-repo",
+            "tier": 0,
+            "name": "Kanso repository",
+            "url": "https://github.com/v0lumehi/kanso",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-releases",
+            "tier": 0,
+            "name": "Kanso releases",
+            "url": "https://github.com/v0lumehi/kanso/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -1459,10 +1811,10 @@
         ]
       },
       "physical": {
-        "format": "unknown",
+        "format": "key-card",
         "offline": false,
         "downloadSize": null,
-        "firstLaunchOnline": false,
+        "firstLaunchOnline": true,
         "resale": null,
         "evidence": [
           {
@@ -1470,6 +1822,14 @@
             "tier": 1,
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
+            "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-life-key-card-list",
+            "tier": 1,
+            "name": "Nintendo Life key-card list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
             "kind": "news",
             "observedOn": "2026-12-14"
           }
@@ -1481,7 +1841,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:30Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "splatoon-raiders",
@@ -1491,12 +1851,12 @@
       "publisher": "Nintendo",
       "sales": 2420000,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.27",
+        "summary": "Splatoon Raiders is working on N Launcher 0.0.27.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Community-reported working on console (launched over Hollow Knight: Silksong – Switch 2 Edition).",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1504,6 +1864,30 @@
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -1578,7 +1962,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:30Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "nintendo-switch-2-welcome-tour",
@@ -1588,12 +1972,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "nx2-over-civ7 unknown",
+        "summary": "Nintendo Switch 2 Welcome Tour is plays. hdr confirmed by the tester. the noise-level demo works with the console's microphone (nx2-flow civ7-2026-12-13). on nx2-over-civ7 unknown.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "a patch that draws at 1920×1080, mic",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1601,6 +1985,30 @@
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-compat-list",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/superzeldalink/nx2-over-civ7/main/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-repo",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list repository",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-releases",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list releases",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -1667,7 +2075,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:30Z"
+      "checkedAt": "2026-12-14T21:38:08Z"
     },
     {
       "slug": "super-mario-bros-wonder",
@@ -1677,12 +2085,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.17",
+        "summary": "Super Mario Bros. Wonder is working on N Launcher 0.0.17.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Validated on console.",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1690,6 +2098,54 @@
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-compat-list",
+            "tier": 0,
+            "name": "Kanso compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-repo",
+            "tier": 0,
+            "name": "Kanso repository",
+            "url": "https://github.com/v0lumehi/kanso",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-releases",
+            "tier": 0,
+            "name": "Kanso releases",
+            "url": "https://github.com/v0lumehi/kanso/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -1748,7 +2204,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "the-legend-of-zelda-breath-of-the-wild",
@@ -1758,12 +2214,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.30",
+        "summary": "The Legend of Zelda: Breath of the Wild is working on N Launcher 0.0.30.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Validated on console with kaiHEN 20261201.1 (nx2-flow v0.6.4 fixed standin.nso) using Pokémon Legends: Arceus as donor host.",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1771,6 +2227,30 @@
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -1829,7 +2309,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "xenoblade-chronicles-2",
@@ -1910,7 +2390,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "minecraft",
@@ -1920,12 +2400,12 @@
       "publisher": "Mojang Studios",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "Kanso 0.2.20",
+        "summary": "Minecraft is playable on Kanso 0.2.20.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Vulkan title. 60 fps.",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1933,6 +2413,30 @@
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-compat-list",
+            "tier": 0,
+            "name": "Kanso compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-repo",
+            "tier": 0,
+            "name": "Kanso repository",
+            "url": "https://github.com/v0lumehi/kanso",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-releases",
+            "tier": 0,
+            "name": "Kanso releases",
+            "url": "https://github.com/v0lumehi/kanso/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -1982,6 +2486,14 @@
             "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
             "kind": "news",
             "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nintendo-life-key-card-list",
+            "tier": 1,
+            "name": "Nintendo Life key-card list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+            "kind": "news",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -1991,7 +2503,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "super-smash-bros-ultimate",
@@ -2001,12 +2513,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "Kanso 0.2.20",
+        "summary": "Super Smash Bros. Ultimate is playable on Kanso 0.2.20.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "60 fps.",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -2014,6 +2526,30 @@
             "name": "List of best-selling Nintendo Switch 2 games",
             "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-compat-list",
+            "tier": 0,
+            "name": "Kanso compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-repo",
+            "tier": 0,
+            "name": "Kanso repository",
+            "url": "https://github.com/v0lumehi/kanso",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-releases",
+            "tier": 0,
+            "name": "Kanso releases",
+            "url": "https://github.com/v0lumehi/kanso/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -2064,7 +2600,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:33:43Z"
+      "checkedAt": "2026-12-14T20:36:20Z"
     },
     {
       "slug": "absolum-nintendo-switch-2-edition",
@@ -2137,7 +2673,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition",
@@ -2210,7 +2746,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "chromagun-2-dye-hard",
@@ -2283,7 +2819,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "culdcept-begins-nintendo-switch-2-edition",
@@ -2356,7 +2892,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "daemon-x-machina-titanic-scion",
@@ -2429,7 +2965,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "eternal-anima",
@@ -2502,7 +3038,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "fantasy-life-i-the-girl-who-steals-time-nintendo-switch-2-edition",
@@ -2575,7 +3111,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "fire-emblem-fortunes-weave",
@@ -2585,12 +3121,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.43",
+        "summary": "Fire Emblem: Fortune's Weave is working on N Launcher 0.0.43.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Community-reported working on console over Final Fantasy VII Remake (thanks to Phillyrider807).",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -2598,6 +3134,54 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-compat-list",
+            "tier": 0,
+            "name": "Kanso compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-repo",
+            "tier": 0,
+            "name": "Kanso repository",
+            "url": "https://github.com/v0lumehi/kanso",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-releases",
+            "tier": 0,
+            "name": "Kanso releases",
+            "url": "https://github.com/v0lumehi/kanso/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -2664,7 +3248,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:30Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "godzilla-destroy-all-monsters-melee-remastered",
@@ -2737,7 +3321,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "hades-ii-nintendo-switch-2-edition",
@@ -2810,7 +3394,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "harvest-moon-echoes-of-teradea-nintendo-switch-2-edition",
@@ -2883,7 +3467,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "hello-kitty-island-adventure-nintendo-switch-2-edition",
@@ -2956,7 +3540,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "hollow-knight-silksong-nintendo-switch-2-edition",
@@ -2966,12 +3550,12 @@
       "publisher": "Team Cherry",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "nx2-over-civ7 unknown",
+        "summary": "Hollow Knight: Silksong - Nintendo Switch 2 Edition is plays, with sound. no memory table needed. on nx2-over-civ7 unknown.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "two small sound and movie-clock patches made by prepare.py",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -2979,6 +3563,30 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-compat-list",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/superzeldalink/nx2-over-civ7/main/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-repo",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list repository",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "nx2-over-civ7-releases",
+            "tier": 0,
+            "name": "nx2-over-civ7 test list releases",
+            "url": "https://github.com/superzeldalink/nx2-over-civ7/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -3029,7 +3637,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "hyrule-warriors-age-of-imprisonment",
@@ -3039,12 +3647,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.38",
+        "summary": "Hyrule Warriors: Age of Imprisonment is working on N Launcher 0.0.38.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Validated on console into gameplay over Split Fiction (04003f40232de000, v196608, Automatic memory) with the built-in -512 MiB NVN graphics pool reduction (4655 → 4143 MiB / 5050 → 4538 MiB, based on Kupie's startup pool analysis in nx2-flow #46).",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -3052,6 +3660,30 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -3118,7 +3750,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:30Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "indiana-jones-and-the-great-circle",
@@ -3191,7 +3823,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
@@ -3264,7 +3896,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "lies-of-p-complete-edition",
@@ -3337,7 +3969,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "mario-tennis-fever",
@@ -3347,12 +3979,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.31",
+        "summary": "Mario Tennis Fever is working on N Launcher 0.0.31.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Validated on console through tutorial gameplay (launched over Split Fiction) after fixing the 2-argument manuallookup(NULL, name) signature for dynamically loaded .nro modules.",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -3360,6 +3992,30 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -3410,7 +4066,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "marvel-cosmic-invasion",
@@ -3420,12 +4076,12 @@
       "publisher": "Dotemu",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.42",
+        "summary": "Marvel Cosmic Invasion is working on N Launcher 0.0.42.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Community-reported working on console over Drift Legends 2 (thanks to Phillyrider807).",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -3433,6 +4089,30 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -3483,7 +4163,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "metroid-ravenous",
@@ -3556,7 +4236,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "mio-memories-in-orbit",
@@ -3629,7 +4309,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "mortal-kombat-legacy-kollection",
@@ -3702,7 +4382,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "nintendo-switch-sports-resort",
@@ -3775,7 +4455,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "outbound",
@@ -3848,7 +4528,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "r-type-dimensions-iii",
@@ -3921,7 +4601,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "ratatan",
@@ -3994,7 +4674,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "ravenswatch-nintendo-switch-2-edition",
@@ -4067,7 +4747,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "rune-factory-guardians-of-azuma-nintendo-switch-2-edition",
@@ -4140,7 +4820,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack",
@@ -4213,7 +4893,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "shuten-order-nintendo-switch-2-edition",
@@ -4286,7 +4966,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "sonic-racing-crossworlds-nintendo-switch-2-edition",
@@ -4359,7 +5039,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "star-fox",
@@ -4369,12 +5049,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.41",
+        "summary": "Star Fox is working on N Launcher 0.0.41.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Validated on console over Split Fiction (also community-reported working over Mario Kart World and Hollow Knight: Silksong – Switch 2 Edition); black-screen deadlock after v0.0.37 fixed in 0.0.41 by restricting aoc:u DLC isolation to the root aoc:u session so nn::ec::InitializePurchasedEvent (aoc:u. child interface) is not intercepted (#22).",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -4382,6 +5062,30 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -4432,7 +5136,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "stardew-valley-nintendo-switch-2-edition",
@@ -4505,7 +5209,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "steins-gate-re-boot",
@@ -4578,7 +5282,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "stellar-blade-complete-edition",
@@ -4651,7 +5355,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition",
@@ -4724,7 +5428,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
@@ -4797,7 +5501,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition",
@@ -4870,7 +5574,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "the-binding-of-isaac-repentance",
@@ -4943,7 +5647,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "the-disney-afternoon-collection",
@@ -5016,7 +5720,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "the-elder-scrolls-iv-oblivion-remastered",
@@ -5089,7 +5793,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
@@ -5099,10 +5803,10 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "Kanso 0.2.20",
+        "summary": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition is playable on Kanso 0.2.20.",
         "banRisk": "unknown",
         "notes": "A physical release is listed; the hack lane still needs a public source.",
         "evidence": [
@@ -5112,6 +5816,30 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-compat-list",
+            "tier": 0,
+            "name": "Kanso compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-repo",
+            "tier": 0,
+            "name": "Kanso repository",
+            "url": "https://github.com/v0lumehi/kanso",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-releases",
+            "tier": 0,
+            "name": "Kanso releases",
+            "url": "https://github.com/v0lumehi/kanso/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -5162,7 +5890,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "thief-the-dark-project-remastered-nintendo-switch-2-edition",
@@ -5235,7 +5963,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition",
@@ -5308,7 +6036,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "truxton-extreme",
@@ -5381,7 +6109,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
@@ -5454,7 +6182,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
@@ -5527,7 +6255,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
@@ -5537,12 +6265,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "no",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.35",
+        "summary": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition is not working yet on N Launcher 0.0.35.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Hybrid Switch 2 Edition (0400ff500e34a001, v2.0.0) using Switch 1 nvdrv graphics, 96 MB System Resource, and a 20.4 GB add-on content 1 package: nvdrv is refused on Switch 2 hosts, hangs after nv::InitializeGraphics on Switch 1 hosts in direct loader, and closes on launch via LayeredFS over standard Switch 1 donors (16 MB SysRes).",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -5550,6 +6278,30 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -5600,7 +6352,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "yooka-replaylee",
@@ -5673,7 +6425,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     },
     {
       "slug": "yoshi-and-the-mysterious-book",
@@ -5683,12 +6435,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.40",
+        "summary": "Yoshi and the Mysterious Book is working on N Launcher 0.0.40.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Community-reported working and playable into gameplay (no red screen) over Denshattack! Demo and Mario Kart World (thanks to hanlong); host-dependent: over Split Fiction it boots with audio but renders a solid red screen in gameplay.",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -5696,6 +6448,30 @@
             "name": "Nintendo Life full-game list",
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
             "observedOn": "2026-12-14"
           }
         ]
@@ -5746,7 +6522,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T15:34:18Z"
+      "checkedAt": "2026-12-14T21:38:33Z"
     }
   ]
 }

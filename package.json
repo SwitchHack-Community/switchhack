@@ -11,12 +11,18 @@
     "refresh:projects": "node scripts/refresh/all.mjs --only=projects",
     "refresh:firmware": "node scripts/refresh/all.mjs --only=firmware",
     "refresh:games": "node scripts/refresh/all.mjs --only=games,physical",
+    "refresh:community": "node scripts/refresh/all.mjs --only=community",
+    "refresh:compat": "node scripts/refresh/all.mjs --only=compat",
+    "refresh:gbatemp": "node scripts/refresh/all.mjs --only=gbatemp",
+    "login": "node scripts/login.mjs",
+    "cookies:export": "node scripts/export-cookies.mjs",
+    "audit:sources": "node scripts/audit-sources.mjs",
     "refresh:sources": "node scripts/refresh/all.mjs --only=sources",
     "check:links": "node scripts/check-links.mjs",
     "dev": "node scripts/build.mjs && node scripts/serve.mjs",
     "serve": "node scripts/serve.mjs"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   }
 }

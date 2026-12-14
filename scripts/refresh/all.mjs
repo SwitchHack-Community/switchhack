@@ -4,6 +4,9 @@ import { runFirmware } from "./firmware.mjs";
 import { runGames } from "./games.mjs";
 import { runPhysical } from "./physical.mjs";
 import { runEmulation } from "./emulation.mjs";
+import { runCompat } from "./compat.mjs";
+import { runReddit } from "./reddit.mjs";
+import { runGbatemp } from "./gbatemp.mjs";
 import { runSources } from "./sources.mjs";
 import { runChanges } from "./changes.mjs";
 
@@ -13,6 +16,9 @@ const steps = [
   ["games", runGames],
   ["physical", runPhysical],
   ["emulation", runEmulation],
+  ["compat", runCompat],
+  ["community", runReddit],
+  ["gbatemp", runGbatemp],
   ["sources", runSources],
   ["changes", runChanges],
 ];

@@ -62,7 +62,7 @@ const answer = {
   modchip: false,
   donorGameRequired: true,
   pcRequired: true,
-  risk: "NAND writes, brick reports, and an online ban risk.",
+  risk: "NAND writes and an online ban risk.",
   checkedAt,
   freshnessHours: 12,
   facts: {
@@ -692,12 +692,6 @@ const bans = {
   updatedAt,
   events: [
     {
-      id: "2026-12-02-brick", kind: "brick", date: "2026-12-02", code: "unknown", firmware: "23.5.0", scope: "isolated", state: "brick",
-      summary: "A reported brick during a NAND write on 23.5.0.",
-      notes: "Community report only; recovery status unknown.",
-      evidence: [reddit, gbatemp],
-    },
-    {
       id: "2026-11-14-2124-4508", kind: "ban", date: "2026-11-14", code: "2124-4508", firmware: "23.0.1", scope: "isolated", state: "active",
       summary: "Online-use ban reports after the November wave.",
       notes: "Not confirmed as a mass wave.",
@@ -726,7 +720,6 @@ const changes = {
     ["2026-12-08", "project", "nx2-relink 2026.12.01 is out", "Backup loader update; no new firmware support.", [{ label: "nx2-relink", href: "/projects/nx2-relink/" }], [relink]],
     ["2026-12-06", "game", "Mario Kart World moves to playable on PC", "Eglantine 212 holds 30–60 FPS on NVIDIA.", [{ label: "Mario Kart World", href: "/games/mario-kart-world/" }], [eglantineWiki, nx2compat]],
     ["2026-12-04", "ban", "Active ban reports after online use", "Isolated reports, not a confirmed mass wave.", [{ label: "Bans", href: "/bans/" }], [reddit]],
-    ["2026-12-02", "ban", "A 23.5.0 brick report", "One NAND-write brick; recovery unknown.", [{ label: "Bans", href: "/bans/" }], [reddit]],
     ["2026-12-01", "project", "kaiHEN 20261201.1 released", "Backup path still requires 23.0.1.", [{ label: "kaiHEN", href: "/projects/kaihen/" }], [kaihen]],
     ["2026-11-28", "project", "ns2jb 0.4.2 released", "Entry chain update; donor game still required.", [{ label: "ns2jb", href: "/projects/ns2jb/" }], [ns2jb]],
     ["2026-11-24", "physical", "Elden Ring ships as a key card", "The box contains a download key, not the full game.", [{ label: "Elden Ring", href: "/games/elden-ring-tarnished-edition/" }], [doesitplay]],

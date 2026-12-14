@@ -54,7 +54,7 @@ const DIST = join(ROOT, "dist");
 const ASSETS = join(ROOT, "assets");
 
 const readJson = async (name) => JSON.parse(await readFile(join(DATA_DIR, `${name}.json`), "utf8"));
-const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, changesDoc, sourcesDoc, physicalDoc, featuredDoc, redirectsDoc] = await Promise.all([
+const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, changesDoc, sourcesDoc, physicalDoc, featuredDoc, redirectsDoc, communityDoc] = await Promise.all([
   readJson("site"),
   readJson("answer"),
   readJson("firmware"),
@@ -67,6 +67,7 @@ const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, cha
   readJson("physical"),
   readJson("featured").catch(() => ({ games: [] })),
   readJson("redirects").catch(() => []),
+  readJson("community").catch(() => ({ games: [], feed: [] })),
 ]);
 
 const firmware = firmwareDoc.releases || [];
@@ -83,6 +84,8 @@ const isFeaturedHref = (href) => !String(href || "").startsWith("/games/") || fe
 const changes = allChanges.filter((entry) => (entry.touches || []).every((touch) => isFeaturedHref(touch.href)));
 const physicalTitles = physicalDoc.titles || [];
 const redirects = Array.isArray(redirectsDoc) ? redirectsDoc : [];
+const communityGames = communityDoc.games || [];
+const communityBySlug = new Map(communityGames.map((entry) => [entry.slug, entry]));
 
 /* -------------------------------------------------------------------------
    Deterministic order
@@ -711,6 +714,54 @@ const recipePanel = (game, lane) => {
 
 const enoughReportsFor = (game) => Number(game.pcLane.reports) >= 5;
 
+const communityVerdictCopy = {
+  works: "reports it runs",
+  issues: "reports a problem",
+  mixed: "reports mixed results",
+  asked: "asks about it",
+};
+
+const communityPanel = (game) => {
+  const entry = communityBySlug.get(game.slug);
+  if (!entry || !entry.mentions) return "";
+  const samples = (entry.samples || []).slice(0, 3);
+  const windowDays = communityDoc.windowDays || 30;
+  const countWord = (value, singular, plural) => `${fmtNumber(value)} ${value === 1 ? singular : plural}`;
+  const summary = `${countWord(entry.mentions, "mention", "mentions")} in ${windowDays} days: ${countWord(entry.works, "says", "say")} it runs, ${countWord(entry.issues, "reports", "report")} a problem, ${countWord(entry.asks, "is a question", "are questions")}.`;
+  const rows = samples.map((post) => ({
+    date: post.createdAt.slice(0, 10),
+    type: "community",
+    title: post.title,
+    diff: `r/switch2hacks · ${fmtNumber(post.score)} points · ${communityVerdictCopy[post.verdict] || "mentions it"}${post.quote ? ` — “${post.quote.slice(0, 200)}${post.quote.length > 200 ? "…" : ""}”` : ""}`,
+    touches: [{ label: "Open thread", href: post.url }],
+    evidence: [
+      {
+        id: post.id,
+        tier: 2,
+        name: "r/switch2hacks thread",
+        url: post.url,
+        kind: "report",
+        observedOn: post.createdAt.slice(0, 10),
+      },
+    ],
+  }));
+  return `<section class="answer-band" id="community" aria-labelledby="game-community-title">
+      <div class="answer-band-head">
+        <h2 id="game-community-title">Community</h2>
+        <span class="mono-meta">r/switch2hacks · ${esc(String(windowDays))} days</span>
+      </div>
+      <p class="lane-summary">${esc(summary)}</p>
+      <dl class="detail-grid">
+        <div class="detail-cell"><dt>Mentions</dt><dd>${esc(fmtNumber(entry.mentions))}</dd></div>
+        <div class="detail-cell"><dt>Runs</dt><dd>${esc(fmtNumber(entry.works))}</dd></div>
+        <div class="detail-cell"><dt>Issues</dt><dd>${esc(fmtNumber(entry.issues))}</dd></div>
+        <div class="detail-cell"><dt>Last post</dt><dd>${esc(entry.lastSeen ? humanAge(entry.lastSeen, builtAt) : "—")}</dd></div>
+      </dl>
+      ${rows.length ? `<div class="change-list">${rows.map((row) => changeItem(row, ctx)).join("")}</div>` : ""}
+      <p class="source-note">Community reports are tier 2. They date and corroborate the lanes above; they never replace a primary source.</p>
+    </section>`;
+};
+
 const gamePage = (game) => {
   const switchData = game.switchLane;
   const pcData = game.pcLane;
@@ -794,6 +845,7 @@ const gamePage = (game) => {
         <li><a href="#pc">PC</a></li>
         <li><a href="#how">How</a></li>
         <li><a href="#physical">Physical</a></li>
+        <li><a href="#community">Community</a></li>
         <li><a href="#changes">Changes</a></li>
         <li><a href="#sources">Sources</a></li>
       </ul>
@@ -843,6 +895,8 @@ const gamePage = (game) => {
       </dl>
       ${evidenceDrawer(physical.evidence, { label: "Physical evidence" })}
     </section>
+
+    ${communityPanel(game)}
 
     <section class="answer-band" id="changes" aria-labelledby="game-changes-title">
       <div class="answer-band-head">
@@ -1246,7 +1300,7 @@ const checkHtml = layout(ctx, {
 
 const activeWaves = bans.filter((event) => event.state === "active").length;
 const reversedWaves = bans.filter((event) => event.state === "reversed").length;
-const bricks = bans.filter((event) => event.kind === "brick" || event.state === "brick").length;
+const warnings = bans.filter((event) => event.kind === "warning").length;
 
 const bansBody = `<div class="page-shell">
   ${breadcrumb([{ label: "Home", href: "/" }, { label: "Bans" }])}
@@ -1261,7 +1315,7 @@ const bansBody = `<div class="page-shell">
     <div class="summary-strip" aria-label="Ledger summary">
       <div class="summary-cell"><span class="summary-num is-danger">${activeWaves}</span><span class="mono-label">Active waves</span></div>
       <div class="summary-cell"><span class="summary-num is-good">${reversedWaves}</span><span class="mono-label">Reversed waves</span></div>
-      <div class="summary-cell"><span class="summary-num">${bricks}</span><span class="mono-label">Brick reports</span></div>
+      <div class="summary-cell"><span class="summary-num">${warnings}</span><span class="mono-label">Warnings</span></div>
       <div class="summary-cell"><span class="summary-num" style="font-size:clamp(20px,2.4vw,30px);letter-spacing:-0.03em">${esc(fmtDate(bansDoc.updatedAt))}</span><span class="mono-label">Last checked</span></div>
     </div>
 
@@ -1283,7 +1337,6 @@ const bansBody = `<div class="page-shell">
         <div class="rail-keys">
           <button class="rail-key" type="button" data-ban-filter="all" aria-pressed="true">All</button>
           <button class="rail-key" type="button" data-ban-filter="ban" aria-pressed="false">Bans</button>
-          <button class="rail-key" type="button" data-ban-filter="brick" aria-pressed="false">Bricks</button>
           <button class="rail-key" type="button" data-ban-filter="active" aria-pressed="false">Active</button>
           <button class="rail-key" type="button" data-ban-filter="reversed" aria-pressed="false">Reversed</button>
           <button class="rail-key" type="button" data-ban-filter="episodic" aria-pressed="false">Episodic</button>
@@ -1310,19 +1363,19 @@ const bansBody = `<div class="page-shell">
       <button class="button button-secondary" type="button" data-clear-bans>Show all</button>
     </div>
 
-    <p class="source-note">Community reports are labelled and never presented as official. Active means a report exists now; it does not mean every console is affected.</p>
+    <p class="source-note">Community reports are labelled and never presented as official. Active means a report exists now; it does not mean every console is affected. Bricks are not counted here: brick reports are self-selected, so the reported rate is not a real rate.</p>
   </div>
 </div>`;
 
 const bansHtml = layout(ctx, {
-  title: "Ban ledger — bans, bricks, and warnings | S2 Signal",
-  description: `${bans.length} dated Switch 2 ban and brick reports with error codes, firmware, scope, and status. Community reports, clearly labelled.`,
+  title: "Ban ledger — bans and warnings | S2 Signal",
+  description: `${bans.length} dated Switch 2 ban and warning reports with error codes, firmware, scope, and status. Community reports, clearly labelled.`,
   path: "/bans/",
   body: bansBody,
   jsonLd: {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Switch 2 ban and brick ledger",
+    name: "Switch 2 ban ledger",
     numberOfItems: bans.length,
   },
 });

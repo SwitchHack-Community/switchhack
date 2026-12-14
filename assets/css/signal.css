@@ -856,6 +856,11 @@ a {
   color: var(--unverified);
   border-color: color-mix(in srgb, var(--unverified) 28%, transparent);
 }
+.type-tag.is-community {
+  color: var(--text-2);
+  border-color: var(--line-strong);
+  background: color-mix(in srgb, var(--panel-3) 70%, transparent);
+}
 
 .format-tag {
   display: inline-flex;

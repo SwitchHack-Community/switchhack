@@ -30,11 +30,12 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Refresh live sources
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          S2_COOKIES: ${{ secrets.S2_COOKIES }}
         run: |
           if [ -n "${{ inputs.only }}" ]; then
             npm run refresh -- --only=${{ inputs.only }}
@@ -80,7 +81,7 @@ jobs:
               "",
               ...items.map((item) => `- **[${item.kind}] ${item.title}** — ${item.detail || ""}${item.url ? `\n  ${item.url}` : ""}`),
               "",
-              "Auto-updated facts: releases, downloads, commits, firmware versions, physical lists, and PC lane status from public compatibility pages.",
+              "Auto-updated facts: releases, downloads, commits, firmware versions, physical lists, PC lane status from public compatibility pages, and the 30-day r/switch2hacks signal.",
               "Verdicts, safe-combo claims, and the homepage answer still need review."
             ].join("\n"));
             console.log(`count=${items.length}`);
