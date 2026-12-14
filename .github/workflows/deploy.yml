@@ -47,5 +47,20 @@ jobs:
         with:
           path: dist
 
+      - name: Wait for the Pages artifact to become visible
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for i in $(seq 1 12); do
+            COUNT=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '[.artifacts[] | select(.name == "github-pages")] | length')
+            if [ "$COUNT" -gt 0 ]; then
+              echo "Pages artifact is visible."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Pages artifact did not become visible within 60s."
+          exit 1
+
       - id: deployment
         uses: actions/deploy-pages@v4
