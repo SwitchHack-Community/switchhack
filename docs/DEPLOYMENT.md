@@ -15,7 +15,8 @@ Do **not** deploy this at a subpath such as `switchhack.com/s2/`: the site uses 
 3. Set **Source** to **GitHub Actions**.
 4. Set the custom domain to `switchhack.com`.
 5. Keep the root `CNAME` file; `deploy.yml` also writes `dist/CNAME`.
-6. Run **Actions → Build & deploy → Run workflow** once.
+6. Add the repository variable `PAGES_ENABLED=true` (Settings → Variables → Actions) so `deploy.yml` runs. Without it, the deploy job is skipped and only refresh/verify run.
+7. Run **Actions → Build & deploy → Run workflow** once.
 
 If the old repository still claims `switchhack.com`, remove the custom domain from the old repository first, or GitHub Pages will keep serving the old site. DNS can stay unchanged if it already points at GitHub Pages.
 
