@@ -4,6 +4,28 @@ A static, mobile-first answer engine for the Switch 2 scene. Dark by default, on
 
 This is a clean-room build. All copy, markup, class names, icons, and art were written from the specifications in this directory. No reference implementation file or image was copied.
 
+## Workspace layout
+
+This folder is the live site repository. Old project material is kept outside the
+build:
+
+```text
+.                     the S2 Signal site (this repo)
+data/                 live and editorial site data
+scripts/              build, validate, refresh, link-check
+assets/               source CSS, JS and self-hosted fonts
+dist/                 generated static output
+docs/                 deployment and source-health notes
+archive/              old SwitchHack repo, research, PortWatch references, notes
+_review-delete/       old node_modules/logs/.DS_Store; delete after review
+```
+
+- `archive/legacy-switchhack/` still has the old `.git` history. Use
+  `git -C archive/legacy-switchhack log` to inspect it.
+- `archive/research/` has the demand reports and research notes.
+- `archive/reference/` has the two PortWatch reference repos.
+- `_review-delete/` is the only folder intended for deletion. See its README.
+
 ## Commands
 
 ```bash
@@ -25,7 +47,7 @@ No npm dependencies. Node 20+ (this build was made on Node 25). `npm install` is
 - the official Switch 2 firmware version (Nintendo support, with yls8 as fallback);
 - Eglantine wiki compatibility and Eglantine builds;
 - 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything);
-- 40+ game rows, with unverified Switch and PC lanes explicitly marked;
+- 73 game rows, with unverified Switch and PC lanes explicitly marked;
 - `data/source-health.json` and `docs/source-health.md`;
 - `data/changes.json` from the previous snapshot, only when facts changed.
 
