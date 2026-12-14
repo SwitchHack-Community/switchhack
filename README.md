@@ -1,5 +1,8 @@
 # S2 Signal
 
+**Live:** https://switchhack.com  
+**Repo:** https://github.com/SwitchHack-Community/switchhack
+
 A static, mobile-first answer engine for the Switch 2 scene. Dark by default, one acid-lime accent, generated signal-console art, and a dated source on every answer.
 
 This is a clean-room build. All copy, markup, class names, icons, and art were written from the specifications in this directory. No reference implementation file or image was copied.
