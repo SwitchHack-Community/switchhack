@@ -2,19 +2,19 @@
 
 Checked: 2026-12-14
 
-**16/17 OK · 1 blocked · 0 failed**
+**15/17 OK · 2 blocked · 0 failed**
 
 | Source | Tier | Status | Last success | Note |
 |---|---:|---|---|---|
 | kaiHEN releases | 0 | OK (200) | 2026-12-14 | — |
-| ns2jb | 0 | OK (200) | 2026-12-14 | — |
+| ns2jb | 0 | blocked (429) | 2026-12-14 | Blocked (HTTP 429) — browser or OAuth needed |
 | nx2-relink releases | 0 | OK (200) | 2026-12-14 | — |
 | Eglantine releases | 0 | OK (200) | 2026-12-14 | — |
 | Nintendo system update | 0 | OK (200) | 2026-12-14 | — |
 | Eglantine compatibility wiki | 1 | OK (200) | 2026-12-14 | — |
 | NX2 Compat data | 1 | OK (200) | 2026-12-14 | — |
-| GBAtemp Switch 2 forum | 1 | blocked (403) | — | Blocked (HTTP 403) — browser or OAuth needed |
-| r/switch2hacks | 2 | OK (200) | 2026-12-14 | — |
+| GBAtemp Switch 2 forum | 1 | OK (200) | 2026-12-14 | — |
+| r/switch2hacks | 2 | blocked (403) | 2026-12-14 | Blocked (HTTP 403) — browser or OAuth needed |
 | DoesItPlay Switch 2 | 1 | OK (200) | 2026-12-14 | — |
 | GBAtemp Switch 2 forum RSS | 1 | OK (200) | 2026-12-14 | — |
 | yls8 update reports | 0 | OK (200) | 2026-12-14 | — |
