@@ -41,6 +41,9 @@ jobs:
             npm run refresh
           fi
 
+      - name: Build to verify the data renders
+        run: npm run build
+
       - name: Validate refreshed data
         run: npm run validate
 

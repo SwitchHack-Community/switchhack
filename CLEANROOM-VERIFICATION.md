@@ -6,6 +6,11 @@
 **Build path:** `switch2-clean`
 **Reference path:** `portwatch-clone`
 
+> **Post-shell update, 2026-12-14:** the live refresh pipeline and physical index
+> were added after this verification. The current build has 73 game pages,
+> 8 project pages, 181 physical rows and 89 generated pages. The clean-room
+> visual gates above still apply; the new counts are data, not a new visual pass.
+
 The verifier did not copy code into the build. All checks below were run against the generated `dist/`.
 
 ---
