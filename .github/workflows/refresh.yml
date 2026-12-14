@@ -86,7 +86,7 @@ jobs:
           ' >> "$GITHUB_OUTPUT"
 
       - name: Open or update the review issue
-        if: steps.review.outputs.count != '0'
+        if: steps.review.outputs.count != '0' && steps.diff.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

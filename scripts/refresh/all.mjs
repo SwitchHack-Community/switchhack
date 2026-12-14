@@ -46,7 +46,7 @@ const main = async () => {
     logStep(`${name} done in ${Date.now() - startedStep}ms`);
   }
 
-  await writeReview(review);
+  await writeReview(review.filter((item) => item.kind !== "source"));
   logStep(`refresh finished in ${Date.now() - started}ms; ${review.length} review item(s)`);
   if (review.length) {
     for (const item of review.slice(0, 12)) console.log(`  • [${item.kind}] ${item.title}${item.detail ? ` — ${item.detail}` : ""}`);
