@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-14T16:16:35Z",
+  "checkedAt": "2026-12-14T16:39:09Z",
   "summary": {
     "total": 17,
-    "ok": 15,
-    "blocked": 2,
+    "ok": 16,
+    "blocked": 1,
     "failed": 0
   },
   "sources": [
@@ -17,8 +17,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:30Z",
-      "lastSuccess": "2026-12-14T16:16:30Z",
+      "checkedAt": "2026-12-14T16:39:01Z",
+      "lastSuccess": "2026-12-14T16:39:01Z",
       "staleAfterHours": 2
     },
     {
@@ -27,12 +27,12 @@
       "name": "ns2jb",
       "url": "https://gitlab.com/pepsipu/ns2jb",
       "cadence": "daily",
-      "status": 429,
-      "ok": false,
-      "blocked": true,
-      "error": "Blocked (HTTP 429) — browser or OAuth needed",
-      "checkedAt": "2026-12-14T16:16:30Z",
-      "lastSuccess": "2026-12-14T16:15:34Z",
+      "status": 200,
+      "ok": true,
+      "blocked": false,
+      "error": "",
+      "checkedAt": "2026-12-14T16:39:01Z",
+      "lastSuccess": "2026-12-14T16:39:01Z",
       "staleAfterHours": 48
     },
     {
@@ -45,8 +45,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:30Z",
-      "lastSuccess": "2026-12-14T16:16:30Z",
+      "checkedAt": "2026-12-14T16:39:02Z",
+      "lastSuccess": "2026-12-14T16:39:02Z",
       "staleAfterHours": 2
     },
     {
@@ -59,8 +59,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:31Z",
-      "lastSuccess": "2026-12-14T16:16:31Z",
+      "checkedAt": "2026-12-14T16:39:03Z",
+      "lastSuccess": "2026-12-14T16:39:03Z",
       "staleAfterHours": 2
     },
     {
@@ -73,8 +73,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:32Z",
-      "lastSuccess": "2026-12-14T16:16:32Z",
+      "checkedAt": "2026-12-14T16:39:04Z",
+      "lastSuccess": "2026-12-14T16:39:04Z",
       "staleAfterHours": 48
     },
     {
@@ -87,8 +87,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:32Z",
-      "lastSuccess": "2026-12-14T16:16:32Z",
+      "checkedAt": "2026-12-14T16:39:04Z",
+      "lastSuccess": "2026-12-14T16:39:04Z",
       "staleAfterHours": 12
     },
     {
@@ -101,8 +101,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:32Z",
-      "lastSuccess": "2026-12-14T16:16:32Z",
+      "checkedAt": "2026-12-14T16:39:04Z",
+      "lastSuccess": "2026-12-14T16:39:04Z",
       "staleAfterHours": 6
     },
     {
@@ -115,8 +115,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:32Z",
-      "lastSuccess": "2026-12-14T16:16:32Z",
+      "checkedAt": "2026-12-14T16:39:05Z",
+      "lastSuccess": "2026-12-14T16:39:05Z",
       "staleAfterHours": 12
     },
     {
@@ -129,7 +129,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-14T16:16:32Z",
+      "checkedAt": "2026-12-14T16:39:05Z",
       "lastSuccess": "2026-12-14T16:15:36Z",
       "staleAfterHours": 12
     },
@@ -143,8 +143,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:34Z",
-      "lastSuccess": "2026-12-14T16:16:34Z",
+      "checkedAt": "2026-12-14T16:39:07Z",
+      "lastSuccess": "2026-12-14T16:39:07Z",
       "staleAfterHours": 48
     },
     {
@@ -157,8 +157,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:34Z",
-      "lastSuccess": "2026-12-14T16:16:34Z",
+      "checkedAt": "2026-12-14T16:39:07Z",
+      "lastSuccess": "2026-12-14T16:39:07Z",
       "staleAfterHours": 12
     },
     {
@@ -171,8 +171,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:34Z",
-      "lastSuccess": "2026-12-14T16:16:34Z",
+      "checkedAt": "2026-12-14T16:39:08Z",
+      "lastSuccess": "2026-12-14T16:39:08Z",
       "staleAfterHours": 48
     },
     {
@@ -185,8 +185,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:34Z",
-      "lastSuccess": "2026-12-14T16:16:34Z",
+      "checkedAt": "2026-12-14T16:39:08Z",
+      "lastSuccess": "2026-12-14T16:39:08Z",
       "staleAfterHours": 48
     },
     {
@@ -199,8 +199,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:34Z",
-      "lastSuccess": "2026-12-14T16:16:34Z",
+      "checkedAt": "2026-12-14T16:39:08Z",
+      "lastSuccess": "2026-12-14T16:39:08Z",
       "staleAfterHours": 48
     },
     {
@@ -213,8 +213,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:34Z",
-      "lastSuccess": "2026-12-14T16:16:34Z",
+      "checkedAt": "2026-12-14T16:39:08Z",
+      "lastSuccess": "2026-12-14T16:39:08Z",
       "staleAfterHours": 48
     },
     {
@@ -227,8 +227,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:35Z",
-      "lastSuccess": "2026-12-14T16:16:35Z",
+      "checkedAt": "2026-12-14T16:39:09Z",
+      "lastSuccess": "2026-12-14T16:39:09Z",
       "staleAfterHours": 48
     },
     {
@@ -241,8 +241,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-14T16:16:35Z",
-      "lastSuccess": "2026-12-14T16:16:35Z",
+      "checkedAt": "2026-12-14T16:39:09Z",
+      "lastSuccess": "2026-12-14T16:39:09Z",
       "staleAfterHours": 2
     }
   ]

@@ -11,7 +11,7 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical", "redirects"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical", "featured", "redirects"];
 const data = {};
 
 for (const name of REQUIRED) {
@@ -117,6 +117,7 @@ else
    ------------------------------------------------------------------------- */
 
 const answer = data.answer;
+const featured = data.featured;
 ["state", "label", "headline", "catch", "bestFirmware", "checkedAt", "evidence"].forEach((field) =>
   requireField(answer, field, "answer")
 );
@@ -392,6 +393,35 @@ else
     if (!isText(source.url) || !source.url.startsWith("https://")) fail(`${where}: URL must start with https://`);
     if (!isDateTime(source.checkedAt)) fail(`${where}: checkedAt is not a parseable timestamp`);
   });
+
+/* -------------------------------------------------------------------------
+   Featured games and local box art
+   ------------------------------------------------------------------------- */
+
+{
+  const list = featured.games;
+  if (!isArray(list) || list.length === 0) {
+    fail("featured.json: games must be a non-empty array");
+  } else {
+    if (list.length !== 20) warn(`featured.json: ${list.length} games are featured (expected 20)`);
+    const seen = new Set();
+    list.forEach((item, index) => {
+      const where = `featured.games[${index}]`;
+      if (!isObject(item)) {
+        fail(`${where}: must be an object`);
+        return;
+      }
+      if (!isText(item.slug)) fail(`${where}: missing slug`);
+      else if (seen.has(item.slug)) fail(`${where}: duplicate slug “${item.slug}”`);
+      else {
+        seen.add(item.slug);
+        if (!(games.games || []).some((game) => game.slug === item.slug)) fail(`${where}: slug “${item.slug}” is not in games.json`);
+      }
+      if (!isText(item.image) || !item.image.startsWith("/assets/games/")) fail(`${where}: image must be a local /assets/games/ path`);
+      else if (!item.imageSource || !String(item.imageSource).startsWith("https://")) warn(`${where}: imageSource should record the public Nintendo URL`);
+    });
+  }
+}
 
 /* -------------------------------------------------------------------------
    Built output check (only when dist exists)

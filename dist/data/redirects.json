@@ -11,13 +11,13 @@
   },
   {
     "from": "/community/",
-    "to": "/changelog/",
-    "label": "The old community hub is now the dated changelog."
+    "to": "/#changes",
+    "label": "The old community hub is now the recent change feed."
   },
   {
     "from": "/prep/",
-    "to": "/check/",
-    "label": "The old preparation page is now the console checker."
+    "to": "/#check",
+    "label": "The old preparation page is now the console check on the home page."
   },
   {
     "from": "/about/",
@@ -38,5 +38,25 @@
     "from": "/privacy/",
     "to": "/method/#legal",
     "label": "The old privacy policy is archived with the legal notes."
+  },
+  {
+    "from": "/check/",
+    "to": "/#check",
+    "label": "The console check now lives on the home page."
+  },
+  {
+    "from": "/bans/",
+    "to": "/#bans",
+    "label": "Ban reports now live on the home page."
+  },
+  {
+    "from": "/physical/",
+    "to": "/games/",
+    "label": "Physical format now lives on each game page."
+  },
+  {
+    "from": "/changelog/",
+    "to": "/#changes",
+    "label": "The change log now lives on the home page."
   }
 ]

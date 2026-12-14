@@ -54,7 +54,7 @@ const DIST = join(ROOT, "dist");
 const ASSETS = join(ROOT, "assets");
 
 const readJson = async (name) => JSON.parse(await readFile(join(DATA_DIR, `${name}.json`), "utf8"));
-const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, changesDoc, sourcesDoc, physicalDoc, redirectsDoc] = await Promise.all([
+const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, changesDoc, sourcesDoc, physicalDoc, featuredDoc, redirectsDoc] = await Promise.all([
   readJson("site"),
   readJson("answer"),
   readJson("firmware"),
@@ -65,15 +65,22 @@ const [site, answer, firmwareDoc, projectsDoc, gamesDoc, buildsDoc, bansDoc, cha
   readJson("changes"),
   readJson("sources"),
   readJson("physical"),
+  readJson("featured").catch(() => ({ games: [] })),
   readJson("redirects").catch(() => []),
 ]);
 
 const firmware = firmwareDoc.releases || [];
 const projects = projectsDoc.projects || [];
-const games = gamesDoc.games || [];
+const featuredGames = featuredDoc.games || [];
+const featuredSlugs = new Set(featuredGames.map((game) => game.slug));
+const allGames = gamesDoc.games || [];
+const games = allGames.filter((game) => featuredSlugs.has(game.slug));
+const imageBySlug = new Map(featuredGames.map((game) => [game.slug, game.image]));
 const builds = buildsDoc.builds || [];
 const bans = bansDoc.events || [];
-const changes = changesDoc.entries || [];
+const allChanges = changesDoc.entries || [];
+const isFeaturedHref = (href) => !String(href || "").startsWith("/games/") || featuredSlugs.has(String(href).split("/")[2]);
+const changes = allChanges.filter((entry) => (entry.touches || []).every((touch) => isFeaturedHref(touch.href)));
 const physicalTitles = physicalDoc.titles || [];
 const redirects = Array.isArray(redirectsDoc) ? redirectsDoc : [];
 
@@ -86,12 +93,19 @@ const time = (value) => new Date(value).getTime();
 const projectsSorted = [...projects].sort(
   (a, b) => b.score - a.score || time(b.momentum.lastCommit) - time(a.momentum.lastCommit) || a.name.localeCompare(b.name)
 );
-const gamesSorted = [...games].sort((a, b) => String(b.checkedAt).localeCompare(String(a.checkedAt)) || a.name.localeCompare(b.name));
+const gamesSorted = [...games].sort((a, b) => {
+  const order = new Map(featuredGames.map((game, index) => [game.slug, index]));
+  return (order.get(a.slug) ?? 999) - (order.get(b.slug) ?? 999) || a.name.localeCompare(b.name);
+});
 const changesSorted = [...changes].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 const bansSorted = [...bans].sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 
 const epoch = process.env.SOURCE_DATE_EPOCH ? Number(process.env.SOURCE_DATE_EPOCH) * 1000 : Date.now();
 const builtAt = new Date(epoch).toISOString().replace(/\.\d{3}Z$/, "Z");
+const lastUpdated = [answer.checkedAt, gamesDoc.updatedAt, projectsDoc.updatedAt, changesDoc.updatedAt, bansDoc.updatedAt]
+  .filter(Boolean)
+  .sort()
+  .at(-1) || answer.checkedAt;
 
 const cssSource = await readFile(join(ASSETS, "css", "signal.css"), "utf8");
 const jsSource = await readFile(join(ASSETS, "js", "signal.js"), "utf8");
@@ -120,6 +134,7 @@ const ctx = {
   changes,
   changesSorted,
   builtAt,
+  lastUpdated,
   builtLabel: site.seed ? "Seed build — not live" : "Production build",
   cssFile,
   jsFile,
@@ -127,6 +142,7 @@ const ctx = {
 
 const gameBySlug = new Map(games.map((game) => [game.slug, game]));
 const projectBySlug = new Map(projects.map((project) => [project.slug, project]));
+const imageFor = (game) => imageBySlug.get(game.slug) || "";
 
 const uniqueEvidence = (list) => {
   const seen = new Set();
@@ -221,7 +237,7 @@ const notSurePanel = (options = {}) => `<div class="fw-panel" data-fw-panel="not
   <p class="update-note">Nintendo’s menu labels can differ by region. Match the number, not the label.</p>
   <div class="result-foot">
     <span class="result-evidence">${checkedLine(answer.checkedAt, ctx, { freshnessHours: answer.freshnessHours })}</span>
-    <a class="lane-how" href="/check/">Open the full checker ${icon("arrow", 13)}</a>
+    <a class="lane-how" href="#check">Back to the choices ${icon("arrow", 13)}</a>
   </div>
 </div>`;
 
@@ -260,15 +276,10 @@ const homeChanges = changesSorted.slice(0, 8);
 const latestBans = bansSorted.slice(0, 2);
 const activeBans = bans.filter((event) => event.state === "active").length;
 const leadProject = projectsSorted.find((project) => project.slug === "kaihen") || topProjects[0];
-const popularSlugs = [
-  "mario-kart-world",
-  "donkey-kong-bananza",
-  "metroid-prime-4-beyond",
-  "pokemon-legends-z-a",
-  "kirby-air-riders",
-  "zelda-echoes-of-wisdom",
-];
-const popularGames = popularSlugs.map((slug) => gameBySlug.get(slug)).filter(Boolean);
+const popularGames = featuredGames
+  .slice(0, 8)
+  .map((item) => gameBySlug.get(item.slug))
+  .filter(Boolean);
 
 const homeBody = `<div class="page-shell">
   <section class="hero-verdict" aria-labelledby="home-h1">
@@ -289,18 +300,22 @@ const homeBody = `<div class="page-shell">
       <span class="art-corner">Signal console</span>
     </div>
     <div class="verdict-copy">
-      <p class="hero-kicker">Switch 2 / scene status</p>
+      <div class="social-row">
+        <span class="social-pill watching-pill" data-watching-pill title="Online in the r/switch2hacks Discord" hidden><span class="live-dot" aria-hidden="true"></span><span data-watching-count>Watching now</span></span>
+        <a class="social-pill star-pill" href="https://github.com/SwitchHack-Community/switchhack" target="_blank" rel="noopener">${icon("star", 14)} <span>Star on GitHub</span> <span class="social-count" data-github-stars hidden></span></a>
+        <a class="social-pill" href="https://discord.com/invite/switch2hacks" target="_blank" rel="noopener">Join Discord</a>
+      </div>
       <h1 id="home-h1">Is the Switch 2 hacked yet?</h1>
       <p class="answer-word tone-${esc(answer.state)}">${esc(answer.label)}</p>
       <p class="catch-line">${esc(answer.headline)}<span class="catch-sub">${esc(answer.catch)}</span></p>
       <p class="proof-line">
         <span class="live-dot" aria-hidden="true"></span>
-        Checked ${esc(fmtDateTime(answer.checkedAt))}
+        Updated ${esc(humanAge(lastUpdated, builtAt))}
         <span class="dot-mid" aria-hidden="true"></span>
         <a href="#answer-evidence">${answer.evidence.length} evidence links</a>
       </p>
       <div class="action-row">
-        <a class="button button-primary" href="/check/">${icon("console", 17)} Check my console</a>
+        <a class="button button-primary" href="#check">${icon("console", 17)} Check my console</a>
         <a class="button button-secondary" href="/projects/">See what works ${icon("arrow", 17)}</a>
       </div>
       <nav class="answer-index" aria-label="Answers at a glance">
@@ -312,13 +327,13 @@ const homeBody = `<div class="page-shell">
           <span class="ai-label">Scene progress</span>
           <span class="ai-value">${esc(leadProject ? `${leadProject.name} · ${leadProject.score}/100` : "8 projects")}</span>
         </a>
-        <a class="answer-index-item" href="/bans/">
+        <a class="answer-index-item" href="#bans">
           <span class="ai-label">Bans</span>
           <span class="ai-value">${esc(activeBans ? `${activeBans} active report${activeBans === 1 ? "" : "s"}` : "No active wave")}</span>
         </a>
         <a class="answer-index-item" href="/games/">
           <span class="ai-label">Games</span>
-          <span class="ai-value">${games.length} with two lanes</span>
+          <span class="ai-value">${games.length} tracked</span>
         </a>
       </nav>
     </div>
@@ -352,20 +367,16 @@ const homeBody = `<div class="page-shell">
 
   <section class="quick-check" id="check" aria-labelledby="quick-check-title">
     <div class="quick-check-head">
-      <div>
-        <p class="mono-label">I’m on</p>
-        <h2 id="quick-check-title">Which firmware are you on?</h2>
-      </div>
-      <p class="mono-meta">Pick a version. The answer changes in place. Share it with <span class="mono-label">#fw=23.5.0</span>.</p>
+      <h2 id="quick-check-title">Which firmware are you on?</h2>
     </div>
     ${firmwareGroup({ mode: "hash", defaultValue: "23.0.1" })}
   </section>
 
-  <section class="page-band" aria-labelledby="scene-title">
+  <section class="page-band" id="scene" aria-labelledby="scene-title">
     ${sectionHead(
-      "Scene board",
-      `<span id="scene-title">What is the scene working on?</span>`,
-      "Progress is the highest stage a project has shown with a public source. Stars are not progress.",
+      "",
+      `<span id="scene-title">Scene</span>`,
+      "",
       `<a class="band-link" href="/projects/">All 8 projects ${icon("arrow", 15)}</a>`
     )}
     <div class="project-grid project-grid--preview">
@@ -373,50 +384,50 @@ const homeBody = `<div class="page-shell">
     </div>
   </section>
 
-  <section class="page-band" aria-labelledby="bans-title">
+  <section class="page-band" id="bans" aria-labelledby="bans-title">
     ${sectionHead(
-      "Ban ledger",
-      `<span id="bans-title">Who is banned?</span>`,
-      "Reports are labelled, dated, and never presented as official.",
-      `<a class="band-link" href="/bans/">Full ledger ${icon("arrow", 15)}</a>`
+      "",
+      `<span id="bans-title">Bans</span>`,
+      "",
+      ""
     )}
     ${
       latestBans.length
         ? `<div class="ban-strip">${latestBans.map((event) => banMini(event, ctx)).join("")}</div>`
-        : `<div class="empty-slab">${icon("shield")}<h3>No active waves recorded</h3><p>Last checked ${esc(fmtDate(answer.checkedAt))}.</p><a class="button button-secondary" href="/bans/">Open the ledger</a></div>`
+        : `<div class="empty-slab">${icon("shield")}<h3>No active waves recorded</h3><p>Last checked ${esc(fmtDate(answer.checkedAt))}.</p></div>`
     }
-    <p class="source-note" style="border-top:0;margin-top:10px">Community reports. ${esc(fmtNumber(bans.length))} events in the ledger. Last checked ${esc(fmtDate(answer.checkedAt))}.</p>
+    <p class="source-note" style="border-top:0;margin-top:10px">Community reports. ${esc(fmtNumber(bans.length))} events in the ledger. Last updated ${esc(fmtDate(answer.checkedAt))}.</p>
   </section>
 
-  <section class="page-band" aria-labelledby="search-title">
+  <section class="page-band" id="games" aria-labelledby="search-title">
     ${sectionHead(
-      "Games",
-      `<span id="search-title">Can you play it?</span>`,
-      "Search one title. See the Switch answer and the PC answer before you open the page.",
-      `<a class="band-link" href="/games/">All games ${icon("arrow", 15)}</a>`
+      "",
+      `<span id="search-title">Games</span>`,
+      "",
+      `<a class="band-link" href="/games/">All ${games.length} games ${icon("arrow", 15)}</a>`
     )}
     <div class="search-shell">
       <label class="visually-hidden" for="home-game-search">Search games</label>
       <div class="search-box">
         ${icon("search", 18)}
-        <input class="search-input search-input--large" id="home-game-search" type="search" placeholder="Type a game: Mario, Zelda, Elden…" autocomplete="off" spellcheck="false" data-game-search role="combobox" aria-haspopup="listbox" aria-controls="home-game-results" aria-expanded="false" aria-autocomplete="list">
+        <input class="search-input search-input--large" id="home-game-search" type="search" placeholder="Search a game…" autocomplete="off" spellcheck="false" data-game-search role="combobox" aria-haspopup="listbox" aria-controls="home-game-results" aria-expanded="false" aria-autocomplete="list">
       </div>
       <div class="popular-row">
         <span class="popular-label">Popular</span>
         ${popularGames.map((game) => `<a class="popular-key" href="/games/${esc(game.slug)}/">${esc(game.name)}</a>`).join("")}
       </div>
-      <p class="search-status" data-search-status aria-live="polite">Search loads without a page reload.</p>
+      <p class="search-status" data-search-status aria-live="polite"></p>
       <div class="search-results" id="home-game-results" data-game-results role="listbox" aria-label="Game results" hidden></div>
       <noscript><p class="search-status">JavaScript is off. The popular links above still open each game page.</p></noscript>
     </div>
   </section>
 
-  <section class="page-band" aria-labelledby="changes-title">
+  <section class="page-band" id="changes" aria-labelledby="changes-title">
     ${sectionHead(
-      "Log",
-      `<span id="changes-title">Latest changes</span>`,
-      "Builds, firmware, bans, discs, and prices. Newest first.",
-      `<a class="band-link" href="/changelog/">Full log ${icon("arrow", 15)}</a>`
+      "",
+      `<span id="changes-title">Recent changes</span>`,
+      "",
+      ""
     )}
     <div class="change-list">
       ${homeChanges.map((entry) => changeItem(entry, ctx)).join("")}
@@ -426,12 +437,10 @@ const homeBody = `<div class="page-shell">
   <section class="page-band" aria-labelledby="method-title">
     <div class="method-note">
       <div>
-        <p class="mono-label">Method</p>
-        <h2 class="band-title" id="method-title" style="margin-top:10px">Every answer is dated and sourced.</h2>
+        <h2 class="band-title" id="method-title">Every answer is dated and sourced.</h2>
         <p class="band-intro">No files are hosted. No claim is presented without a date and a source. When two sources disagree, both stay on the page.</p>
         <div class="action-row">
           <a class="button button-primary" href="/method/">Read the method</a>
-          <span class="seed-note">Seed data</span>
         </div>
       </div>
       <div class="tier-list">
@@ -449,7 +458,7 @@ const homeBody = `<div class="page-shell">
 
 const homeHtml = layout(ctx, {
   title: "S2 Signal — Is the Switch 2 hacked yet?",
-  description: `A dated answer to “Is the Switch 2 hacked yet?”. Current state: ${answer.label} Best firmware ${answer.bestFirmware}. Checked ${fmtDate(answer.checkedAt)} with ${answer.evidence.length} sources.`,
+  description: `A dated answer to “Is the Switch 2 hacked yet?”. Current state: ${answer.label} Best firmware ${answer.bestFirmware}. Updated ${fmtDate(lastUpdated)} with ${answer.evidence.length} sources.`,
   path: "/",
   body: homeBody,
   jsonLd: {
@@ -473,18 +482,39 @@ const pcStates = ["perfect", "playable", "ingame", "intro", "loads", "nothing", 
 const filterKey = (group, value, label, pressed = false) =>
   `<button class="rail-key" type="button" data-filter="${esc(group)}" data-value="${esc(value)}" aria-pressed="${pressed ? "true" : "false"}">${esc(label)}</button>`;
 
+const gameCard = (game, index = 0) => {
+  const image = imageFor(game);
+  return `<a class="game-card" href="/games/${esc(game.slug)}/" data-game-row
+    data-name="${esc(game.name)}"
+    data-aliases="${esc((game.aliases || []).join(" "))}"
+    data-switch="${esc(game.switchLane.state)}"
+    data-pc="${esc(game.pcLane.state)}"
+    data-physical="${esc(game.physical.format)}"
+    data-year="${esc(fmtYear(game.releasedOn))}"
+    data-sales="${esc(game.sales || 0)}"
+    data-checked="${esc(game.checkedAt)}">
+    <span class="game-card-art">
+      ${image ? `<img src="${esc(image)}" alt="" loading="${index < 8 ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer">` : `<span class="game-card-fallback">${esc(game.name.slice(0, 1))}</span>`}
+      <span class="game-card-tags">${stateTag(game.switchLane.state, "answer")}</span>
+    </span>
+    <span class="game-card-body">
+      <span class="game-card-title">${esc(game.name)}</span>
+      <span class="game-card-meta">${esc(fmtYear(game.releasedOn))} · ${esc(game.publisher)}</span>
+      <span class="game-card-lanes">
+        <span class="game-lane"><span class="cell-label">Switch 2</span>${stateTag(game.switchLane.state, "answer")}</span>
+        <span class="game-lane"><span class="cell-label">PC</span>${stateTag(game.pcLane.state, "game")}</span>
+      </span>
+    </span>
+  </a>`;
+};
+
 const gamesIndexBody = `<div class="page-shell">
-  ${breadcrumb([{ label: "Home", href: "/" }, { label: "Games" }])}
   <header class="index-hero">
-    <p class="mono-label">Games / two lanes</p>
-    <h1 class="page-title">Can you play it on Switch 2 — or on PC?</h1>
-    <p class="band-intro">One page per game. Two lanes. A dated answer for each. Unknown stays unknown.</p>
+    <h1 class="page-title">Games</h1>
     <div class="index-meta">
-      <span class="mono-meta">${games.length} games</span>
-      <span class="meta-row"><span class="sep"></span>Checked ${esc(fmtDate(answer.checkedAt))}</span>
-      ${seedTag(site)}
+      <span class="mono-meta">${games.length} tracked</span>
+      <span class="meta-row"><span class="sep"></span>Updated ${esc(humanAge(answer.checkedAt, builtAt))}</span>
     </div>
-    <div class="index-rule"></div>
   </header>
   <div class="index-body" data-games-index>
     <div class="filter-rail" role="search" aria-label="Filter games">
@@ -492,7 +522,7 @@ const gamesIndexBody = `<div class="page-shell">
         <div class="search-box">
           ${icon("search", 18)}
           <label class="visually-hidden" for="games-search">Search games</label>
-          <input class="search-input" id="games-search" type="search" placeholder="Search title or alias" autocomplete="off" spellcheck="false" data-games-search>
+          <input class="search-input" id="games-search" type="search" placeholder="Search games" autocomplete="off" spellcheck="false" data-games-search>
         </div>
         <button class="filters-toggle" type="button" data-filters-toggle aria-expanded="false" aria-controls="games-filter-body">
           ${icon("filter", 15)} Filters <span class="count-bubble" data-filter-count hidden>0</span>
@@ -500,61 +530,37 @@ const gamesIndexBody = `<div class="page-shell">
       </div>
       <div class="rail-body" id="games-filter-body">
         <div class="rail-group">
-          <span class="rail-label">Switch</span>
+          <span class="rail-label">Switch 2</span>
           <div class="rail-keys">
             ${filterKey("switch", "all", "All", true)}
             ${filterKey("switch", "yes", "Yes")}
             ${filterKey("switch", "partly", "Partly")}
-            ${filterKey("switch", "no", "No")}
             ${filterKey("switch", "unverified", "Unverified")}
-            ${filterKey("switch", "unknown", "Unknown")}
           </div>
         </div>
         <div class="rail-group">
           <span class="rail-label">PC</span>
           <div class="rail-keys">
             ${filterKey("pc", "all", "All", true)}
-            ${pcStates.map((state) => filterKey("pc", state, GAME_LABELS[state])).join("")}
-          </div>
-        </div>
-        <div class="rail-group">
-          <span class="rail-label">Physical</span>
-          <div class="rail-keys">
-            ${filterKey("physical", "all", "All", true)}
-            ${physicalFormats.map((format) => filterKey("physical", format, FORMAT_LABELS[format])).join("")}
-          </div>
-        </div>
-        <div class="rail-group">
-          <span class="rail-label">Year</span>
-          <div class="rail-keys">
-            ${filterKey("year", "all", "All", true)}
-            ${years.map((year) => filterKey("year", year, year)).join("")}
+            ${["perfect", "playable", "ingame", "intro", "unknown"].map((state) => filterKey("pc", state, GAME_LABELS[state])).join("")}
           </div>
         </div>
       </div>
       <div class="rail-meta">
-        <span class="result-count" data-games-count>Showing <strong>${games.length}</strong> of ${games.length} games</span>
+        <span class="result-count" data-games-count>Showing <strong>${games.length}</strong> games</span>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
           <label class="visually-hidden" for="games-sort">Sort games</label>
           <select class="order-select" id="games-sort" data-games-sort>
-            <option value="checked">Recently checked</option>
+            <option value="popular">Popular</option>
             <option value="name">Name</option>
-            <option value="year">Release year</option>
           </select>
-          <div class="view-toggle" role="group" aria-label="Layout">
-            <button type="button" data-view="rows" aria-pressed="true">${icon("rows", 13)} Rows</button>
-            <button type="button" data-view="cards" aria-pressed="false">${icon("grid", 13)} Cards</button>
-          </div>
         </div>
       </div>
     </div>
 
-    <div class="game-table" data-game-table data-view="rows">
-      <h2 class="visually-hidden">Game results</h2>
-      <div class="game-head" aria-hidden="true">
-        <span>Game</span><span>Switch 2</span><span>PC</span><span>Physical</span><span>Checked</span>
-      </div>
-      ${gamesSorted.map((game) => gameRow(game)).join("")}
+    <div class="game-grid" data-game-table data-view="cards">
+      <h2 class="visually-hidden">Games</h2>
+      ${gamesSorted.map((game, index) => gameCard(game, index)).join("")}
     </div>
 
     <div class="empty-slab" data-games-empty hidden>
@@ -564,14 +570,14 @@ const gamesIndexBody = `<div class="page-shell">
       <button class="button button-secondary" type="button" data-clear-games>Clear filters</button>
     </div>
 
-    <p class="game-index-foot">Seed data for the clean-room shell. Unknown stays unknown. Checked ${esc(fmtDate(answer.checkedAt))}.</p>
+    <p class="game-index-foot">Unknown stays unknown. Updated ${esc(fmtDate(answer.checkedAt))}.</p>
     ${sourceNote(ctx)}
   </div>
 </div>`;
 
 const gamesIndexHtml = layout(ctx, {
   title: "Games — Switch 2 and PC answers | S2 Signal",
-  description: `Two dated lanes for ${games.length} games: Switch 2 state and PC state, plus physical format and a checked date. Unknown stays unknown.`,
+  description: `Switch 2 and PC answers for ${games.length} games, with a dated source on each. Unknown stays unknown.`,
   path: "/games/",
   body: gamesIndexBody,
   jsonLd: {
@@ -699,7 +705,7 @@ const recipePanel = (game, lane) => {
              <a class="recipe-link" href="${link}">${esc(linkLabel)} ${icon("arrow", 13)}</a>`
       }
     </div>
-    <p class="form-note">Copy text is derived from the seed fields above. No file is hosted.</p>
+    <p class="form-note">Copy text is derived from the fields above. No file is hosted.</p>
   </article>`;
 };
 
@@ -736,16 +742,13 @@ const gamePage = (game) => {
   ];
 
   const body = `<div class="page-shell">
-    ${breadcrumb([{ label: "Home", href: "/" }, { label: "Games", href: "/games/" }, { label: game.name }])}
     <header class="game-hero">
       <div class="game-hero-top">
         <div>
-          <p class="mono-label">Game / two lanes</p>
           <h1>${esc(game.name)}</h1>
           <div class="meta-row">
             <span>${esc(fmtYear(game.releasedOn))}</span><span class="sep"></span>
             <span>${esc(game.publisher)}</span><span class="sep"></span>
-            <span>Switch 2</span><span class="sep"></span>
             <span>${esc(game.aliases && game.aliases.length ? game.aliases.join(", ") : "No aliases")}</span>
           </div>
           <div class="game-hero-meta">
@@ -754,9 +757,9 @@ const gamePage = (game) => {
             ${formatTag(physical.format)}
           </div>
         </div>
+        <div class="game-hero-art">${imageFor(game) ? `<img src="${esc(imageFor(game))}" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer">` : ""}</div>
         <div class="game-hero-side">
           ${checkedLine(game.checkedAt, ctx, { freshnessHours: answer.freshnessHours })}
-          ${seedTag(site)}
         </div>
       </div>
       <div class="game-alert">
@@ -769,7 +772,7 @@ const gamePage = (game) => {
             <label class="visually-hidden" for="alert-${esc(game.slug)}">Email for alerts</label>
             <input id="alert-${esc(game.slug)}" type="email" placeholder="you@example.com" autocomplete="email">
             <button class="button button-primary button-small" type="submit">Notify me</button>
-            <p class="form-note" data-form-status>Demo shell. No email is sent.</p>
+            <p class="form-note" data-form-status>Alerts are coming soon. No email is sent yet.</p>
           </form>
         </div>
       </div>
@@ -781,7 +784,7 @@ const gamePage = (game) => {
     </div>
 
     <details class="sources-inline">
-      <summary>Sources (${evidence.length}) — checked ${esc(fmtDate(game.checkedAt))}</summary>
+      <summary>Sources (${evidence.length}) — updated ${esc(fmtDate(game.checkedAt))}</summary>
       <div class="sources-grid" style="padding-bottom:16px">${sourceGroups(evidence, ctx)}</div>
     </details>
 
@@ -849,7 +852,7 @@ const gamePage = (game) => {
       ${
         gameChanges.length
           ? `<div class="change-list">${gameChanges.map((entry) => changeItem(entry, ctx)).join("")}</div>`
-          : `<div class="empty-slab">${icon("clock")}<h3>No recorded changes</h3><p>This game has no dated change in the seed yet.</p><a class="button button-secondary" href="/changelog/">Open the full log</a></div>`
+          : `<div class="empty-slab">${icon("clock")}<h3>No recorded changes</h3><p>No dated change for this game yet.</p></div>`
       }
     </section>
 
@@ -887,17 +890,12 @@ const projectKinds = ["exploit", "homebrew", "backups", "cfw", "modchip", "emula
 const projectKindCount = (kind) => projects.filter((project) => project.kind === kind).length;
 
 const projectsIndexBody = `<div class="page-shell">
-  ${breadcrumb([{ label: "Home", href: "/" }, { label: "Scene" }])}
   <header class="index-hero">
-    <p class="mono-label">Scene board / progress</p>
-    <h1 class="page-title">What is the scene working on?</h1>
-    <p class="band-intro">Progress is the highest stage a project has demonstrated with a public source. Stars are not progress.</p>
+    <h1 class="page-title">Scene</h1>
     <div class="index-meta">
       <span class="mono-meta">${projects.length} projects tracked</span>
       <span class="meta-row"><span class="sep"></span>Updated ${esc(fmtDate(projectsDoc.updatedAt))}</span>
-      ${seedTag(site)}
     </div>
-    <div class="index-rule"></div>
   </header>
 
   <div class="index-body" data-project-board>
@@ -938,7 +936,7 @@ const projectsIndexBody = `<div class="page-shell">
     <div class="empty-slab" data-projects-empty hidden>
       ${icon("list")}
       <h3>No projects with that kind.</h3>
-      <p>The seed does not track a public project in this lane yet.</p>
+      <p>This list does not track a public project in this lane yet.</p>
       <button class="button button-secondary" type="button" data-clear-projects>Show all projects</button>
     </div>
 
@@ -1020,11 +1018,9 @@ const projectPage = (project) => {
   const repoLabel = project.repoStatus === "moved" ? "Open source list" : "Open repo";
 
   const body = `<div class="page-shell">
-    ${breadcrumb([{ label: "Home", href: "/" }, { label: "Scene", href: "/projects/" }, { label: project.name }])}
     <header class="project-hero">
       <div class="project-hero-top">
         <div>
-          <p class="mono-label">${esc(KIND_LABELS[project.kind] || project.kind)} / project</p>
           <h1>${esc(project.name)}</h1>
           <div class="project-hero-meta">
             ${stageTag(project.stage)}
@@ -1039,7 +1035,6 @@ const projectPage = (project) => {
             <span class="meta-row">/100</span>
             <span class="score-word">${esc(STAGE_LABELS[project.stage])}</span>
           </div>
-          ${seedTag(site)}
         </div>
       </div>
       <p class="band-intro" style="margin-top:18px;max-width:58ch">${esc(project.summary)}</p>
@@ -1081,7 +1076,7 @@ const projectPage = (project) => {
                     </article>`
                   )
                   .join("")}</div>`
-              : `<div class="empty-slab">${icon("clock")}<h3>No dated events yet</h3><p>The seed has a summary but no timeline entries.</p></div>`
+              : `<div class="empty-slab">${icon("clock")}<h3>No dated events yet</h3><p>This project has a summary but no timeline entries.</p></div>`
           }
         </section>
 
@@ -1122,7 +1117,7 @@ const projectPage = (project) => {
             <span>Downloads</span><span>${esc(fmtNumber(project.latest.downloads))}</span>
             <span>Stars</span><span>${esc(fmtNumber(project.momentum.stars))}</span>
             <span>Last commit</span><span>${esc(fmtDate(project.momentum.lastCommit))}</span>
-            <span>Checked</span><span>${esc(fmtDate(project.checkedAt))}</span>
+            <span>Updated</span><span>${esc(fmtDate(project.checkedAt))}</span>
           </div>
         </div>
 
@@ -1234,7 +1229,7 @@ const checkBody = `<div class="page-shell check-shell">
       <li>It does not make online play safe. A ban can arrive later.</li>
       <li>It does not turn a “partly” into a permanent hack. Most paths end at reboot.</li>
     </ul>
-    <p class="source-note">Checked ${esc(fmtDateTime(answer.checkedAt))}. ${answer.evidence.length} sources. Seed data, not a live console test.</p>
+    <p class="source-note">Updated ${esc(humanAge(answer.checkedAt, builtAt))}. ${answer.evidence.length} sources. Not a live console test.</p>
   </section>
 </div>`;
 
@@ -1473,7 +1468,7 @@ const changelogBody = `<div class="page-shell">
     <div class="empty-slab" data-log-empty hidden>
       ${icon("list")}
       <h3>No entries of that type.</h3>
-      <p>The seed has no dated entry in this filter yet.</p>
+      <p>No dated entry in this filter yet.</p>
       <button class="button button-secondary" type="button" data-clear-log>Show all entries</button>
     </div>
 
@@ -1501,26 +1496,21 @@ const changelogHtml = layout(ctx, {
    ------------------------------------------------------------------------- */
 
 const methodBody = `<div class="page-shell">
-  ${breadcrumb([{ label: "Home", href: "/" }, { label: "Method" }])}
   <header class="index-hero">
-    <p class="mono-label">Method / rules of evidence</p>
-    <h1 class="page-title">How the answers are made.</h1>
-    <p class="band-intro">A state word. One sentence. A date. A source. If any of those is missing, the answer is not finished.</p>
+    <h1 class="page-title">Method</h1>
     <div class="index-meta">
-      ${seedTag(site)}
-      <span class="mono-meta">Last build ${esc(fmtDateTime(builtAt))}</span>
+      <span class="mono-meta">Updated ${esc(humanAge(lastUpdated, builtAt))}</span>
     </div>
-    <div class="index-rule"></div>
   </header>
 
   <div class="methodbook-layout">
     <div class="methodbook-body">
       <section class="methodbook-block" id="about">
-        <h2>About this shell</h2>
+        <h2>About</h2>
         <div class="prose">
           <p>S2 Signal is a fan-made answer engine for the Switch 2 scene. It hosts no files. It links to public projects, releases, and reports. Every state on the site belongs to a dated, sourced answer.</p>
-          <p>This build uses <strong>seed data</strong>. The values are plausible and internally consistent, but they are not a live ingestion run. A fact leaves seed only when a real source URL and an observation date replace it.</p>
-          <p>There are seven questions: is it hacked, how far along, can my console do it, what is the scene building, who is banned, can I play this game, and how. The navigation follows those questions.</p>
+          <p>A value leaves draft only when a real source URL and an observation date replace it. Unknown stays unknown.</p>
+          <p>There are seven questions: is it hacked, how far along, can my console do it, what is the scene building, who is banned, can I play this game, and how.</p>
         </div>
       </section>
 
@@ -1548,7 +1538,7 @@ const methodBody = `<div class="page-shell">
             </tbody>
           </table>
         </div>
-        <p class="source-note">A project score is the stage value. There is no bonus in this seed. Stars, downloads, and claims do not move the score.</p>
+        <p class="source-note">A project score is the stage value. There is no bonus. Stars, downloads, and claims do not move the score.</p>
       </section>
 
       <section class="methodbook-block" id="games">
@@ -1575,7 +1565,7 @@ const methodBody = `<div class="page-shell">
           <h3>Report count</h3>
           <p>Five to nine reports is <strong>low</strong>. Ten to twenty-nine is <strong>medium</strong>. Thirty or more is <strong>high</strong>. Fewer than five is <strong>unknown</strong> unless a tier-0 source confirms the result. When confidence is low, the FPS band is shown with the report count beside it.</p>
           <h3>Recency</h3>
-          <p>Older builds decay. A result from build 196 does not describe build 212. The game page names the build it is describing, and the answer page carries a checked date. A stale answer keeps its last known word and adds a stale tag; it does not disappear.</p>
+          <p>Older builds decay. A result from build 196 does not describe build 212. The game page names the build it is describing, and the answer page carries an updated date. A stale answer keeps its last known word and adds a stale tag; it does not disappear.</p>
           <h3>Freshness window</h3>
           <p>The answer is fresh for ${esc(answer.freshnessHours)} hours. After that, the page shows the last known answer with an amber “stale” tag. This build was assembled at ${esc(fmtDateTime(builtAt))}.</p>
         </div>
@@ -1722,26 +1712,26 @@ const statusJson = {
 
 const badgeColor =
   answer.state === "yes"
-    ? "#7dffb2"
+    ? "#5b8cff"
     : answer.state === "partly"
-      ? "#ffd166"
+      ? "#ffb020"
       : answer.state === "no"
-        ? "#ff6b7a"
+        ? "#ff5c7a"
         : "#7bd7ff";
 
 const badgeSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="316" height="64" viewBox="0 0 316 64" role="img" aria-labelledby="t d">
   <title id="t">S2 Signal status</title>
   <desc id="d">${esc(answer.label)} Best firmware ${esc(answer.bestFirmware)}. Checked ${esc(fmtDate(answer.checkedAt))}.</desc>
-  <rect width="316" height="64" rx="10" fill="#07090b"/>
-  <rect x="0.5" y="0.5" width="315" height="63" rx="10" fill="none" stroke="#223039"/>
-  <rect x="14" y="16" width="32" height="32" rx="7" fill="#c8ff3d"/>
-  <path d="M21 21h11l6 6v13H21z" fill="#0a1000"/>
-  <rect x="26" y="29" width="6" height="1.8" fill="#c8ff3d"/>
-  <rect x="26" y="33" width="8" height="1.8" fill="#c8ff3d"/>
-  <text x="58" y="28" fill="#f4f8f4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.6">S2 SIGNAL</text>
-  <text x="58" y="44" fill="#8da09a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="1.1">SWITCH 2 STATUS</text>
-  <text x="196" y="29" fill="${badgeColor}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" letter-spacing="0.5">${esc(answer.label)}</text>
-  <text x="196" y="44" fill="#c3d0cb" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="0.4">best ${esc(answer.bestFirmware)}</text>
+  <rect width="316" height="64" rx="10" fill="#0b0c12"/>
+  <rect x="0.5" y="0.5" width="315" height="63" rx="10" fill="none" stroke="#262838"/>
+  <rect x="14" y="16" width="32" height="32" rx="7" fill="#7a5cff"/>
+  <path d="M21 21h11l6 6v13H21z" fill="#ffffff"/>
+  <rect x="26" y="29" width="6" height="1.8" fill="#7a5cff"/>
+  <rect x="26" y="33" width="8" height="1.8" fill="#7a5cff"/>
+  <text x="58" y="28" fill="#eceef3" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">S2 SIGNAL</text>
+  <text x="58" y="44" fill="#9297a7" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8.5" letter-spacing="1.1">SWITCH 2 STATUS</text>
+  <text x="196" y="29" fill="${badgeColor}" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="0.5">${esc(answer.label)}</text>
+  <text x="196" y="44" fill="#c9ccd6" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="0.4">best ${esc(answer.bestFirmware)}</text>
 </svg>`;
 
 const rssDate = (value) => {
@@ -1753,13 +1743,13 @@ const feedItems = changesSorted
   .slice(0, 30)
   .map((entry) => {
     const touch = (entry.touches || [])[0];
-    const link = touch && String(touch.href).startsWith("/") ? `${site.origin}${touch.href}` : `${site.origin}/changelog/`;
+    const link = touch && String(touch.href).startsWith("/") ? `${site.origin}${touch.href}` : `${site.origin}/#changes`;
     const source = (entry.evidence || [])[0];
     const description = `${entry.diff}${source ? ` Source: ${source.name} — ${source.url}` : ""}`;
     return `<item>
       <title>${esc(entry.title)}</title>
       <link>${esc(link)}</link>
-      <guid isPermaLink="false">${esc(`${site.origin}/changelog/#${entry.date}-${entry.type}-${entry.title}`)}</guid>
+      <guid isPermaLink="false">${esc(`${site.origin}/#changes-${entry.date}-${entry.type}-${entry.title}`)}</guid>
       <pubDate>${rssDate(entry.date)}</pubDate>
       <category>${esc(entry.type)}</category>
       <description>${esc(description)}</description>
@@ -1770,8 +1760,8 @@ const feedItems = changesSorted
 const feedXml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>${esc(site.name)} — changelog</title>
-    <link>${esc(`${site.origin}/changelog/`)}</link>
+    <title>${esc(site.name)} — changes</title>
+    <link>${esc(`${site.origin}/#changes`)}</link>
     <description>${esc(site.description)}</description>
     <language>en</language>
     <lastBuildDate>${new Date(builtAt).toUTCString()}</lastBuildDate>
@@ -1787,10 +1777,6 @@ const allRoutes = [
   ...gamesSorted.map((game) => `/games/${game.slug}/`),
   "/projects/",
   ...projectsSorted.map((project) => `/projects/${project.slug}/`),
-  "/check/",
-  "/bans/",
-  "/physical/",
-  "/changelog/",
   "/method/",
 ];
 
@@ -1816,21 +1802,23 @@ Sitemap: ${site.origin}/sitemap.xml
 `;
 
 const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#c8ff3d"/>
-  <path d="M16 12h24l10 10v30H16z" fill="#0a1000"/>
-  <rect x="24" y="26" width="14" height="3.5" fill="#c8ff3d"/>
-  <rect x="24" y="34" width="20" height="3.5" fill="#c8ff3d"/>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset="1" stop-color="#ff2e7e"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <path d="M16 12h24l10 10v30H16z" fill="#ffffff"/>
+  <rect x="24" y="26" width="14" height="3.5" fill="#7a5cff"/>
+  <rect x="24" y="34" width="20" height="3.5" fill="#7a5cff"/>
 </svg>`;
 
 const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="${esc(`${site.name} — ${answer.label} Best firmware ${answer.bestFirmware}`)}">
-  <rect width="1200" height="630" fill="#07090b"/>
-  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#0d1117" stroke="#20262e"/>
-  <rect x="64" y="64" width="10" height="502" rx="5" fill="#c8ff3d"/>
-  <text x="120" y="170" fill="#9aa4b2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" letter-spacing="3">S2 SIGNAL / SWITCHHACK.COM</text>
-  <text x="120" y="300" fill="#f4f7fb" font-family="ui-sans-serif, system-ui, sans-serif" font-size="104" font-weight="700">${esc(answer.label)}</text>
-  <text x="120" y="380" fill="#c8ff3d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="42" font-weight="600">Best firmware ${esc(answer.bestFirmware)}</text>
-  <text x="120" y="455" fill="#c3cbd6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30">${esc(answer.headline.slice(0, 82))}${answer.headline.length > 82 ? "…" : ""}</text>
-  <text x="120" y="525" fill="#7d8794" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24">Every answer dated and sourced · No files hosted</text>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset=".55" stop-color="#ff2e7e"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="#0b0c12"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#12131c" stroke="#262838"/>
+  <rect x="64" y="64" width="10" height="502" rx="5" fill="url(#g)"/>
+  <text x="120" y="170" fill="#9297a7" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="28" letter-spacing="3">S2 SIGNAL / SWITCHHACK.COM</text>
+  <text x="120" y="300" fill="url(#g)" font-family="Inter Tight, Inter, ui-sans-serif, system-ui, sans-serif" font-size="104" font-weight="800">${esc(answer.label)}</text>
+  <text x="120" y="380" fill="#eceef3" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="42" font-weight="600">Best firmware ${esc(answer.bestFirmware)}</text>
+  <text x="120" y="455" fill="#c9ccd6" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30">${esc(answer.headline.slice(0, 82))}${answer.headline.length > 82 ? "…" : ""}</text>
+  <text x="120" y="525" fill="#6d7283" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="24">Every answer dated and sourced · No files hosted</text>
 </svg>`;
 
 /* -------------------------------------------------------------------------
@@ -2016,10 +2004,6 @@ await writePage("/projects/", projectsIndexHtml);
 for (const project of projectsSorted) {
   await writePage(`/projects/${project.slug}/`, projectPage(project));
 }
-await writePage("/check/", checkHtml);
-await writePage("/bans/", bansHtml);
-await writePage("/physical/", physicalHtml);
-await writePage("/changelog/", changelogHtml);
 await writePage("/method/", methodHtml);
 
 buildScopedCss();
@@ -2031,8 +2015,15 @@ await writeDist("/robots.txt", robotsTxt);
 await writeDist("/favicon.svg", faviconSvg);
 await writeDist("/og.svg", ogSvg);
 
-/* Legacy route redirects. */
-for (const entry of redirects) {
+/* Legacy route redirects, plus removed game pages. */
+const gameRedirects = allGames
+  .filter((game) => !featuredSlugs.has(game.slug))
+  .map((game) => ({
+    from: `/games/${game.slug}/`,
+    to: "/games/",
+    label: `${game.name} is no longer in the featured game list.`,
+  }));
+for (const entry of [...redirects, ...gameRedirects]) {
   if (!entry?.from || !entry?.to) continue;
   const from = entry.from.endsWith("/") ? entry.from : `${entry.from}/`;
   const target = entry.to.startsWith("/") ? entry.to : `/${entry.to}`;
@@ -2045,7 +2036,7 @@ for (const entry of redirects) {
   <meta http-equiv="refresh" content="0; url=${esc(target)}">
   <link rel="canonical" href="${esc(`${site.origin}${target}`)}">
   <title>Redirecting — ${esc(site.name)}</title>
-  <style>body{font:16px/1.5 ui-sans-serif,system-ui,sans-serif;background:#07090b;color:#f4f7fb;margin:0;display:grid;place-items:center;min-height:100vh}main{max-width:34rem;padding:2rem}a{color:#c8ff3d}</style>
+  <style>body{font:16px/1.5 ui-sans-serif,system-ui,sans-serif;background:#0b0c12;color:#eceef3;margin:0;display:grid;place-items:center;min-height:100vh}main{max-width:34rem;padding:2rem}a{color:#7a5cff}</style>
 </head>
 <body>
   <main>
@@ -2074,6 +2065,10 @@ for (const { filename, css } of cssFiles.values()) {
 await writeFile(join(DIST, "assets", "js", jsFile), jsSource, "utf8");
 for (const file of await readdir(join(ASSETS, "fonts"))) {
   await cp(join(ASSETS, "fonts", file), join(DIST, "assets", "fonts", file));
+}
+await mkdir(join(DIST, "assets", "games"), { recursive: true });
+for (const file of await readdir(join(ASSETS, "games"))) {
+  await cp(join(ASSETS, "games", file), join(DIST, "assets", "games", file));
 }
 
 /* Pages last, so each one can name its scoped stylesheet. */

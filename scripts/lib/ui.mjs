@@ -196,6 +196,7 @@ const ICONS = {
   flag: '<path d="M5 21V4"/><path d="M5 5h11l-2 3 2 3H5"/>',
   ban: '<circle cx="12" cy="12" r="8"/><path d="M6.5 6.5l11 11"/>',
   bell: '<path d="M6 9a6 6 0 1112 0c0 4 1.5 5.5 1.5 5.5h-15S6 13 6 9z"/><path d="M10 18.5a2.2 2.2 0 004 0"/>',
+  star: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
 };
 
 export const icon = (name, size = 24, className = "") => {
@@ -316,7 +317,7 @@ export const checkedLine = (checkedAt, ctx, options = {}) => {
   const windowHours = options.freshnessHours || 24;
   const age = hoursBetween(checkedAt, ctx.builtAt);
   const stale = age != null && age > windowHours;
-  return `<span class="checked-line${stale ? " is-stale" : ""}">${icon("clock", 13)} Checked ${esc(fmtDateTime(checkedAt))}</span>${
+  return `<span class="checked-line${stale ? " is-stale" : ""}">${icon("clock", 13)} Updated ${esc(humanAge(checkedAt, ctx.builtAt))}</span>${
     stale ? `<span class="state-tag is-partly" title="The answer is older than this page's freshness window">Stale — checked ${esc(humanAge(checkedAt, ctx.builtAt))}</span>` : ""
   }`;
 };
@@ -329,8 +330,7 @@ const isActive = (href, path) => (href === "/" ? path === "/" : path === href ||
 
 const header = (ctx, path) => {
   const { site, answer } = ctx;
-  const checked = fmtDateTime(answer.checkedAt).replace(" UTC", " UTC");
-  const short = fmtDateTime(answer.checkedAt).slice(11, 16);
+  const checked = fmtDateTime(ctx.lastUpdated || answer.checkedAt).replace(" UTC", " UTC");
   return `<header class="site-header" data-site-header>
     <div class="header-inner">
       <a class="wordmark" href="/" aria-label="${esc(site.name)} home">
@@ -346,16 +346,16 @@ const header = (ctx, path) => {
           .join("")}
       </nav>
       <div class="header-tools">
-        <span class="freshness" title="Answer checked ${esc(checked)}"><span class="live-dot" aria-hidden="true"></span>Checked ${esc(short)} UTC</span>
+        <span class="freshness" title="Answer updated ${esc(checked)}"><span class="live-dot" aria-hidden="true"></span>Updated ${esc(humanAge(ctx.lastUpdated || answer.checkedAt, ctx.builtAt))}</span>
         <details class="theme-switch" data-theme-switch>
           <summary aria-label="Choose color theme" title="Choose color theme">${icon("theme", 18)}</summary>
           <div class="theme-menu" role="group" aria-label="Color theme">
-            <button class="theme-option" type="button" data-theme-choice="dark" aria-pressed="true">Dark <span class="tick" aria-hidden="true"></span></button>
-            <button class="theme-option" type="button" data-theme-choice="light" aria-pressed="false">Light <span class="tick" aria-hidden="true"></span></button>
+            <button class="theme-option" type="button" data-theme-choice="light" aria-pressed="true">Light <span class="tick" aria-hidden="true"></span></button>
+            <button class="theme-option" type="button" data-theme-choice="dark" aria-pressed="false">Dark <span class="tick" aria-hidden="true"></span></button>
             <button class="theme-option" type="button" data-theme-choice="system" aria-pressed="false">System <span class="tick" aria-hidden="true"></span></button>
           </div>
         </details>
-        <a class="button button-primary header-cta" href="/check/">${icon("console", 16)}<span class="cta-long">Check my console</span><span class="cta-short">Check</span></a>
+        <a class="button button-primary header-cta" href="/#check">${icon("console", 16)}<span class="cta-long">Check my console</span><span class="cta-short">Check</span></a>
       </div>
     </div>
   </header>`;
@@ -375,14 +375,14 @@ const footer = (ctx) => {
       </div>
       <div class="footer-meta">
         <nav class="footer-links" aria-label="Footer">
-          <a href="/method/#about">About</a>
+          <a href="/games/">Games</a>
+          <a href="/projects/">Scene</a>
           <a href="/method/">Method</a>
-          <a href="/physical/">Physical</a>
           <a href="/method/#sources">Sources</a>
           <a href="/method/#legal">Legal</a>
-          <a href="/method/#dmca">DMCA</a>
           <a href="/api/status.json">API</a>
           <a href="/feed.xml">RSS</a>
+          <a href="https://github.com/SwitchHack-Community/switchhack" target="_blank" rel="noopener">GitHub</a>
         </nav>
         <p class="footer-build">Built ${esc(fmtDateTime(ctx.builtAt))}<br>${esc(ctx.builtLabel)} · Theme is stored on this device. <a href="/sitemap.xml">Sitemap</a></p>
       </div>
@@ -403,10 +403,10 @@ export const layout = (ctx, options) => {
   const jsonLd = options.jsonLd
     ? `<script type="application/ld+json">${JSON.stringify(options.jsonLd).replace(/</g, "\\u003c")}</script>`
     : "";
-  const themeBoot = `(function(){var d=document.documentElement;try{var p=localStorage.getItem("s2s-theme")||"dark";var m=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches;var t=p==="system"?(m?"light":"dark"):p;if(t!=="light")t="dark";d.dataset.theme=t;d.dataset.themePref=p;d.style.colorScheme=t;}catch(e){}d.classList.add("js");})();`;
+  const themeBoot = `(function(){var d=document.documentElement;try{var p=localStorage.getItem("s2s-theme")||"light";var m=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches;var t=p==="system"?(m?"light":"dark"):p;d.dataset.theme=t;d.dataset.themePref=p;d.style.colorScheme=t;}catch(e){}d.classList.add("js");})();`;
 
   return `<!doctype html>
-<html lang="en" data-theme="dark" data-theme-pref="dark">
+<html lang="en" data-theme="light" data-theme-pref="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -414,7 +414,7 @@ export const layout = (ctx, options) => {
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(canonical)}">
   <meta name="robots" content="${esc(robots)}">
-  <meta name="theme-color" content="#07090b">
+  <meta name="theme-color" content="#ffffff">
   <meta name="color-scheme" content="dark light">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="${esc(site.name)}">
@@ -427,7 +427,7 @@ export const layout = (ctx, options) => {
   <meta name="twitter:image" content="${esc(`${site.origin}/og.svg`)}">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="${esc(site.name)} changelog" href="/feed.xml">
-  <link rel="preload" href="/assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-tight-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${css}">
   <script>${themeBoot}</script>
   ${jsonLd}
@@ -566,8 +566,8 @@ export const ledgerRow = (event, ctx) => {
 
 export const sectionHead = (eyebrow, title, intro, link) => `<div class="band-head">
   <div class="band-head-copy">
-    <p class="mono-label">${esc(eyebrow)}</p>
-    <h2 class="band-title" style="margin-top:10px">${title}</h2>
+    ${eyebrow ? `<p class="mono-label">${esc(eyebrow)}</p>` : ""}
+    <h2 class="band-title"${eyebrow ? ' style="margin-top:10px"' : ""}>${title}</h2>
     ${intro ? `<p class="band-intro">${intro}</p>` : ""}
   </div>
   ${link || ""}

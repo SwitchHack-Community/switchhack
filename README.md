@@ -3,7 +3,7 @@
 **Live:** https://switchhack.com  
 **Repo:** https://github.com/SwitchHack-Community/switchhack
 
-A static, mobile-first answer engine for the Switch 2 scene. Dark by default, one acid-lime accent, generated signal-console art, and a dated source on every answer.
+A static, mobile-first answer engine for the Switch 2 scene. White and dark surfaces, an Inter Tight / Inter type system, game box art, and a dated source on every answer.
 
 This is a clean-room build. All copy, markup, class names, icons, and art were
 written from the specifications kept locally in `docs/cleanroom/`. No reference
@@ -19,7 +19,7 @@ is `docs/PROJECT-STATE.md`.
 .                     the S2 Signal site (this repo)
 data/                 live and editorial site data
 scripts/              build, validate, refresh, link-check
-assets/               source CSS, JS and self-hosted fonts
+assets/               source CSS, JS, self-hosted fonts, and local game box art
 dist/                 generated static output
 docs/                 local-only documentation (gitignored)
   cleanroom/          specs, acceptance, provenance, verification
@@ -59,7 +59,7 @@ No npm dependencies. Node 20+ (this build was made on Node 25). `npm install` is
 - the official Switch 2 firmware version (Nintendo support, with yls8 as fallback);
 - Eglantine wiki compatibility and Eglantine builds;
 - 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything);
-- 73 game rows, with unverified Switch and PC lanes explicitly marked;
+- 73 game rows are collected; the site features the top 20 by popularity, with unverified Switch and PC lanes explicitly marked;
 - `data/source-health.json` and the local-only `docs/source-health.md`;
 - `data/changes.json` from the previous snapshot, only when facts changed.
 
@@ -87,15 +87,11 @@ The intended target is the existing `switchhack.com` domain. This repo is self-c
 dist/
   index.html
   games/index.html
-  games/{slug}/index.html         73 game pages
+  games/{slug}/index.html         20 game pages
   projects/index.html
   projects/{slug}/index.html      8 project pages
-  physical/index.html
-  check/index.html
-  bans/index.html
-  changelog/index.html
   method/index.html
-  {legacy-route}/index.html       8 redirect pages
+  {legacy-route}/index.html       65 redirect pages
   data/*.json
   api/status.json
   badge.svg
@@ -108,8 +104,8 @@ dist/
   assets/fonts/*.woff2
 ```
 
-89 content pages plus 8 legacy redirect pages are generated (97 HTML files in
-total). The build is deterministic apart from `builtAt`: it uses
+32 content pages plus 65 redirect pages (12 legacy routes and 53 removed game
+pages) are generated: 97 HTML files in total. The build is deterministic apart from `builtAt`: it uses
 `SOURCE_DATE_EPOCH` when set, otherwise the current UTC time.
 
 ## Architecture
@@ -123,7 +119,7 @@ total). The build is deterministic apart from `builtAt`: it uses
 
 ## Data
 
-The files in `data/` are the only factual source. The refresh scripts write live facts into them; unknown stays `unknown` or `null`. The `SEED` tag remains visible until the verdict layer is reviewed. `checkedAt` and evidence travel with every answer surface.
+The files in `data/` are the only factual source. The refresh scripts write live facts into them; unknown stays `unknown` or `null`. `checkedAt` and evidence travel with every answer surface.
 
 The configured origin is `https://switchhack.com` in `data/site.json`.
 Canonicals, `api/status.json`, `badge.svg`, `feed.xml`, `sitemap.xml` and
@@ -140,7 +136,7 @@ Canonicals, `api/status.json`, `badge.svg`, `feed.xml`, `sitemap.xml` and
 
 ## Fonts
 
-Space Grotesk, Inter, and IBM Plex Mono are self-hosted Latin WOFF2 subsets under `assets/fonts/`. Sources and OFL 1.1 licenses are listed in `assets/fonts/README.md`.
+Inter Tight and Inter are self-hosted Latin WOFF2 subsets under `assets/fonts/`. Sources and OFL 1.1 licenses are listed in `assets/fonts/README.md`.
 
 ## Audit
 

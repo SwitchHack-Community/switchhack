@@ -90,7 +90,7 @@ safe("theme", () => {
   const media = window.matchMedia("(prefers-color-scheme: light)");
 
   const apply = (preference) => {
-    const pref = ["dark", "light", "system"].includes(preference) ? preference : "dark";
+    const pref = ["dark", "light", "system"].includes(preference) ? preference : "light";
     const resolved = pref === "system" ? (media.matches ? "light" : "dark") : pref;
     html.dataset.theme = resolved;
     html.dataset.themePref = pref;
@@ -100,11 +100,11 @@ safe("theme", () => {
     });
   };
 
-  let stored = "dark";
+  let stored = "light";
   try {
-    stored = window.localStorage.getItem("s2s-theme") || "dark";
+    stored = window.localStorage.getItem("s2s-theme") || "light";
   } catch (error) {
-    stored = "dark";
+    stored = "light";
   }
   apply(stored);
 
@@ -425,7 +425,7 @@ safe("games-index", () => {
     year: qsa("[data-filter='year']", form),
   };
 
-  const defaults = { q: "", sw: "all", pc: "all", ph: "all", year: "all", sort: "checked", view: "" };
+  const defaults = { q: "", sw: "all", pc: "all", ph: "all", year: "all", sort: "popular", view: "cards" };
   const params = new URLSearchParams(window.location.search);
   const state = { ...defaults };
 
@@ -434,7 +434,7 @@ safe("games-index", () => {
     if (value) state[key] = value;
   });
 
-  if (!state.view) state.view = window.matchMedia("(max-width: 720px)").matches ? "cards" : "rows";
+  if (!state.view) state.view = "cards";
 
   input.value = state.q;
 
@@ -470,12 +470,8 @@ safe("games-index", () => {
   const sortRows = () => {
     const sorted = rows.slice().sort((a, b) => {
       if (state.sort === "name") return a.dataset.name.localeCompare(b.dataset.name);
-      if (state.sort === "year") {
-        const yearDiff = Number(b.dataset.year) - Number(a.dataset.year);
-        return yearDiff || a.dataset.name.localeCompare(b.dataset.name);
-      }
-      const checked = String(b.dataset.checked).localeCompare(String(a.dataset.checked));
-      return checked || a.dataset.name.localeCompare(b.dataset.name);
+      const salesDiff = Number(b.dataset.sales || 0) - Number(a.dataset.sales || 0);
+      return salesDiff || a.dataset.name.localeCompare(b.dataset.name);
     });
     sorted.forEach((row) => table.appendChild(row));
   };
@@ -558,7 +554,7 @@ safe("games-index", () => {
 
   qsa("[data-clear-games]", form).forEach((button) => {
     button.addEventListener("click", () => {
-      Object.assign(state, { q: "", sw: "all", pc: "all", ph: "all", year: "all", sort: "checked" });
+      Object.assign(state, { q: "", sw: "all", pc: "all", ph: "all", year: "all", sort: "popular" });
       input.value = "";
       apply();
       input.focus();
@@ -891,6 +887,43 @@ safe("copy", () => {
       }
     });
   });
+});
+
+/* -------------------------------------------------------------------------
+   Social proof: live Discord presence and GitHub stars
+   ------------------------------------------------------------------------- */
+
+safe("social-proof", () => {
+  const watchPill = qs("[data-watching-pill]");
+  const watchCount = qs("[data-watching-count]");
+  if (watchPill && watchCount) {
+    fetch("https://discord.com/api/v9/invites/switch2hacks?with_counts=true", { cache: "no-store" })
+      .then((response) => (response.ok ? response.json() : null))
+      .then((data) => {
+        const online = Number(data && data.approximate_presence_count);
+        if (Number.isFinite(online) && online > 0) {
+          watchCount.textContent = `${online.toLocaleString("en-US")} watching now`;
+          watchPill.hidden = false;
+        }
+      })
+      .catch(() => {});
+  }
+
+  const starCount = qs("[data-github-stars]");
+  if (starCount) {
+    fetch("https://api.github.com/repos/SwitchHack-Community/switchhack", {
+      headers: { Accept: "application/vnd.github+json" },
+    })
+      .then((response) => (response.ok ? response.json() : null))
+      .then((data) => {
+        const stars = Number(data && data.stargazers_count);
+        if (Number.isFinite(stars) && stars > 0) {
+          starCount.textContent = stars.toLocaleString("en-US");
+          starCount.hidden = false;
+        }
+      })
+      .catch(() => {});
+  }
 });
 
 /* -------------------------------------------------------------------------
