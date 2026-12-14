@@ -59,6 +59,8 @@ export const runProjects = async () => {
 
   for (const project of projects) {
     const before = JSON.stringify({ latest: project.latest, momentum: project.momentum });
+    const beforeLatest = { ...project.latest };
+    const beforeStage = project.stage;
     const repoUrl = project.host === "gitlab" ? `https://gitlab.com/${project.repo}` : `https://github.com/${project.repo}`;
     const releasesUrl = `${repoUrl}/releases`;
 
@@ -146,12 +148,16 @@ export const runProjects = async () => {
     }
 
     const after = JSON.stringify({ latest: project.latest, momentum: project.momentum });
-    if (before !== after) {
-      changed = true;
+    if (before !== after) changed = true;
+    const releaseChanged =
+      beforeLatest.version !== project.latest.version ||
+      beforeLatest.publishedOn !== project.latest.publishedOn ||
+      beforeStage !== project.stage;
+    if (releaseChanged) {
       review.push({
         kind: "project",
         title: `${project.name} changed`,
-        detail: `Latest ${project.latest.version} (${project.latest.publishedOn}); ${project.momentum.stars} stars; last commit ${project.momentum.lastCommit}.`,
+        detail: `Latest ${project.latest.version} (${project.latest.publishedOn}); stage ${project.stage}; ${project.momentum.stars} stars; last commit ${project.momentum.lastCommit}.`,
         url: releasesUrl,
       });
     }
