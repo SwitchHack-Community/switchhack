@@ -1,4 +1,4 @@
-import { logStep, nowIso, snapshotData, writeReview } from "../lib/refresh-utils.mjs";
+import { logStep, nowIso, readJson, snapshotData, writeReview } from "../lib/refresh-utils.mjs";
 import { runProjects } from "./projects.mjs";
 import { runFirmware } from "./firmware.mjs";
 import { runGames } from "./games.mjs";
@@ -44,6 +44,19 @@ const main = async () => {
       if (!only) process.exitCode = 1;
     }
     logStep(`${name} done in ${Date.now() - startedStep}ms`);
+  }
+
+  const answer = await readJson("answer").catch(() => null);
+  if (answer?.checkedAt) {
+    const ageHours = (Date.now() - Date.parse(answer.checkedAt)) / 3600000;
+    if (Number.isFinite(ageHours) && ageHours > 7 * 24) {
+      review.push({
+        kind: "answer",
+        title: `Homepage answer is ${Math.round(ageHours / 24)} days old`,
+        detail: "Re-check the verdict, update answer.json with a dated source, then rebuild.",
+        url: "/",
+      });
+    }
   }
 
   await writeReview(review.filter((item) => item.kind !== "source"));
