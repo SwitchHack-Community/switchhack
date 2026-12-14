@@ -1353,6 +1353,46 @@ a {
   margin-top: 26px;
 }
 
+.answer-index {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.answer-index-item {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  min-height: 58px;
+  padding: 11px 14px 12px;
+  border-left: 1px solid var(--line);
+  text-decoration: none;
+  transition: background 140ms ease-out;
+}
+.answer-index-item:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+.answer-index-item:hover {
+  background: color-mix(in srgb, var(--panel-3) 42%, transparent);
+}
+.ai-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.ai-value {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+}
+
 .signal-panel {
   position: relative;
   z-index: 1;
@@ -4197,6 +4237,16 @@ a {
   }
   .signal-panel {
     margin-top: 6px;
+  }
+  .answer-index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .answer-index-item:nth-child(odd) {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .answer-index-item:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
   }
   .art-orbits {
     width: 110%;

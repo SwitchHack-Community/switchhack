@@ -89,6 +89,7 @@ The verifier did not copy code into the build. All checks below were run against
 | Fonts loaded (display/body/mono) | **PASS** on all 19 |
 | Home answer above fold at 390/768/1440 | **PASS** |
 | Home primary action above fold at 390/768/1440 | **PASS** |
+| Five-question answer index above fold at 390 | **PASS** — verdict + console, scene, bans, games values |
 | One `h1` per page | **PASS** |
 | Skip link first | **PASS** |
 | `aria-pressed` on firmware choices | **PASS** |
@@ -107,7 +108,7 @@ Run against an already-running headless Chrome over CDP (the one-shot launcher i
 
 | Page | Performance | Accessibility | Best practices | SEO | LCP | CLS |
 |---|---:|---:|---:|---:|---:|---:|
-| Home mobile | **100** | **100** | **100** | **100** | **1.4 s** | **0** |
+| Home mobile (final run) | **99** | **100** | **100** | **100** | **1.2 s** | **0** |
 | Mario Kart World game page mobile | **100** | **100** | **100** | **100** | **1.2 s** | **0** |
 
 Payloads:
@@ -157,7 +158,8 @@ What matches the feel:
 - compact mono labels, thin rules, generous whitespace;
 - a progress language with meters and stage markers;
 - dated change feed and evidence panels;
-- a clear above-the-fold answer at every width.
+- a clear above-the-fold answer at every width;
+- a compact answer index that puts the console, scene, ban and game answers in the first viewport.
 
 Intentional differences:
 
@@ -190,7 +192,7 @@ No visual regression was found that would break the answer path, mobile layout, 
 | Visual | No horizontal scroll at 390 | **PASS** |
 | Visual | Answer above fold at 390 | **PASS** |
 | Visual | No clone names/SVG paths | **PASS** |
-| Performance | Lighthouse mobile ≥90 | **PASS** (100 home, 100 game) |
+| Performance | Lighthouse mobile ≥90 | **PASS** (99 home, 100 game) |
 | Accessibility | Lighthouse accessibility 100 | **PASS** |
 | Data | `npm run validate` | **PASS** |
 

@@ -74,6 +74,6 @@ Space Grotesk, Inter, and IBM Plex Mono are self-hosted Latin WOFF2 subsets unde
 
 `.audit/` contains headless-Chrome screenshots at 390×844, 768×1024, and 1440×900 for the home, game, scene, and check pages, plus a light-mode capture. `.audit/behavior.mjs` exercises hash preselection, deep links, search, filters, empty states, theme persistence, and the failed-index fallback. `.audit/audit.mjs` captures layout metrics and screenshots.
 
-The latest Lighthouse runs (desktop Chrome launched headlessly, Lighthouse connected over CDP) scored **100 performance, 100 accessibility, 100 best practices, 100 SEO** on the mobile home page (LCP 1.4 s, CLS 0) and on the mobile game page (LCP 1.2 s, CLS 0). The earlier one-shot `npx lighthouse` launcher was flaky in this environment; connecting to an already-running headless Chrome was stable.
+The latest Lighthouse runs (desktop Chrome launched headlessly, Lighthouse connected over CDP) scored **99 performance, 100 accessibility, 100 best practices, 100 SEO** on the mobile home page (LCP 1.2 s, CLS 0) and **100 / 100 / 100 / 100** on the mobile game page (LCP 1.2 s, CLS 0). The earlier one-shot `npx lighthouse` launcher was flaky in this environment; connecting to an already-running headless Chrome was stable.
 
 The independent acceptance pass and intentional differences are recorded in `CLEANROOM-VERIFICATION.md`.

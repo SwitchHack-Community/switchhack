@@ -254,6 +254,8 @@ const firmwareGroup = (options = {}) => {
 const topProjects = projectsSorted.slice(0, 5);
 const homeChanges = changesSorted.slice(0, 8);
 const latestBans = bansSorted.slice(0, 2);
+const activeBans = bans.filter((event) => event.state === "active").length;
+const leadProject = projectsSorted.find((project) => project.slug === "kaihen") || topProjects[0];
 const popularSlugs = [
   "mario-kart-world",
   "donkey-kong-bananza",
@@ -297,6 +299,24 @@ const homeBody = `<div class="page-shell">
         <a class="button button-primary" href="/check/">${icon("console", 17)} Check my console</a>
         <a class="button button-secondary" href="/projects/">See what works ${icon("arrow", 17)}</a>
       </div>
+      <nav class="answer-index" aria-label="Answers at a glance">
+        <a class="answer-index-item" href="#check">
+          <span class="ai-label">My console</span>
+          <span class="ai-value">${esc(answer.bestFirmware)} = yes</span>
+        </a>
+        <a class="answer-index-item" href="/projects/">
+          <span class="ai-label">Scene progress</span>
+          <span class="ai-value">${esc(leadProject ? `${leadProject.name} · ${leadProject.score}/100` : "8 projects")}</span>
+        </a>
+        <a class="answer-index-item" href="/bans/">
+          <span class="ai-label">Bans</span>
+          <span class="ai-value">${esc(activeBans ? `${activeBans} active report${activeBans === 1 ? "" : "s"}` : "No active wave")}</span>
+        </a>
+        <a class="answer-index-item" href="/games/">
+          <span class="ai-label">Games</span>
+          <span class="ai-value">${games.length} with two lanes</span>
+        </a>
+      </nav>
     </div>
     <aside class="signal-panel" aria-label="Quick facts">
       <div class="signal-panel-head">
