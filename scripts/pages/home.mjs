@@ -5,19 +5,13 @@ import { CONSOLE_STAGES, LABELS, MILESTONES, PC_KINDS, PC_STAGES, day, gameCard,
 /* ---------------------------------------------------------------- hero */
 
 const GITHUB_MARK = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>`;
-const DISCORD_MARK = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.545 2.907a13.2 13.2 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.2 12.2 0 0 0-3.658 0 8 8 0 0 0-.412-.833.05.05 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.04.04 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032q.003.022.021.037a13.3 13.3 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019q.463-.63.818-1.329a.05.05 0 0 0-.01-.059l-.018-.011a9 9 0 0 1-1.248-.595.05.05 0 0 1-.02-.066l.015-.019q.127-.095.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.05.05 0 0 1 .053.007q.121.1.248.195a.05.05 0 0 1-.004.085 8 8 0 0 1-1.249.594.05.05 0 0 0-.03.03.05.05 0 0 0 .003.041c.24.465.515.909.817 1.329a.05.05 0 0 0 .056.019 13.2 13.2 0 0 0 4.001-2.02.05.05 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.03.03 0 0 0-.02-.019m-8.198 7.307c-.789 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612m5.316 0c-.788 0-1.438-.724-1.438-1.612s.637-1.613 1.438-1.613c.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612"/></svg>`;
 const STAR = `<svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.1 4.5 4.9.6-3.6 3.4 1 4.9L8 11.9l-4.4 2.4 1-4.9L1 6l4.9-.6z"/></svg>`;
 
-/*
- * The Discord pill appears once site.json has a "discord" invite link. `npm run dev`
- * previews it and a sample visitor count; a normal build never shows a made-up number.
- */
-const pills = ({ site, preview }) => {
-  const discord = site.discord || (preview ? "#" : "");
+/* `npm run dev` previews a sample visitor count; a normal build never shows a made-up number. */
+const pills = ({ preview }) => {
   return `<div class="pills">
   ${preview ? `<span class="pl live"><i></i>1,014 watching now</span>` : ""}
   <a class="pl gp" href="${REPO_URL}">${GITHUB_MARK}<span>Star on GitHub</span>${STAR}</a>
-  ${discord ? `<a class="pl dc" href="${esc(discord)}">${DISCORD_MARK}<span>Follow on Discord</span></a>` : ""}
 </div>`;
 };
 
@@ -32,14 +26,23 @@ const plain = (text) =>
     .trim();
 
 /* The hero card follows the pulse when one exists. The hand-picked news item
-   moves into "More news" instead of disappearing. */
-const heroStory = ({ news, pulse }) => {
+   moves into "More news" instead of disappearing. A matched project links to
+   its official site and shows its logo when one is available. */
+const heroStory = ({ news, pulse, projectsSorted = [], icons = new Set() }) => {
   const lead = pulse?.lead;
   const sample = lead?.sample;
   if (sample) {
-    return `<a class="nw" href="${esc(sample.url)}">
+    const project =
+      lead.match?.type === "project" ? projectsSorted.find((item) => item.slug === lead.match.slug) : null;
+    const href = project?.website || project?.repoUrl || sample.url;
+    const logo = project && icons.has(project.slug) ? `/assets/projects/${esc(project.slug)}.png` : null;
+    return `<a class="nw" href="${esc(href)}">
       <span class="nwh">Latest news<time datetime="${esc(sample.date)}">${day(sample.date)}</time></span>
-      <span class="nwa"><b>${fmtNumber(lead.mentions)}</b><span>posts about ${esc(lead.name)} this month</span></span>
+      ${
+        logo
+          ? `<img class="nw-logo" src="${logo}" alt="${esc(project.name)} logo" width="512" height="288">`
+          : `<span class="nwa"><b>${fmtNumber(lead.mentions)}</b><span>posts about ${esc(lead.name)} this month</span></span>`
+      }
       <strong>${esc(plain(sample.title))}</strong>
       <span class="nwp">${esc(sample.where)} · ${fmtNumber(sample.score)} upvotes · ${fmtNumber(sample.comments)} comments</span>
     </a>`;
@@ -52,19 +55,19 @@ const heroStory = ({ news, pulse }) => {
     </a>`;
 };
 
-const hero = ({ site, answer, news, pulse, preview }) => {
+const hero = ({ answer, news, pulse, preview, projectsSorted, icons }) => {
   const leadPage = pulse?.lead?.match?.href;
   const scene = leadPage ? ` · <a href="${esc(leadPage)}">Scene: ${esc(pulse.lead.name)}</a>` : "";
   return `<section class="hero" aria-labelledby="home-h1">
   <video class="art" autoplay muted loop playsinline poster="/assets/hero/desk.jpg" aria-hidden="true"><source src="/assets/hero/desk.mp4" type="video/mp4"></video>
   <div class="hg">
     <div>
-      ${pills({ site, preview })}
+      ${pills({ preview })}
       <h1 id="home-h1">Is the Switch&nbsp;2 hacked yet? <em>${esc(LABELS[answer.state] || answer.state)}.</em></h1>
       <p class="lead">${esc(answer.headline)}</p>
       <p class="upd">Updated ${day(answer.checkedAt)} from <a href="/method/#sources">${answer.evidence.length} sources</a>${scene}</p>
     </div>
-    ${heroStory({ news, pulse })}
+    ${heroStory({ news, pulse, projectsSorted, icons })}
   </div>
 </section>`;
 };

@@ -344,6 +344,7 @@ const buildDiscord = (discords) => {
       return {
         name: server.name,
         note: server.note || "",
+        logo: server.logo || null,
         invite: server.invite || null,
         members: Number(server.members || 0),
         online: Number(server.online || 0),

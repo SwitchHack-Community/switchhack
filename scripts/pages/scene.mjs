@@ -151,9 +151,16 @@ const list = (items) => `<ul class="dots">${items.map((item) => `<li>${esc(item[
 
 export const projectPage = ({ changesSorted, icons }, project) => {
   const path = `/projects/${project.slug}/`;
-  const host = project.host === "gitlab" ? "GitLab" : project.host === "community" ? "Community" : "GitHub";
+  const host = project.host === "gitlab" ? "GitLab" : project.host === "community" ? "Community" : project.host === "website" ? "Website" : "GitHub";
   const repo = project.repoUrl || (project.repo ? `https://${host.toLowerCase()}.com/${project.repo}` : "/projects/");
-  const cta = project.repoStatus === "moved" ? "See the project list" : project.host === "community" ? "Open source thread" : `Open on ${host}`;
+  const cta =
+    project.repoStatus === "moved"
+      ? "See the project list"
+      : project.host === "community"
+        ? "Open source thread"
+        : project.host === "website"
+          ? "Open website"
+          : `Open on ${host}`;
   const claims = (project.claims || []).map((claim) => claim.text);
   const release = { date: project.latest.publishedOn, title: `${project.name} ${version(project)} is out`, detail: "" };
   const news = [

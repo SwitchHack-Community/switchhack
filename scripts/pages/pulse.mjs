@@ -17,7 +17,11 @@ const initials = (name) => {
 
 const room = (item) => {
   const trend = Math.abs(item.change7d || 0) >= 0.005 ? `${item.change7d > 0 ? "+" : ""}${(item.change7d * 100).toFixed(1)}% this week` : "";
-  const body = `<span class="rmi" aria-hidden="true">${esc(initials(item.name))}</span>
+  const body = `${
+    item.logo
+      ? `<img class="rmi rmi-logo" src="${esc(item.logo)}" alt="" width="52" height="52" loading="lazy">`
+      : `<span class="rmi" aria-hidden="true">${esc(initials(item.name))}</span>`
+  }
     <span class="rmb"><strong>${esc(item.name)}</strong>${item.note ? `<small>${esc(item.note)}</small>` : ""}</span>
     <span class="rmc"><span title="${fmtNumber(item.members)} members"><b>${compact(item.members)}</b> members</span><span class="rmo" title="${fmtNumber(item.online)} online"><i aria-hidden="true"></i><b>${compact(item.online)}</b> online</span>${trend ? `<span>${trend}</span>` : ""}</span>`;
   return item.invite
