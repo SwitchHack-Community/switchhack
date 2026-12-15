@@ -396,6 +396,20 @@ else
 if (!isArray(pulse.hot)) fail("pulse.hot must be an array");
 else pulse.hot.forEach((post, index) => checkPulseSample(post, `pulse.hot[${index}]`));
 
+if (pulse.pcGames !== undefined) {
+  if (!isArray(pulse.pcGames)) fail("pulse.pcGames must be an array");
+  else
+    pulse.pcGames.forEach((game, index) => {
+      const where = `pulse.pcGames[${index}]`;
+      ["slug", "name", "signal"].forEach((field) => requireField(game, field, where));
+      ["mentions", "works", "issues", "asks"].forEach((field) => {
+        if (!isNumber(game[field])) fail(`${where}: ${field} must be a number`);
+      });
+      if (!isArray(game.samples)) fail(`${where}: samples must be an array`);
+      else game.samples.forEach((sample, sampleIndex) => checkPulseSample(sample, `${where}.samples[${sampleIndex}]`));
+    });
+}
+
 if (!isArray(pulse.blindSpots)) fail("pulse.blindSpots must be an array");
 else
   pulse.blindSpots.forEach((spot, index) => {

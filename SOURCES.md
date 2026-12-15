@@ -24,7 +24,8 @@ Last audit: **41 endpoints · 36 cited in data · 33 cited and live · 2 gated �
 | `community` | r/switch2hacks, r/SwitchPirates2, r/SwitchHacks | `community.json` | community reports (tier 2) + thread bodies/replies, via local Chrome |
 | `gbatemp` | GBAtemp Switch 2 forum | `gbatemp.json` | forum thread index (tier 1), via local Chrome |
 | `discords` | Discord public invite API | `discords.json` | member/online pulse for 6 server rooms (tier 2) |
-| `pulse` | `community.json`, `gbatemp.json`, `discords.json` | `pulse.json` | interpreted topics, hot threads, untracked tools, room counts (tier 2) |
+| `pulse` | `community.json`, `gbatemp.json`, `discords.json` | `pulse.json` | interpreted topics, hot threads, untracked tools, PC game signals, room counts (tier 2) |
+| `pcLane` | `pulse.json` PC signal, `projects.json` | `games.json` PC lane | fills an unknown PC lane only when a strong public report cluster exists (tier 2) |
 | `discoveries` | GitHub/GitLab links in community posts | `discoveries.json` + `projects.json` | new repos (tier 0 after verification) |
 | `art` | Nintendo Store search + product pages | `assets/games/*.jpg`, `art.json` | official box art (tier 1) |
 | `sources` | `sources.json` registry | `source-health.json` | probes every registered URL |
@@ -94,7 +95,10 @@ beside them.
    listed as **blind spots** on the Scene page and opened as `signal` review items.
 3. **Physical lists have a single source each.** Both pages are scraped with a 6 h
    cache; a layout change breaks parsing and only the last-good copy survives.
-4. **PC lane has one wiki.** NX2 Compat data is cited but not ingested.
+4. **PC lane has one wiki plus community reports.** Eglantine is the tier-1
+   source. Recomp and community PC results are tier 2 and fill a lane only when
+   the pulse sees at least two working PC reports; a known tier-1 result is never
+   overwritten. The Ocarina of Time recomp was the first case.
 5. **The ban ledger is editorial.** It is not scraped; GBAtemp RSS could feed
    discovery candidates.
 6. **`projects.json` hard-codes repos.** A moved repo silently 404s until the

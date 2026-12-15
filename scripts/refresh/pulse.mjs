@@ -312,6 +312,23 @@ const buildTools = (community, entities) => {
     .sort((a, b) => b.mentions - a.mentions);
 };
 
+/* ------------------------------------------------------------------ pc games */
+
+const buildPcGames = (community) =>
+  (community?.games || [])
+    .filter((game) => game.pc && game.pc.mentions > 0)
+    .map((game) => ({
+      slug: game.slug,
+      name: game.name,
+      signal: game.pc.signal,
+      mentions: game.pc.mentions,
+      works: game.pc.works,
+      issues: game.pc.issues,
+      asks: game.pc.asks,
+      samples: game.pc.samples || [],
+    }))
+    .sort((a, b) => b.works - a.works || b.mentions - a.mentions || a.name.localeCompare(b.name));
+
 /* ------------------------------------------------------------------ discord */
 
 const buildDiscord = (discords) => {
@@ -423,6 +440,7 @@ export const runPulse = async () => {
   const topics = hasCommunity ? buildTopics(posts, entities, since) : previous?.topics || [];
   const hot = hasCommunity ? buildHot(posts, topics.filter((topic) => topic.mentions >= 1), since) : previous?.hot || [];
   const tools = hasCommunity ? buildTools(community, entities) : previous?.tools || [];
+  const pcGames = hasCommunity ? buildPcGames(community) : previous?.pcGames || [];
   const threads = hasGbatemp ? buildThreads(gbatemp) : previous?.threads || [];
   const discord = buildDiscord(discords) || previous?.discord || null;
   const blindSpots = hasCommunity ? blindSpotsOf(topics.slice(0, MAX_TOPICS), tools) : previous?.blindSpots || [];
@@ -460,6 +478,7 @@ export const runPulse = async () => {
     topics: topics.slice(0, MAX_TOPICS),
     hot,
     tools,
+    pcGames,
     blindSpots,
     threads,
     discord,
@@ -467,7 +486,7 @@ export const runPulse = async () => {
 
   const wrote = await writeJsonIfChanged("pulse", doc);
   logStep(
-    `pulse: ${topics.length} topics, ${hot.length} hot posts, ${blindSpots.length} blind spots` +
+    `pulse: ${topics.length} topics, ${hot.length} hot posts, ${pcGames.length} PC game signal(s), ${blindSpots.length} blind spots` +
       `${wrote ? "" : " (unchanged)"}`
   );
 

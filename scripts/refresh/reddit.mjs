@@ -50,9 +50,12 @@ const USER_AGENT = "SwitchHack/1.0 (+https://switchhack.com; community signal)";
 
 
 const WORKS_RE =
-  /\b(works?|working|runs?|running|playable|boots?|launches|launch(es|ed)?|stable|perfect|confirmed|tested (?:and )?working)\b/i;
+  /\b(works?|working|runs?|running|playable|playing|boots?|launches|launch(es|ed)?|stable|perfect|confirmed|tested (?:and )?working)\b/i;
 const ISSUES_RE =
   /\b(crash(es|ed|ing)?|freez(e|es|ing)|stuck|black screen|soft ?lock|broken|fails?|failing|trouble|problems?|issues?|only boots?|do(?:es)? not work|don'?t work|doesn'?t (?:work|boot|launch|run|load)|won'?t (?:boot|launch|run|work|load)|not working|never (?:works?|boots?)|unplayable|stutter(s|ing)?|corrupt(s|ed)?)\b/i;
+/* A post is about the PC lane when it names the PC/recomp/emulator path. */
+const PC_RE =
+  /\b(pc|steam(?: ?deck)?|windows|linux|recomp(?:s|iled|ilation)?|emulat(?:e|es|ed|or|ors|ion)|vulkan|raytrac(?:ing|ed)?|rtx|gpu|longshot|mod loader|modding tools)\b/i;
 
 const pageUrl = (id, sub) => `https://www.reddit.com/r/${sub}/comments/${String(id).replace(/^t3_/, "")}/`;
 
@@ -256,7 +259,9 @@ const buildIndex = (games) => {
     index.push({
       slug: game.slug,
       name: game.name,
-      keys: [...keys].filter((key) => key.split(" ").length > 1 || key.length > 4),
+      /* Short scene aliases (oot, mkw, sf6, mp4) are real words in their own
+         right; the matcher already requires a word boundary on both sides. */
+      keys: [...keys].filter((key) => key.split(" ").length > 1 || key.length >= 3),
     });
   }
   return index;
@@ -481,7 +486,20 @@ export const runReddit = async () => {
 
       const entry =
         bySlug.get(game.slug) ||
-        { slug: game.slug, name: game.name, mentions: 0, works: 0, issues: 0, asks: 0, posts: [] };
+        {
+          slug: game.slug,
+          name: game.name,
+          mentions: 0,
+          works: 0,
+          issues: 0,
+          asks: 0,
+          posts: [],
+          pcMentions: 0,
+          pcWorks: 0,
+          pcIssues: 0,
+          pcAsks: 0,
+          pcPosts: [],
+        };
       entry.mentions += 1;
 
       const discussion =
@@ -489,26 +507,46 @@ export const runReddit = async () => {
       const snippets = [via === "title" ? post.title : "", bodySnippet, discussion].filter(Boolean);
       const verdict = isQuestion && !post.body && !(post.topReplies || []).length ? "asked" : classify(snippets);
 
-      if (verdict === "works") entry.works += 1;
-      else if (verdict === "issues") entry.issues += 1;
-      else if (verdict === "mixed") {
+      /* The same post can describe the console lane or the PC lane. Keep a
+         separate count for PC/recomp/emulator language so a PC verdict can be
+         written without treating every console report as a PC result. */
+      const isPc = PC_RE.test(snippets.join(" "));
+      if (isPc) entry.pcMentions += 1;
+
+      if (verdict === "works") {
+        entry.works += 1;
+        if (isPc) entry.pcWorks += 1;
+      } else if (verdict === "issues") {
+        entry.issues += 1;
+        if (isPc) entry.pcIssues += 1;
+      } else if (verdict === "mixed") {
         entry.works += 1;
         entry.issues += 1;
-      } else entry.asks += 1;
-
-      if (verdict !== "asked" || entry.posts.length < 2) {
-        const quotePattern = verdict === "issues" ? ISSUES_RE : WORKS_RE;
-        const quote = (snippets.find((snippet) => quotePattern.test(snippet)) || snippets[0] || "").slice(0, 240);
-        entry.posts.push({
-          id: post.id,
-          title: post.title.slice(0, 140),
-          url: post.url,
-          createdAt: post.createdAt,
-          score: post.score,
-          verdict,
-          quote,
-        });
+        if (isPc) {
+          entry.pcWorks += 1;
+          entry.pcIssues += 1;
+        }
+      } else {
+        entry.asks += 1;
+        if (isPc) entry.pcAsks += 1;
       }
+
+      const quotePattern = verdict === "issues" ? ISSUES_RE : WORKS_RE;
+      /* For a PC post, prefer the snippet that actually carries a frame rate.
+         The verdict quote can otherwise be a reply that says nothing about it. */
+      const fpsSnippet = isPc ? snippets.find((snippet) => /\d+\s*fps/i.test(snippet)) : null;
+      const quote = (fpsSnippet || snippets.find((snippet) => quotePattern.test(snippet)) || snippets[0] || "").slice(0, 240);
+      const sample = {
+        id: post.id,
+        title: post.title.slice(0, 140),
+        url: post.url,
+        createdAt: post.createdAt,
+        score: post.score,
+        verdict,
+        quote,
+      };
+      if (verdict !== "asked" || entry.posts.length < 2) entry.posts.push(sample);
+      if (isPc && (verdict !== "asked" || entry.pcPosts.length < 2)) entry.pcPosts.push(sample);
       bySlug.set(game.slug, entry);
     }
   }
@@ -516,8 +554,22 @@ export const runReddit = async () => {
   const gameSignals = [...bySlug.values()]
     .map((entry) => {
       entry.posts.sort((a, b) => b.score - a.score || Date.parse(b.createdAt) - Date.parse(a.createdAt));
+      entry.pcPosts.sort((a, b) => b.score - a.score || Date.parse(b.createdAt) - Date.parse(a.createdAt));
       const latest = entry.posts.reduce((newest, post) => (!newest || post.createdAt > newest ? post.createdAt : newest), null);
       const issuesOnly = entry.posts.filter((post) => post.verdict === "issues");
+      const pc = {
+        signal: signalFor({
+          works: entry.pcWorks,
+          issues: entry.pcIssues,
+          asks: entry.pcAsks,
+          mentions: entry.pcMentions,
+        }),
+        mentions: entry.pcMentions,
+        works: entry.pcWorks,
+        issues: entry.pcIssues,
+        asks: entry.pcAsks,
+        samples: entry.pcPosts.slice(0, MAX_SAMPLES),
+      };
       return {
         slug: entry.slug,
         name: entry.name,
@@ -529,6 +581,7 @@ export const runReddit = async () => {
         lastSeen: latest,
         samples: entry.posts.slice(0, MAX_SAMPLES),
         issueSample: issuesOnly[0] || null,
+        pc,
       };
     })
     .sort((a, b) => b.mentions - a.mentions || a.name.localeCompare(b.name));

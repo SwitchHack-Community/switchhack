@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "Optional comma-separated steps: projects,downloads,pulse,firmware,games,physical,emulation,sources,changes"
+        description: "Optional comma-separated steps: projects,downloads,pulse,pcLane,firmware,games,physical,emulation,sources,changes"
         required: false
         default: ""
 

@@ -10,6 +10,7 @@ import { runGbatemp } from "./gbatemp.mjs";
 import { runDiscords } from "./discords.mjs";
 import { runDiscoveries } from "./discoveries.mjs";
 import { runPulse } from "./pulse.mjs";
+import { runPcLane } from "./pc-lane.mjs";
 import { runArt } from "./art.mjs";
 import { runSources } from "./sources.mjs";
 import { runChanges } from "./changes.mjs";
@@ -27,6 +28,7 @@ const steps = [
   ["discords", runDiscords],
   ["discoveries", runDiscoveries],
   ["pulse", runPulse],
+  ["pcLane", runPcLane],
   ["art", runArt],
   ["sources", runSources],
   /* After discoveries, so projects it adds are counted the same day. */
