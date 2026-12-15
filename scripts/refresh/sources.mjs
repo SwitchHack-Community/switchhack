@@ -68,7 +68,7 @@ export const runSources = async () => {
 
     if (!ok && !blocked && source.tier === 0) {
       review.push({
-        kind: "source",
+        kind: "source", refreshFailed: true,
         title: `Tier 0 source failed: ${source.name}`,
         detail: `${source.url} — ${error || `HTTP ${status}`}`,
         url: source.url,

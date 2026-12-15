@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:11:56Z",
+  "updatedAt": "2026-12-15T20:41:22Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -17,7 +17,7 @@
       "repo": "https://github.com/superzeldalink/nx2-over-civ7",
       "tier": 0,
       "status": 200,
-      "rows": 6
+      "rows": 7
     },
     {
       "id": "kanso",
@@ -26,18 +26,18 @@
       "repo": "https://github.com/v0lumehi/kanso",
       "tier": 0,
       "status": 200,
-      "rows": 23
+      "rows": 26
     }
   ],
   "counts": {
-    "rows": 85,
+    "rows": 89,
     "bySource": {
       "n-launcher": 56,
-      "nx2-over-civ7": 6,
-      "kanso": 23
+      "nx2-over-civ7": 7,
+      "kanso": 26
     },
     "matched": 0,
-    "yes": 80,
+    "yes": 84,
     "partly": 0,
     "no": 5
   },
@@ -608,7 +608,7 @@
       "format": "",
       "status": "Plays. HDR confirmed by the tester. Humming works with the console's microphone. One soft lock was seen in a 14-minute run (Hyrule Castle, after Impa left); after reloading it was fine. With the memory table from before 2026-12-15 the game closed a few seconds after the Weird Egg hatched at Hyrule Castle; the table now has a larger texture pool and the hatch passes (run prepare.py again).",
       "version": "",
-      "notes": "memory table, texhalf, nowait, mic, nofit",
+      "notes": "memory table, texhalf, nowait, mic, nofit, noheaps",
       "state": "yes",
       "source": "nx2-over-civ7"
     },
@@ -653,6 +653,16 @@
       "source": "nx2-over-civ7"
     },
     {
+      "title": "Splatoon Raiders",
+      "lane": "switch2",
+      "format": "",
+      "status": "Plays with the game loader of nx2-flow civ7-2026-12-16 or later; the tester reports the ground drawn right and the game playing well. Textures of 512 pixels and more are shown at a quarter of their side. Memory was measured on the opening scenes only.",
+      "version": "",
+      "notes": "memory table, texhalf (512 release two=512), lend, nofit",
+      "state": "yes",
+      "source": "nx2-over-civ7"
+    },
+    {
       "title": "Metroid Prime 4: Beyond",
       "lane": "switch2",
       "format": "",
@@ -667,7 +677,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -677,7 +687,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -687,7 +697,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "Vulkan title. Its videos use the Switch 2 hardware video decoder.",
       "state": "yes",
       "source": "kanso"
@@ -697,7 +707,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -707,7 +717,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -717,7 +727,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -727,7 +737,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -737,7 +747,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "30–60 fps (49 fps gameplay at 1080p).",
       "state": "yes",
       "source": "kanso"
@@ -747,7 +757,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "53–60 fps gameplay (Paris docks).",
       "state": "yes",
       "source": "kanso"
@@ -757,7 +767,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -767,7 +777,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -777,7 +787,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -787,7 +797,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -797,7 +807,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -807,7 +817,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "OpenGL/EGL title (via libouncevk-gl.so.1). 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -817,7 +827,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -827,7 +837,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -837,8 +847,18 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
-      "notes": "60 fps.",
+      "version": "0.2.27",
+      "notes": "60 fps gameplay (43–44 fps during 1080p video playback).",
+      "state": "yes",
+      "source": "kanso"
+    },
+    {
+      "title": "Final Fantasy Resonance",
+      "lane": "switch1",
+      "format": "",
+      "status": "Playable",
+      "version": "0.2.27",
+      "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
     },
@@ -847,7 +867,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -857,7 +877,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -867,7 +887,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -877,7 +897,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -887,7 +907,27 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.27",
+      "notes": "60 fps.",
+      "state": "yes",
+      "source": "kanso"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "lane": "switch2",
+      "format": "",
+      "status": "Playable",
+      "version": "0.2.27",
+      "notes": "60 fps.",
+      "state": "yes",
+      "source": "kanso"
+    },
+    {
+      "title": "Kirby Air Riders",
+      "lane": "switch2",
+      "format": "",
+      "status": "Playable",
+      "version": "0.2.27",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"

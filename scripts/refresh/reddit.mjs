@@ -240,7 +240,7 @@ const loadPosts = async (sub, review, previous) => {
   const ageHours = lastSeen ? (Date.now() - Date.parse(lastSeen)) / 3600000 : Infinity;
   if (!(ageHours <= 72)) {
     review.push({
-      kind: "source",
+      kind: "source", refreshFailed: true,
       title: `r/${sub.name} unreachable`,
       detail: `OAuth, public JSON, the browser and the capture all came back empty; the last stored window ends ${lastSeen || "never"}.`,
       url: `https://www.reddit.com/r/${sub.name}/`,

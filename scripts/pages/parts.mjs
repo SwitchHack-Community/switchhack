@@ -42,9 +42,11 @@ export const MILESTONES = {
   daily: "Everyday use",
 };
 
+export const STAR = `<svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.1 4.5 4.9.6-3.6 3.4 1 4.9L8 11.9l-4.4 2.4 1-4.9L1 6l4.9-.6z"/></svg>`;
+
 export const avatar = (project, icons) =>
   icons.has(project.slug)
-    ? `<img class="av" src="/assets/projects/${esc(project.slug)}.png" alt="" width="34" height="34">`
+    ? `<img class="av" src="/assets/projects/${esc(icons.get(project.slug))}" alt="" width="34" height="34">`
     : `<span class="av av-i" aria-hidden="true">${esc(project.name.slice(0, 2))}</span>`;
 
 export const track = (projects, stages, score, icons, { pins: showPins = true } = {}) => {

@@ -87,7 +87,7 @@ export const runEmulation = async () => {
     logStep(`emulation: parsed ${wikiRows.length} Eglantine wiki rows`);
   } catch (error) {
     review.push({
-      kind: "source",
+      kind: "source", refreshFailed: true,
       title: "Eglantine wiki refresh failed",
       detail: error.message,
       url: WIKI_URL,

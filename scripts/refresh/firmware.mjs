@@ -65,7 +65,7 @@ export const runFirmware = async () => {
 
   if (!latest) {
     review.push({
-      kind: "source",
+      kind: "source", refreshFailed: true,
       title: "Firmware source unavailable",
       detail: "Neither the Nintendo update page nor yls8 could be parsed.",
       url: NINTENDO_URL,

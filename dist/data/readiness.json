@@ -1,0 +1,102 @@
+{
+  "eglantine": {
+    "quarters": 3,
+    "reviewedOn": "2026-12-15",
+    "reason": "Multiple playable results, along with crashes and large differences between games.",
+    "evidence": [
+      "https://github.com/Eglantine-Community/Eglantine/releases",
+      "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
+      "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+      "https://github.com/Eglantine-Community/Eglantine"
+    ]
+  },
+  "longshot": {
+    "quarters": 3,
+    "reviewedOn": "2026-12-15",
+    "reason": "Eight community reports in the v4.1 PC result. Low confidence, no official table.",
+    "evidence": [
+      "https://longshot.magicbean.dev/",
+      "https://git.magicbean.dev/MagicBeanDev/Longshot",
+      "https://www.reddit.com/r/switch2hacks/comments/1ye3xic/",
+      "https://www.reddit.com/r/switch2hacks/comments/1yfpbld/"
+    ]
+  },
+  "lichii": {
+    "quarters": 2,
+    "reviewedOn": "2026-12-15",
+    "reason": "Compatibility reports exist but the test pool is small.",
+    "evidence": [
+      "https://www.reddit.com/r/switch2hacks/",
+      "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+      "https://github.com/zortos293/Lichii",
+      "https://github.com/zortos293/Lichii/releases"
+    ]
+  },
+  "fritchii": {
+    "quarters": 2,
+    "reviewedOn": "2026-12-15",
+    "reason": "Reports reach gameplay with limited test coverage.",
+    "evidence": [
+      "https://www.reddit.com/r/switch2hacks/",
+      "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
+      "https://github.com/Frizti/Fritchii",
+      "https://github.com/Frizti/Fritchii/releases"
+    ]
+  },
+  "switch2recomp": {
+    "quarters": 1,
+    "reviewedOn": "2026-12-15",
+    "reason": "Development documented, no general game support demonstrated.",
+    "evidence": [
+      "https://gbatemp.net/forums/nintendo-switch-2.776/",
+      "https://www.reddit.com/r/switch2hacks/",
+      "https://github.com/SwitchRECOMP-Dev/Switch2RECOMP",
+      "https://github.com/SwitchRECOMP-Dev/Switch2RECOMP/releases"
+    ]
+  },
+  "kaihen": {
+    "quarters": 3,
+    "reviewedOn": "2026-12-15",
+    "reason": "Documented firmware support with reboot limits.",
+    "evidence": [
+      "https://github.com/ouncebrew/kaihen/releases",
+      "https://github.com/ouncebrew/kaihen",
+      "https://gbatemp.net/forums/nintendo-switch-2.776/"
+    ]
+  },
+  "ns2jb": {
+    "quarters": 3,
+    "reviewedOn": "2026-12-15",
+    "reason": "Supported on a limited set of systems with additional requirements.",
+    "evidence": [
+      "https://gitlab.com/pepsipu/ns2jb",
+      "https://gbatemp.net/forums/nintendo-switch-2.776/"
+    ]
+  },
+  "nx2-relink": {
+    "quarters": 3,
+    "reviewedOn": "2026-12-15",
+    "reason": "Documented support with specific firmware restrictions.",
+    "evidence": [
+      "https://github.com/Olmectron/nx2-relink/releases",
+      "https://gbatemp.net/forums/nintendo-switch-2.776/",
+      "https://github.com/Olmectron/nx2-relink"
+    ]
+  },
+  "n-launcher": {
+    "quarters": 3,
+    "reviewedOn": "2026-12-15",
+    "reason": "51 of 56 entries in the saved compatibility table are marked working.",
+    "evidence": [
+      "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md"
+    ]
+  },
+  "kanso": {
+    "quarters": 3,
+    "reviewedOn": "2026-12-15",
+    "reason": "23 working entries cover a single release. Broader reliability is unconfirmed.",
+    "evidence": [
+      "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md"
+    ]
+  }
+}

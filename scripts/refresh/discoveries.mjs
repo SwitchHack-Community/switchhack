@@ -1,3 +1,4 @@
+import { repository } from "../lib/repository.mjs";
 import { readJson, writeJsonIfChanged, nowIso, logStep } from "../lib/refresh-utils.mjs";
 
 /**
@@ -43,7 +44,7 @@ const checkRepo = async (candidate) => {
     repo: candidate.repo,
     url: `https://${candidate.host}.com/${candidate.repo}`,
     description: String(json.description || "").slice(0, 200),
-    stars: Number(json.stargazers_count ?? json.star_count ?? 0),
+    stars: json.stargazers_count ?? json.star_count ?? null,
     pushedAt: (json.pushed_at || json.last_activity_at || "").slice(0, 10) || null,
     pushedAtIso: json.pushed_at || json.last_activity_at || null,
     archived: Boolean(json.archived),
@@ -103,7 +104,7 @@ export const runDiscoveries = async () => {
   const now = nowIso();
   const since = Date.now() - WINDOW_DAYS * 86400000;
 
-  const tracked = new Set((projectsDoc.projects || []).map((project) => String(project.repo || "").toLowerCase()));
+  const tracked = new Set((projectsDoc.projects || []).map((project) => String(repository(project)?.repo || project.repo || "").toLowerCase()));
   const known = new Map((previous.items || []).map((item) => [item.repo.toLowerCase(), item]));
   const found = new Map();
 
@@ -184,7 +185,7 @@ export const runDiscoveries = async () => {
   const takenSlugs = new Set((projectsDocMutable.projects || []).map((project) => project.slug));
   const pool = new Map();
   for (const item of [...(previous.items || []), ...fresh]) pool.set(item.repo.toLowerCase(), item);
-  const trackedNow = new Set((projectsDocMutable.projects || []).map((project) => String(project.repo || "").toLowerCase()));
+  const trackedNow = new Set((projectsDocMutable.projects || []).map((project) => String(repository(project)?.repo || project.repo || "").toLowerCase()));
   for (const item of [...pool.values()].filter((entry) => !entry.projectSlug && !trackedNow.has(entry.repo.toLowerCase())).sort((a, b) => (b.stars || 0) - (a.stars || 0))) {
     if (autoAdded >= 2) break;
     if (!item.description) continue;

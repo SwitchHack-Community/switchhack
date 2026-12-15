@@ -114,20 +114,20 @@ export const runGames = async () => {
     fullList = await fetchFullGameList();
     logStep(`games: parsed ${fullList.length} full-game physical entries`);
   } catch (error) {
-    review.push({ kind: "source", title: "Nintendo Life full-game list failed", detail: error.message, url: FULL_GAME_URL });
+    review.push({ kind: "source", refreshFailed: true, title: "Nintendo Life full-game list failed", detail: error.message, url: FULL_GAME_URL });
   }
   try {
     keyList = await fetchKeyCardList();
     logStep(`games: parsed ${keyList.length} key-card entries`);
   } catch (error) {
-    review.push({ kind: "source", title: "Nintendo Everything key-card list failed", detail: error.message, url: KEY_CARD_URL });
+    review.push({ kind: "source", refreshFailed: true, title: "Nintendo Everything key-card list failed", detail: error.message, url: KEY_CARD_URL });
   }
   try {
     const nlKeyList = await fetchKeyCardListNL();
     logStep(`games: parsed ${nlKeyList.length} Nintendo Life key-card entries`);
     keyList = [...keyList, ...nlKeyList];
   } catch (error) {
-    review.push({ kind: "source", title: "Nintendo Life key-card list failed", detail: error.message, url: NL_KEY_CARD_URL });
+    review.push({ kind: "source", refreshFailed: true, title: "Nintendo Life key-card list failed", detail: error.message, url: NL_KEY_CARD_URL });
   }
 
   const fullByKey = new Map(fullList.map((entry) => [normalizeTitle(entry.title), entry]));

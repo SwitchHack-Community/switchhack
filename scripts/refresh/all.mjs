@@ -1,4 +1,6 @@
 import { logStep, nowIso, readJson, readPrevious, snapshotData, writeReview } from "../lib/refresh-utils.mjs";
+import { recordRefresh } from "../lib/freshness.mjs";
+import { runIcons } from "./icons.mjs";
 import { runProjects } from "./projects.mjs";
 import { runFirmware } from "./firmware.mjs";
 import { runGames } from "./games.mjs";
@@ -27,6 +29,7 @@ const steps = [
   ["gbatemp", runGbatemp],
   ["discords", runDiscords],
   ["discoveries", runDiscoveries],
+  ["icons", runIcons],
   ["pulse", runPulse],
   ["pcLane", runPcLane],
   ["art", runArt],
@@ -99,6 +102,7 @@ const main = async () => {
     await snapshotData();
   }
 
+  await recordRefresh({ only, failed: process.exitCode, review });
   logStep(`refresh finished in ${Date.now() - started}ms; ${review.length} review item(s)`);
   if (review.length) {
     for (const item of review.slice(0, 12)) console.log(`  • [${item.kind}] ${item.title}${item.detail ? ` — ${item.detail}` : ""}`);

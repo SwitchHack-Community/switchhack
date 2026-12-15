@@ -33,6 +33,7 @@ const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, so
   readJson("art").catch(() => ({ items: [] })),
   readJson("pulse").catch(() => null),
 ]);
+const refreshedAt = await readJson("refresh").then(data => data.refreshedAt ?? null).catch(() => null);
 const art = new Map((artDoc.items || []).map((item) => [item.slug, item]));
 
 /* Daily download counts, kept by the refresh. Optional: the Scene page falls back without it. */
@@ -43,7 +44,8 @@ const meter = readMeter(await readJson("meter"), firmwareDoc.releases, answer.ch
 
 const { featured, games: gamesSorted } = selectBuiltGames(gamesDoc, featuredDoc);
 const builtSlugs = new Set(gamesSorted.map((game) => game.slug));
-const projectsSorted = [...projectsDoc.projects].sort(
+const readiness = await readJson("readiness");
+const projectsSorted = projectsDoc.projects.map(project => ({ ...project, readiness: readiness[project.slug] })).sort(
   (a, b) => b.score - a.score || b.momentum.lastCommit.localeCompare(a.momentum.lastCommit) || a.name.localeCompare(b.name)
 );
 /* Changes to games outside the built list have no page to point at. */
@@ -72,6 +74,7 @@ const jsFile = `site.${sha(js)}.js`;
 
 const ctx = {
   site,
+  refreshedAt,
   answer,
   news,
   preview,
@@ -85,7 +88,7 @@ const ctx = {
   bansSorted,
   pulse,
   imageFor: (game) => art.get(game.slug)?.image || featured.get(game.slug)?.image || `/assets/games/${game.slug}.svg`,
-  icons: new Set((await readdir(join(ASSETS, "projects"))).filter((file) => file.endsWith(".png")).map((file) => file.slice(0, -4))),
+  icons: new Map((await readdir(join(ASSETS, "projects"))).sort().filter((file) => /\.(png|jpg)$/.test(file)).map((file) => [file.slice(0, -4), file])),
   cssFile,
   jsFile,
 };
@@ -171,6 +174,7 @@ const statusJson = {
   bestFirmware: answer.bestFirmware,
   headline: answer.headline,
   checkedAt: answer.checkedAt,
+  refreshedAt,
   url: `${site.origin}/`,
   builtAt,
 };

@@ -99,3 +99,29 @@ const applyMotion = () =>
   });
 still.addEventListener("change", applyMotion);
 applyMotion();
+
+/* The data check and the editorial verdict have independent dates. */
+const freshness = document.querySelector("[data-refresh]");
+if (freshness) {
+  const stamp = freshness.dataset.refresh;
+  const checked = new Date(stamp);
+  const valid = Number.isFinite(checked.getTime()) && checked.toISOString().replace(".000Z", "Z") === stamp;
+  const updateAge = () => {
+    const minutes = Math.floor((Date.now() - checked.getTime()) / 60000);
+    const known = valid && minutes >= 0;
+    const fresh = known && minutes < 1440;
+    const age = minutes < 90 ? minutes + "m" : fresh ? Math.round(minutes / 60) + "h" : Math.floor(minutes / 1440) + "d";
+    const relative = minutes === 0 ? "just now" : `${age} ago`;
+    const label = known ? `Updated ${relative}` : "Update time unavailable";
+    freshness.classList.toggle("known", known);
+    freshness.classList.toggle("fresh", fresh);
+    freshness.setAttribute("aria-label", label);
+    freshness.querySelector(".full").textContent = label;
+    freshness.querySelector(".short").textContent = known ? relative : "No time";
+    if (known) freshness.dateTime = stamp;
+    else freshness.removeAttribute("datetime");
+  };
+  updateAge();
+  setInterval(updateAge, 60000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) updateAge(); });
+}

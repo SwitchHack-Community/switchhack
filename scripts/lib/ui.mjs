@@ -134,7 +134,7 @@ const page = (ctx, options) => {
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  ${siteHeader(site, path)}
+  ${siteHeader(site, path, ctx.refreshedAt)}
   <main id="main">
     <noscript><style>.res{display:block!important}[data-res][hidden]{visibility:visible!important;margin-top:28px}.tools{display:none!important}</style></noscript>
     ${options.body}

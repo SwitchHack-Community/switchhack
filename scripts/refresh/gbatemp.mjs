@@ -84,7 +84,7 @@ export const runGbatemp = async () => {
     const ageHours = last ? (Date.now() - Date.parse(last)) / 3600000 : Infinity;
     if (!(ageHours <= 72)) {
       review.push({
-        kind: "source",
+        kind: "source", refreshFailed: true,
         title: "GBAtemp index not refreshed",
         detail: "No local Chrome over CDP. The forum 403s a plain fetch, so the stored index was kept.",
         url: FORUM,

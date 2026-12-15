@@ -1,5 +1,6 @@
+import { repository } from "../lib/repository.mjs";
 import { esc, fmtNumber } from "../lib/ui.mjs";
-import { CONSOLE_STAGES, PC_KINDS, PC_STAGES, avatar, back, day, facts, headline, row, sourceList, track } from "./parts.mjs";
+import { STAR, CONSOLE_STAGES, PC_KINDS, PC_STAGES, avatar, back, day, facts, headline, row, sourceList, track } from "./parts.mjs";
 import { communityRooms } from "./pulse.mjs";
 
 const isPc = (project) => PC_KINDS.has(project.kind);
@@ -13,9 +14,23 @@ const reportVersion = (project) => {
   return /^(release|public|entrypoint|build)$/i.test(value) ? "" : ` ${value}`;
 };
 
-/* Ten blocks, one per tenth of the score: the same pixel steps as the progress bars. */
-const blocks = (score) =>
-  `<span class="blk" role="img" aria-label="${score} out of 100">${Array.from({ length: 10 }, (_, i) => `<i${(i + 1) * 10 <= score ? ' class="on"' : ""}></i>`).join("")}</span>`;
+// Keep the ten original cells. A quarter spans two and a half cells.
+const levels = ["Unverified", "In development", "Experimental", "Working with limits", "Working reliably"];
+export const blocks = (project) => {
+  const level = project.readiness?.quarters ?? 0;
+  const fill = level * 2.5;
+  return `<span class="blk" role="img" title="${levels[level]}" aria-label="${levels[level]}">${Array.from({ length: 10 }, (_, i) =>
+    `<i${i >= fill ? "" : i + 1 <= fill ? ' class="on"' : ' class="on half"'}></i>`).join("")}</span>`;
+};
+
+export const stars = (project) => {
+  const host = { github: "GitHub", gitlab: "GitLab", forgejo: "git.magicbean.dev" }[repository(project)?.host];
+  const count = host ? project.momentum.stars : null;
+  const known = Number.isInteger(count) && count >= 0;
+  const label = known ? `${fmtNumber(count)} stars on ${host}` : "Repository stars unavailable";
+  const number = known ? new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(count).toLowerCase() : "—";
+  return `<b title="${esc(label)}" aria-label="${esc(label)}">${STAR}${number}</b>`;
+};
 
 /* ---------------------------------------------------------- activity */
 
@@ -111,7 +126,7 @@ const standing = (title, projects, icons) =>
   projects.length
     ? `<h3>${title}</h3><ol>${projects
         .map(
-          (project) => `<li><a href="/projects/${esc(project.slug)}/">${avatar(project, icons)}<span><strong>${esc(project.name)}</strong>${blocks(project.score)}</span><b>${project.score}</b></a></li>`
+          (project) => `<li><a href="/projects/${esc(project.slug)}/">${avatar(project, icons)}<span><strong>${esc(project.name)}</strong>${blocks(project)}</span>${stars(project)}</a></li>`
         )
         .join("")}</ol>`
     : "";

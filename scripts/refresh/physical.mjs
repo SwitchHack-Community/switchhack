@@ -37,17 +37,17 @@ export const runPhysical = async () => {
   try {
     fullList = await fetchFullGameList();
   } catch (error) {
-    review.push({ kind: "source", title: "Nintendo Life full-game list failed", detail: error.message, url: FULL_GAME_URL });
+    review.push({ kind: "source", refreshFailed: true, title: "Nintendo Life full-game list failed", detail: error.message, url: FULL_GAME_URL });
   }
   try {
     keyList = await fetchKeyCardList();
   } catch (error) {
-    review.push({ kind: "source", title: "Nintendo Everything key-card list failed", detail: error.message, url: KEY_CARD_URL });
+    review.push({ kind: "source", refreshFailed: true, title: "Nintendo Everything key-card list failed", detail: error.message, url: KEY_CARD_URL });
   }
   try {
     nlKeyList = await fetchKeyCardListNL();
   } catch (error) {
-    review.push({ kind: "source", title: "Nintendo Life key-card list failed", detail: error.message, url: NL_KEY_CARD_URL });
+    review.push({ kind: "source", refreshFailed: true, title: "Nintendo Life key-card list failed", detail: error.message, url: NL_KEY_CARD_URL });
   }
 
   const byKey = new Map();

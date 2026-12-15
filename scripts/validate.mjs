@@ -11,7 +11,7 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse", "meter"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "readiness", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse", "meter"];
 /* Private research: checked when present, absent on GitHub. Download history starts empty. */
 const OPTIONAL = ["community", "gbatemp", "discoveries", "art", "downloads"];
 const data = {};
@@ -156,6 +156,11 @@ if (isArray(firmware.releases) && !firmware.releases.some((release) => release.v
    ------------------------------------------------------------------------- */
 
 const projects = data.projects;
+for (const [slug, item] of Object.entries(data.readiness || {})) {
+  if (!projects.projects.some(p => p.slug === slug) || ![1, 2, 3, 4].includes(item.quarters) ||
+      !isDate(item.reviewedOn) || !isText(item.reason) || !isArray(item.evidence) || !item.evidence.length ||
+      !item.evidence.every(url => /^https:\/\//.test(url))) fail("Invalid readiness review for " + slug);
+}
 if (!isArray(projects.projects) || projects.projects.length < 5) fail("projects.projects must contain at least 5 projects");
 else {
   const slugs = new Set();
@@ -168,6 +173,9 @@ else {
       if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(project.slug)) fail(`${where}: slug must be lowercase kebab-case`);
       if (slugs.has(project.slug)) fail(`${where}: duplicate project slug “${project.slug}”`);
       slugs.add(project.slug);
+    }
+    if (project.momentum?.stars != null && (!Number.isSafeInteger(project.momentum.stars) || project.momentum.stars < 0)) {
+      fail(`${where}: stars must be a nonnegative integer or null`);
     }
     checkEnum(project.kind, KINDS, where, "kind");
     checkEnum(project.stage, new Set(STAGES.keys()), where, "stage");

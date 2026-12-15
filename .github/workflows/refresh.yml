@@ -51,7 +51,7 @@ jobs:
       - name: Detect data changes
         id: diff
         run: |
-          if git diff --quiet -- data; then
+          if [ -z "$(git status --porcelain -- data assets/projects)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -62,7 +62,7 @@ jobs:
         run: |
           git config user.name "s2-signal-bot"
           git config user.email "s2-signal-bot@users.noreply.github.com"
-          git add data
+          git add data assets/projects
           git commit -m "chore: refresh SwitchHack data $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
 

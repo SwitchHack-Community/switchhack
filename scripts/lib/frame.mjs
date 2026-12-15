@@ -5,7 +5,7 @@ export const REPO_URL = "https://github.com/SwitchHack-Community/switchhack";
 const wordmark = `<a class="wm" href="/">Switch<span>Hack</span></a>`;
 
 /** Header for the rebuilt pages. Inner pages get a rule and a marker under the current tab. */
-export const siteHeader = (site, path) => {
+export const siteHeader = (site, path, refreshedAt) => {
   const inner = path !== "/";
   /* Footer-only links (Method) stay out of the header: few visitors need them. */
   const tabs = site.nav
@@ -15,6 +15,9 @@ export const siteHeader = (site, path) => {
   return `<header class="top${inner ? " line" : ""}"><div class="wrap">
     ${wordmark}
     <nav aria-label="Primary">${tabs}</nav>
+    <time class="freshness" data-refresh="${esc(refreshedAt || "")}" aria-label="Update time unavailable">
+      <i aria-hidden="true"></i><span class="full">Update time unavailable</span><span class="short">No time</span>
+    </time>
     <button class="th" type="button" data-theme-toggle aria-label="Dark theme" aria-pressed="false"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button>
   </div></header>`;
 };

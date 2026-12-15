@@ -58,8 +58,14 @@ No npm dependencies. Node 22+ (this build was made on Node 25; the browser trans
 - Each bar is split into equal parts, and each part is a list of lines. Every line is a step Switch 1 has already passed, so Switch 1 scores 100.
 - A part scores the share of its lines marked `done`, and a bar is the average of its parts. No game counts feed in.
 - A `done` line needs an `https` source, or `npm run validate` fails. When a line is ticked, rewrite its text to say what now works.
-- `cutoff` names the firmware that closed the hack. Its release date in `firmware.json` sets where the green part of each timeline ends.
+- `cutoff` names the firmware that closed the hack. Its release date in `firmware.json` sets where the green part of the Method timeline ends.
 - `up` lists future milestones by the lines they would tick. The Method page works out the points from the same rule.
+
+## Check time and project stars
+
+The header and `api/status.json` use `data/refresh.json` for the last validated full refresh. The verdict date comes from `data/answer.json`. A build, a failed check or a partial run leaves the previous refresh time in place. A successful full run advances it even if no other data changed.
+
+Standings use `data/readiness.json` for reviewed quarter fills. The older project milestone score stays separate. Refreshes read repository stars from the project repository or a verified repository in its evidence. A community thread can remain the primary link. When linking a project manually, add a tier-0 evidence entry with kind `repo` and the repository URL. A confirmed zero displays as zero. Unresolved repositories display a dash and temporary API failures retain the previous count.
 
 ## Live data refresh
 

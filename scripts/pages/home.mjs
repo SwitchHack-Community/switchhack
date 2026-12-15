@@ -1,11 +1,10 @@
 import { esc, fmtNumber } from "../lib/ui.mjs";
 import { REPO_URL } from "../lib/frame.mjs";
-import { LABELS, day, gameCard, headline, row, state } from "./parts.mjs";
+import { STAR, LABELS, day, gameCard, headline, row, state } from "./parts.mjs";
 
 /* ---------------------------------------------------------------- hero */
 
 const GITHUB_MARK = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>`;
-const STAR = `<svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .9l2.1 4.5 4.9.6-3.6 3.4 1 4.9L8 11.9l-4.4 2.4 1-4.9L1 6l4.9-.6z"/></svg>`;
 
 /* `npm run dev` previews a sample visitor count; a normal build never shows a made-up number. */
 const pills = ({ preview }) => {
@@ -26,25 +25,25 @@ const plain = (text) =>
     .trim();
 
 /* The hero card follows the pulse when one exists. The hand-picked news item
-   moves into "More news" instead of disappearing. A matched project links to
+   moves into "News" instead of disappearing. A matched project links to
    its official site and shows its logo when one is available. */
-const heroStory = ({ news, pulse, projectsSorted = [], icons = new Set() }) => {
+const heroStory = ({ news, pulse, projectsSorted = [], icons = new Map() }) => {
   const lead = pulse?.lead;
   const sample = lead?.sample;
   if (sample) {
     const project =
       lead.match?.type === "project" ? projectsSorted.find((item) => item.slug === lead.match.slug) : null;
     const href = project?.website || project?.repoUrl || sample.url;
-    const logo = project && icons.has(project.slug) ? `/assets/projects/${esc(project.slug)}.png` : null;
+    const logo = project && icons.has(project.slug) ? `/assets/projects/${esc(icons.get(project.slug))}` : null;
     return `<a class="nw" href="${esc(href)}">
-      <span class="nwh">Latest news<time datetime="${esc(sample.date)}">${day(sample.date)}</time></span>
       ${
         logo
           ? `<img class="nw-logo" src="${logo}" alt="${esc(project.name)} logo" width="512" height="288">`
           : `<span class="nwa"><b>${fmtNumber(lead.mentions)}</b><span>posts about ${esc(lead.name)} this month</span></span>`
       }
+      <span class="nwh"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 18l8-8 4 4 8-9m-7 0h7v7"/></svg>Trending</span>
       <strong>${esc(plain(sample.title))}</strong>
-      <span class="nwp">${esc(sample.where)} · ${fmtNumber(sample.score)} upvotes · ${fmtNumber(sample.comments)} comments</span>
+      <span class="nwp"><time datetime="${esc(sample.date)}">${day(sample.date)}</time></span>
     </a>`;
   }
   return `<a class="nw" href="${esc(news.href)}">
@@ -56,8 +55,6 @@ const heroStory = ({ news, pulse, projectsSorted = [], icons = new Set() }) => {
 };
 
 const hero = ({ answer, news, pulse, preview, projectsSorted, icons }) => {
-  const leadPage = pulse?.lead?.match?.href;
-  const scene = leadPage ? ` · <a href="${esc(leadPage)}">Scene: ${esc(pulse.lead.name)}</a>` : "";
   return `<section class="hero" aria-labelledby="home-h1">
   <video class="art" autoplay muted loop playsinline poster="/assets/hero/desk.jpg" aria-hidden="true"><source src="/assets/hero/desk.mp4" type="video/mp4"></video>
   <div class="hg">
@@ -65,7 +62,7 @@ const hero = ({ answer, news, pulse, preview, projectsSorted, icons }) => {
       ${pills({ preview })}
       <h1 id="home-h1">Is the Switch&nbsp;2 hacked yet? <em>${esc(LABELS[answer.state] || answer.state)}.</em></h1>
       <p class="lead">${esc(answer.headline)}</p>
-      <p class="upd">Updated ${day(answer.checkedAt)} from <a href="/method/#sources">${answer.evidence.length} sources</a>${scene}</p>
+      <p class="upd"><a href="/method/#sources">Sources <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a></p>
     </div>
     ${heroStory({ news, pulse, projectsSorted, icons })}
   </div>
@@ -76,25 +73,24 @@ const hero = ({ answer, news, pulse, preview, projectsSorted, icons }) => {
 
 const lines = (items) =>
   `<ul class="mk">${items
-    .map((line) => `<li${line.done ? ' class="on"' : ""}><span>${esc(line.text)}</span>${line.note ? `<small>${esc(line.note)}</small>` : ""}</li>`)
+    .map((line) => `<li${line.done ? ' class="on"' : ""}><span>${line.source ? `<a href="${esc(line.source)}">${esc(line.text)}</a>` : esc(line.text)}</span>${line.note ? `<small>${esc(line.note)}</small>` : ""}</li>`)
     .join("")}</ul>`;
 
-/* Green runs from launch to the firmware that closed the hack; newer games sit past it. */
-const timeline = ({ launch, cutoff, share }) => `<div class="tl" style="--c:${share.toFixed(1)}%" aria-hidden="true"><span></span><span></span></div>
-  <p class="tll"><span>Switch 2 launch</span><span>${esc(cutoff)}</span><span>Today</span></p>`;
-
-const meterBar = (bar, meter) => `<div class="mr">
-  <div class="mh"><h2>${esc(bar.title)}</h2><p class="big">${bar.score}<small>/100</small></p></div>
+const meterBar = (bar) => `<div class="mr">
+  <div class="mh"><h2>${esc(bar.title)}</h2><p class="big"><a href="/method/#bars" aria-label="${esc(bar.title)} progress, ${bar.score} out of 100">${bar.score}<small>/100</small></a></p></div>
   <div class="mb">
-    <div class="mt" role="img" aria-label="${esc(bar.title)}: ${bar.score} out of 100">${bar.parts.map((part) => `<span style="--v:${part.score}%"><i></i></span>`).join("")}</div>
+    <div class="mt" role="img" aria-label="${esc(bar.title)}: ${bar.score} out of 100"><span style="--v:${bar.score}%"><i></i></span></div>
     <div class="mc${bar.parts.length === 2 ? " two" : ""}">${bar.parts
-      .map((part) => `<div><h3>${esc(part.title)}</h3>${part.timeline ? timeline(meter.timeline) : ""}${lines(part.lines)}</div>`)
+      .map((part) => `<div><h3>${esc(part.title)}</h3>${lines(part.lines.filter(line => line.done))}</div>`)
       .join("")}</div>
+    <details class="meter-details"><summary>View details</summary>
+      <div class="mc${bar.parts.length === 2 ? " two" : ""}">${bar.parts.map(part => `<div><h3>${esc(part.title)}</h3>${lines(part.lines.filter(line => !line.done && line.id !== "pc-all"))}</div>`).join("")}</div>
+    </details>
   </div>
 </div>`;
 
 const progress = ({ meter }) => `<section class="wrap prog" id="scene" aria-label="How far the hack has got">
-  ${meter.bars.map((bar) => meterBar(bar, meter)).join("")}
+  ${meter.bars.map((bar) => meterBar(bar)).join("")}
 </section>`;
 
 /* ------------------------------------------------------------ firmware */
@@ -104,7 +100,7 @@ const firmwareResult = (release, selected) => `<div data-res="${esc(release.vers
   <dl>
     <div><dt>What works</dt><dd>${esc(release.works)}</dd></div>
     <div><dt>What you need</dt><dd>${esc(release.needs)}</dd></div>
-    <div><dt>Risk</dt><dd>${esc(release.risk)}</dd></div>
+    <div class="risk"><dt>Risk</dt><dd>${esc(release.risk)}</dd></div>
     <div><dt>If you update</dt><dd>${esc(release.breaksOnUpdate)}</dd></div>
   </dl>
 </div>`;
@@ -171,7 +167,7 @@ const moreNews = ({ changesSorted, news, pulse }) => {
 };
 
 const newsBand = (ctx) => `<section class="wrap sec news" id="changes" aria-labelledby="news-title">
-  <div class="sh"><h2 id="news-title">More news</h2></div>
+  <div class="sh"><h2 id="news-title">News</h2></div>
   <ul class="ls">${moreNews(ctx).map((item) => row(item.date, item.title, item.detail, item.href)).join("")}</ul>
 </section>`;
 

@@ -96,7 +96,7 @@ export const runDiscords = async () => {
       const fallback = prior ? { ...prior } : { name: server.name, note: server.note, logo: server.logo, code: server.code, invite: `https://discord.gg/${server.code}` };
       servers.push(fallback);
       review.push({
-        kind: "source",
+        kind: "source", refreshFailed: true,
         title: `Discord invite failed: ${server.name}`,
         detail: `https://discord.gg/${server.code} — ${error.message}. The invite may have been revoked.`,
         url: `https://discord.gg/${server.code}`,

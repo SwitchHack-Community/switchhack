@@ -173,7 +173,7 @@ export const runCompat = async () => {
       parsed = source.parse(response.text, "").filter((row) => row.title && row.status);
       logStep(`compat: ${parsed.length} rows from ${source.name}`);
     } catch (error) {
-      review.push({ kind: "source", title: `${source.name} failed`, detail: error.message, url: source.url });
+      review.push({ kind: "source", refreshFailed: true, title: `${source.name} failed`, detail: error.message, url: source.url });
     }
     const rowsForSource = parsed
       .map((row) => ({ ...row, state: stateFor(row.status), source: source.id }))
