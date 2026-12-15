@@ -11,7 +11,7 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse", "meter"];
 /* Private research: checked when present, absent on GitHub. Download history starts empty. */
 const OPTIONAL = ["community", "gbatemp", "discoveries", "art", "downloads"];
 const data = {};
@@ -655,6 +655,31 @@ try {
 /* -------------------------------------------------------------------------
    Report
    ------------------------------------------------------------------------- */
+
+/* ------------------------------------------------------------------------
+   meter.json — the home progress bars
+   ------------------------------------------------------------------------ */
+{
+  const meter = data.meter;
+  if (!isDate(meter.updatedAt)) fail("meter.updatedAt must be YYYY-MM-DD");
+  if (!isDate(meter.launch)) fail("meter.launch must be YYYY-MM-DD");
+  if (!(firmware.releases || []).some((release) => release.version === meter.cutoff)) fail(`meter.cutoff ${meter.cutoff} is not in firmware.json`);
+  const ids = new Set();
+  (meter.bars || []).forEach((bar) => {
+    if (!isText(bar.title) || !isArray(bar.parts) || bar.parts.length === 0) fail(`meter: bar ${bar.id} needs a title and parts`);
+    (bar.parts || []).forEach((part) => {
+      if (!isText(part.title) || !isArray(part.lines) || part.lines.length === 0) fail(`meter: a part of ${bar.id} needs a title and lines`);
+      (part.lines || []).forEach((line) => {
+        if (!isText(line.id) || ids.has(line.id)) fail(`meter: line ids must be unique (${line.id})`);
+        ids.add(line.id);
+        if (!isText(line.text) || typeof line.done !== "boolean") fail(`meter.${line.id}: needs text and a true/false done`);
+        /* A green line is a claim, so it needs a public source. */
+        if (line.done && !(isText(line.source) && line.source.startsWith("https://"))) fail(`meter.${line.id}: a done line needs an https source`);
+      });
+    });
+  });
+  (meter.up || []).forEach((item) => (item.ticks || []).forEach((id) => ids.has(id) || fail(`meter.up "${item.text}": unknown line ${id}`)));
+}
 
 const counts = {
   games: games.games?.length || 0,

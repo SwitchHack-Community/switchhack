@@ -1,6 +1,6 @@
-import { STAGE_LABELS, STAGE_ORDER, esc, fmtNumber } from "../lib/ui.mjs";
+import { esc, fmtNumber } from "../lib/ui.mjs";
 import { REPO_URL } from "../lib/frame.mjs";
-import { CONSOLE_STAGES, LABELS, MILESTONES, PC_KINDS, PC_STAGES, day, gameCard, headline, row, state, track } from "./parts.mjs";
+import { LABELS, day, gameCard, headline, row, state } from "./parts.mjs";
 
 /* ---------------------------------------------------------------- hero */
 
@@ -74,30 +74,28 @@ const hero = ({ answer, news, pulse, preview, projectsSorted, icons }) => {
 
 /* ------------------------------------------------------------ progress */
 
-const trackHead = (title, score, facts) => `<div class="pt">
-  <div><h2>${title}</h2><p class="big">${score}<small>/100</small></p></div>
-  <dl>${facts.map(([term, value]) => `<div><dt>${esc(term)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>
+const lines = (items) =>
+  `<ul class="mk">${items
+    .map((line) => `<li${line.done ? ' class="on"' : ""}><span>${esc(line.text)}</span>${line.note ? `<small>${esc(line.note)}</small>` : ""}</li>`)
+    .join("")}</ul>`;
+
+/* Green runs from launch to the firmware that closed the hack; newer games sit past it. */
+const timeline = ({ launch, cutoff, share }) => `<div class="tl" style="--c:${share.toFixed(1)}%" aria-hidden="true"><span></span><span></span></div>
+  <p class="tll"><span>Switch 2 launch</span><span>${esc(cutoff)}</span><span>Today</span></p>`;
+
+const meterBar = (bar, meter) => `<div class="mr">
+  <div class="mh"><h2>${esc(bar.title)}</h2><p class="big">${bar.score}<small>/100</small></p></div>
+  <div class="mb">
+    <div class="mt" role="img" aria-label="${esc(bar.title)}: ${bar.score} out of 100">${bar.parts.map((part) => `<span style="--v:${part.score}%"><i></i></span>`).join("")}</div>
+    <div class="mc${bar.parts.length === 2 ? " two" : ""}">${bar.parts
+      .map((part) => `<div><h3>${esc(part.title)}</h3>${part.timeline ? timeline(meter.timeline) : ""}${lines(part.lines)}</div>`)
+      .join("")}</div>
+  </div>
 </div>`;
 
-const progress = ({ projectsSorted, icons }) => {
-  /* Community-watch entries have a page and a pulse but no scored progress yet. */
-  const ranked = projectsSorted.filter((project) => !project.watching);
-  const pc = ranked.filter((project) => PC_KINDS.has(project.kind));
-  const console_ = ranked.filter((project) => !PC_KINDS.has(project.kind));
-  const pcLead = pc[0];
-  const consoleLead = console_[0];
-  const rough = (pcLead.blockers || []).find((text) => !/console/i.test(text));
-  const next = STAGE_ORDER[STAGE_ORDER.indexOf(consoleLead.stage) + 1];
-  return `<section class="wrap prog" id="scene" aria-label="Scene progress">
-    ${trackHead("On PC", pcLead.score, [["Leading", pcLead.name], ...(rough ? [["Still rough", rough]] : [])])}
-    ${track(pc, PC_STAGES, pcLead.score, icons)}
-    <div class="second">
-      ${trackHead("On the console", consoleLead.score, [["Working now", STAGE_LABELS[consoleLead.stage]], ...(next ? [["Next milestone", MILESTONES[next]]] : [])])}
-      ${track(console_, CONSOLE_STAGES, consoleLead.score, icons)}
-    </div>
-    <p class="more"><a href="/projects/">See all ${projectsSorted.length} projects</a></p>
-  </section>`;
-};
+const progress = ({ meter }) => `<section class="wrap prog" id="scene" aria-label="How far the hack has got">
+  ${meter.bars.map((bar) => meterBar(bar, meter)).join("")}
+</section>`;
 
 /* ------------------------------------------------------------ firmware */
 

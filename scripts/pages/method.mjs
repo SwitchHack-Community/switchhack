@@ -46,7 +46,32 @@ const sources = (registry) =>
     })
     .join("");
 
-export const methodPage = ({ sources: doc }) => `<div class="wrap page read">
+/* The home progress bars: every line, where each done line comes from, and what would move them. */
+const meterLines = (lines) =>
+  `<ul class="mk">${lines
+    .map((line) => `<li${line.done ? ' class="on"' : ""}><span>${esc(line.text)}${line.source ? ` · <a href="${esc(line.source)}">source</a>` : ""}</span></li>`)
+    .join("")}</ul>`;
+
+const meterSection = (meter) => {
+  const bars = meter.bars
+    .map(
+      (bar) => `<h3>${esc(bar.title)}: ${bar.score}/100</h3>
+    <div class="mc${bar.parts.length === 2 ? " two" : ""}">${bar.parts.map((part) => `<div><h4>${esc(part.title)} <small>${part.score}/100</small></h4>${meterLines(part.lines)}</div>`).join("")}</div>`
+    )
+    .join("");
+  const up = meter.up
+    .map((item) => `<div><dt>${esc(item.text)}</dt><dd>${item.gain.map(([title, points]) => `${esc(title)} +${points}`).join(", ")}</dd></div>`)
+    .join("");
+  const down = meter.down.map((item) => `<div><dt>${esc(item.text)}</dt><dd>${esc(item.detail)}</dd></div>`).join("");
+  return `<p>Each bar is split into equal parts. Each part is a short list, and every line on it is a step Switch 1 has already passed, so Switch 1 scores 100 on both bars. A part scores the share of its lines Switch 2 has passed, and the bar is the average of its parts.</p>
+  <p>Nothing here counts games. A bar only moves when something changes in the scene, and every green line links to a public source.</p>
+  <p>The green part of each timeline runs from the Switch 2 launch to the day firmware ${esc(meter.timeline.cutoff.split(" · ")[1])} came out. Every game released before then runs on 23.0.1, so it can be dumped and played from a backup. Newer games only work if they don’t need newer firmware.</p>
+  ${bars}
+  <h3>What would move the bars</h3><dl class="kv mv">${up}</dl>
+  <h3>What would set them back</h3><dl class="kv mv">${down}</dl>`;
+};
+
+export const methodPage = ({ sources: doc, meter }) => `<div class="wrap page read">
   <h1>Method</h1>
   <p class="intro">Every answer here comes from a public source with a date on it. If nobody has proven something, we say unknown.</p>
   <ul class="rules">
@@ -55,6 +80,7 @@ export const methodPage = ({ sources: doc }) => `<div class="wrap page read">
     <li><strong>Old results fade.</strong> A result only describes the build it was tested on.</li>
     <li><strong>No files are hosted.</strong> We link to public pages and nothing else.</li>
   </ul>
+  ${fold("bars", "How the progress bars work", meterSection(meter))}
   ${fold("answers", "What the answers mean", `<h3>On Switch 2</h3>${ladder(SWITCH_STATES.map(([key, text]) => [state(key), text]))}<h3>On PC</h3>${ladder(PC_STATES.map(([key, text]) => [state(key), text]))}<p class="note">Frame rates need at least five reports. Ten make it medium confidence and thirty make it high.</p>`)}
   ${fold("scores", "How project scores work", `<p>A score is the furthest stage a project has shown in public. Stars, downloads and promises don’t add to it.</p>${ladder(STAGE_ORDER.filter((stage) => STAGE_SCORES[stage] > 0).map((stage) => [`${STAGE_SCORES[stage]} ${esc(STAGE_LABELS[stage])}`, STAGE_NOTES[stage]]))}`)}
   ${fold("words", "Words you’ll see", ladder(WORDS.map(([term, text]) => [esc(term), text])))}

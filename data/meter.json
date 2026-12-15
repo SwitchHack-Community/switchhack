@@ -1,0 +1,209 @@
+{
+  "updatedAt": "2026-12-15",
+  "launch": "2025-06-05",
+  "cutoff": "23.5.0",
+  "bars": [
+    {
+      "id": "pc",
+      "title": "On PC",
+      "parts": [
+        {
+          "title": "What games are playable on PC",
+          "timeline": true,
+          "lines": [
+            {
+              "id": "pc-dump-old",
+              "done": true,
+              "text": "Games released before {cutoff} can be dumped",
+              "source": "https://github.com/ouncebrew/kaihen"
+            },
+            {
+              "id": "pc-dump-new",
+              "done": false,
+              "text": "Games that need {cutoffVersion} or newer can’t be dumped yet"
+            },
+            {
+              "id": "pc-dump-anyone",
+              "done": false,
+              "text": "Every dump still needs a hacked Switch 2"
+            }
+          ]
+        },
+        {
+          "title": "How well they play",
+          "lines": [
+            {
+              "id": "pc-run",
+              "done": true,
+              "text": "Emulators run Switch 2 games",
+              "source": "https://github.com/Eglantine-Community/Eglantine"
+            },
+            {
+              "id": "pc-big",
+              "done": true,
+              "text": "Some big games are playable",
+              "source": "https://github.com/Eglantine-Community/Eglantine/wiki/Game-Compatibility"
+            },
+            {
+              "id": "pc-stable",
+              "done": false,
+              "text": "Big games still crash or stutter"
+            },
+            {
+              "id": "pc-most",
+              "done": false,
+              "text": "Most games haven’t been shown to work"
+            },
+            {
+              "id": "pc-all",
+              "done": false,
+              "text": "Nowhere near Switch 1, where 4 in 5 games play well"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "console",
+      "title": "On the console",
+      "parts": [
+        {
+          "title": "Which consoles can be hacked",
+          "lines": [
+            {
+              "id": "con-old",
+              "done": true,
+              "text": "23.0.1 and older",
+              "note": "Older consoles update offline",
+              "source": "https://gitlab.com/pepsipu/ns2jb"
+            },
+            {
+              "id": "con-new",
+              "done": false,
+              "text": "{cutoffVersion} and newer"
+            },
+            {
+              "id": "con-no-game",
+              "done": false,
+              "text": "Needs one of a few specific games to start"
+            },
+            {
+              "id": "con-unpatchable",
+              "done": false,
+              "text": "Nintendo can close it with a system update"
+            }
+          ]
+        },
+        {
+          "title": "What the hack can do",
+          "lines": [
+            {
+              "id": "con-homebrew",
+              "done": true,
+              "text": "Runs homebrew",
+              "source": "https://github.com/ouncebrew/kaihen"
+            },
+            {
+              "id": "con-mods",
+              "done": true,
+              "text": "Loads game mods",
+              "source": "https://github.com/ouncebrew/kaihen/releases"
+            },
+            {
+              "id": "con-reboot",
+              "done": false,
+              "text": "Gone after every reboot"
+            },
+            {
+              "id": "con-backup",
+              "done": false,
+              "text": "No full console backup, so a bad run can brick it"
+            },
+            {
+              "id": "con-cfw",
+              "done": false,
+              "text": "No full custom firmware yet"
+            }
+          ]
+        },
+        {
+          "title": "What games are playable",
+          "timeline": true,
+          "lines": [
+            {
+              "id": "con-games-old",
+              "done": true,
+              "text": "Backups of games released before {cutoff}",
+              "source": "https://github.com/davidkalil10/n-launcher"
+            },
+            {
+              "id": "con-games-new",
+              "done": false,
+              "text": "Games that need {cutoffVersion} or newer"
+            },
+            {
+              "id": "con-install",
+              "done": false,
+              "text": "Games don’t install like normal, and updates and DLC are patchy"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "up": [
+    {
+      "text": "A modchip or boot-level hack that works on every Switch 2",
+      "ticks": [
+        "con-new",
+        "con-no-game",
+        "con-unpatchable",
+        "con-games-new",
+        "pc-dump-new"
+      ]
+    },
+    {
+      "text": "A hack for the newest firmware",
+      "ticks": [
+        "con-new",
+        "con-games-new",
+        "pc-dump-new"
+      ]
+    },
+    {
+      "text": "The hack survives a reboot",
+      "ticks": [
+        "con-reboot"
+      ]
+    },
+    {
+      "text": "A full console backup and restore",
+      "ticks": [
+        "con-backup"
+      ]
+    },
+    {
+      "text": "Full custom firmware, with games that install like normal",
+      "ticks": [
+        "con-cfw",
+        "con-install"
+      ]
+    },
+    {
+      "text": "Big games stop crashing and stuttering on PC",
+      "ticks": [
+        "pc-stable"
+      ]
+    }
+  ],
+  "down": [
+    {
+      "text": "Nintendo patches a hack for the newest firmware",
+      "detail": "Whatever that hack added goes back to grey."
+    },
+    {
+      "text": "Months pass with no new exploit",
+      "detail": "The green part of each timeline shrinks, because more new games need newer firmware."
+    }
+  ]
+}

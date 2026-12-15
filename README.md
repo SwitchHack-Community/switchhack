@@ -51,6 +51,16 @@ npm run serve      # serve an existing dist/
 
 No npm dependencies. Node 22+ (this build was made on Node 25; the browser transport needs global WebSocket). `npm install` is not required.
 
+## The home progress bars
+
+`data/meter.json` drives the two bars at the top of the home page. It is edited by hand; the refresh never touches it.
+
+- Each bar is split into equal parts, and each part is a list of lines. Every line is a step Switch 1 has already passed, so Switch 1 scores 100.
+- A part scores the share of its lines marked `done`, and a bar is the average of its parts. No game counts feed in.
+- A `done` line needs an `https` source, or `npm run validate` fails. When a line is ticked, rewrite its text to say what now works.
+- `cutoff` names the firmware that closed the hack. Its release date in `firmware.json` sets where the green part of each timeline ends.
+- `up` lists future milestones by the lines they would tick. The Method page works out the points from the same rule.
+
 ## Live data refresh
 
 `scripts/refresh/all.mjs` implements the Tier A ingestion spine. It currently updates:

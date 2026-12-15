@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { STAGE_LABELS, esc, fmtDate, fmtDateTime, layout, sha } from "./lib/ui.mjs";
+import { readMeter } from "./lib/meter.mjs";
 import { gamePage, gamesPage } from "./pages/games.mjs";
 import { homePage } from "./pages/home.mjs";
 import { methodPage } from "./pages/method.mjs";
@@ -36,6 +37,9 @@ const art = new Map((artDoc.items || []).map((item) => [item.slug, item]));
 
 /* Daily download counts, kept by the refresh. Optional: the Scene page falls back without it. */
 const downloads = await readJson("downloads").catch(() => null);
+
+/* The home progress bars. The timeline runs to the day the data was last checked. */
+const meter = readMeter(await readJson("meter"), firmwareDoc.releases, answer.checkedAt);
 
 const { featured, games: gamesSorted } = selectBuiltGames(gamesDoc, featuredDoc);
 const builtSlugs = new Set(gamesSorted.map((game) => game.slug));
@@ -77,6 +81,7 @@ const ctx = {
   projectsSorted,
   changesSorted,
   downloads,
+  meter,
   bansSorted,
   pulse,
   imageFor: (game) => art.get(game.slug)?.image || featured.get(game.slug)?.image || `/assets/games/${game.slug}.svg`,
