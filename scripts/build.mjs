@@ -301,7 +301,7 @@ for (const game of gamesSorted) {
 }
 
 const copy = (from, to, keep) => cp(from, to, { recursive: true, filter: (path) => keep(path.split("/").at(-1)) });
-for (const folder of ["fonts", "games", "hero", "projects"]) {
+for (const folder of ["fonts", "games", "hero", "projects", "rooms"]) {
   await copy(join(ASSETS, folder), join(DIST, "assets", folder), (name) => !name.endsWith(".md") && !name.startsWith("."));
 }
 await cp(join(ASSETS, "og.png"), join(DIST, "og.png"));

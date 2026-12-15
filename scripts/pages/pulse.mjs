@@ -21,9 +21,11 @@ const topicHref = (topic) =>
 
 /* --------------------------------------------------------------- home band */
 
-export const pulseBand = ({ pulse }) => {
+export const pulseBand = ({ pulse, projectsSorted = [] }) => {
   if (!pulse?.lead) return "";
   const lead = pulse.lead;
+  const leadProject =
+    lead.match?.type === "project" ? projectsSorted.find((project) => project.slug === lead.match.slug) : null;
   const others = (pulse.topics || [])
     .filter((topic) => !topic.theme && topic.key !== lead.key)
     .slice(0, 4);
@@ -35,7 +37,7 @@ export const pulseBand = ({ pulse }) => {
   const asOf = pulse.sourceTimes?.community ? ` · as of ${day(pulse.sourceTimes.community)}` : "";
   const leadSample = lead.sample || lead;
   const leadTitle = leadSample.title || lead.name;
-  const leadUrl = leadSample.url || "/projects/";
+  const leadUrl = leadProject?.website || leadProject?.repoUrl || leadSample.url || "/projects/";
   const leadText = lead.sample
     ? `${fmtNumber(lead.mentions)} posts in the last 30 days. ${
         lead.match?.href ? `<a href="${esc(lead.match.href)}">Project page</a>` : "No page here yet."
@@ -155,11 +157,14 @@ export const scenePulse = ({ pulse }) => {
   <div class="rooms">${rooms
     .map(
       (room) => `<div class="room">
-    <strong>${esc(room.name)}</strong>
-    ${room.note ? `<span class="room-note">${esc(room.note)}</span>` : ""}
-    <span>${fmtNumber(room.members)} members · ${fmtNumber(room.online)} online</span>
-    ${Math.abs(room.change7d) >= 0.005 ? `<span class="${room.change7d > 0 ? "up" : "dn"}">${room.change7d > 0 ? "+" : ""}${(room.change7d * 100).toFixed(1)}% this week</span>` : ""}
-    ${room.invite ? `<a href="${esc(room.invite)}">Join</a>` : ""}
+    ${room.logo ? `<img class="room-logo" src="${esc(room.logo)}" alt="" width="42" height="42" loading="lazy">` : ""}
+    <div class="room-body">
+      <strong>${esc(room.name)}</strong>
+      ${room.note ? `<span class="room-note">${esc(room.note)}</span>` : ""}
+      <span>${fmtNumber(room.members)} members · ${fmtNumber(room.online)} online</span>
+      ${Math.abs(room.change7d) >= 0.005 ? `<span class="${room.change7d > 0 ? "up" : "dn"}">${room.change7d > 0 ? "+" : ""}${(room.change7d * 100).toFixed(1)}% this week</span>` : ""}
+      ${room.invite ? `<a href="${esc(room.invite)}">Join</a>` : ""}
+    </div>
   </div>`
     )
     .join("")}</div>`

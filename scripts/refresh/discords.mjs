@@ -13,12 +13,12 @@ import { fetchJson, logStep, nowIso, readJson, writeJsonIfChanged } from "../lib
  */
 
 const SERVERS = [
-  { name: "Nintendo Homebrew", code: "C29hYvh", note: "nh-server / switch-guide, the widest Switch homebrew room" },
-  { name: "r/switch2hacks", code: "switch2hacks", note: "the subreddit's Discord" },
-  { name: "SwitchPirates (Switch Perfect)", code: "NKxpPjGpx5", note: "largest piracy/CFW room; renamed Switch Perfect" },
-  { name: "ReSwitched", code: "ZdqEhed", note: "exploit research, preserved since 2019" },
-  { name: "SwitchModders", code: "xnSUeETRTf", note: "hardware modding and modchips" },
-  { name: "r/NintendoSwitch2", code: "r-nintendoswitch2-1354108819432673322", note: "general console room" },
+  { name: "Nintendo Homebrew", code: "C29hYvh", note: "nh-server / switch-guide, the widest Switch homebrew room", logo: "/assets/rooms/nintendo-homebrew.png" },
+  { name: "r/switch2hacks", code: "switch2hacks", note: "the subreddit's Discord", logo: "/assets/rooms/switch2hacks.png" },
+  { name: "SwitchPirates (Switch Perfect)", code: "NKxpPjGpx5", note: "largest piracy/CFW room; renamed Switch Perfect", logo: "/assets/rooms/switch-perfect.png" },
+  { name: "ReSwitched", code: "ZdqEhed", note: "exploit research, preserved since 2019", logo: "/assets/rooms/reswitched.png" },
+  { name: "SwitchModders", code: "xnSUeETRTf", note: "hardware modding and modchips", logo: "/assets/rooms/switchmodders.png" },
+  { name: "r/NintendoSwitch2", code: "r-nintendoswitch2-1354108819432673322", note: "general console room", logo: "/assets/rooms/nintendo-switch2.png" },
 ];
 
 const API = (code) => `https://discord.com/api/v9/invites/${encodeURIComponent(code)}?with_counts=true`;
@@ -62,10 +62,12 @@ export const runDiscords = async () => {
       const next = {
         name: server.name,
         note: server.note,
+        logo: server.logo,
         code: server.code,
         invite: `https://discord.gg/${server.code}`,
         guildId: json.guild.id,
         guildName: json.guild.name,
+        icon: json.guild.icon || null,
         members: point.members,
         online: point.online,
         lastSeen: now,
@@ -91,7 +93,7 @@ export const runDiscords = async () => {
       logStep(`discords: ${server.name} — ${point.members.toLocaleString()} members, ${point.online.toLocaleString()} online`);
     } catch (error) {
       logStep(`discords: ${server.name} failed (${error.message})`);
-      const fallback = prior ? { ...prior } : { name: server.name, note: server.note, code: server.code, invite: `https://discord.gg/${server.code}` };
+      const fallback = prior ? { ...prior } : { name: server.name, note: server.note, logo: server.logo, code: server.code, invite: `https://discord.gg/${server.code}` };
       servers.push(fallback);
       review.push({
         kind: "source",

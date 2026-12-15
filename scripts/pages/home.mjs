@@ -23,14 +23,23 @@ const pills = ({ site, preview }) => {
 };
 
 /* The hero card follows the pulse when one exists. The hand-picked news item
-   moves into "More news" instead of disappearing. */
-const heroStory = ({ news, pulse }) => {
+   moves into "More news" instead of disappearing. A matched project links to
+   its official site and shows its logo when one is available. */
+const heroStory = ({ news, pulse, projectsSorted = [], icons = new Set() }) => {
   const lead = pulse?.lead;
   const sample = lead?.sample;
   if (sample) {
-    return `<a class="nw" href="${esc(sample.url)}">
+    const project =
+      lead.match?.type === "project" ? projectsSorted.find((item) => item.slug === lead.match.slug) : null;
+    const href = project?.website || project?.repoUrl || sample.url;
+    const logo = project && icons.has(project.slug) ? `/assets/projects/${esc(project.slug)}.png` : null;
+    return `<a class="nw" href="${esc(href)}">
       <span class="nwh">Scene pulse<time datetime="${esc(sample.date)}">${day(sample.date)}</time></span>
-      <span class="nw-art" aria-hidden="true"><b>${fmtNumber(lead.mentions)}</b><span>posts</span></span>
+      ${
+        logo
+          ? `<img class="nw-logo" src="${logo}" alt="${esc(project.name)} logo" width="512" height="288">`
+          : `<span class="nw-art" aria-hidden="true"><b>${fmtNumber(lead.mentions)}</b><span>posts</span></span>`
+      }
       <strong>${esc(sample.title)}</strong>
       <span class="nwp">${esc(sample.where)} · ${fmtNumber(sample.score)} upvotes · ${fmtNumber(sample.comments)} comments</span>
     </a>`;
@@ -43,7 +52,7 @@ const heroStory = ({ news, pulse }) => {
     </a>`;
 };
 
-const hero = ({ site, answer, news, pulse, preview }) => {
+const hero = ({ site, answer, news, pulse, preview, projectsSorted, icons }) => {
   const scene = pulse?.lead?.name ? ` · <a href="#pulse">Scene: ${esc(pulse.lead.name)}</a>` : "";
   return `<section class="hero" aria-labelledby="home-h1">
   <video class="art" autoplay muted loop playsinline poster="/assets/hero/desk.jpg" aria-hidden="true"><source src="/assets/hero/desk.mp4" type="video/mp4"></video>
@@ -54,7 +63,7 @@ const hero = ({ site, answer, news, pulse, preview }) => {
       <p class="lead">${esc(answer.headline)}</p>
       <p class="upd">Updated ${day(answer.checkedAt)} from <a href="/method/#sources">${answer.evidence.length} sources</a>${scene}</p>
     </div>
-    ${heroStory({ news, pulse })}
+    ${heroStory({ news, pulse, projectsSorted, icons })}
   </div>
 </section>`;
 };
