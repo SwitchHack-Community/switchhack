@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:22:43Z",
+  "updatedAt": "2026-12-15T14:19:37Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -26,18 +26,18 @@
       "repo": "https://github.com/v0lumehi/kanso",
       "tier": 0,
       "status": 200,
-      "rows": 23
+      "rows": 24
     }
   ],
   "counts": {
-    "rows": 85,
+    "rows": 86,
     "bySource": {
       "n-launcher": 56,
       "nx2-over-civ7": 6,
-      "kanso": 23
+      "kanso": 24
     },
     "matched": 0,
-    "yes": 80,
+    "yes": 81,
     "partly": 0,
     "no": 5
   },
@@ -667,7 +667,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -677,7 +677,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -687,7 +687,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "Vulkan title. Its videos use the Switch 2 hardware video decoder.",
       "state": "yes",
       "source": "kanso"
@@ -697,7 +697,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -707,7 +707,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -717,7 +717,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -727,7 +727,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -737,7 +737,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "30–60 fps (49 fps gameplay at 1080p).",
       "state": "yes",
       "source": "kanso"
@@ -747,7 +747,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "53–60 fps gameplay (Paris docks).",
       "state": "yes",
       "source": "kanso"
@@ -757,7 +757,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -767,7 +767,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -777,7 +777,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -787,7 +787,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -797,7 +797,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -807,7 +807,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "OpenGL/EGL title (via libouncevk-gl.so.1). 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -817,7 +817,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -827,7 +827,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -837,8 +837,18 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "60 fps.",
+      "state": "yes",
+      "source": "kanso"
+    },
+    {
+      "title": "Final Fantasy Resonance",
+      "lane": "switch1",
+      "format": "",
+      "status": "Playable",
+      "version": "0.2.23",
+      "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
     },
@@ -847,7 +857,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -857,7 +867,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -867,7 +877,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -877,7 +887,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -887,7 +897,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.22",
+      "version": "0.2.23",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
