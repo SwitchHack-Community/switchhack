@@ -7,7 +7,9 @@ const wordmark = `<a class="wm" href="/">Switch<span>Hack</span></a>`;
 /** Header for the rebuilt pages. Inner pages get a rule and a marker under the current tab. */
 export const siteHeader = (site, path) => {
   const inner = path !== "/";
+  /* Footer-only links (Method) stay out of the header: few visitors need them. */
   const tabs = site.nav
+    .filter((item) => !item.footerOnly)
     .map((item) => `<a href="${esc(item.href)}"${inner && path.startsWith(item.href) ? ' aria-current="page"' : ""}>${esc(item.label)}</a>`)
     .join("");
   return `<header class="top${inner ? " line" : ""}"><div class="wrap">

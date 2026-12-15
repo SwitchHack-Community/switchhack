@@ -1,7 +1,6 @@
 import { STAGE_LABELS, STAGE_ORDER, esc, fmtNumber } from "../lib/ui.mjs";
 import { REPO_URL } from "../lib/frame.mjs";
 import { CONSOLE_STAGES, LABELS, MILESTONES, PC_KINDS, PC_STAGES, day, gameCard, headline, row, state, track } from "./parts.mjs";
-import { pulseBand } from "./pulse.mjs";
 
 /* ---------------------------------------------------------------- hero */
 
@@ -22,6 +21,16 @@ const pills = ({ site, preview }) => {
 </div>`;
 };
 
+/* Story titles from Reddit often carry emoji; the card reads cleaner without them. */
+/* An emoji between two sentences becomes a full stop. */
+const plain = (text) =>
+  text
+    .replace(/\s*(?:\p{Extended_Pictographic}\uFE0F?)+\s*(?=\S)/gu, ". ")
+    .replace(/(?:\p{Extended_Pictographic}\uFE0F?)+/gu, "")
+    .replace(/^\.\s*/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
 /* The hero card follows the pulse when one exists. The hand-picked news item
    moves into "More news" instead of disappearing. */
 const heroStory = ({ news, pulse }) => {
@@ -29,9 +38,9 @@ const heroStory = ({ news, pulse }) => {
   const sample = lead?.sample;
   if (sample) {
     return `<a class="nw" href="${esc(sample.url)}">
-      <span class="nwh">Scene pulse<time datetime="${esc(sample.date)}">${day(sample.date)}</time></span>
-      <span class="nw-art" aria-hidden="true"><b>${fmtNumber(lead.mentions)}</b><span>posts</span></span>
-      <strong>${esc(sample.title)}</strong>
+      <span class="nwh">Latest news<time datetime="${esc(sample.date)}">${day(sample.date)}</time></span>
+      <span class="nwa"><b>${fmtNumber(lead.mentions)}</b><span>posts about ${esc(lead.name)} this month</span></span>
+      <strong>${esc(plain(sample.title))}</strong>
       <span class="nwp">${esc(sample.where)} · ${fmtNumber(sample.score)} upvotes · ${fmtNumber(sample.comments)} comments</span>
     </a>`;
   }
@@ -44,7 +53,8 @@ const heroStory = ({ news, pulse }) => {
 };
 
 const hero = ({ site, answer, news, pulse, preview }) => {
-  const scene = pulse?.lead?.name ? ` · <a href="#pulse">Scene: ${esc(pulse.lead.name)}</a>` : "";
+  const leadPage = pulse?.lead?.match?.href;
+  const scene = leadPage ? ` · <a href="${esc(leadPage)}">Scene: ${esc(pulse.lead.name)}</a>` : "";
   return `<section class="hero" aria-labelledby="home-h1">
   <video class="art" autoplay muted loop playsinline poster="/assets/hero/desk.jpg" aria-hidden="true"><source src="/assets/hero/desk.mp4" type="video/mp4"></video>
   <div class="hg">
@@ -129,51 +139,39 @@ const gamesBand = ({ gamesSorted, imageFor }) => `<section class="wrap sec" id="
   <div class="gg">${gamesSorted.slice(0, 8).map((game) => gameCard(game, imageFor(game))).join("")}</div>
 </section>`;
 
-/* ------------------------------------------------------- bans and news */
-
-const banDetail = (event) => {
-  const known = [
-    event.firmware !== "unknown" && `Firmware ${event.firmware}`,
-    event.code !== "unknown" && `error ${event.code}`,
-  ].filter(Boolean).join(", ");
-  return [known && `${known[0].toUpperCase()}${known.slice(1)}.`, event.notes].filter(Boolean).join(" ");
-};
+/* ---------------------------------------------------------------- news */
 
 /* Order within one day. Types not listed here are never shown as news. */
-const NEWS_ORDER = ["firmware", "game", "project", "physical"];
+const NEWS_ORDER = ["firmware", "game", "project", "physical", "community"];
+
+/* Community posts that read as news: a release or launch for something with a page here. */
+const NEWSY = /\bis out\b|\bnow available\b|\breleased?\b|\bv\d+\.\d/i;
+const communityNews = (pulse) => {
+  const lead = pulse?.lead?.sample?.id;
+  const seen = new Set();
+  return (pulse?.hot || [])
+    .filter((post) => post.id !== lead && post.match?.href && !post.theme && NEWSY.test(post.title))
+    .filter((post) => !seen.has(post.title) && seen.add(post.title))
+    .map((post) => ({ date: post.date, type: "community", title: plain(post.title), detail: `${post.where} · ${fmtNumber(post.score)} upvotes`, href: post.url }));
+};
 
 const moreNews = ({ changesSorted, news, pulse }) => {
   const items = changesSorted
     .filter((entry) => NEWS_ORDER.includes(entry.type) && !(entry.type === "game" && entry.date === news.date && entry.touches?.[0]?.href === news.href))
-    .sort((a, b) => b.date.localeCompare(a.date) || NEWS_ORDER.indexOf(a.type) - NEWS_ORDER.indexOf(b.type))
-    .map((entry) => ({ date: entry.date, ...headline(entry) }))
+    .map((entry) => ({ date: entry.date, type: entry.type, ...headline(entry) }))
     .filter((item) => item.title);
-  /* The hero now shows the pulse. Keep the hand-picked story visible here. */
+  /* The hero shows the pulse, so the hand-picked story stays visible here. */
   if (pulse?.lead?.sample && !items.some((item) => item.title === news.title)) {
-    items.push({ date: news.date, title: news.title, detail: news.note, href: news.href });
-    items.sort((a, b) => b.date.localeCompare(a.date) || NEWS_ORDER.indexOf(a.type) - NEWS_ORDER.indexOf(b.type));
+    items.push({ date: news.date, type: "game", title: news.title, detail: news.note, href: news.href });
   }
-  return items.slice(0, 5);
+  const byDate = (a, b) => b.date.localeCompare(a.date) || NEWS_ORDER.indexOf(a.type) - NEWS_ORDER.indexOf(b.type);
+  /* Eight site updates plus up to two community posts, so the scene's own news always shows. */
+  return [...items.sort(byDate).slice(0, 8), ...communityNews(pulse).slice(0, 2)].sort(byDate);
 };
 
-const bansAndNews = (ctx) => {
-  /* Individual account bans are noise; store or software bans are news. */
-  const notable = ctx.bansSorted.filter((event) => (event.target || "account") !== "account").slice(0, 4);
-  const individual = ctx.bansSorted.filter((event) => (event.target || "account") === "account").length;
-  const latest = ctx.bansSorted[0]?.date || "2026-01-01";
-  const bansList = notable.length
-    ? notable.map((event) => row(event.date, event.summary.replace(/\.$/, ""), banDetail(event))).join("")
-    : row(latest, "No software or store bans", `${individual} individual account report${individual === 1 ? "" : "s"} in the ledger.`);
-  return `<div class="wrap sec two">
-  <section id="bans" aria-labelledby="bans-title">
-    <div class="sh"><h2 id="bans-title">Are people getting banned?</h2></div>
-    <ul class="ls">${bansList}</ul>
-  </section>
-  <section id="changes" aria-labelledby="news-title">
-    <div class="sh"><h2 id="news-title">More news</h2></div>
-    <ul class="ls">${moreNews(ctx).map((item) => row(item.date, item.title, item.detail, item.href)).join("")}</ul>
-  </section>
-</div>`;
-};
+const newsBand = (ctx) => `<section class="wrap sec news" id="changes" aria-labelledby="news-title">
+  <div class="sh"><h2 id="news-title">More news</h2></div>
+  <ul class="ls">${moreNews(ctx).map((item) => row(item.date, item.title, item.detail, item.href)).join("")}</ul>
+</section>`;
 
-export const homePage = (ctx) => [hero, progress, pulseBand, firmwarePicker, gamesBand, bansAndNews].map((part) => part(ctx)).join("\n");
+export const homePage = (ctx) => [hero, progress, firmwarePicker, gamesBand, newsBand].map((part) => part(ctx)).join("\n");

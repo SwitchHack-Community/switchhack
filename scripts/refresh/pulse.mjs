@@ -508,7 +508,7 @@ export const runPulse = async () => {
         kind: "source",
         title: `Community window is ${Math.round(ageHours / 24)} days old`,
         detail: "Reddit did not refresh in this run. The pulse is showing the last stored window.",
-        url: "/#pulse",
+        url: "/projects/",
       });
     }
   }

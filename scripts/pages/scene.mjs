@@ -1,6 +1,6 @@
 import { esc, fmtNumber } from "../lib/ui.mjs";
 import { CONSOLE_STAGES, PC_KINDS, PC_STAGES, avatar, back, day, facts, headline, row, sourceList, track } from "./parts.mjs";
-import { scenePulse } from "./pulse.mjs";
+import { communityRooms } from "./pulse.mjs";
 
 const isPc = (project) => PC_KINDS.has(project.kind);
 
@@ -111,9 +111,7 @@ const standing = (title, projects, icons) =>
   projects.length
     ? `<h3>${title}</h3><ol>${projects
         .map(
-          (project) => `<li><a href="/projects/${esc(project.slug)}/">${avatar(project, icons)}<span><strong>${esc(project.name)}${
-            project.watching ? ' <em class="wt">watch</em>' : ""
-          }</strong>${blocks(project.score)}</span><b>${project.score}</b></a></li>`
+          (project) => `<li><a href="/projects/${esc(project.slug)}/">${avatar(project, icons)}<span><strong>${esc(project.name)}</strong>${blocks(project.score)}</span><b>${project.score}</b></a></li>`
         )
         .join("")}</ol>`
     : "";
@@ -144,7 +142,7 @@ export const scenePage = (ctx) => {
     <a class="hs" href="/method/#scores">How scores work</a>
   </aside>
 </div>
-<div class="wrap">${scenePulse(ctx)}</div>`;
+${communityRooms(ctx)}`;
 };
 
 /* ------------------------------------------------------------- project */
