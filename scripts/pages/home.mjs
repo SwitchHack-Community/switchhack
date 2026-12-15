@@ -1,4 +1,4 @@
-import { STAGE_LABELS, STAGE_ORDER, esc } from "../lib/ui.mjs";
+import { STAGE_LABELS, STAGE_ORDER, esc, fmtNumber } from "../lib/ui.mjs";
 import { REPO_URL } from "../lib/frame.mjs";
 import { CONSOLE_STAGES, LABELS, MILESTONES, PC_KINDS, PC_STAGES, day, gameCard, headline, row, state, track } from "./parts.mjs";
 import { pulseBand } from "./pulse.mjs";
@@ -22,6 +22,27 @@ const pills = ({ site, preview }) => {
 </div>`;
 };
 
+/* The hero card follows the pulse when one exists. The hand-picked news item
+   moves into "More news" instead of disappearing. */
+const heroStory = ({ news, pulse }) => {
+  const lead = pulse?.lead;
+  const sample = lead?.sample;
+  if (sample) {
+    return `<a class="nw" href="${esc(sample.url)}">
+      <span class="nwh">Scene pulse<time datetime="${esc(sample.date)}">${day(sample.date)}</time></span>
+      <span class="nw-art" aria-hidden="true"><b>${fmtNumber(lead.mentions)}</b><span>posts</span></span>
+      <strong>${esc(sample.title)}</strong>
+      <span class="nwp">${esc(sample.where)} · ${fmtNumber(sample.score)} upvotes · ${fmtNumber(sample.comments)} comments</span>
+    </a>`;
+  }
+  return `<a class="nw" href="${esc(news.href)}">
+      <span class="nwh">Latest news<time datetime="${esc(news.date)}">${day(news.date)}</time></span>
+      <img src="${esc(news.image)}" alt="" width="640" height="360">
+      <strong>${esc(news.title)}</strong>
+      <span class="nwp">${esc(news.note)}</span>
+    </a>`;
+};
+
 const hero = ({ site, answer, news, pulse, preview }) => {
   const scene = pulse?.lead?.name ? ` · <a href="#pulse">Scene: ${esc(pulse.lead.name)}</a>` : "";
   return `<section class="hero" aria-labelledby="home-h1">
@@ -33,12 +54,7 @@ const hero = ({ site, answer, news, pulse, preview }) => {
       <p class="lead">${esc(answer.headline)}</p>
       <p class="upd">Updated ${day(answer.checkedAt)} from <a href="/method/#sources">${answer.evidence.length} sources</a>${scene}</p>
     </div>
-    <a class="nw" href="${esc(news.href)}">
-      <span class="nwh">Latest news<time datetime="${esc(news.date)}">${day(news.date)}</time></span>
-      <img src="${esc(news.image)}" alt="" width="640" height="360">
-      <strong>${esc(news.title)}</strong>
-      <span class="nwp">${esc(news.note)}</span>
-    </a>
+    ${heroStory({ news, pulse })}
   </div>
 </section>`;
 };
@@ -126,13 +142,19 @@ const banDetail = (event) => {
 /* Order within one day. Types not listed here are never shown as news. */
 const NEWS_ORDER = ["firmware", "game", "project", "physical"];
 
-const moreNews = ({ changesSorted, news }) =>
-  changesSorted
+const moreNews = ({ changesSorted, news, pulse }) => {
+  const items = changesSorted
     .filter((entry) => NEWS_ORDER.includes(entry.type) && !(entry.type === "game" && entry.date === news.date && entry.touches?.[0]?.href === news.href))
     .sort((a, b) => b.date.localeCompare(a.date) || NEWS_ORDER.indexOf(a.type) - NEWS_ORDER.indexOf(b.type))
     .map((entry) => ({ date: entry.date, ...headline(entry) }))
-    .filter((item) => item.title)
-    .slice(0, 5);
+    .filter((item) => item.title);
+  /* The hero now shows the pulse. Keep the hand-picked story visible here. */
+  if (pulse?.lead?.sample && !items.some((item) => item.title === news.title)) {
+    items.push({ date: news.date, title: news.title, detail: news.note, href: news.href });
+    items.sort((a, b) => b.date.localeCompare(a.date) || NEWS_ORDER.indexOf(a.type) - NEWS_ORDER.indexOf(b.type));
+  }
+  return items.slice(0, 5);
+};
 
 const bansAndNews = (ctx) => {
   /* Individual account bans are noise; store or software bans are news. */

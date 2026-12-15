@@ -100,6 +100,9 @@ a.pl:active{transform:none}
 .nwh{display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px 8px;color:#fff;font:700 18px var(--display)}
 .nwh time{color:#a9aecb;font:500 14px Inter,sans-serif}
 .nw img{width:100%;height:auto;aspect-ratio:16/9;border-radius:11px;object-fit:cover}
+.nw-art{display:grid;place-items:center;gap:2px;aspect-ratio:16/9;border-radius:11px;background:linear-gradient(135deg,#7c3aed,#db2777 55%,#f97316);color:#fff;font-family:var(--display);line-height:1;text-align:center}
+.nw-art b{font-size:64px;font-weight:800;letter-spacing:-.04em}
+.nw-art span{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
 .nw strong{padding:10px 4px 0;color:#fff;font:750 23px/1.2 var(--display);letter-spacing:-.015em;text-wrap:balance}
 .nwp{padding:0 4px 6px;font-size:15px}
 
