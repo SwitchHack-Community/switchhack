@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:02:30Z",
+  "updatedAt": "2026-12-15T02:04:07Z",
   "sourceTimes": {
     "community": "2026-12-15T00:04:06Z",
     "gbatemp": "2026-12-15T00:05:06Z",
@@ -217,10 +217,10 @@
         "comments": 119
       },
       "match": {
-        "type": "game",
-        "slug": "seedsow-lullaby",
-        "name": "Seedsow Lullaby",
-        "href": "/games/seedsow-lullaby/"
+        "type": "project",
+        "slug": "seedsow",
+        "name": "Seedsow",
+        "href": "/projects/seedsow/"
       },
       "theme": false
     },
@@ -606,12 +606,12 @@
     {
       "name": "seedsow",
       "mentions": 33,
-      "tracked": false,
+      "tracked": true,
       "match": {
-        "type": "game",
-        "slug": "seedsow-lullaby",
-        "name": "Seedsow Lullaby",
-        "href": "/games/seedsow-lullaby/"
+        "type": "project",
+        "slug": "seedsow",
+        "name": "Seedsow",
+        "href": "/projects/seedsow/"
       },
       "sample": {
         "title": "kaiHEN: hbmenu with just the Seedsow demo, no Switch 2 game needed",
@@ -644,13 +644,12 @@
     {
       "name": "nx2-flow",
       "mentions": 6,
-      "tracked": false,
+      "tracked": true,
       "match": {
-        "type": "tool",
-        "slug": null,
+        "type": "project",
+        "slug": "nx2-flow",
         "name": "nx2-flow",
-        "href": null,
-        "tracked": false
+        "href": "/projects/nx2-flow/"
       },
       "sample": {
         "title": "Please be careful with nx2-relink, nx2-flow and all the forks that are coming out.",
@@ -683,13 +682,12 @@
     {
       "name": "brerun",
       "mentions": 3,
-      "tracked": false,
+      "tracked": true,
       "match": {
-        "type": "tool",
-        "slug": null,
-        "name": "brerun",
-        "href": null,
-        "tracked": false
+        "type": "project",
+        "slug": "brerun",
+        "name": "NX2-Brerun",
+        "href": "/projects/brerun/"
       },
       "sample": {
         "title": "Luminecent Platinum thanks to izmysh an the NX2-Brerun",
@@ -703,13 +701,12 @@
     {
       "name": "n launcher",
       "mentions": 3,
-      "tracked": false,
+      "tracked": true,
       "match": {
-        "type": "tool",
-        "slug": null,
-        "name": "n launcher",
-        "href": null,
-        "tracked": false
+        "type": "project",
+        "slug": "n-launcher",
+        "name": "N Launcher",
+        "href": "/projects/n-launcher/"
       },
       "sample": {
         "title": "Could anyone get Mario Kart World running with the 1.8 update? Even with the updated .nup file, it only boots on v1.0.1. I've tried nx2-flow",
@@ -723,13 +720,12 @@
     {
       "name": "kanso",
       "mentions": 3,
-      "tracked": false,
+      "tracked": true,
       "match": {
-        "type": "tool",
-        "slug": null,
-        "name": "kanso",
-        "href": null,
-        "tracked": false
+        "type": "project",
+        "slug": "kanso",
+        "name": "Kanso",
+        "href": "/projects/kanso/"
       },
       "sample": {
         "title": "I made Kanso, a clean Switch 2 homebrew launcher with 3D Cover Flow & a desktop companion app",
@@ -741,78 +737,7 @@
       }
     }
   ],
-  "blindSpots": [
-    {
-      "name": "seedsow",
-      "mentions": 33,
-      "score": 156,
-      "sample": {
-        "title": "kaiHEN: hbmenu with just the Seedsow demo, no Switch 2 game needed",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1y13swt/",
-        "where": "Reddit",
-        "date": "2026-11-20",
-        "score": 156,
-        "comments": 0
-      },
-      "kind": "tool"
-    },
-    {
-      "name": "nx2-flow",
-      "mentions": 6,
-      "score": 115,
-      "sample": {
-        "title": "Please be careful with nx2-relink, nx2-flow and all the forks that are coming out.",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1y7afc8/",
-        "where": "Reddit",
-        "date": "2026-11-28",
-        "score": 115,
-        "comments": 0
-      },
-      "kind": "tool"
-    },
-    {
-      "name": "brerun",
-      "mentions": 3,
-      "score": 286,
-      "sample": {
-        "title": "Luminecent Platinum thanks to izmysh an the NX2-Brerun",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ycp5au/",
-        "where": "Reddit",
-        "date": "2026-12-04",
-        "score": 286,
-        "comments": 0
-      },
-      "kind": "tool"
-    },
-    {
-      "name": "kanso",
-      "mentions": 3,
-      "score": 57,
-      "sample": {
-        "title": "I made Kanso, a clean Switch 2 homebrew launcher with 3D Cover Flow & a desktop companion app",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydmeqg/",
-        "where": "Reddit",
-        "date": "2026-12-05",
-        "score": 57,
-        "comments": 0
-      },
-      "kind": "tool"
-    },
-    {
-      "name": "n launcher",
-      "mentions": 3,
-      "score": 4,
-      "sample": {
-        "title": "Could anyone get Mario Kart World running with the 1.8 update? Even with the updated .nup file, it only boots on v1.0.1. I've tried nx2-flow",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjpjre/",
-        "where": "Reddit",
-        "date": "2026-12-13",
-        "score": 4,
-        "comments": 0
-      },
-      "kind": "tool"
-    }
-  ],
+  "blindSpots": [],
   "threads": [
     {
       "title": "Switch 2 jailbreak",

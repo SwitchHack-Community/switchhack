@@ -102,6 +102,13 @@ const tokenize = (text) =>
 
 const displayToken = (token) => (token.raw[0] === token.raw[0].toUpperCase() ? token.raw : token.raw.toLowerCase());
 
+const compactKey = (value) =>
+  String(value || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "");
+
 const postWhere = (post) => (post.subreddit ? `r/${post.subreddit}` : "Reddit");
 
 const slimSample = (post) => ({
@@ -133,6 +140,23 @@ const indexEntities = ({ gamesDoc, featuredDoc, projectsDoc, community }) => {
     }
   };
 
+  /* Projects come first: if a loader shares a name with a game (Seedsow), the
+     Scene entry is the thing the homebrew posts are actually about. */
+  for (const project of projectsDoc.projects || []) {
+    const repoName = String(project.repo || "").split("/").pop() || "";
+    const entity = { type: "project", slug: project.slug, name: project.name, href: `/projects/${project.slug}/` };
+    put(
+      new Set([
+        ...wordsOf(project.name),
+        ...wordsOf(project.slug.replace(/-/g, " ")),
+        ...wordsOf(repoName),
+        compactKey(project.name),
+        compactKey(project.slug),
+      ]),
+      entity
+    );
+  }
+
   for (const game of games) {
     const entity = { type: "game", slug: game.slug, name: game.name, href: `/games/${game.slug}/` };
     const keys = new Set([
@@ -144,16 +168,10 @@ const indexEntities = ({ gamesDoc, featuredDoc, projectsDoc, community }) => {
     put(keys, entity);
   }
 
-  for (const project of projectsDoc.projects || []) {
-    const repoName = String(project.repo || "").split("/").pop() || "";
-    const entity = { type: "project", slug: project.slug, name: project.name, href: `/projects/${project.slug}/` };
-    put(new Set([...wordsOf(project.name), ...wordsOf(project.slug.replace(/-/g, " ")), ...wordsOf(repoName)]), entity);
-  }
-
   /* A tool hint that is not a project yet still tells us the topic is known. */
   for (const tool of community?.tools || []) {
     const entity = { type: "tool", slug: null, name: tool.name, href: null, tracked: Boolean(tool.tracked) };
-    put(wordsOf(tool.name), entity, { allowGeneric: true });
+    put([...wordsOf(tool.name), compactKey(tool.name)], entity, { allowGeneric: true });
   }
 
   return byKey;
@@ -276,7 +294,7 @@ const buildTools = (community, entities) => {
     .filter((tool) => tool && tool.name && tool.mentions >= 3)
     .map((tool) => {
       const keys = wordsOf(tool.name);
-      const match = keys.map((key) => entities.get(key)).find(Boolean) || null;
+      const match = entities.get(compactKey(tool.name)) || keys.map((key) => entities.get(key)).find(Boolean) || null;
       return {
         name: tool.name,
         mentions: Number(tool.mentions || 0),

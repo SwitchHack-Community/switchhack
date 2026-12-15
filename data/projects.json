@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:02:20Z",
+  "updatedAt": "2026-12-15T02:03:57Z",
   "projects": [
     {
       "slug": "kaihen",
@@ -1045,6 +1045,278 @@
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ydwlqf/",
           "kind": "report",
           "observedOn": "2026-12-06"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "seedsow",
+      "name": "Seedsow",
+      "kind": "homebrew",
+      "host": "community",
+      "repoUrl": "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "A donor-free hbmenu path",
+        "A Seedsow FS installer"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Needs the Seedsow demo",
+        "Not independently tested"
+      ],
+      "latest": {
+        "version": "Public",
+        "publishedOn": "2026-11-17",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-11-17T00:00:00Z"
+      },
+      "summary": "A donor-free entry point using the Seedsow demo to launch hbmenu, plus a Seedsow FS-Kaihen installer.",
+      "claims": [
+        {
+          "text": "Reported to launch hbmenu without a Switch 2 donor game.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:03:57Z",
+      "evidence": [
+        {
+          "id": "seedsow-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1xy9ubo/",
+          "kind": "report",
+          "observedOn": "2026-11-17"
+        },
+        {
+          "id": "seedsow-forum",
+          "tier": 1,
+          "name": "GBAtemp thread",
+          "url": "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "nx2-flow",
+      "name": "nx2-flow",
+      "kind": "backups",
+      "host": "community",
+      "repoUrl": "https://gbatemp.net/threads/nx2-flow.686916/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "SD-card saves",
+        "FAT32 split-file loading"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Needs a kaiHEN fork",
+        "Compatibility is not 100%"
+      ],
+      "latest": {
+        "version": "0.6.0",
+        "publishedOn": "2026-12-01",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-12-01T00:00:00Z"
+      },
+      "summary": "A backup loader fork with SD-card saves and FAT32 split-file support; needs a kaiHEN fork.",
+      "claims": [
+        {
+          "text": "Reported to keep saves on SD without replacing the NAND save.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:03:57Z",
+      "evidence": [
+        {
+          "id": "nx2-flow-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yagtxk/",
+          "kind": "report",
+          "observedOn": "2026-12-01"
+        },
+        {
+          "id": "nx2-flow-forum",
+          "tier": 1,
+          "name": "GBAtemp thread",
+          "url": "https://gbatemp.net/threads/nx2-flow.686916/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "brerun",
+      "name": "NX2-Brerun",
+      "kind": "other",
+      "host": "community",
+      "repoUrl": "https://www.reddit.com/r/switch2hacks/comments/1ycp5au/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "A community loader/runtime",
+        "Reported game launches"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Role and compatibility are not independently verified"
+      ],
+      "latest": {
+        "version": "Build",
+        "publishedOn": "2026-12-04",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-12-04T00:00:00Z"
+      },
+      "summary": "A community runtime/loader referred to as NX2-Brerun; posts show it running Luminescent Platinum.",
+      "claims": [
+        {
+          "text": "Reported to run Luminescent Platinum; not independently verified.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:03:57Z",
+      "evidence": [
+        {
+          "id": "brerun-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ycp5au/",
+          "kind": "report",
+          "observedOn": "2026-12-04"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "kanso",
+      "name": "Kanso",
+      "kind": "homebrew",
+      "host": "community",
+      "repoUrl": "https://www.reddit.com/r/switch2hacks/comments/1yhkijs/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "Donor-free loading",
+        "NVN to Vulkan",
+        "A desktop companion"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Not independently tested"
+      ],
+      "latest": {
+        "version": "v0.2.0",
+        "publishedOn": "2026-12-10",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-12-10T00:00:00Z"
+      },
+      "summary": "A donor-free Switch 1/2 loader and launcher with NVN-to-Vulkan and a desktop companion app.",
+      "claims": [
+        {
+          "text": "Reported to load games without a donor title; not independently tested.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:03:57Z",
+      "evidence": [
+        {
+          "id": "kanso-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkijs/",
+          "kind": "report",
+          "observedOn": "2026-12-10"
+        },
+        {
+          "id": "kanso-reddit-launch",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydmeqg/",
+          "kind": "report",
+          "observedOn": "2026-12-05"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "n-launcher",
+      "name": "N Launcher",
+      "kind": "backups",
+      "host": "community",
+      "repoUrl": "https://www.reddit.com/r/switch2hacks/comments/1yeyxfr/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "Switch 2 nup game loading",
+        "Some Switch 1 backups",
+        "A community compatibility list"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Compatibility varies by title",
+        "Not independently tested"
+      ],
+      "latest": {
+        "version": "v0.0.39",
+        "publishedOn": "2026-12-07",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-12-07T00:00:00Z"
+      },
+      "summary": "A launcher for Switch 2 nup games and some Switch 1 nsp/nsz/xci files; its maintainer compatibility table is already a tier-0 source.",
+      "claims": [
+        {
+          "text": "Maintainer list reports 28 working titles; not independently tested.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:03:57Z",
+      "evidence": [
+        {
+          "id": "n-launcher-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yeyxfr/",
+          "kind": "report",
+          "observedOn": "2026-12-07"
+        },
+        {
+          "id": "n-launcher-reddit-launch",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y6luky/",
+          "kind": "report",
+          "observedOn": "2026-11-27"
         }
       ],
       "discovered": true
