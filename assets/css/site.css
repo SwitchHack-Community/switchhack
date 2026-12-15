@@ -276,6 +276,50 @@ a.pl:active{transform:none}
 .lost{padding-block:96px}
 .lost .btn{margin-top:24px}
 
+/* ------------------------------------------------------------------ pulse */
+.pulse .pmeta{color:var(--muted);font-size:14px;white-space:nowrap}
+.pg{display:grid;grid-template-columns:1.35fr 1fr;gap:24px}
+.pcard{display:grid;gap:8px;padding:24px 26px;border:1px solid var(--line);border-radius:20px;background:var(--panel);color:var(--text);text-decoration:none;transition:border-color .16s,transform .16s,box-shadow .16s}
+.pcard:hover{border-color:#3b82f6;transform:translateY(-2px);box-shadow:var(--shadow)}
+.ptag{width:max-content;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--unv);font-size:12px;font-weight:750;letter-spacing:.04em;text-transform:uppercase}
+.pcard strong{color:var(--ink);font:750 24px/1.18 var(--display);letter-spacing:-.02em;text-wrap:balance}
+.pcard p{color:var(--muted);font-size:14.5px}
+.plist{display:grid;align-content:start}
+.plist li{border-top:1px solid var(--line)}
+.plist li:last-child{border-bottom:1px solid var(--line)}
+.plist a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;color:var(--text);text-decoration:none}
+.plist a:hover strong{color:var(--link)}
+.plist strong{color:var(--ink);font-weight:650}
+.plist span{color:var(--muted);font-size:13.5px;white-space:nowrap}
+.pnote{margin-top:18px;color:var(--muted);font-size:14.5px}
+.pulse-scene{margin-top:64px}
+.pulse-scene .intro{max-width:54em;font-size:15.5px;color:var(--muted)}
+.themes{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:14px;color:var(--muted);font-size:13.5px}
+.themes span{padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text)}
+.themes b{color:var(--ink);font-weight:700}
+.pulse-scene h3{font-size:17px;margin-bottom:4px}
+.pulse-scene .gap{margin-top:28px}
+.rank{margin-top:8px}
+.rank li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line)}
+.rank li:last-child{border-bottom:1px solid var(--line)}
+.rk{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.rank a{color:var(--ink);font-weight:650;text-decoration:none}
+.rank a:hover{color:var(--link);text-decoration:underline}
+.rank span:last-child{color:var(--muted);font-size:13.5px;white-space:nowrap}
+.blind li{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+.blind li:last-child{border-bottom:1px solid var(--line)}
+.blind strong{color:var(--ink);font-weight:650}
+.blind span{color:var(--muted);font-size:13.5px}
+.blind a{font-size:13.5px}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.room{display:grid;gap:3px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.room strong{color:var(--ink);font:650 15px/1.3 var(--display)}
+.room span{color:var(--muted);font-size:13px}
+.room .room-note{font-size:12.5px;line-height:1.4}
+.room .up{color:var(--yes)}
+.room .dn{color:var(--no)}
+.room a{font-size:13.5px}
+
 /* ------------------------------------------------------------ responsive */
 @media(max-width:1100px){
   .gg{grid-template-columns:repeat(3,1fr)}
@@ -298,6 +342,8 @@ a.pl:active{transform:none}
 }
 @media(max-width:860px){
   .two{grid-template-columns:1fr;gap:56px}
+  .pg{grid-template-columns:1fr}
+  .rooms{grid-template-columns:repeat(2,1fr)}
   .foot .wrap{flex-direction:column;gap:36px}
   .foot nav{grid-template-columns:repeat(3,1fr)}
   .ticks li:nth-child(6){visibility:hidden}
@@ -355,6 +401,14 @@ a.pl:active{transform:none}
   .fwa{height:206px}
   .sec{margin-top:64px}
   .sh h2{font-size:28px}
+  .pulse .sh{flex-wrap:wrap;gap:6px 16px}
+  .pulse .pmeta{font-size:13px;white-space:normal}
+  .pcard{padding:20px}
+  .pcard strong{font-size:20px}
+  .plist a{flex-direction:column;gap:2px}
+  .rooms{grid-template-columns:1fr}
+  .rank li{grid-template-columns:24px minmax(0,1fr)}
+  .rank span:last-child{grid-column:2}
   .gg{grid-template-columns:1fr 1fr;gap:26px 14px}
   .g h3{font-size:16px}
   .g p>span{grid-template-columns:66px 1fr}

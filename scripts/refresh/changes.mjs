@@ -36,7 +36,6 @@ export const runChanges = async () => {
     physical: await readJson("physical").catch(() => ({ titles: [] })),
     changes: await readJson("changes"),
     community: await readJson("community").catch(() => null),
-    featured: await readJson("featured").catch(() => ({ games: [] })),
   };
   const previous = {
     firmware: await readPrevious("firmware"),
@@ -198,12 +197,14 @@ export const runChanges = async () => {
     );
   }
 
-  // Community (Reddit) signal flips, for featured games only. The post is the evidence.
+  // Community (Reddit) signal flips, for every game that has a row here. The
+  // build drops entries whose page is not generated, so a non-featured game that
+  // already has a page still gets its update. The post is the evidence.
   if (current.community && previous.community) {
-    const featuredSlugs = new Set((current.featured.games || []).map((game) => game.slug));
+    const knownSlugs = new Set((current.games.games || []).map((game) => game.slug));
     const oldSignals = new Map((previous.community.games || []).map((game) => [game.slug, game.signal]));
     for (const game of current.community.games || []) {
-      if (!featuredSlugs.has(game.slug)) continue;
+      if (!knownSlugs.has(game.slug)) continue;
       const before = oldSignals.get(game.slug);
       if (!before || before === game.signal) continue;
       const sample = (game.samples || [])[0];

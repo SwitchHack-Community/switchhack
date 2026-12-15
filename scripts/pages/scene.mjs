@@ -1,5 +1,6 @@
 import { STAGE_LABELS, esc, fmtNumber } from "../lib/ui.mjs";
 import { CONSOLE_STAGES, PC_KINDS, PC_STAGES, avatar, day, facts, headline, row, sourceList, track } from "./parts.mjs";
+import { scenePulse } from "./pulse.mjs";
 
 const isPc = (project) => PC_KINDS.has(project.kind);
 const stageLabel = (project) => (isPc(project) ? PC_STAGES[project.score] : null) || STAGE_LABELS[project.stage];
@@ -23,12 +24,16 @@ const board = (id, title, projects, icons) => `<section class="bd" aria-labelled
   <ol>${projects.map((project) => projectRow(project, icons)).join("")}</ol>
 </section>`;
 
-export const scenePage = ({ projectsSorted, icons }) => `<div class="wrap page">
+export const scenePage = (ctx) => {
+  const { projectsSorted, icons } = ctx;
+  return `<div class="wrap page">
   <h1>Scene</h1>
   <p class="intro">Who is building what, ranked by how far it gets. <a href="/method/#scores">How scores work</a></p>
   ${board("pc", "On PC", projectsSorted.filter(isPc), icons)}
   ${board("console", "On the console", projectsSorted.filter((project) => !isPc(project)), icons)}
+  ${scenePulse(ctx)}
 </div>`;
+};
 
 /* ------------------------------------------------------------- project */
 
@@ -36,8 +41,9 @@ const list = (items) => `<ul class="dots">${items.map((item) => `<li>${esc(item[
 
 export const projectPage = ({ changesSorted, icons }, project) => {
   const path = `/projects/${project.slug}/`;
-  const host = project.host === "gitlab" ? "GitLab" : "GitHub";
-  const repo = project.repoUrl || `https://${host.toLowerCase()}.com/${project.repo}`;
+  const host = project.host === "gitlab" ? "GitLab" : project.host === "community" ? "Community" : "GitHub";
+  const repo = project.repoUrl || (project.repo ? `https://${host.toLowerCase()}.com/${project.repo}` : "/projects/");
+  const cta = project.repoStatus === "moved" ? "See the project list" : project.host === "community" ? "Open source thread" : `Open on ${host}`;
   const claims = (project.claims || []).map((claim) => claim.text);
   const release = { date: project.latest.publishedOn, title: `${project.name} ${version(project)} is out`, detail: "" };
   const news = [
@@ -51,7 +57,7 @@ export const projectPage = ({ changesSorted, icons }, project) => {
   <header class="ph">
     ${avatar(project, icons)}
     <div><h1>${esc(project.name)}</h1><p class="meta">${esc(project.summary)}</p></div>
-    <a class="btn" href="${esc(repo)}">${project.repoStatus === "moved" ? "See the project list" : `Open on ${host}`}</a>
+    <a class="btn" href="${esc(repo)}">${cta}</a>
   </header>
   <section class="panel" aria-label="Progress">
     <p class="big">${project.score}<small>/100</small></p>
@@ -61,9 +67,9 @@ export const projectPage = ({ changesSorted, icons }, project) => {
     <section class="cd"><h2>What it does</h2>${list(project.unlocks)}
       ${facts([
         ["Latest version", version(project)],
-        ["Released", day(project.latest.publishedOn)],
+        [project.watching ? "Reported" : "Released", day(project.latest.publishedOn)],
         project.latest.downloads > 0 && ["Downloads", fmtNumber(project.latest.downloads)],
-        ["Last code change", day(project.momentum.lastCommit)],
+        [project.watching ? "Last seen" : "Last code change", day(project.momentum.lastCommit)],
       ])}
     </section>
     <section class="cd"><h2>Limits</h2>${list(project.blockers)}

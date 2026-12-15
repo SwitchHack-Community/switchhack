@@ -1,6 +1,7 @@
 import { STAGE_LABELS, STAGE_ORDER, esc } from "../lib/ui.mjs";
 import { REPO_URL } from "../lib/frame.mjs";
 import { CONSOLE_STAGES, LABELS, MILESTONES, PC_KINDS, PC_STAGES, day, gameCard, headline, row, state, track } from "./parts.mjs";
+import { pulseBand } from "./pulse.mjs";
 
 /* ---------------------------------------------------------------- hero */
 
@@ -21,14 +22,16 @@ const pills = ({ site, preview }) => {
 </div>`;
 };
 
-const hero = ({ site, answer, news, preview }) => `<section class="hero" aria-labelledby="home-h1">
+const hero = ({ site, answer, news, pulse, preview }) => {
+  const scene = pulse?.lead?.name ? ` · <a href="#pulse">Scene: ${esc(pulse.lead.name)}</a>` : "";
+  return `<section class="hero" aria-labelledby="home-h1">
   <video class="art" autoplay muted loop playsinline poster="/assets/hero/desk.jpg" aria-hidden="true"><source src="/assets/hero/desk.mp4" type="video/mp4"></video>
   <div class="hg">
     <div>
       ${pills({ site, preview })}
       <h1 id="home-h1">Is the Switch&nbsp;2 hacked yet? <em>${esc(LABELS[answer.state] || answer.state)}.</em></h1>
       <p class="lead">${esc(answer.headline)}</p>
-      <p class="upd">Updated ${day(answer.checkedAt)} from <a href="/method/#sources">${answer.evidence.length} sources</a></p>
+      <p class="upd">Updated ${day(answer.checkedAt)} from <a href="/method/#sources">${answer.evidence.length} sources</a>${scene}</p>
     </div>
     <a class="nw" href="${esc(news.href)}">
       <span class="nwh">Latest news<time datetime="${esc(news.date)}">${day(news.date)}</time></span>
@@ -38,6 +41,7 @@ const hero = ({ site, answer, news, preview }) => `<section class="hero" aria-la
     </a>
   </div>
 </section>`;
+};
 
 /* ------------------------------------------------------------ progress */
 
@@ -47,8 +51,10 @@ const trackHead = (title, score, facts) => `<div class="pt">
 </div>`;
 
 const progress = ({ projectsSorted, icons }) => {
-  const pc = projectsSorted.filter((project) => PC_KINDS.has(project.kind));
-  const console_ = projectsSorted.filter((project) => !PC_KINDS.has(project.kind));
+  /* Community-watch entries have a page and a pulse but no scored progress yet. */
+  const ranked = projectsSorted.filter((project) => !project.watching);
+  const pc = ranked.filter((project) => PC_KINDS.has(project.kind));
+  const console_ = ranked.filter((project) => !PC_KINDS.has(project.kind));
   const pcLead = pc[0];
   const consoleLead = console_[0];
   const rough = (pcLead.blockers || []).find((text) => !/console/i.test(text));
@@ -148,4 +154,4 @@ const bansAndNews = (ctx) => {
 </div>`;
 };
 
-export const homePage = (ctx) => [hero, progress, firmwarePicker, gamesBand, bansAndNews].map((part) => part(ctx)).join("\n");
+export const homePage = (ctx) => [hero, progress, pulseBand, firmwarePicker, gamesBand, bansAndNews].map((part) => part(ctx)).join("\n");

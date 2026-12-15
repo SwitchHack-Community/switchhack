@@ -21,17 +21,19 @@ Last audit: **41 endpoints · 36 cited in data · 33 cited and live · 2 gated �
 | `emulation` | Eglantine wiki | `games.json` PC lane | compatibility wiki (tier 1) |
 | `compat` | N Launcher + Kanso compatibility tables | `games.json` Switch lane, `compat.json` | maintainer tables (tier 0) |
 | `community` | r/switch2hacks, r/SwitchPirates2, r/SwitchHacks | `community.json` | community reports (tier 2) + thread bodies/replies, via local Chrome |
+| `gbatemp` | GBAtemp Switch 2 forum | `gbatemp.json` | forum thread index (tier 1), via local Chrome |
 | `discords` | Discord public invite API | `discords.json` | member/online pulse for 6 server rooms (tier 2) |
+| `pulse` | `community.json`, `gbatemp.json`, `discords.json` | `pulse.json` | interpreted topics, hot threads, untracked tools, room counts (tier 2) |
 | `discoveries` | GitHub/GitLab links in community posts | `discoveries.json` + `projects.json` | new repos (tier 0 after verification) |
 | `art` | Nintendo Store search + product pages | `assets/games/*.jpg`, `art.json` | official box art (tier 1) |
-| `gbatemp` | GBAtemp Switch 2 forum | `gbatemp.json` | forum thread index (tier 1), via local Chrome |
 | `sources` | `sources.json` registry | `source-health.json` | probes every registered URL |
 | `changes` | previous snapshot | `changes.json` | diffs, not a source |
 
 Editorial files with no live fetcher: `answer.json`, `bans.json`, `site.json`,
-`featured.json`, `redirects.json`. They are seeded by `scripts/seed.mjs` and
+`featured.json`, `redirects.json`, `news.json`. They are seeded by `scripts/seed.mjs` and
 changed by hand; the `changes` step opens a review item when the homepage answer
-is more than 7 days old.
+is more than 7 days old. The community-derived `pulse.json` is the live layer
+beside them.
 
 ## Source inventory
 
@@ -80,12 +82,15 @@ is more than 7 days old.
 1. **Switch lane is only as wide as the maintainer tables.** Two lists (N Launcher,
    Kanso) cover ~70 tested titles; the rest of the index stays unverified. The
    nx2-over-civ7 and nx2-flow test sets are the next adapters.
-2. **Reddit, GBAtemp and Discord are not uniform.** Reddit and GBAtemp are browser-gated and read through a local Chrome
+2. **Reddit, GBAtemp, Discord are not uniform.** Reddit and GBAtemp are browser-gated and read through a local Chrome
    over CDP (`.cache/chrome`). No sign-in is required: Reddit is read by scraping
    the rendered `/new/` page (~250 posts per run) and GBAtemp reads public threads
    directly. A signed-in profile additionally unlocks Reddit's JSON endpoint, which
    is faster and includes post bodies. Both steps run locally only: the files are
-   gitignored and GitHub skips them.
+   gitignored and GitHub skips them. The interpreted `data/pulse.json` is public
+   and committed, so the site keeps the last good pulse; its `sourceTimes` fields
+   and the review queue show when it is stale. Recurring topics with no page are
+   listed as **blind spots** on the Scene page and opened as `signal` review items.
 3. **Physical lists have a single source each.** Both pages are scraped with a 6 h
    cache; a layout change breaks parsing and only the last-good copy survives.
 4. **PC lane has one wiki.** NX2 Compat data is cited but not ingested.

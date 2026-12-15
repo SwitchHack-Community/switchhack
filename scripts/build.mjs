@@ -27,9 +27,10 @@ const ASSETS = join(ROOT, "assets");
 const PRIVATE_DATA = new Set(["community.json", "gbatemp.json", "discords.json"]);
 
 const readJson = async (name) => JSON.parse(await readFile(join(DATA_DIR, `${name}.json`), "utf8"));
-const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, sourcesDoc, featuredDoc, redirects, news, artDoc] = await Promise.all([
+const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, sourcesDoc, featuredDoc, redirects, news, artDoc, pulse] = await Promise.all([
   ...["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "featured", "redirects", "news"].map(readJson),
   readJson("art").catch(() => ({ items: [] })),
+  readJson("pulse").catch(() => null),
 ]);
 const art = new Map((artDoc.items || []).map((item) => [item.slug, item]));
 
@@ -38,8 +39,8 @@ const builtSlugs = new Set(gamesSorted.map((game) => game.slug));
 const projectsSorted = [...projectsDoc.projects].sort(
   (a, b) => b.score - a.score || b.momentum.lastCommit.localeCompare(a.momentum.lastCommit) || a.name.localeCompare(b.name)
 );
-/* Changes to games outside the featured list have no page to point at. */
-const hasPage = ({ href = "" }) => !href.startsWith("/games/") || href === "/games/" || featured.has(href.split("/")[2]);
+/* Changes to games outside the built list have no page to point at. */
+const hasPage = ({ href = "" }) => !href.startsWith("/games/") || href === "/games/" || builtSlugs.has(href.split("/")[2]);
 const changesSorted = changesDoc.entries
   .filter((entry) => (entry.touches || []).every(hasPage))
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
@@ -73,6 +74,7 @@ const ctx = {
   projectsSorted,
   changesSorted,
   bansSorted,
+  pulse,
   imageFor: (game) => art.get(game.slug)?.image || featured.get(game.slug)?.image || `/assets/games/${game.slug}.svg`,
   icons: new Set((await readdir(join(ASSETS, "projects"))).filter((file) => file.endsWith(".png")).map((file) => file.slice(0, -4))),
   cssFile,

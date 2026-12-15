@@ -1,4 +1,4 @@
-import { logStep, nowIso, readJson, snapshotData, writeReview } from "../lib/refresh-utils.mjs";
+import { logStep, nowIso, readJson, readPrevious, snapshotData, writeReview } from "../lib/refresh-utils.mjs";
 import { runProjects } from "./projects.mjs";
 import { runFirmware } from "./firmware.mjs";
 import { runGames } from "./games.mjs";
@@ -9,6 +9,7 @@ import { runReddit } from "./reddit.mjs";
 import { runGbatemp } from "./gbatemp.mjs";
 import { runDiscords } from "./discords.mjs";
 import { runDiscoveries } from "./discoveries.mjs";
+import { runPulse } from "./pulse.mjs";
 import { runArt } from "./art.mjs";
 import { runSources } from "./sources.mjs";
 import { runChanges } from "./changes.mjs";
@@ -24,6 +25,7 @@ const steps = [
   ["gbatemp", runGbatemp],
   ["discords", runDiscords],
   ["discoveries", runDiscoveries],
+  ["pulse", runPulse],
   ["art", runArt],
   ["sources", runSources],
   ["changes", runChanges],
@@ -37,8 +39,16 @@ const only = arg ? new Set(arg.slice("--only=".length).split(",").map((item) => 
 
 const main = async () => {
   const started = Date.now();
-  await snapshotData();
+  const hasChanges = !only || only.has("changes");
   logStep(`refresh started${only ? ` (${[...only].join(", ")})` : ""}`);
+
+  /* The snapshot is the last state a changes run has already consumed. Only
+     create one when it is missing (a fresh checkout / CI runner). Partial runs
+     must not overwrite it, or a later `--only=changes` compares data to itself. */
+  if (hasChanges && !(await readPrevious("firmware"))) {
+    await snapshotData();
+    logStep("changes: created the first diff baseline");
+  }
 
   const review = [];
   for (const [name, run] of steps) {
@@ -76,6 +86,14 @@ const main = async () => {
   }
 
   await writeReview(review.filter((item) => item.kind !== "source"));
+
+  /* Advance the baseline only after the changes step has consumed the diff.
+     A `--only=community` run leaves it alone, so a later `--only=changes` can
+     still see the community signal that moved. */
+  if (!process.exitCode && hasChanges) {
+    await snapshotData();
+  }
+
   logStep(`refresh finished in ${Date.now() - started}ms; ${review.length} review item(s)`);
   if (review.length) {
     for (const item of review.slice(0, 12)) console.log(`  • [${item.kind}] ${item.title}${item.detail ? ` — ${item.detail}` : ""}`);

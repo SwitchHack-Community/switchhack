@@ -61,6 +61,7 @@ No npm dependencies. Node 22+ (this build was made on Node 25; the browser trans
 - 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything and Nintendo Life);
 - 73 game rows are collected; the site features the top 20 by popularity, with unverified Switch and PC lanes explicitly marked;
 - `data/community.json` and `data/gbatemp.json`, on a local run only. They are raw research: gitignored, never pushed, never copied into `dist/`;
+- `data/pulse.json`, the interpreted community layer: recurring topics, hot threads, untracked tools and public Discord room counts derived from the raw files. It is public and committed, so a GitHub run that cannot reach Reddit still renders the last good pulse;
 - `data/compat.json` and the Switch lane verdicts — merged from the N Launcher and Kanso maintainer compatibility tables (tier 0), with `data/source-audit.json` recording every endpoint's live status;
 - `data/source-health.json` and the local-only `docs/source-health.md`;
 - `data/changes.json` from the previous snapshot, only when facts changed.
@@ -112,6 +113,7 @@ npm run refresh:community   # refresh data/community.json only
 npm run refresh:compat      # refresh data/compat.json + Switch lanes only
 npm run refresh:gbatemp     # refresh the GBAtemp thread index
 npm run refresh:discords    # refresh the Discord pulse
+npm run refresh:pulse       # re-interpret community + forum + Discord into data/pulse.json
 npm run audit:sources       # probe every source, rewrite data/source-audit.json
 ```
 
@@ -135,9 +137,9 @@ The intended target is the existing `switchhack.com` domain. This repo is self-c
 dist/
   index.html
   games/index.html
-  games/{slug}/index.html         20 game pages
+  games/{slug}/index.html         one page per built game
   projects/index.html
-  projects/{slug}/index.html      8 project pages
+  projects/{slug}/index.html      one page per tracked project
   method/index.html
   {legacy-route}/index.html       65 redirect pages
   data/*.json

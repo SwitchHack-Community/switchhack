@@ -11,7 +11,7 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse"];
 /* Private research: checked when present, absent on GitHub. */
 const OPTIONAL = ["community", "gbatemp", "discoveries", "art"];
 const data = {};
@@ -357,6 +357,73 @@ else
     if (server.members !== undefined && !isNumber(server.members)) fail(`${where}: members must be a number`);
     if (server.online !== undefined && !isNumber(server.online)) fail(`${where}: online must be a number`);
   });
+
+/* -------------------------------------------------------------------------
+   pulse.json — the interpreted community signal
+   ------------------------------------------------------------------------- */
+
+const pulse = data.pulse;
+if (!isDateTime(pulse.updatedAt)) fail("pulse.updatedAt is not a parseable timestamp");
+if (!isObject(pulse.stats)) fail("pulse.stats must be an object");
+else
+  ["posts", "subreddits", "threads", "servers", "members", "online"].forEach((field) => {
+    if (!isNumber(pulse.stats[field])) fail(`pulse.stats.${field} must be a number`);
+  });
+
+const checkPulseSample = (sample, where) => {
+  if (!sample) return;
+  if (!isObject(sample)) {
+    fail(`${where}: sample must be an object`);
+    return;
+  }
+  if (!isText(sample.title)) fail(`${where}: sample.title is missing`);
+  if (!isText(sample.url) || !sample.url.startsWith("https://")) fail(`${where}: sample.url must be https`);
+};
+
+if (!isArray(pulse.topics)) fail("pulse.topics must be an array");
+else
+  pulse.topics.forEach((topic, index) => {
+    const where = `pulse.topics[${index}]`;
+    ["key", "name"].forEach((field) => requireField(topic, field, where));
+    if (!isNumber(topic.mentions) || !isNumber(topic.score) || !isNumber(topic.comments)) fail(`${where}: mentions, score and comments must be numbers`);
+    if (topic.match !== null && topic.match !== undefined) {
+      if (!["game", "project", "tool"].includes(topic.match.type)) fail(`${where}: match.type is invalid`);
+      if (topic.match.href && (!isText(topic.match.href) || !topic.match.href.startsWith("/"))) fail(`${where}: match.href must be root-relative`);
+    }
+    checkPulseSample(topic.sample, where);
+  });
+
+if (!isArray(pulse.hot)) fail("pulse.hot must be an array");
+else pulse.hot.forEach((post, index) => checkPulseSample(post, `pulse.hot[${index}]`));
+
+if (!isArray(pulse.blindSpots)) fail("pulse.blindSpots must be an array");
+else
+  pulse.blindSpots.forEach((spot, index) => {
+    const where = `pulse.blindSpots[${index}]`;
+    requireField(spot, "name", where);
+    if (!isNumber(spot.mentions)) fail(`${where}: mentions must be a number`);
+    checkPulseSample(spot.sample, where);
+  });
+
+if (!isArray(pulse.threads)) fail("pulse.threads must be an array");
+else
+  pulse.threads.forEach((thread, index) => {
+    const where = `pulse.threads[${index}]`;
+    requireField(thread, "title", where);
+    if (!isText(thread.url) || !thread.url.startsWith("https://")) fail(`${where}: url must be https`);
+    if (!isNumber(thread.replies)) fail(`${where}: replies must be a number`);
+  });
+
+if (pulse.discord) {
+  if (!isNumber(pulse.discord.members) || !isNumber(pulse.discord.servers)) fail("pulse.discord: members and servers must be numbers");
+  if (!isArray(pulse.discord.rooms)) fail("pulse.discord.rooms must be an array");
+  else
+    pulse.discord.rooms.forEach((room, index) => {
+      requireField(room, "name", `pulse.discord.rooms[${index}]`);
+      if (!isNumber(room.members)) fail(`pulse.discord.rooms[${index}]: members must be a number`);
+      if (room.invite && !/^https:\/\/(discord\.gg|discord\.com)\//.test(room.invite)) fail(`pulse.discord.rooms[${index}]: invite must be a Discord URL`);
+    });
+}
 
 /* -------------------------------------------------------------------------
    compat.json — maintainer compatibility list

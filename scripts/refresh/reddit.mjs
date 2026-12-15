@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { evaluate, fetchAllInPage, fetchJsonInPage, withTab } from "../lib/browser.mjs";
+import { GAME_ALIASES, TRACKED_TOOL_HINTS } from "../lib/aliases.mjs";
 import {
   CACHE_DIR,
   fetchJson,
@@ -47,61 +48,6 @@ const MAX_FEED = 60;
 const captureFile = (sub) => join(CACHE_DIR, "reddit", `${sub}-posts.json`);
 const USER_AGENT = "SwitchHack/1.0 (+https://switchhack.com; community signal)";
 
-/* Short names the subreddit actually uses. Keyed by game slug. */
-const GAME_ALIASES = {
-  "mario-kart-world": ["mk world", "mkw", "mkworld"],
-  "donkey-kong-bananza": ["bananza", "dk bananza"],
-  "pokemon-legends-z-a": ["legends z a", "legends za", "pokemon za", "pla za"],
-  "pokemon-pokopia": ["pokopia"],
-  "kirby-air-riders": ["kirby air riders", "air riders"],
-  "splatoon-raiders": ["splatoon raiders"],
-  "elden-ring-tarnished-edition": ["elden ring"],
-  "cyberpunk-2077-ultimate": ["cyberpunk"],
-  "hogwarts-legacy": ["hogwarts"],
-  "street-fighter-6": ["street fighter", "sf6"],
-  "split-fiction": ["split fiction"],
-  "civilization-vii": ["civilization", "civ 7", "civ vii", "civ7"],
-  minecraft: ["minecraft", "bedrock"],
-  "the-legend-of-zelda-ocarina-of-time": ["ocarina", "oot"],
-  "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition": ["tears of the kingdom", "totk"],
-  "the-legend-of-zelda-breath-of-the-wild": ["breath of the wild", "botw"],
-  "animal-crossing-new-horizons-nintendo-switch-2-edition": ["animal crossing", "acnh"],
-  "hollow-knight-silksong-nintendo-switch-2-edition": ["silksong"],
-  "hyrule-warriors-age-of-imprisonment": ["hyrule warriors", "age of imprisonment"],
-  "xenoblade-chronicles-3-nintendo-switch-2-edition": ["xenoblade"],
-  "star-fox": ["star fox", "starfox"],
-  "metroid-prime-4-beyond": ["metroid prime", "metroid"],
-  "super-mario-bros-wonder": ["mario wonder"],
-  "super-smash-bros-ultimate": ["smash"],
-  "nintendo-switch-2-welcome-tour": ["welcome tour"],
-  "mario-tennis-fever": ["mario tennis"],
-  "yoshi-and-the-mysterious-book": ["yoshi"],
-  "seedsow-lullaby": ["seedsow", "seedswap"],
-};
-
-/* Scene tools the subreddit talks about that may deserve a Scene entry. */
-const TRACKED_TOOL_HINTS = [
-  "kanso",
-  "brerun",
-  "nx2-flow",
-  "nx2-relink",
-  "n launcher",
-  "seedsow",
-  "bedrop",
-  "kaihelper",
-  "kaivesper",
-  "kaiclear",
-  "kaimods",
-  "trishula",
-  "toronja",
-  "chromium nx",
-  "melonDS-NX2".toLowerCase(),
-  "eden nx2",
-  "switch2homebrew",
-  "oboromi",
-  "nx2-over-civ7",
-  "s2 launcher",
-];
 
 const WORKS_RE =
   /\b(works?|working|runs?|running|playable|boots?|launches|launch(es|ed)?|stable|perfect|confirmed|tested (?:and )?working)\b/i;

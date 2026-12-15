@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:12:00Z",
+  "updatedAt": "2026-12-15T02:02:20Z",
   "projects": [
     {
       "slug": "kaihen",
@@ -728,6 +728,323 @@
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ycvc9g/",
           "kind": "report",
           "observedOn": "2026-12-15"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "longshot",
+      "name": "Longshot",
+      "kind": "recomp",
+      "host": "community",
+      "repoUrl": "https://www.reddit.com/r/switch2hacks/comments/1ye3xic/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "A mod layer for the recomp scene",
+        "Hot-reloading mods",
+        "Raytracing and VR experiments"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Mod layer, not a standalone recomp",
+        "Not independently tested"
+      ],
+      "latest": {
+        "version": "v4.1",
+        "publishedOn": "2026-12-08",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-12-08T00:00:00Z"
+      },
+      "summary": "Community-reported Rust-based mod layer for the Switch recomp scene: faster builds, hot-reloading mods, raytracing and a VR alpha.",
+      "claims": [
+        {
+          "text": "Posts describe raytracing, hot-reloading mods and a VR alpha.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:02:20Z",
+      "evidence": [
+        {
+          "id": "longshot-reddit",
+          "tier": 2,
+          "name": "r/SwitchPirates2 thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ye3xic/",
+          "kind": "report",
+          "observedOn": "2026-12-06"
+        },
+        {
+          "id": "longshot-reddit-41",
+          "tier": 2,
+          "name": "r/SwitchPirates2 thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfpbld/",
+          "kind": "report",
+          "observedOn": "2026-12-08"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "bedrop",
+      "name": "BedROP",
+      "kind": "exploit",
+      "host": "community",
+      "repoUrl": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "A Minecraft Bedrock entry point",
+        "A possible new Switch 2 path"
+      ],
+      "blockers": [
+        "Community-reported; no public build captured",
+        "Minecraft Bedrock is required",
+        "Not independently verified"
+      ],
+      "latest": {
+        "version": "Entrypoint",
+        "publishedOn": "2026-12-09",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-12-09T00:00:00Z"
+      },
+      "summary": "A Minecraft Bedrock (Switch 1 Edition) entry point proposed as a new Switch 2 contender.",
+      "claims": [
+        {
+          "text": "Reported as a new Switch 2 entry point; no public build captured.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:02:20Z",
+      "evidence": [
+        {
+          "id": "bedrop-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/",
+          "kind": "report",
+          "observedOn": "2026-12-09"
+        },
+        {
+          "id": "bedrop-forum",
+          "tier": 1,
+          "name": "GBAtemp thread",
+          "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
+          "kind": "forum",
+          "observedOn": "2026-12-14"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "chromium-nx",
+      "name": "Chromium NX",
+      "kind": "homebrew",
+      "host": "community",
+      "repoUrl": "https://www.reddit.com/r/switch2hacks/comments/1y1bwq5/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "A desktop-class browser on Switch 2",
+        "A base for web apps"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Not independently tested"
+      ],
+      "latest": {
+        "version": "Release",
+        "publishedOn": "2026-11-20",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-11-20T00:00:00Z"
+      },
+      "summary": "A Chromium browser build reported available for Switch 2.",
+      "claims": [
+        {
+          "text": "Reported available for Switch 2; not independently tested.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:02:20Z",
+      "evidence": [
+        {
+          "id": "chromium-nx-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y1bwq5/",
+          "kind": "report",
+          "observedOn": "2026-11-20"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "toronja",
+      "name": "Toronja",
+      "kind": "emulation",
+      "host": "community",
+      "repoUrl": "https://gbatemp.net/threads/release-toronja-3ds-emulator-for-switch-2-and-switch-with-toronja-link-second-console-as-screen-controller.686686/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "3DS games on Switch 2",
+        "A second console as screen and controller"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Not independently tested"
+      ],
+      "latest": {
+        "version": "Release",
+        "publishedOn": "2026-11-20",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-11-20T00:00:00Z"
+      },
+      "summary": "A 3DS emulator for Switch 2 and Switch, with Toronja Link using a second console as screen and controller.",
+      "claims": [
+        {
+          "text": "Reported as a working 3DS emulator; not independently tested.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:02:20Z",
+      "evidence": [
+        {
+          "id": "toronja-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0trza/",
+          "kind": "report",
+          "observedOn": "2026-11-20"
+        },
+        {
+          "id": "toronja-forum",
+          "tier": 1,
+          "name": "GBAtemp thread",
+          "url": "https://gbatemp.net/threads/release-toronja-3ds-emulator-for-switch-2-and-switch-with-toronja-link-second-console-as-screen-controller.686686/",
+          "kind": "forum",
+          "observedOn": "2026-12-08"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "3ds-nx",
+      "name": "3ds-nx",
+      "kind": "homebrew",
+      "host": "community",
+      "repoUrl": "https://www.reddit.com/r/switch2hacks/comments/1yhrbzv/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "3DS backups as native homebrew"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Not independently tested"
+      ],
+      "latest": {
+        "version": "Release",
+        "publishedOn": "2026-12-10",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-12-10T00:00:00Z"
+      },
+      "summary": "Runs 3DS game backups as native Switch homebrew apps.",
+      "claims": [
+        {
+          "text": "Reported to run 3DS backups as native homebrew; not independently tested.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:02:20Z",
+      "evidence": [
+        {
+          "id": "3ds-nx-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yhrbzv/",
+          "kind": "report",
+          "observedOn": "2026-12-10"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "kaivesper",
+      "name": "KaiVesper",
+      "kind": "homebrew",
+      "host": "community",
+      "repoUrl": "https://www.reddit.com/r/switch2hacks/comments/1y6d7jh/",
+      "stage": "proof",
+      "score": 10,
+      "watching": true,
+      "unlocks": [
+        "On-console ExeFS/RomFS management",
+        "Save isolation and hot-swap"
+      ],
+      "blockers": [
+        "Community-reported; no repo or release page captured",
+        "Beta software",
+        "Not independently tested"
+      ],
+      "latest": {
+        "version": "v0.6.0-beta",
+        "publishedOn": "2026-12-06",
+        "downloads": 0
+      },
+      "momentum": {
+        "stars": 0,
+        "lastCommit": "2026-12-06T00:00:00Z"
+      },
+      "summary": "A Switch 2 hbmenu .nro plus a native Windows prep tool for on-console ExeFS/RomFS management, hot-swap and save isolation.",
+      "claims": [
+        {
+          "text": "Reported beta; not independently tested.",
+          "state": "unverified",
+          "evidence": []
+        }
+      ],
+      "checkedAt": "2026-12-15T02:02:20Z",
+      "evidence": [
+        {
+          "id": "kaivesper-reddit",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y6d7jh/",
+          "kind": "report",
+          "observedOn": "2026-11-26"
+        },
+        {
+          "id": "kaivesper-reddit-06",
+          "tier": 2,
+          "name": "r/switch2hacks thread",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydwlqf/",
+          "kind": "report",
+          "observedOn": "2026-12-06"
         }
       ],
       "discovered": true
