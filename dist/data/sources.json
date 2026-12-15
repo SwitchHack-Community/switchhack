@@ -208,6 +208,105 @@
       "cadence": "daily",
       "checkedAt": "2026-12-14T09:12:00Z",
       "ok": true
+    },
+    {
+      "id": "reddit-switchpirates",
+      "tier": 2,
+      "name": "r/SwitchPirates",
+      "url": "https://www.reddit.com/r/SwitchPirates/new.json?limit=5",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Browser-gated JSON; read via local Chrome"
+    },
+    {
+      "id": "reddit-switchpirates2",
+      "tier": 2,
+      "name": "r/SwitchPirates2",
+      "url": "https://www.reddit.com/r/SwitchPirates2/new.json?limit=5",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Browser-gated JSON; read via local Chrome"
+    },
+    {
+      "id": "reddit-switch2emu",
+      "tier": 2,
+      "name": "r/switch2emu",
+      "url": "https://www.reddit.com/r/switch2emu/new.json?limit=5",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Browser-gated JSON; read via local Chrome"
+    },
+    {
+      "id": "reddit-nintendoswitch2",
+      "tier": 2,
+      "name": "r/NintendoSwitch2",
+      "url": "https://www.reddit.com/r/NintendoSwitch2/new.json?limit=5",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Browser-gated JSON; read via local Chrome"
+    },
+    {
+      "id": "discord-nh",
+      "tier": 2,
+      "name": "Discord · Nintendo Homebrew",
+      "url": "https://discord.com/api/v9/invites/C29hYvh?with_counts=true",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Public invite counts; messages need a bot token"
+    },
+    {
+      "id": "discord-switchpirates",
+      "tier": 2,
+      "name": "Discord · SwitchPirates (Switch Perfect)",
+      "url": "https://discord.com/api/v9/invites/NKxpPjGpx5?with_counts=true",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Public invite counts; messages need a bot token"
+    },
+    {
+      "id": "discord-reswitched",
+      "tier": 2,
+      "name": "Discord · ReSwitched",
+      "url": "https://discord.com/api/v9/invites/ZdqEhed?with_counts=true",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Public invite counts; messages need a bot token"
+    },
+    {
+      "id": "discord-switchmodders",
+      "tier": 2,
+      "name": "Discord · SwitchModders",
+      "url": "https://discord.com/api/v9/invites/xnSUeETRTf?with_counts=true",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Public invite counts; messages need a bot token"
+    },
+    {
+      "id": "discord-nintendoswitch2",
+      "tier": 2,
+      "name": "Discord · r/NintendoSwitch2",
+      "url": "https://discord.com/api/v9/invites/r-nintendoswitch2-1354108819432673322?with_counts=true",
+      "kind": "report",
+      "cadence": "6 h",
+      "checkedAt": "2026-12-14T09:12:00Z",
+      "ok": true,
+      "note": "Public invite counts; messages need a bot token"
     }
   ]
 }

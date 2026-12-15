@@ -1,6 +1,5 @@
 import {
   addEvidence,
-  fetchJson,
   fetchText,
   logStep,
   normalizeTitle,
@@ -11,7 +10,6 @@ import {
 } from "../lib/refresh-utils.mjs";
 
 const WIKI_URL = "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md";
-const RELEASES_URL = "https://api.github.com/repos/Eglantine-Community/Eglantine/releases?per_page=10";
 
 const STATUS_MAP = {
   playable: "playable",
@@ -70,39 +68,11 @@ const confidenceFor = (reports) => {
   return "unknown";
 };
 
-const ensureBuild = (builds, row) => {
-  if (!row.build) return null;
-  const id = `eglantine-${row.build}`;
-  let build = builds.find((item) => item.id === id);
-  if (!build) {
-    build = {
-      id,
-      project: "Eglantine",
-      version: row.build,
-      publishedOn: row.date,
-      downloads: 0,
-      results: {},
-      evidence: [
-        {
-          id: `eglantine-build-${row.build}`,
-          tier: 0,
-          name: `Eglantine build ${row.build}`,
-          url: `https://github.com/Djihads80/Eglantine/releases/tag/build-${row.build}`,
-          kind: "release",
-          observedOn: row.date,
-        },
-      ],
-    };
-    builds.push(build);
-  }
-  return build;
-};
-
 export const runEmulation = async () => {
   const gamesDoc = await readJson("games");
-  const buildsDoc = await readJson("builds");
+
   const games = gamesDoc.games || [];
-  const builds = buildsDoc.builds || [];
+
   const review = [];
   let changed = false;
   let wikiRows = [];
@@ -200,77 +170,13 @@ export const runEmulation = async () => {
       });
     }
 
-    const build = ensureBuild(builds, row);
-    if (build) {
-      const result = {
-        state: row.state,
-        fps: knownFps,
-        reports,
-        confidence: confidenceFor(reports),
-      };
-      const previous = JSON.stringify(build.results[game.slug]);
-      build.results[game.slug] = result;
-      if (previous !== JSON.stringify(result)) changed = true;
-    }
-  }
-
-  try {
-    const { json } = await fetchJson(RELEASES_URL, {
-      cacheKey: "eglantine-releases",
-      ttlMs: 20 * 60 * 1000,
-      timeoutMs: 30000,
-    });
-    const releases = Array.isArray(json) ? json : [];
-    for (const release of releases.slice(0, 10)) {
-      const tag = release.tag_name || release.name;
-      if (!tag) continue;
-      const id = `eglantine-${tag}`;
-      const exists = builds.find((item) => item.id === id);
-      if (exists) {
-        const downloads = (release.assets || []).reduce((sum, asset) => sum + Number(asset.download_count || 0), 0);
-        if (exists.downloads !== downloads || exists.publishedOn !== (release.published_at || "").slice(0, 10)) {
-          exists.downloads = downloads;
-          exists.publishedOn = (release.published_at || exists.publishedOn).slice(0, 10);
-          changed = true;
-        }
-        continue;
-      }
-      builds.push({
-        id,
-        project: "Eglantine",
-        version: tag,
-        publishedOn: (release.published_at || todayIso()).slice(0, 10),
-        downloads: (release.assets || []).reduce((sum, asset) => sum + Number(asset.download_count || 0), 0),
-        results: {},
-        evidence: [
-          {
-            id: `eglantine-release-${tag}`,
-            tier: 0,
-            name: `Eglantine ${tag}`,
-            url: `https://github.com/Eglantine-Community/Eglantine/releases/tag/${tag}`,
-            kind: "release",
-            observedOn: (release.published_at || todayIso()).slice(0, 10),
-          },
-        ],
-      });
-      changed = true;
-    }
-  } catch (error) {
-    review.push({
-      kind: "source",
-      title: "Eglantine releases refresh failed",
-      detail: error.message,
-      url: "https://github.com/Eglantine-Community/Eglantine/releases",
-    });
   }
 
   if (changed) {
     gamesDoc.updatedAt = nowIso();
-    buildsDoc.updatedAt = nowIso();
     await writeJsonIfChanged("games", gamesDoc);
-    await writeJsonIfChanged("builds", buildsDoc);
   }
 
-  logStep(`emulation: ${wikiRows.length} wiki rows, ${builds.length} builds`);
+  logStep(`emulation: ${wikiRows.length} wiki rows`);
   return review;
 };

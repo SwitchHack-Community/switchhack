@@ -37,7 +37,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-15T00:02:22Z",
+      "checkedAt": "2026-12-15T00:04:01Z",
       "evidence": [
         {
           "id": "kaihen-releases",
@@ -99,7 +99,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-15T00:02:23Z",
+      "checkedAt": "2026-12-15T00:04:01Z",
       "evidence": [
         {
           "id": "ns2jb-gitlab",
@@ -148,7 +148,7 @@
       },
       "summary": "Loads game backups through kaiHEN on 23.0.1.",
       "claims": [],
-      "checkedAt": "2026-12-15T00:02:24Z",
+      "checkedAt": "2026-12-15T00:04:01Z",
       "evidence": [
         {
           "id": "nx2-relink-releases",
@@ -196,7 +196,7 @@
       "latest": {
         "version": "daily-20261214",
         "publishedOn": "2026-12-14",
-        "downloads": 2776
+        "downloads": 2787
       },
       "momentum": {
         "stars": 6602,
@@ -204,7 +204,7 @@
       },
       "summary": "Plays Switch 2 games on a PC.",
       "claims": [],
-      "checkedAt": "2026-12-15T00:02:25Z",
+      "checkedAt": "2026-12-15T00:04:02Z",
       "evidence": [
         {
           "id": "eglantine-releases",
@@ -267,7 +267,7 @@
       },
       "summary": "Collects compatibility reports for emulators.",
       "claims": [],
-      "checkedAt": "2026-12-15T00:02:25Z",
+      "checkedAt": "2026-12-15T00:04:03Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -330,7 +330,7 @@
       },
       "summary": "A second emulator, for games that struggle in Eglantine. Its original repo is gone.",
       "claims": [],
-      "checkedAt": "2026-12-15T00:02:26Z",
+      "checkedAt": "2026-12-15T00:04:03Z",
       "evidence": [
         {
           "id": "nx2-compat",
@@ -387,7 +387,7 @@
       },
       "summary": "An experimental emulator used to check compatibility.",
       "claims": [],
-      "checkedAt": "2026-12-15T00:02:27Z",
+      "checkedAt": "2026-12-15T00:04:04Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -456,7 +456,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-15T00:02:28Z",
+      "checkedAt": "2026-12-15T00:04:04Z",
       "evidence": [
         {
           "id": "gbatemp-sw2",
@@ -491,6 +491,246 @@
           "observedOn": "2026-11-10"
         }
       ]
+    },
+    {
+      "slug": "oboromi",
+      "name": "Oboromi",
+      "kind": "emulation",
+      "repo": "0xNikilite/oboromi",
+      "host": "github",
+      "stage": "proof",
+      "score": 10,
+      "unlocks": [
+        "A public build to test",
+        "A new lane in the scene"
+      ],
+      "blockers": [
+        "Newly discovered; not hand-checked",
+        "Small test pool"
+      ],
+      "latest": {
+        "version": "v0.0.2",
+        "publishedOn": "2026-12-14",
+        "downloads": 73
+      },
+      "momentum": {
+        "stars": 1406,
+        "lastCommit": "2026-12-14T03:02:22Z"
+      },
+      "summary": "a proof-of-concept project for a possible Nintendo Switch 2 emulator.",
+      "claims": [],
+      "checkedAt": "2026-12-15T00:04:05Z",
+      "evidence": [
+        {
+          "id": "oboromi-repo",
+          "tier": 0,
+          "name": "Oboromi repository",
+          "url": "https://github.com/0xNikilite/oboromi",
+          "kind": "repo",
+          "observedOn": "2026-12-15"
+        },
+        {
+          "id": "oboromi-release",
+          "tier": 0,
+          "name": "Oboromi v0.0.2",
+          "url": "https://github.com/0xNikilite/oboromi/releases/tag/v0.0.2",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        },
+        {
+          "id": "seen-oboromi",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ybzafm/",
+          "kind": "report",
+          "observedOn": "2026-12-15"
+        },
+        {
+          "id": "oboromi-release",
+          "tier": 0,
+          "name": "Oboromi releases",
+          "url": "https://github.com/0xNikilite/oboromi/releases",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "civswitchfs-kaihen",
+      "name": "CivSwitchFS KaiHEN",
+      "kind": "homebrew",
+      "repo": "s8n/CivSwitchFS-kaiHEN",
+      "host": "github",
+      "stage": "proof",
+      "score": 10,
+      "unlocks": [
+        "A public build to test",
+        "A new lane in the scene"
+      ],
+      "blockers": [
+        "Newly discovered; not hand-checked",
+        "Small test pool"
+      ],
+      "latest": {
+        "version": "20261201",
+        "publishedOn": "2026-12-01",
+        "downloads": 2055
+      },
+      "momentum": {
+        "stars": 137,
+        "lastCommit": "2026-12-14T22:39:21Z"
+      },
+      "summary": "Semi-untethered kaiHEN loading through civ7, thanks to CivSwitchFS",
+      "claims": [],
+      "checkedAt": "2026-12-15T00:04:06Z",
+      "evidence": [
+        {
+          "id": "civswitchfs-kaihen-repo",
+          "tier": 0,
+          "name": "CivSwitchFS KaiHEN repository",
+          "url": "https://github.com/s8n/CivSwitchFS-kaiHEN",
+          "kind": "repo",
+          "observedOn": "2026-12-15"
+        },
+        {
+          "id": "civswitchfs-kaihen-release",
+          "tier": 0,
+          "name": "CivSwitchFS KaiHEN 20261201",
+          "url": "https://github.com/s8n/CivSwitchFS-kaiHEN/releases/tag/20261201",
+          "kind": "release",
+          "observedOn": "2026-12-01"
+        },
+        {
+          "id": "seen-civswitchfs-kaihen",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y8lr07/",
+          "kind": "report",
+          "observedOn": "2026-12-15"
+        },
+        {
+          "id": "civswitchfs-kaihen-release",
+          "tier": 0,
+          "name": "CivSwitchFS KaiHEN releases",
+          "url": "https://github.com/s8n/CivSwitchFS-kaiHEN/releases",
+          "kind": "release",
+          "observedOn": "2026-12-01"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "xc3-ns2-recomp",
+      "name": "Xc3 Ns2 Recomp",
+      "kind": "recomp",
+      "repo": "MorpheusCode117/xc3-ns2-recomp",
+      "host": "github",
+      "stage": "proof",
+      "score": 10,
+      "unlocks": [
+        "A public build to test",
+        "A new lane in the scene"
+      ],
+      "blockers": [
+        "Newly discovered; not hand-checked",
+        "Small test pool"
+      ],
+      "latest": {
+        "version": "0.0.3",
+        "publishedOn": "2026-12-12",
+        "downloads": 634
+      },
+      "momentum": {
+        "stars": 92,
+        "lastCommit": "2026-12-14T20:03:55Z"
+      },
+      "summary": "Static recompilation of Xenoblade Chronicles 3 (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
+      "claims": [],
+      "checkedAt": "2026-12-15T00:05:13Z",
+      "evidence": [
+        {
+          "id": "xc3-ns2-recomp-repo",
+          "tier": 0,
+          "name": "Xc3 Ns2 Recomp repository",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp",
+          "kind": "repo",
+          "observedOn": "2026-12-15"
+        },
+        {
+          "id": "xc3-ns2-recomp-release",
+          "tier": 0,
+          "name": "Xc3 Ns2 Recomp 0.0.3",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3",
+          "kind": "release",
+          "observedOn": "2026-12-12"
+        },
+        {
+          "id": "seen-xc3-ns2-recomp",
+          "tier": 2,
+          "name": "r/SwitchPirates2",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
+          "kind": "report",
+          "observedOn": "2026-12-15"
+        }
+      ],
+      "discovered": true
+    },
+    {
+      "slug": "reset-launch-version",
+      "name": "Reset Launch Version",
+      "kind": "exploit",
+      "repo": "cainan-c/reset-launch-version",
+      "host": "github",
+      "stage": "proof",
+      "score": 10,
+      "unlocks": [
+        "A public build to test",
+        "A new lane in the scene"
+      ],
+      "blockers": [
+        "Newly discovered; not hand-checked",
+        "Small test pool"
+      ],
+      "latest": {
+        "version": "latest",
+        "publishedOn": "2026-11-21",
+        "downloads": 320
+      },
+      "momentum": {
+        "stars": 23,
+        "lastCommit": "2026-11-21T00:00:00Z"
+      },
+      "summary": "Resets a games launch version on Nintendo Switch 2, bypassing HOS' Anti-Downgrade features. Uses ns2jb or kaihen",
+      "claims": [],
+      "checkedAt": "2026-12-15T00:05:13Z",
+      "evidence": [
+        {
+          "id": "reset-launch-version-repo",
+          "tier": 0,
+          "name": "Reset Launch Version repository",
+          "url": "https://github.com/cainan-c/reset-launch-version",
+          "kind": "repo",
+          "observedOn": "2026-12-15"
+        },
+        {
+          "id": "reset-launch-version-release",
+          "tier": 0,
+          "name": "Reset Launch Version latest",
+          "url": "https://github.com/cainan-c/reset-launch-version/releases/tag/latest",
+          "kind": "release",
+          "observedOn": "2026-11-21"
+        },
+        {
+          "id": "seen-reset-launch-version",
+          "tier": 2,
+          "name": "r/switch2hacks",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ycvc9g/",
+          "kind": "report",
+          "observedOn": "2026-12-15"
+        }
+      ],
+      "discovered": true
     }
   ]
 }

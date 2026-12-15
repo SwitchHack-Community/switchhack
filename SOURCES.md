@@ -18,9 +18,12 @@ Last audit: **41 endpoints · 36 cited in data · 33 cited and live · 2 gated �
 | `firmware` | Nintendo support, yls8 | `firmware.json` | official update page (tier 0), yls8 reports (fallback) |
 | `games` | Nintendo Life, Nintendo Everything, Wikipedia | `games.json` | full-game physical list (tier 1), key-card list (tier 1), best-sellers (tier 1) |
 | `physical` | same two lists | `physical.json` | as above |
-| `emulation` | Eglantine wiki + releases | `games.json` PC lane, `builds.json` | compatibility wiki (tier 1), Eglantine releases (tier 0) |
+| `emulation` | Eglantine wiki | `games.json` PC lane | compatibility wiki (tier 1) |
 | `compat` | N Launcher + Kanso compatibility tables | `games.json` Switch lane, `compat.json` | maintainer tables (tier 0) |
-| `community` | r/switch2hacks | `community.json` | community reports (tier 2) + thread bodies/replies, via local Chrome |
+| `community` | r/switch2hacks, r/SwitchPirates2, r/SwitchHacks | `community.json` | community reports (tier 2) + thread bodies/replies, via local Chrome |
+| `discords` | Discord public invite API | `discords.json` | member/online pulse for 6 server rooms (tier 2) |
+| `discoveries` | GitHub/GitLab links in community posts | `discoveries.json` + `projects.json` | new repos (tier 0 after verification) |
+| `art` | Nintendo Store search + product pages | `assets/games/*.jpg`, `art.json` | official box art (tier 1) |
 | `gbatemp` | GBAtemp Switch 2 forum | `gbatemp.json` | forum thread index (tier 1), via local Chrome |
 | `sources` | `sources.json` registry | `source-health.json` | probes every registered URL |
 | `changes` | previous snapshot | `changes.json` | diffs, not a source |
@@ -42,10 +45,11 @@ is more than 7 days old.
 | DoesItPlay Switch 2 list | 1 | physical evidence | 24 h | 200 |
 | N Launcher compatibility list | 0 | Switch lane verdicts | 30 min | 200 |
 | Kanso compatibility list | 0 | Switch lane verdicts | 30 min | 200 |
-| kaiHEN / ns2jb / nx2-relink / Eglantine / Lichii / Fritchii / Switch2RECOMP | 0 | projects, builds | 20 min | 200 |
+| kaiHEN / ns2jb / nx2-relink / Eglantine / Lichii / Fritchii / Switch2RECOMP | 0 | projects | 20 min | 200 |
 | Nintendo system update page | 0 | firmware | 6 h | 200 |
 | yls8 update reports | 0 | firmware fallback | 6 h | 200 |
-| r/switch2hacks | 2 | community signal | 30 min → 30-day window | **gated** (browser session works) |
+| 3 subreddits (switch2hacks, SwitchPirates2, SwitchHacks) | 2 | community signal | 30 min → 30-day window | **gated** (browser session works) |
+| 6 Discords (Nintendo Homebrew, switch2hacks, SwitchPirates, ReSwitched, SwitchModders, NintendoSwitch2) | 2 | `discords.json` member/online pulse | 6 h | 200 (invite API) |
 | GBAtemp Switch 2 forum (HTML) | 1 | `gbatemp.json` thread index | 30 min | **gated** (browser session works) |
 | GBAtemp Switch 2 forum RSS | 1 | discovery | 6 h | 200 |
 | switch2hacks Discord invite | 2 | community counts | daily | 200 |
@@ -76,7 +80,7 @@ is more than 7 days old.
 1. **Switch lane is only as wide as the maintainer tables.** Two lists (N Launcher,
    Kanso) cover ~70 tested titles; the rest of the index stays unverified. The
    nx2-over-civ7 and nx2-flow test sets are the next adapters.
-2. **Reddit and GBAtemp are browser-gated.** Both are read through a local Chrome
+2. **Reddit, GBAtemp and Discord are not uniform.** Reddit and GBAtemp are browser-gated and read through a local Chrome
    over CDP (`.cache/chrome`). No sign-in is required: Reddit is read by scraping
    the rendered `/new/` page (~250 posts per run) and GBAtemp reads public threads
    directly. A signed-in profile additionally unlocks Reddit's JSON endpoint, which
