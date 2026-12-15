@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:11:56Z",
+  "updatedAt": "2026-12-15T12:22:43Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -608,7 +608,7 @@
       "format": "",
       "status": "Plays. HDR confirmed by the tester. Humming works with the console's microphone. One soft lock was seen in a 14-minute run (Hyrule Castle, after Impa left); after reloading it was fine. With the memory table from before 2026-12-15 the game closed a few seconds after the Weird Egg hatched at Hyrule Castle; the table now has a larger texture pool and the hatch passes (run prepare.py again).",
       "version": "",
-      "notes": "memory table, texhalf, nowait, mic, nofit",
+      "notes": "memory table, texhalf, nowait, mic, nofit, noheaps",
       "state": "yes",
       "source": "nx2-over-civ7"
     },
