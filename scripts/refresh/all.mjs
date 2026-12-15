@@ -13,6 +13,7 @@ import { runPulse } from "./pulse.mjs";
 import { runArt } from "./art.mjs";
 import { runSources } from "./sources.mjs";
 import { runChanges } from "./changes.mjs";
+import { runDownloads } from "./downloads.mjs";
 
 const steps = [
   ["projects", runProjects],
@@ -28,6 +29,8 @@ const steps = [
   ["pulse", runPulse],
   ["art", runArt],
   ["sources", runSources],
+  /* After discoveries, so projects it adds are counted the same day. */
+  ["downloads", runDownloads],
   ["changes", runChanges],
 ];
 

@@ -56,6 +56,7 @@ No npm dependencies. Node 22+ (this build was made on Node 25; the browser trans
 `scripts/refresh/all.mjs` implements the Tier A ingestion spine. It currently updates:
 
 - project releases, stars, last commit and download counts (GitHub/GitLab);
+- `data/downloads.json`: one download count per project per day, kept for five weeks, so the Scene page can name the most downloaded project this week;
 - the official Switch 2 firmware version (Nintendo support, with yls8 as fallback);
 - Eglantine wiki compatibility (the best-build string lives on the game row);
 - 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything and Nintendo Life);
@@ -114,6 +115,7 @@ npm run refresh:compat      # refresh data/compat.json + Switch lanes only
 npm run refresh:gbatemp     # refresh the GBAtemp thread index
 npm run refresh:discords    # refresh the Discord pulse
 npm run refresh:pulse       # re-interpret community + forum + Discord into data/pulse.json
+npm run refresh:downloads   # append today's download counts to data/downloads.json
 npm run audit:sources       # probe every source, rewrite data/source-audit.json
 ```
 

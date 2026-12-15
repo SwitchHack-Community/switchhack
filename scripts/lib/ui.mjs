@@ -82,7 +82,15 @@ export const STAGE_NOTES = {
 
 export const sha = (value) => createHash("sha256").update(value).digest("hex").slice(0, 8);
 
-export const layout = (ctx, options) => {
+/* Links to other sites open in a new tab, so the visitor keeps their place here. */
+const newTabs = (html, origin) =>
+  html.replace(/<a ((?:(?!target=)[^>])*?\bhref="(https?:\/\/[^"]+)"[^>]*)>/g, (tag, attrs, href) =>
+    href.startsWith(origin) ? tag : `<a ${attrs} target="_blank" rel="noopener">`
+  );
+
+export const layout = (ctx, options) => newTabs(page(ctx, options), ctx.site.origin);
+
+const page = (ctx, options) => {
   const { site } = ctx;
   const path = options.path || "/";
   const canonical = `${site.origin}${path}`;

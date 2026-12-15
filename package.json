@@ -17,6 +17,7 @@
     "refresh:discords": "node scripts/refresh/all.mjs --only=discords",
     "refresh:discoveries": "node scripts/refresh/all.mjs --only=discoveries",
     "refresh:pulse": "node scripts/refresh/all.mjs --only=pulse",
+    "refresh:downloads": "node scripts/refresh/all.mjs --only=downloads",
     "refresh:art": "node scripts/refresh/all.mjs --only=art",
     "login": "node scripts/login.mjs",
     "cookies:export": "node scripts/export-cookies.mjs",

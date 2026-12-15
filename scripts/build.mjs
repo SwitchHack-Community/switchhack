@@ -34,6 +34,9 @@ const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, so
 ]);
 const art = new Map((artDoc.items || []).map((item) => [item.slug, item]));
 
+/* Daily download counts, kept by the refresh. Optional: the Scene page falls back without it. */
+const downloads = await readJson("downloads").catch(() => null);
+
 const { featured, games: gamesSorted } = selectBuiltGames(gamesDoc, featuredDoc);
 const builtSlugs = new Set(gamesSorted.map((game) => game.slug));
 const projectsSorted = [...projectsDoc.projects].sort(
@@ -73,6 +76,7 @@ const ctx = {
   gamesSorted,
   projectsSorted,
   changesSorted,
+  downloads,
   bansSorted,
   pulse,
   imageFor: (game) => art.get(game.slug)?.image || featured.get(game.slug)?.image || `/assets/games/${game.slug}.svg`,
@@ -125,8 +129,8 @@ const pages = [
   })),
   {
     path: "/projects/",
-    title: "Switch 2 hacking and emulation projects, ranked | SwitchHack",
-    description: `${projectsSorted.length} public Switch 2 projects, ranked by the furthest stage each one has shown.`,
+    title: "Switch 2 scene activity and project standings | SwitchHack",
+    description: `What ${projectsSorted.length} public Switch 2 projects shipped lately, and how far each one gets.`,
     body: scenePage(ctx),
     jsonLd: itemList("Switch 2 scene projects", projectsSorted.map((project) => [project.name, `/projects/${project.slug}/`])),
   },
