@@ -58,8 +58,8 @@ No npm dependencies. Node 22+ (this build was made on Node 25; the browser trans
 - project releases, stars, last commit and download counts (GitHub/GitLab);
 - `data/downloads.json`: one download count per project per day, kept for five weeks, so the Scene page can name the most downloaded project this week;
 - the official Switch 2 firmware version (Nintendo support, with yls8 as fallback);
-- Eglantine wiki compatibility and Eglantine builds;
-- 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything);
+- Eglantine wiki compatibility (the best-build string lives on the game row);
+- 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything and Nintendo Life);
 - 73 game rows are collected; the site features the top 20 by popularity, with unverified Switch and PC lanes explicitly marked;
 - `data/community.json` and `data/gbatemp.json`, on a local run only. They are raw research: gitignored, never pushed, never copied into `dist/`;
 - `data/compat.json` and the Switch lane verdicts — merged from the N Launcher and Kanso maintainer compatibility tables (tier 0), with `data/source-audit.json` recording every endpoint's live status;
@@ -86,7 +86,7 @@ npm run refresh:community        # launches Chrome with .cache/chrome if needed
 # sign in to reddit.com and gbatemp.net in that window, then re-run
 ```
 
-**r/switch2hacks** tries five transports in order: OAuth (if
+**Three subreddits** (r/switch2hacks, r/SwitchPirates2, r/SwitchHacks) are read with different match depths: the scene subs use title + body + replies, the general sub uses titles only. Each tries five transports in order: OAuth (if
 `REDDIT_CLIENT_ID`/`REDDIT_CLIENT_SECRET` exist), public JSON, a signed-in browser
 JSON read, a rendered-page scrape in the browser (no sign-in), then the capture
 file `.cache/reddit/switch2hacks-posts.json`. Posts merge into `data/community.json`
@@ -97,6 +97,8 @@ opens each thread's comment JSON and stores the selftext plus the top three
 replies, which is what the verdict classifier reads. Those fetches are throttled
 (six per run) because Reddit rate-limits the JSON endpoints aggressively; the
 stored window accumulates the detail across runs.
+
+**Discord** is read through the public invite API — no bot token: `scripts/refresh/discords.mjs` records member and online counts for Nintendo Homebrew, r/switch2hacks, SwitchPirates, ReSwitched, SwitchModders and r/NintendoSwitch2, and flags a server that grows more than 5% in a week.
 
 **GBAtemp** is read by `scripts/refresh/gbatemp.mjs` through the same browser: the
 first two pages of the Switch 2 forum, parsed into `data/gbatemp.json` with a
@@ -110,6 +112,7 @@ store a login cookie as a repository secret: nothing on GitHub uses one.
 npm run refresh:community   # refresh data/community.json only
 npm run refresh:compat      # refresh data/compat.json + Switch lanes only
 npm run refresh:gbatemp     # refresh the GBAtemp thread index
+npm run refresh:discords    # refresh the Discord pulse
 npm run audit:sources       # probe every source, rewrite data/source-audit.json
 ```
 

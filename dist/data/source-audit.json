@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T21:40:17Z",
+  "generatedAt": "2026-12-14T23:08:42Z",
   "method": "Evidence entries read from data/*.json, endpoints scanned in scripts/, registry from data/sources.json, then probed live.",
   "summary": {
-    "endpoints": 47,
-    "cited": 40,
-    "citedAndLive": 37,
-    "gated": 3,
+    "endpoints": 56,
+    "cited": 49,
+    "citedAndLive": 42,
+    "gated": 8,
     "failing": 0,
     "notInRegistry": 20
   },
@@ -40,6 +40,11 @@
       "newest": null,
       "oldest": null
     },
+    "discords.json": {
+      "evidence": 0,
+      "newest": null,
+      "oldest": null
+    },
     "featured.json": {
       "evidence": 0,
       "newest": null,
@@ -57,6 +62,11 @@
     },
     "gbatemp.json": {
       "evidence": 1,
+      "newest": null,
+      "oldest": null
+    },
+    "news.json": {
+      "evidence": 0,
       "newest": null,
       "oldest": null
     },
@@ -81,17 +91,17 @@
       "oldest": null
     },
     "source-audit.json": {
-      "evidence": 36,
+      "evidence": 49,
       "newest": null,
       "oldest": null
     },
     "source-health.json": {
-      "evidence": 20,
+      "evidence": 29,
       "newest": null,
       "oldest": null
     },
     "sources.json": {
-      "evidence": 20,
+      "evidence": 29,
       "newest": null,
       "oldest": null
     }
@@ -111,7 +121,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 355,
+      "ms": 93,
       "bytes": 344027,
       "error": null
     },
@@ -133,8 +143,96 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 322,
+      "ms": 146,
       "bytes": 55962,
+      "error": null
+    },
+    {
+      "url": "https://discord.com/api/v9/invites/C29hYvh?with_counts=true",
+      "host": "discord.com",
+      "tier": 2,
+      "name": "Discord · Nintendo Homebrew",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 80,
+      "bytes": 3017,
+      "error": null
+    },
+    {
+      "url": "https://discord.com/api/v9/invites/NKxpPjGpx5?with_counts=true",
+      "host": "discord.com",
+      "tier": 2,
+      "name": "Discord · SwitchPirates (Switch Perfect)",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 35,
+      "bytes": 1476,
+      "error": null
+    },
+    {
+      "url": "https://discord.com/api/v9/invites/ZdqEhed?with_counts=true",
+      "host": "discord.com",
+      "tier": 2,
+      "name": "Discord · ReSwitched",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 87,
+      "bytes": 1618,
+      "error": null
+    },
+    {
+      "url": "https://discord.com/api/v9/invites/r-nintendoswitch2-1354108819432673322?with_counts=true",
+      "host": "discord.com",
+      "tier": 2,
+      "name": "Discord · r/NintendoSwitch2",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 39,
+      "bytes": 2719,
       "error": null
     },
     {
@@ -155,13 +253,35 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 82,
+      "ms": 46,
       "bytes": 2798,
       "error": null
     },
     {
-      "url": "https://discord.com/invite/switch2hacks",
+      "url": "https://discord.com/api/v9/invites/xnSUeETRTf?with_counts=true",
       "host": "discord.com",
+      "tier": 2,
+      "name": "Discord · SwitchModders",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 200,
+      "gated": false,
+      "paused": false,
+      "ms": 29,
+      "bytes": 1907,
+      "error": null
+    },
+    {
+      "url": "https://discord.gg",
+      "host": "discord.gg",
       "tier": null,
       "name": null,
       "cited": 0,
@@ -173,8 +293,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 212,
-      "bytes": 26484,
+      "ms": 121,
+      "bytes": 163938,
       "error": null
     },
     {
@@ -197,7 +317,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 1565,
+      "ms": 974,
       "bytes": 565777,
       "error": null
     },
@@ -221,8 +341,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 1126,
-      "bytes": 127882,
+      "ms": 1021,
+      "bytes": 127954,
       "error": null
     },
     {
@@ -245,7 +365,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 66,
+      "ms": 70,
       "bytes": 171262,
       "error": null
     },
@@ -274,7 +394,7 @@
       "status": 403,
       "gated": true,
       "paused": false,
-      "ms": 57,
+      "ms": 67,
       "bytes": 5466,
       "error": null
     },
@@ -296,8 +416,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 115,
-      "bytes": 45127,
+      "ms": 96,
+      "bytes": 44752,
       "error": null
     },
     {
@@ -314,8 +434,8 @@
       "status": 403,
       "gated": true,
       "paused": false,
-      "ms": 22,
-      "bytes": 5369,
+      "ms": 21,
+      "bytes": 5375,
       "error": null
     },
     {
@@ -336,8 +456,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 924,
-      "bytes": 560844,
+      "ms": 115,
+      "bytes": 563143,
       "error": null
     },
     {
@@ -357,8 +477,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 350,
-      "bytes": 319297,
+      "ms": 37,
+      "bytes": 319324,
       "error": null
     },
     {
@@ -383,7 +503,7 @@
       "gated": false,
       "paused": false,
       "ms": 27,
-      "bytes": 560840,
+      "bytes": 563148,
       "error": null
     },
     {
@@ -403,8 +523,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 386,
-      "bytes": 255517,
+      "ms": 18,
+      "bytes": 255548,
       "error": null
     },
     {
@@ -424,8 +544,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 610,
-      "bytes": 480855,
+      "ms": 18,
+      "bytes": 481616,
       "error": null
     },
     {
@@ -444,8 +564,8 @@
       "status": 404,
       "gated": false,
       "paused": false,
-      "ms": 166,
-      "bytes": 224036,
+      "ms": 15,
+      "bytes": 224062,
       "error": null
     },
     {
@@ -465,8 +585,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 450,
-      "bytes": 341741,
+      "ms": 16,
+      "bytes": 341772,
       "error": null
     },
     {
@@ -491,8 +611,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 475,
-      "bytes": 382647,
+      "ms": 16,
+      "bytes": 383412,
       "error": null
     },
     {
@@ -509,8 +629,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 369,
-      "bytes": 265440,
+      "ms": 15,
+      "bytes": 274920,
       "error": null
     },
     {
@@ -530,8 +650,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 487,
-      "bytes": 272746,
+      "ms": 16,
+      "bytes": 272777,
       "error": null
     },
     {
@@ -551,8 +671,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 294,
-      "bytes": 174441,
+      "ms": 18,
+      "bytes": 175237,
       "error": null
     },
     {
@@ -574,8 +694,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 398,
-      "bytes": 305499,
+      "ms": 23,
+      "bytes": 305534,
       "error": null
     },
     {
@@ -595,8 +715,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 620,
-      "bytes": 372170,
+      "ms": 17,
+      "bytes": 372970,
       "error": null
     },
     {
@@ -618,8 +738,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 326,
-      "bytes": 254360,
+      "ms": 16,
+      "bytes": 254391,
       "error": null
     },
     {
@@ -644,8 +764,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 598,
-      "bytes": 439005,
+      "ms": 17,
+      "bytes": 439805,
       "error": null
     },
     {
@@ -653,9 +773,10 @@
       "host": "github.com",
       "tier": 0,
       "name": "nx2-over-civ7 test list repository",
-      "cited": 5,
+      "cited": 6,
       "usedBy": [
-        "games"
+        "games",
+        "source-audit"
       ],
       "newest": "2026-12-14",
       "inRegistry": false,
@@ -664,8 +785,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 457,
-      "bytes": 300458,
+      "ms": 15,
+      "bytes": 300489,
       "error": null
     },
     {
@@ -673,9 +794,10 @@
       "host": "github.com",
       "tier": 0,
       "name": "nx2-over-civ7 test list releases",
-      "cited": 5,
+      "cited": 6,
       "usedBy": [
-        "games"
+        "games",
+        "source-audit"
       ],
       "newest": "2026-12-14",
       "inRegistry": false,
@@ -684,8 +806,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 323,
-      "bytes": 195348,
+      "ms": 16,
+      "bytes": 196148,
       "error": null
     },
     {
@@ -705,8 +827,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 335,
-      "bytes": 281544,
+      "ms": 16,
+      "bytes": 281575,
       "error": null
     },
     {
@@ -726,8 +848,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 485,
-      "bytes": 340487,
+      "ms": 17,
+      "bytes": 341287,
       "error": null
     },
     {
@@ -747,8 +869,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 445,
-      "bytes": 312515,
+      "ms": 18,
+      "bytes": 312542,
       "error": null
     },
     {
@@ -768,8 +890,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 1089,
-      "bytes": 558846,
+      "ms": 25,
+      "bytes": 559646,
       "error": null
     },
     {
@@ -794,8 +916,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 464,
-      "bytes": 52515,
+      "ms": 368,
+      "bytes": 52544,
       "error": null
     },
     {
@@ -819,8 +941,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 440,
-      "bytes": 74976,
+      "ms": 83,
+      "bytes": 74700,
       "error": null
     },
     {
@@ -843,7 +965,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 46,
+      "ms": 48,
       "bytes": 14739,
       "error": null
     },
@@ -852,10 +974,11 @@
       "host": "raw.githubusercontent.com",
       "tier": 0,
       "name": "nx2-over-civ7 test list",
-      "cited": 6,
+      "cited": 7,
       "usedBy": [
         "compat",
-        "games"
+        "games",
+        "source-audit"
       ],
       "newest": "2026-12-14",
       "inRegistry": false,
@@ -864,7 +987,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 13,
+      "ms": 15,
       "bytes": 8942,
       "error": null
     },
@@ -890,7 +1013,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 14,
+      "ms": 15,
       "bytes": 5181,
       "error": null
     },
@@ -912,7 +1035,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 39,
+      "ms": 12,
       "bytes": 3303,
       "error": null
     },
@@ -937,7 +1060,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 12,
+      "ms": 16,
       "bytes": 5370,
       "error": null
     },
@@ -969,10 +1092,11 @@
       "host": "nintendolife.com",
       "tier": 1,
       "name": "Nintendo Life key-card list",
-      "cited": 53,
+      "cited": 54,
       "usedBy": [
         "games",
-        "physical"
+        "physical",
+        "source-audit"
       ],
       "newest": "2026-12-14",
       "inRegistry": false,
@@ -981,8 +1105,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 316,
-      "bytes": 379332,
+      "ms": 321,
+      "bytes": 378301,
       "error": null
     },
     {
@@ -1006,8 +1130,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 192,
-      "bytes": 191654,
+      "ms": 139,
+      "bytes": 192012,
       "error": null
     },
     {
@@ -1024,7 +1148,7 @@
       "status": 401,
       "gated": false,
       "paused": false,
-      "ms": 80,
+      "ms": 69,
       "bytes": 41,
       "error": null
     },
@@ -1042,7 +1166,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 62,
+      "ms": 60,
       "bytes": 8403,
       "error": null
     },
@@ -1057,11 +1181,99 @@
       "inRegistry": false,
       "inCode": true,
       "inData": false,
-      "status": 200,
-      "gated": false,
-      "paused": false,
-      "ms": 257,
-      "bytes": 70234,
+      "status": 429,
+      "gated": true,
+      "paused": true,
+      "ms": 71,
+      "bytes": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.reddit.com/r/NintendoSwitch2/new.json?limit=5",
+      "host": "reddit.com",
+      "tier": 2,
+      "name": "r/NintendoSwitch2",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 429,
+      "gated": true,
+      "paused": true,
+      "ms": 55,
+      "bytes": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.reddit.com/r/SwitchPirates/new.json?limit=5",
+      "host": "reddit.com",
+      "tier": 2,
+      "name": "r/SwitchPirates",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 429,
+      "gated": true,
+      "paused": true,
+      "ms": 54,
+      "bytes": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.reddit.com/r/SwitchPirates2/new.json?limit=5",
+      "host": "reddit.com",
+      "tier": 2,
+      "name": "r/SwitchPirates2",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 429,
+      "gated": true,
+      "paused": true,
+      "ms": 54,
+      "bytes": 0,
+      "error": null
+    },
+    {
+      "url": "https://www.reddit.com/r/switch2emu/new.json?limit=5",
+      "host": "reddit.com",
+      "tier": 2,
+      "name": "r/switch2emu",
+      "cited": 3,
+      "usedBy": [
+        "source-audit",
+        "source-health",
+        "sources"
+      ],
+      "newest": null,
+      "inRegistry": true,
+      "inCode": false,
+      "inData": true,
+      "status": 429,
+      "gated": true,
+      "paused": true,
+      "ms": 52,
+      "bytes": 0,
       "error": null
     },
     {
@@ -1086,7 +1298,7 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 93,
+      "ms": 99,
       "bytes": 8412,
       "error": null
     },
@@ -1105,11 +1317,11 @@
       "inRegistry": true,
       "inCode": false,
       "inData": true,
-      "status": 403,
+      "status": 429,
       "gated": true,
-      "paused": false,
-      "ms": 87,
-      "bytes": 189908,
+      "paused": true,
+      "ms": 56,
+      "bytes": 0,
       "error": null
     },
     {
@@ -1130,8 +1342,8 @@
       "status": 200,
       "gated": false,
       "paused": false,
-      "ms": 186,
-      "bytes": 70413,
+      "ms": 147,
+      "bytes": 70408,
       "error": null
     }
   ]

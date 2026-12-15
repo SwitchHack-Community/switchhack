@@ -7,13 +7,15 @@ import { runEmulation } from "./emulation.mjs";
 import { runCompat } from "./compat.mjs";
 import { runReddit } from "./reddit.mjs";
 import { runGbatemp } from "./gbatemp.mjs";
+import { runDiscords } from "./discords.mjs";
+import { runDiscoveries } from "./discoveries.mjs";
+import { runArt } from "./art.mjs";
 import { runSources } from "./sources.mjs";
 import { runChanges } from "./changes.mjs";
 import { runDownloads } from "./downloads.mjs";
 
 const steps = [
   ["projects", runProjects],
-  ["downloads", runDownloads],
   ["firmware", runFirmware],
   ["games", runGames],
   ["physical", runPhysical],
@@ -21,12 +23,17 @@ const steps = [
   ["compat", runCompat],
   ["community", runReddit],
   ["gbatemp", runGbatemp],
+  ["discords", runDiscords],
+  ["discoveries", runDiscoveries],
+  ["art", runArt],
   ["sources", runSources],
+  /* After discoveries, so projects it adds are counted the same day. */
+  ["downloads", runDownloads],
   ["changes", runChanges],
 ];
 
 /* These write private research files that are never pushed, so a CI run would throw the result away. */
-const LOCAL_ONLY = new Set(["community", "gbatemp"]);
+const LOCAL_ONLY = new Set(["community", "gbatemp", "art"]);
 
 const arg = process.argv.find((item) => item.startsWith("--only="));
 const only = arg ? new Set(arg.slice("--only=".length).split(",").map((item) => item.trim())) : null;

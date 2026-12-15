@@ -8,6 +8,7 @@ import { homePage } from "./pages/home.mjs";
 import { methodPage } from "./pages/method.mjs";
 import { headline, LABELS, shortName } from "./pages/parts.mjs";
 import { projectPage, scenePage } from "./pages/scene.mjs";
+import { selectBuiltGames } from "./lib/selection.mjs";
 
 /* `npm run dev` passes --preview to show the parts that are still waiting on a real link or number. */
 const preview = process.argv.includes("--preview");
@@ -23,18 +24,20 @@ const DIST = join(ROOT, preview ? ".preview" : "dist");
 const ASSETS = join(ROOT, "assets");
 
 /* Raw research. Never copied into the public build. */
-const PRIVATE_DATA = new Set(["community.json", "gbatemp.json"]);
+const PRIVATE_DATA = new Set(["community.json", "gbatemp.json", "discords.json"]);
 
 const readJson = async (name) => JSON.parse(await readFile(join(DATA_DIR, `${name}.json`), "utf8"));
-const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, sourcesDoc, featuredDoc, redirects, news] = await Promise.all(
-  ["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "featured", "redirects", "news"].map(readJson)
-);
+const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, sourcesDoc, featuredDoc, redirects, news, artDoc] = await Promise.all([
+  ...["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "featured", "redirects", "news"].map(readJson),
+  readJson("art").catch(() => ({ items: [] })),
+]);
+const art = new Map((artDoc.items || []).map((item) => [item.slug, item]));
 
 /* Daily download counts, kept by the refresh. Optional: the Scene page falls back without it. */
 const downloads = await readJson("downloads").catch(() => null);
 
-const featured = new Map(featuredDoc.games.map((game, index) => [game.slug, { ...game, index }]));
-const gamesSorted = gamesDoc.games.filter((game) => featured.has(game.slug)).sort((a, b) => featured.get(a.slug).index - featured.get(b.slug).index);
+const { featured, games: gamesSorted } = selectBuiltGames(gamesDoc, featuredDoc);
+const builtSlugs = new Set(gamesSorted.map((game) => game.slug));
 const projectsSorted = [...projectsDoc.projects].sort(
   (a, b) => b.score - a.score || b.momentum.lastCommit.localeCompare(a.momentum.lastCommit) || a.name.localeCompare(b.name)
 );
@@ -74,7 +77,7 @@ const ctx = {
   changesSorted,
   downloads,
   bansSorted,
-  imageFor: (game) => featured.get(game.slug).image,
+  imageFor: (game) => art.get(game.slug)?.image || featured.get(game.slug)?.image || `/assets/games/${game.slug}.svg`,
   icons: new Set((await readdir(join(ASSETS, "projects"))).filter((file) => file.endsWith(".png")).map((file) => file.slice(0, -4))),
   cssFile,
   jsFile,
@@ -112,7 +115,7 @@ const pages = [
     title: `${shortName(game.name)} on Switch 2 and PC | SwitchHack`,
     description: `${shortName(game.name)}. Hacked Switch 2: ${LABELS[game.switchLane.state]}. PC: ${LABELS[game.pcLane.state]}. Checked ${fmtDate(game.checkedAt)}.`,
     body: gamePage(ctx, game),
-    image: featured.get(game.slug).image,
+    image: art.get(game.slug)?.image || featured.get(game.slug)?.image || `/assets/games/${game.slug}.svg`,
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "VideoGame",
@@ -234,8 +237,8 @@ const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" 
 const moved = [
   ...redirects.map((entry) => ({ from: entry.from, to: entry.to, label: entry.label || "This page moved." })),
   ...gamesDoc.games
-    .filter((game) => !featured.has(game.slug))
-    .map((game) => ({ from: `/games/${game.slug}/`, to: "/games/", label: `${game.name} isn’t in the featured list any more.` })),
+    .filter((game) => !builtSlugs.has(game.slug))
+    .map((game) => ({ from: `/games/${game.slug}/`, to: "/games/", label: `${game.name} has no page yet.` })),
 ];
 const redirectPage = ({ to, label }) => `<!doctype html>
 <html lang="en">
@@ -275,6 +278,25 @@ await write("/feed.xml", feedXml);
 await write("/sitemap.xml", sitemapXml);
 await write("/robots.txt", robotsTxt);
 await write("/favicon.svg", faviconSvg);
+
+/* Games without box art get a deterministic placeholder card rather than a broken image. */
+const PALETTE = ["#1d2a4a", "#2a1d3f", "#1f3240", "#33251c", "#243026", "#2c2130"];
+const initials = (name) =>
+  name
+    .replace(/[^\p{L}\p{N} ]/gu, " ")
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((word) => word[0].toUpperCase())
+    .join("");
+for (const game of gamesSorted) {
+  if (art.get(game.slug)?.image || featured.get(game.slug)?.image) continue;
+  const fill = PALETTE[[...game.slug].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % PALETTE.length];
+  await write(
+    `/assets/games/${game.slug}.svg`,
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360"><rect width="640" height="360" fill="${fill}"/><text x="320" y="196" fill="#fff" fill-opacity=".9" font-family="Inter, system-ui, sans-serif" font-size="96" font-weight="800" text-anchor="middle">${initials(game.name)}</text></svg>`
+  );
+}
 
 const copy = (from, to, keep) => cp(from, to, { recursive: true, filter: (path) => keep(path.split("/").at(-1)) });
 for (const folder of ["fonts", "games", "hero", "projects"]) {

@@ -35,6 +35,8 @@ export const runChanges = async () => {
     bans: await readJson("bans"),
     physical: await readJson("physical").catch(() => ({ titles: [] })),
     changes: await readJson("changes"),
+    community: await readJson("community").catch(() => null),
+    featured: await readJson("featured").catch(() => ({ games: [] })),
   };
   const previous = {
     firmware: await readPrevious("firmware"),
@@ -43,6 +45,7 @@ export const runChanges = async () => {
     bans: await readPrevious("bans"),
     physical: await readPrevious("physical"),
     changes: await readPrevious("changes"),
+    community: await readPrevious("community"),
   };
 
   if (!previous.firmware || !previous.projects || !previous.games || !previous.bans) {
@@ -193,6 +196,38 @@ export const runChanges = async () => {
         evidence: evidenceOf(event),
       })
     );
+  }
+
+  // Community (Reddit) signal flips, for featured games only. The post is the evidence.
+  if (current.community && previous.community) {
+    const featuredSlugs = new Set((current.featured.games || []).map((game) => game.slug));
+    const oldSignals = new Map((previous.community.games || []).map((game) => [game.slug, game.signal]));
+    for (const game of current.community.games || []) {
+      if (!featuredSlugs.has(game.slug)) continue;
+      const before = oldSignals.get(game.slug);
+      if (!before || before === game.signal) continue;
+      const sample = (game.samples || [])[0];
+      add(
+        entries,
+        seen,
+        makeEntry({
+          type: "game",
+          title: `Community reports on ${game.name} are now ${game.signal}`,
+          diff: `Reddit signal ${before} → ${game.signal} across ${game.mentions} mention${game.mentions === 1 ? "" : "s"} in 30 days${sample ? `; latest thread “${sample.title}”` : ""}.`,
+          touches: [{ label: game.name, href: `/games/${game.slug}/` }],
+          evidence: sample
+            ? {
+                id: sample.id,
+                tier: 2,
+                name: `r/${sample.subreddit || "switch2hacks"} thread`,
+                url: sample.url,
+                kind: "report",
+                observedOn: sample.createdAt.slice(0, 10),
+              }
+            : null,
+        })
+      );
+    }
   }
 
   if (entries.length) {

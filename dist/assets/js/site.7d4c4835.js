@@ -79,12 +79,8 @@ if (search) {
   });
 }
 
-/* Activity dates say "Today" and "Yesterday" by the visitor's own calendar. */
-const dayKey = (back) => {
-  const date = new Date();
-  date.setDate(date.getDate() - back);
-  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
-};
+/* Activity dates say "Today" and "Yesterday". The data is dated in UTC, so the labels are too. */
+const dayKey = (back) => new Date(Date.now() - back * 864e5).toISOString().slice(0, 10);
 const nearDays = { [dayKey(0)]: "Today", [dayKey(1)]: "Yesterday" };
 document.querySelectorAll("time[data-day]").forEach((time) => {
   if (nearDays[time.dateTime]) time.textContent = nearDays[time.dateTime];

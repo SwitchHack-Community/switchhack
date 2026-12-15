@@ -28,11 +28,6 @@ export const gamesPage = ({ gamesSorted, imageFor }) => {
 const known = (value) => Boolean(value) && value !== "unknown";
 const capital = (text) => `${text[0].toUpperCase()}${text.slice(1)}`;
 
-const FORMATS = {
-  complete: "Full game on the cartridge",
-  "key-card": "Key card, so the game is a download",
-  "download-required": "Needs a download to play",
-};
 
 /* Refresh-written summaries open with the game's own name, which the page already shows. */
 const switchSummary = (game) => {
@@ -97,7 +92,7 @@ export const gamePage = ({ changesSorted, imageFor }, game) => {
     .filter((entry) => entry.touches?.some((touch) => touch.href === path))
     .map((entry) => ({ date: entry.date, ...headline(entry) }))
     .filter((item) => item.title);
-  const meta = [`${game.publisher}, ${game.releasedOn.slice(0, 4)}`, name !== game.name && "Nintendo Switch 2 Edition", FORMATS[game.physical.format]].filter(Boolean);
+  const meta = [`${game.publisher}, ${game.releasedOn.slice(0, 4)}`, name !== game.name && "Nintendo Switch 2 Edition"].filter(Boolean);
   const evidence = [...game.switchLane.evidence, ...game.pcLane.evidence, ...game.physical.evidence];
   return `<div class="wrap page">
   ${back("/games/", "All games")}

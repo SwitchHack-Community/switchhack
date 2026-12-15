@@ -11,9 +11,9 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords"];
 /* Private research: checked when present, absent on GitHub. Download history starts empty. */
-const OPTIONAL = ["community", "gbatemp", "downloads"];
+const OPTIONAL = ["community", "gbatemp", "discoveries", "art", "downloads"];
 const data = {};
 
 for (const name of [...REQUIRED, ...OPTIONAL]) {
@@ -330,7 +330,33 @@ if (data.community) {
     });
   }
   if (!isArray(community.feed)) fail("community.feed must be an array");
+if (community.subreddits !== undefined) {
+  if (!isArray(community.subreddits)) fail("community.subreddits must be an array");
+  else
+    community.subreddits.forEach((sub, index) => {
+      const where = `community.subreddits[${index}]`;
+      ["name", "url", "transport"].forEach((field) => requireField(sub, field, where));
+      if (isText(sub.url) && !sub.url.startsWith("https://")) fail(`${where}: url must be https`);
+      if (!isNumber(sub.posts)) fail(`${where}: posts must be a number`);
+    });
 }
+}
+
+/* -------------------------------------------------------------------------
+   discords.json — public invite pulse
+   ------------------------------------------------------------------------- */
+
+const discords = data.discords;
+if (!isDateTime(discords.updatedAt)) fail("discords.updatedAt is not a parseable timestamp");
+if (!isArray(discords.servers)) fail("discords.servers must be an array");
+else
+  discords.servers.forEach((server, index) => {
+    const where = `discords.servers[${index}]`;
+    ["name", "code", "invite"].forEach((field) => requireField(server, field, where));
+    if (isText(server.invite) && !server.invite.startsWith("https://discord.gg/")) fail(`${where}: invite must be a discord.gg URL`);
+    if (server.members !== undefined && !isNumber(server.members)) fail(`${where}: members must be a number`);
+    if (server.online !== undefined && !isNumber(server.online)) fail(`${where}: online must be a number`);
+  });
 
 /* -------------------------------------------------------------------------
    compat.json — maintainer compatibility list
@@ -417,29 +443,6 @@ else {
     }
   });
 }
-
-/* -------------------------------------------------------------------------
-   builds.json
-   ------------------------------------------------------------------------- */
-
-const builds = data.builds;
-if (!isArray(builds.builds) || builds.builds.length < 5) fail("builds.builds must contain at least 5 builds");
-else
-  builds.builds.forEach((build, index) => {
-    const where = `builds.builds[${index}]`;
-    ["id", "project", "version", "publishedOn", "results", "evidence"].forEach((field) => requireField(build, field, where));
-    if (!isDate(build.publishedOn)) fail(`${where}: publishedOn is not a parseable date`);
-    checkEvidence(build.evidence, where);
-    if (!isObject(build.results)) fail(`${where}: results must be an object`);
-    else
-      Object.keys(build.results).forEach((slug) => {
-        const exists = games.games.some((game) => game.slug === slug);
-        if (!exists) fail(`${where}: results key “${slug}” does not exist in games.json`);
-        const result = build.results[slug];
-        checkEnum(result?.state, GAME_STATES, `${where}.results.${slug}`, "state");
-        if (!isNumber(result?.reports)) fail(`${where}.results.${slug}: reports must be a number`);
-      });
-  });
 
 /* -------------------------------------------------------------------------
    bans.json
@@ -577,7 +580,6 @@ const counts = {
   projects: projects.projects?.length || 0,
   firmware: firmware.releases?.length || 0,
   changes: changes.entries?.length || 0,
-  builds: builds.builds?.length || 0,
   bans: bans.events?.length || 0,
   sources: sources.registry?.length || 0,
   physical: physical.titles?.length || 0,
@@ -585,7 +587,7 @@ const counts = {
 
 console.log("SwitchHack data check");
 console.log(
-  `  ${counts.games} games · ${counts.projects} projects · ${counts.firmware} firmware rows · ${counts.changes} changes · ${counts.builds} builds · ${counts.bans} ban events · ${counts.sources} sources · ${counts.physical} physical`
+  `  ${counts.games} games · ${counts.projects} projects · ${counts.firmware} firmware rows · ${counts.changes} changes · ${counts.bans} ban events · ${counts.sources} sources · ${counts.physical} physical`
 );
 
 if (warnings.length) {

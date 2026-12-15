@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:38:11Z",
+  "updatedAt": "2026-12-15T02:11:56Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -26,18 +26,18 @@
       "repo": "https://github.com/v0lumehi/kanso",
       "tier": 0,
       "status": 200,
-      "rows": 22
+      "rows": 23
     }
   ],
   "counts": {
-    "rows": 84,
+    "rows": 85,
     "bySource": {
       "n-launcher": 56,
       "nx2-over-civ7": 6,
-      "kanso": 22
+      "kanso": 23
     },
     "matched": 0,
-    "yes": 79,
+    "yes": 80,
     "partly": 0,
     "no": 5
   },
@@ -606,9 +606,9 @@
       "title": "The Legend of Zelda: Ocarina of Time",
       "lane": "switch2",
       "format": "",
-      "status": "Plays. HDR confirmed by the tester. Humming works with the console's microphone. One soft lock was seen in a 14-minute run (Hyrule Castle, after Impa left); after reloading it was fine.",
+      "status": "Plays. HDR confirmed by the tester. Humming works with the console's microphone. One soft lock was seen in a 14-minute run (Hyrule Castle, after Impa left); after reloading it was fine. With the memory table from before 2026-12-15 the game closed a few seconds after the Weird Egg hatched at Hyrule Castle; the table now has a larger texture pool and the hatch passes (run prepare.py again).",
       "version": "",
-      "notes": "memory table, texhalf, nowait, mic",
+      "notes": "memory table, texhalf, nowait, mic, nofit",
       "state": "yes",
       "source": "nx2-over-civ7"
     },
@@ -667,7 +667,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -677,7 +677,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -687,7 +687,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "Vulkan title. Its videos use the Switch 2 hardware video decoder.",
       "state": "yes",
       "source": "kanso"
@@ -697,7 +697,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -707,7 +707,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -717,7 +717,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -727,7 +727,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -737,7 +737,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "30–60 fps (49 fps gameplay at 1080p).",
       "state": "yes",
       "source": "kanso"
@@ -747,7 +747,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "53–60 fps gameplay (Paris docks).",
       "state": "yes",
       "source": "kanso"
@@ -757,7 +757,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -767,7 +767,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -777,7 +777,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -787,7 +787,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -797,7 +797,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -807,7 +807,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "OpenGL/EGL title (via libouncevk-gl.so.1). 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -817,7 +817,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -827,7 +827,17 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
+      "notes": "60 fps.",
+      "state": "yes",
+      "source": "kanso"
+    },
+    {
+      "title": "Super Mario Party Jamboree",
+      "lane": "switch1",
+      "format": "",
+      "status": "Playable",
+      "version": "0.2.22",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -837,7 +847,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -847,7 +857,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -857,7 +867,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -867,7 +877,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -877,7 +887,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.21",
+      "version": "0.2.22",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"

@@ -128,15 +128,24 @@ const moreNews = ({ changesSorted, news }) =>
     .filter((item) => item.title)
     .slice(0, 5);
 
-const bansAndNews = (ctx) => `<div class="wrap sec two">
+const bansAndNews = (ctx) => {
+  /* Individual account bans are noise; store or software bans are news. */
+  const notable = ctx.bansSorted.filter((event) => (event.target || "account") !== "account").slice(0, 4);
+  const individual = ctx.bansSorted.filter((event) => (event.target || "account") === "account").length;
+  const latest = ctx.bansSorted[0]?.date || "2026-01-01";
+  const bansList = notable.length
+    ? notable.map((event) => row(event.date, event.summary.replace(/\.$/, ""), banDetail(event))).join("")
+    : row(latest, "No software or store bans", `${individual} individual account report${individual === 1 ? "" : "s"} in the ledger.`);
+  return `<div class="wrap sec two">
   <section id="bans" aria-labelledby="bans-title">
     <div class="sh"><h2 id="bans-title">Are people getting banned?</h2></div>
-    <ul class="ls">${ctx.bansSorted.slice(0, 4).map((event) => row(event.date, event.summary.replace(/\.$/, ""), banDetail(event))).join("")}</ul>
+    <ul class="ls">${bansList}</ul>
   </section>
   <section id="changes" aria-labelledby="news-title">
     <div class="sh"><h2 id="news-title">More news</h2></div>
     <ul class="ls">${moreNews(ctx).map((item) => row(item.date, item.title, item.detail, item.href)).join("")}</ul>
   </section>
 </div>`;
+};
 
 export const homePage = (ctx) => [hero, progress, firmwarePicker, gamesBand, bansAndNews].map((part) => part(ctx)).join("\n");
