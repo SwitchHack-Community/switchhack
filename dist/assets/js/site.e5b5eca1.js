@@ -1,4 +1,4 @@
-/* SwitchHack: theme toggle, firmware picker, games filter, and reduced motion. */
+/* SwitchHack: theme toggle, firmware picker, games filter, activity dates, and reduced motion. */
 
 const root = document.documentElement;
 
@@ -78,6 +78,17 @@ if (search) {
     search.focus();
   });
 }
+
+/* Activity dates say "Today" and "Yesterday" by the visitor's own calendar. */
+const dayKey = (back) => {
+  const date = new Date();
+  date.setDate(date.getDate() - back);
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+};
+const nearDays = { [dayKey(0)]: "Today", [dayKey(1)]: "Yesterday" };
+document.querySelectorAll("time[data-day]").forEach((time) => {
+  if (nearDays[time.dateTime]) time.textContent = nearDays[time.dateTime];
+});
 
 /* Animated art holds its first frame when the visitor prefers reduced motion. */
 const still = matchMedia("(prefers-reduced-motion: reduce)");

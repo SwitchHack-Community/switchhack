@@ -9,9 +9,11 @@ import { runReddit } from "./reddit.mjs";
 import { runGbatemp } from "./gbatemp.mjs";
 import { runSources } from "./sources.mjs";
 import { runChanges } from "./changes.mjs";
+import { runDownloads } from "./downloads.mjs";
 
 const steps = [
   ["projects", runProjects],
+  ["downloads", runDownloads],
   ["firmware", runFirmware],
   ["games", runGames],
   ["physical", runPhysical],

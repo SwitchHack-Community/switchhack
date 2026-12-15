@@ -12,8 +12,8 @@ const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
 const REQUIRED = ["site", "answer", "firmware", "projects", "games", "builds", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news"];
-/* Private research: checked when present, absent on GitHub. */
-const OPTIONAL = ["community", "gbatemp"];
+/* Private research: checked when present, absent on GitHub. Download history starts empty. */
+const OPTIONAL = ["community", "gbatemp", "downloads"];
 const data = {};
 
 for (const name of [...REQUIRED, ...OPTIONAL]) {
@@ -375,6 +375,26 @@ if (data.gbatemp) {
       if (!isNumber(thread.replies)) fail(`${where}: replies must be a number`);
       if (thread.startedAt && !isDateTime(thread.startedAt)) fail(`${where}: startedAt is not a parseable timestamp`);
       if (thread.lastPostAt && !isDateTime(thread.lastPostAt)) fail(`${where}: lastPostAt is not a parseable timestamp`);
+    });
+}
+
+/* -------------------------------------------------------------------------
+   downloads.json — daily download counts kept by the refresh
+   ------------------------------------------------------------------------- */
+
+if (data.downloads) {
+  const { days } = data.downloads;
+  if (!isDateTime(data.downloads.updatedAt)) fail("downloads.updatedAt is not a parseable timestamp");
+  if (!isObject(days)) fail("downloads.days must be an object of dates");
+  else
+    Object.entries(days).forEach(([date, counts]) => {
+      if (!isDate(date)) fail(`downloads.days: “${date}” is not a date`);
+      if (!isObject(counts)) return fail(`downloads.days.${date} must be an object of projects`);
+      Object.entries(counts).forEach(([slug, count]) => {
+        if (!isText(count?.version) || !isNumber(count?.downloads) || count.downloads < 0) {
+          fail(`downloads.days.${date}.${slug} needs a version and a download count`);
+        }
+      });
     });
 }
 

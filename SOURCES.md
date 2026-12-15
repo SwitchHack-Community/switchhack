@@ -15,6 +15,7 @@ Last audit: **41 endpoints · 36 cited in data · 33 cited and live · 2 gated �
 | Step | Reads | Writes | Primary sources |
 |---|---|---|---|
 | `projects` | GitHub / GitLab APIs | `projects.json` | repo metadata, releases, commits (tier 0) |
+| `downloads` | `projects.json` | `downloads.json` | daily download counts, not a source |
 | `firmware` | Nintendo support, yls8 | `firmware.json` | official update page (tier 0), yls8 reports (fallback) |
 | `games` | Nintendo Life, Nintendo Everything, Wikipedia | `games.json` | full-game physical list (tier 1), key-card list (tier 1), best-sellers (tier 1) |
 | `physical` | same two lists | `physical.json` | as above |

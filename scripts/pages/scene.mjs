@@ -1,34 +1,116 @@
-import { STAGE_LABELS, esc, fmtNumber } from "../lib/ui.mjs";
-import { CONSOLE_STAGES, PC_KINDS, PC_STAGES, avatar, day, facts, headline, row, sourceList, track } from "./parts.mjs";
+import { esc, fmtNumber } from "../lib/ui.mjs";
+import { CONSOLE_STAGES, PC_KINDS, PC_STAGES, avatar, back, day, facts, headline, row, sourceList, track } from "./parts.mjs";
 
 const isPc = (project) => PC_KINDS.has(project.kind);
-const stageLabel = (project) => (isPc(project) ? PC_STAGES[project.score] : null) || STAGE_LABELS[project.stage];
 
 /* Some projects tag a moving build instead of a number. */
 const version = (project) => String(project.latest.version).replace(new RegExp(`^${project.slug}-`, "i"), "");
 
-const bar = (score) => `<div class="bar" role="img" aria-label="${score} out of 100"><i style="width:${score}%"></i></div>`;
+/* Ten blocks, one per tenth of the score: the same pixel steps as the progress bars. */
+const blocks = (score) =>
+  `<span class="blk" role="img" aria-label="${score} out of 100">${Array.from({ length: 10 }, (_, i) => `<i${(i + 1) * 10 <= score ? ' class="on"' : ""}></i>`).join("")}</span>`;
 
-/* --------------------------------------------------------------- board */
+/* ---------------------------------------------------------- activity */
 
-const projectRow = (project, icons) => `<li><a class="pr" href="/projects/${esc(project.slug)}/">
-  ${avatar(project, icons)}
-  <span class="prn"><strong>${esc(project.name)}</strong><span>${esc(project.summary)}</span></span>
-  <span class="prb">${bar(project.score)}<span>${esc(stageLabel(project))}</span></span>
-  <span class="prs">${project.score}</span>
+/**
+ * Releases, code pushes and hand-written project updates, newest first.
+ * A written update replaces the bare release line for the same project and day.
+ */
+const activity = (projects, changesSorted) => {
+  const bySlug = new Map(projects.map((project) => [project.slug, project]));
+  const events = [];
+  for (const project of projects) {
+    events.push({ date: project.latest.publishedOn.slice(0, 10), project, text: `released ${version(project)}`, kind: "Release" });
+    events.push({ date: project.momentum.lastCommit.slice(0, 10), project, text: "pushed new code", kind: "Code" });
+  }
+  for (const entry of changesSorted) {
+    const project = entry.type === "project" && bySlug.get(entry.touches?.[0]?.href?.split("/")[2]);
+    const item = project && headline(entry);
+    if (!item) continue;
+    const text = item.title.startsWith(project.name) ? item.title.slice(project.name.length).trim() : item.title;
+    const same = events.findIndex((event) => event.project === project && event.date === entry.date && event.kind === "Release");
+    if (same >= 0) events.splice(same, 1);
+    events.push({ date: entry.date, project, text, detail: item.detail, kind: "Release" });
+  }
+  return events.sort((a, b) => b.date.localeCompare(a.date) || b.kind.localeCompare(a.kind) || a.project.name.localeCompare(b.project.name));
+};
+
+/* ---------------------------------------------------------- downloads */
+
+const shiftDay = (date, days) => new Date(Date.parse(`${date}T12:00:00Z`) + days * 864e5).toISOString().slice(0, 10);
+
+/**
+ * The project downloaded most over the last seven days of the daily counts.
+ * A new version restarts its count, so its whole total belongs to the window.
+ * Null until the history reaches back a full week.
+ * The pill picks by this week's downloads but shows the release's total.
+ */
+const topThisWeek = (history, projects) => {
+  const dates = Object.keys(history?.days || {}).sort();
+  const from = dates.length && dates.filter((date) => date <= shiftDay(dates.at(-1), -7)).at(-1);
+  if (!from) return null;
+  const span = dates.filter((date) => date >= from);
+  const totals = projects.map((project) => {
+    let total = 0;
+    for (let i = 1; i < span.length; i += 1) {
+      const before = history.days[span[i - 1]][project.slug];
+      const after = history.days[span[i]][project.slug];
+      if (!after) continue;
+      total += before && before.version === after.version ? Math.max(0, after.downloads - before.downloads) : after.downloads;
+    }
+    return { project, total };
+  });
+  const top = totals.sort((a, b) => b.total - a.total)[0];
+  return top?.total > 0 ? top.project : null;
+};
+
+/* Until a week of counts exists: the release from the last seven days with the most downloads. */
+const topNewRelease = (projects) => {
+  const newest = projects.map((project) => project.latest.publishedOn.slice(0, 10)).sort().at(-1);
+  const top = projects
+    .filter((project) => project.latest.publishedOn.slice(0, 10) > shiftDay(newest, -7) && project.latest.downloads > 0)
+    .sort((a, b) => b.latest.downloads - a.latest.downloads)[0];
+  return top || null;
+};
+
+const when = (date) => `<time datetime="${esc(date)}" data-day>${day(date)}</time>`;
+
+const eventRow = (event, icons) => `<li><a class="ev" href="/projects/${esc(event.project.slug)}/">
+  ${avatar(event.project, icons)}
+  <span><strong>${esc(event.project.name)}</strong> ${esc(event.text)}${event.detail ? `<small>${esc(event.detail)}</small>` : ""}</span>
+  <b class="evk${event.kind === "Code" ? " code" : ""}">${event.kind}</b>
 </a></li>`;
 
-const board = (id, title, projects, icons) => `<section class="bd" aria-labelledby="${id}">
-  <h2 id="${id}">${title}</h2>
-  <ol>${projects.map((project) => projectRow(project, icons)).join("")}</ol>
-</section>`;
+const standing = (title, projects, icons) => `<h3>${title}</h3><ol>${projects
+  .map(
+    (project) => `<li><a href="/projects/${esc(project.slug)}/">${avatar(project, icons)}<span><strong>${esc(project.name)}</strong>${blocks(project.score)}</span><b>${project.score}</b></a></li>`
+  )
+  .join("")}</ol>`;
 
-export const scenePage = ({ projectsSorted, icons }) => `<div class="wrap page">
-  <h1>Scene</h1>
-  <p class="intro">Who is building what, ranked by how far it gets. <a href="/method/#scores">How scores work</a></p>
-  ${board("pc", "On PC", projectsSorted.filter(isPc), icons)}
-  ${board("console", "On the console", projectsSorted.filter((project) => !isPc(project)), icons)}
+export const scenePage = ({ projectsSorted, changesSorted, downloads, icons }) => {
+  const events = activity(projectsSorted, changesSorted).slice(0, 24);
+  const days = [...new Set(events.map((event) => event.date))];
+  const hot = topThisWeek(downloads, projectsSorted) || topNewRelease(projectsSorted);
+  return `<section class="sb" aria-labelledby="scene-title">
+  <video class="sba" autoplay muted loop playsinline poster="/assets/hero/hacker-night.jpg" aria-hidden="true"><source src="/assets/hero/hacker-night.mp4" type="video/mp4"></video>
+  <div class="wrap"><div class="sbt">
+    <h1 id="scene-title">Scene</h1>
+    <p class="sbi">What the scene shipped lately, and where each project stands.</p>
+    ${hot ? `<a class="lt" href="/projects/${esc(hot.slug)}/"><i aria-hidden="true"></i><span class="ltk">Hot</span><span><strong>${esc(hot.name)}</strong> ${fmtNumber(hot.latest.downloads)} downloads</span></a>` : ""}
+  </div></div>
+</section>
+<div class="wrap act">
+  <section class="feed" aria-label="Recent activity">
+    ${days.map((date) => `<div class="fd"><h2>${when(date)}</h2><ul>${events.filter((event) => event.date === date).map((event) => eventRow(event, icons)).join("")}</ul></div>`).join("")}
+  </section>
+  <aside class="stand" aria-labelledby="standings-title">
+    <h2 id="standings-title">Standings</h2>
+    ${standing("On PC", projectsSorted.filter(isPc), icons)}
+    ${standing("On the console", projectsSorted.filter((project) => !isPc(project)), icons)}
+    <a class="hs" href="/method/#scores">How scores work</a>
+  </aside>
 </div>`;
+};
 
 /* ------------------------------------------------------------- project */
 
@@ -48,6 +130,7 @@ export const projectPage = ({ changesSorted, icons }, project) => {
       .filter((item) => item.title && item.date !== release.date),
   ].sort((a, b) => b.date.localeCompare(a.date));
   return `<div class="wrap page">
+  ${back("/projects/", "Scene")}
   <header class="ph">
     ${avatar(project, icons)}
     <div><h1>${esc(project.name)}</h1><p class="meta">${esc(project.summary)}</p></div>

@@ -138,3 +138,7 @@ export const sourceList = (evidence) => {
 
 export const facts = (rows) =>
   `<dl class="kv">${rows.filter(Boolean).map(([term, value]) => `<div><dt>${esc(term)}</dt><dd>${esc(value)}</dd></div>`).join("")}</dl>`;
+
+/* Detail pages lead back to the list they came from. */
+export const back = (href, label) =>
+  `<a class="back" href="${href}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>${label}</a>`;

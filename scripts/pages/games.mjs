@@ -1,5 +1,5 @@
 import { esc } from "../lib/ui.mjs";
-import { gameCard, headline, facts, row, shortName, sourceList, state } from "./parts.mjs";
+import { back, gameCard, headline, facts, row, shortName, sourceList, state } from "./parts.mjs";
 
 /* --------------------------------------------------------------- index */
 
@@ -100,6 +100,7 @@ export const gamePage = ({ changesSorted, imageFor }, game) => {
   const meta = [`${game.publisher}, ${game.releasedOn.slice(0, 4)}`, name !== game.name && "Nintendo Switch 2 Edition", FORMATS[game.physical.format]].filter(Boolean);
   const evidence = [...game.switchLane.evidence, ...game.pcLane.evidence, ...game.physical.evidence];
   return `<div class="wrap page">
+  ${back("/games/", "All games")}
   <header class="gh1">
     <img src="${esc(imageFor(game))}" alt="" width="640" height="360">
     <div>
