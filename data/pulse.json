@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T19:13:51Z",
+  "updatedAt": "2026-12-16T19:44:12Z",
   "sourceTimes": {
-    "community": "2026-12-16T19:05:04Z",
+    "community": "2026-12-16T19:42:19Z",
     "gbatemp": "2026-12-16T19:13:44Z",
-    "discords": "2026-12-16T19:13:45Z"
+    "discords": "2026-12-16T19:44:04Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-16T19:13:51Z",
+    "from": "2026-11-16T20:04:19Z",
     "to": "2026-12-16T18:43:24Z"
   },
   "stats": {
-    "posts": 1386,
+    "posts": 2085,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336385,
-    "online": 70295
+    "members": 336388,
+    "online": 71710
   },
   "lead": {
     "name": "Longshot",
@@ -26,15 +26,65 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 85,
-    "score": 9558,
-    "weightedScore": 4779,
+    "mentions": 235,
+    "score": 25521,
+    "weightedScore": 12760.5,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
     }
   },
   "topics": [
+    {
+      "key": "longshot",
+      "name": "Longshot",
+      "mentions": 235,
+      "score": 25521,
+      "comments": 7591,
+      "firstSeen": "2026-11-21T07:43:21Z",
+      "lastSeen": "2026-12-09T16:55:28Z",
+      "sample": {
+        "id": "1y7q3db",
+        "title": "Man this game is beautiful and running well. Thank You Team Longshot.",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7q3db/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-11-28",
+        "score": 2580,
+        "comments": 210
+      },
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      },
+      "theme": false
+    },
+    {
+      "key": "oot",
+      "name": "OOT",
+      "mentions": 115,
+      "score": 1655,
+      "comments": 1898,
+      "firstSeen": "2026-11-17T21:55:58Z",
+      "lastSeen": "2026-12-15T09:58:38Z",
+      "sample": {
+        "id": "1y5eta3",
+        "title": "Starting OOT remake from bananza with ns2jb",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1y5eta3/",
+        "where": "r/switch2hacks",
+        "date": "2026-11-25",
+        "score": 327,
+        "comments": 80
+      },
+      "match": {
+        "type": "game",
+        "slug": "the-legend-of-zelda-ocarina-of-time",
+        "name": "The Legend of Zelda: Ocarina of Time",
+        "href": "/games/the-legend-of-zelda-ocarina-of-time/"
+      },
+      "theme": false
+    },
     {
       "key": "kaihen",
       "name": "kaihen",
@@ -61,36 +111,31 @@
       "theme": false
     },
     {
-      "key": "longshot",
-      "name": "Longshot",
-      "mentions": 85,
-      "score": 9558,
-      "comments": 2728,
-      "firstSeen": "2026-12-03T23:29:16Z",
-      "lastSeen": "2026-12-09T16:55:28Z",
+      "key": "recomp",
+      "name": "recomp",
+      "mentions": 71,
+      "score": 4137,
+      "comments": 1932,
+      "firstSeen": "2026-11-20T01:36:13Z",
+      "lastSeen": "2026-12-09T14:08:03Z",
       "sample": {
-        "id": "1ye3xic",
-        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ye3xic/",
+        "id": "1ye72cq",
+        "title": "Star Fox Recomp Ultrawide",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/",
         "where": "r/SwitchPirates2",
         "date": "2026-12-06",
-        "score": 2544,
-        "comments": 469
+        "score": 809,
+        "comments": 55
       },
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      },
-      "theme": false
+      "match": null,
+      "theme": true
     },
     {
       "key": "homebrew",
       "name": "homebrew",
-      "mentions": 63,
-      "score": 2269,
-      "comments": 659,
+      "mentions": 65,
+      "score": 2275,
+      "comments": 662,
       "firstSeen": "2026-11-17T00:02:16Z",
       "lastSeen": "2026-12-11T13:56:11Z",
       "sample": {
@@ -106,10 +151,50 @@
       "theme": true
     },
     {
+      "key": "port",
+      "name": "port",
+      "mentions": 64,
+      "score": 2283,
+      "comments": 599,
+      "firstSeen": "2026-11-18T08:19:02Z",
+      "lastSeen": "2026-12-14T23:50:11Z",
+      "sample": {
+        "id": "1y5j1hq",
+        "title": "The Legend of Zelda: Ocarina of Time Remake - Switch V1 Port",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1y5j1hq/",
+        "where": "r/SwitchHacks",
+        "date": "2026-11-25",
+        "score": 658,
+        "comments": 63
+      },
+      "match": null,
+      "theme": true
+    },
+    {
+      "key": "fps",
+      "name": "FPS",
+      "mentions": 61,
+      "score": 12031,
+      "comments": 3008,
+      "firstSeen": "2026-11-18T08:19:02Z",
+      "lastSeen": "2026-12-14T23:07:45Z",
+      "sample": {
+        "id": "1ye3xic",
+        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-06",
+        "score": 2544,
+        "comments": 469
+      },
+      "match": null,
+      "theme": true
+    },
+    {
       "key": "civ",
       "name": "Civ",
-      "mentions": 51,
-      "score": 603,
+      "mentions": 52,
+      "score": 604,
       "comments": 857,
       "firstSeen": "2026-11-16T22:03:50Z",
       "lastSeen": "2026-12-16T13:08:20Z",
@@ -131,51 +216,76 @@
       "theme": false
     },
     {
-      "key": "port",
-      "name": "port",
-      "mentions": 41,
-      "score": 1912,
-      "comments": 234,
-      "firstSeen": "2026-11-18T08:19:02Z",
+      "key": "native",
+      "name": "Native",
+      "mentions": 43,
+      "score": 2594,
+      "comments": 786,
+      "firstSeen": "2026-11-18T11:35:37Z",
       "lastSeen": "2026-12-14T23:50:11Z",
       "sample": {
-        "id": "1y5j1hq",
-        "title": "The Legend of Zelda: Ocarina of Time Remake - Switch V1 Port",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
-        "where": "r/SwitchHacks",
-        "date": "2026-11-25",
-        "score": 658,
-        "comments": 63
+        "id": "1y8mu0f",
+        "title": "Rekarina 2.0: ~90-120 fps at native 1440p with no upscaling, Linux and Steam Deck builds, and 40+ new features and fixes",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8mu0f/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-11-29",
+        "score": 669,
+        "comments": 214
       },
       "match": null,
       "theme": true
     },
     {
-      "key": "fps",
-      "name": "fps",
-      "mentions": 32,
-      "score": 5843,
-      "comments": 1091,
-      "firstSeen": "2026-11-18T08:19:02Z",
-      "lastSeen": "2026-12-14T23:07:45Z",
+      "key": "nup",
+      "name": "nup",
+      "mentions": 37,
+      "score": 1356,
+      "comments": 902,
+      "firstSeen": "2026-11-21T09:40:02Z",
+      "lastSeen": "2026-12-13T07:49:10Z",
       "sample": {
-        "id": "1ye3xic",
-        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ye3xic/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-06",
-        "score": 2544,
-        "comments": 469
+        "id": "1y5qn7f",
+        "title": "Launching NUP Directly From SD Card...",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1y5qn7f/",
+        "where": "r/switch2hacks",
+        "date": "2026-11-26",
+        "score": 474,
+        "comments": 83
       },
       "match": null,
       "theme": true
+    },
+    {
+      "key": "mario",
+      "name": "Mario",
+      "mentions": 33,
+      "score": 1544,
+      "comments": 593,
+      "firstSeen": "2026-11-21T21:15:39Z",
+      "lastSeen": "2026-12-13T07:49:10Z",
+      "sample": {
+        "id": "1yayf6l",
+        "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-02",
+        "score": 653,
+        "comments": 160
+      },
+      "match": {
+        "type": "game",
+        "slug": "mario-kart-world",
+        "name": "Mario Kart World",
+        "href": "/games/mario-kart-world/"
+      },
+      "theme": false
     },
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 32,
-      "score": 850,
-      "comments": 712,
+      "mentions": 33,
+      "score": 867,
+      "comments": 767,
       "firstSeen": "2026-11-17T04:08:00Z",
       "lastSeen": "2026-12-15T13:42:11Z",
       "sample": {
@@ -189,123 +299,42 @@
       },
       "match": null,
       "theme": true
-    },
-    {
-      "key": "seedsow",
-      "name": "Seedsow",
-      "mentions": 32,
-      "score": 839,
-      "comments": 775,
-      "firstSeen": "2026-11-17T03:25:07Z",
-      "lastSeen": "2026-12-15T21:34:33Z",
-      "sample": {
-        "id": "1xy9ubo",
-        "title": "Seedsow FS now public",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1xy9ubo/",
-        "where": "r/switch2hacks",
-        "date": "2026-11-17",
-        "score": 190,
-        "comments": 119
-      },
-      "match": {
-        "type": "project",
-        "slug": "seedsow",
-        "name": "Seedsow",
-        "href": "/projects/seedsow/"
-      },
-      "theme": false
-    },
-    {
-      "key": "oot",
-      "name": "OOT",
-      "mentions": 28,
-      "score": 949,
-      "comments": 721,
-      "firstSeen": "2026-11-17T21:55:58Z",
-      "lastSeen": "2026-12-15T09:58:38Z",
-      "sample": {
-        "id": "1y5eta3",
-        "title": "Starting OOT remake from bananza with ns2jb",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1y5eta3/",
-        "where": "r/switch2hacks",
-        "date": "2026-11-25",
-        "score": 327,
-        "comments": 80
-      },
-      "match": {
-        "type": "game",
-        "slug": "the-legend-of-zelda-ocarina-of-time",
-        "name": "The Legend of Zelda: Ocarina of Time",
-        "href": "/games/the-legend-of-zelda-ocarina-of-time/"
-      },
-      "theme": false
-    },
-    {
-      "key": "jailbreak",
-      "name": "jailbreak",
-      "mentions": 28,
-      "score": 392,
-      "comments": 558,
-      "firstSeen": "2026-11-19T10:46:00Z",
-      "lastSeen": "2026-12-13T21:50:48Z",
-      "sample": {
-        "id": "1y0qogq",
-        "title": "Switch 2 Civ 7 MigSwitch Jailbreak",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1y0qogq/",
-        "where": "r/switch2hacks",
-        "date": "2026-11-20",
-        "score": 151,
-        "comments": 127
-      },
-      "match": null,
-      "theme": true
-    },
-    {
-      "key": "recomp",
-      "name": "Recomp",
-      "mentions": 26,
-      "score": 2235,
-      "comments": 682,
-      "firstSeen": "2026-11-20T01:36:13Z",
-      "lastSeen": "2026-12-09T14:08:03Z",
-      "sample": {
-        "id": "1ye72cq",
-        "title": "Star Fox Recomp Ultrawide",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ye72cq/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-06",
-        "score": 809,
-        "comments": 55
-      },
-      "match": null,
-      "theme": true
-    },
-    {
-      "key": "native",
-      "name": "Native",
-      "mentions": 26,
-      "score": 1183,
-      "comments": 282,
-      "firstSeen": "2026-11-18T11:35:37Z",
-      "lastSeen": "2026-12-14T23:50:11Z",
-      "sample": {
-        "id": "1yhrbzv",
-        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhrbzv/",
-        "where": "r/SwitchHacks",
-        "date": "2026-12-10",
-        "score": 197,
-        "comments": 13
-      },
-      "match": null,
-      "theme": true
     }
   ],
   "hot": [
     {
+      "id": "1ycuvpc",
+      "title": "It's funny, I just realized I can walk right past him without having to explain anything.",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ycuvpc/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-04",
+      "score": 4298,
+      "comments": 166,
+      "topic": "Having",
+      "theme": false,
+      "match": null
+    },
+    {
+      "id": "1y7q3db",
+      "title": "Man this game is beautiful and running well. Thank You Team Longshot.",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7q3db/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-11-28",
+      "score": 2580,
+      "comments": 210,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
+    },
+    {
       "id": "1ye3xic",
       "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ye3xic/",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-06",
       "score": 2544,
@@ -320,9 +349,43 @@
       }
     },
     {
+      "id": "1y4dtfj",
+      "title": "Longshot is best for Low End Hardware",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4dtfj/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-11-24",
+      "score": 1665,
+      "comments": 345,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
+    },
+    {
+      "id": "1y86v3j",
+      "title": "Longshot 3.2.0 is absolutely incredible – 160 FPS with DLAA at 3440x1440",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y86v3j/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-11-29",
+      "score": 1627,
+      "comments": 359,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
+    },
+    {
       "id": "1yenlqu",
       "title": "Longshot V 4.0 Looks absolutely stunning",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yenlqu/",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yenlqu/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-06",
       "score": 1528,
@@ -337,9 +400,26 @@
       }
     },
     {
+      "id": "1y42wfj",
+      "title": "Longshot v3.2.0 is out 🎉 +12% FPS in Hyrule Field, smoother everywhere and on handhelds/iGPUs!",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y42wfj/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-11-24",
+      "score": 1489,
+      "comments": 365,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
+    },
+    {
       "id": "1yfpbld",
       "title": "Longshot v4.1 is out 🎉 Over 100 fixes and changes, up to +32 % fps on an RX 580",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yfpbld/",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfpbld/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-08",
       "score": 1469,
@@ -359,7 +439,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y2dckf/",
       "where": "r/switch2hacks",
       "date": "2026-11-22",
-      "score": 1277,
+      "score": 1281,
       "comments": 155,
       "topic": "JAILBROKEN",
       "theme": false,
@@ -371,21 +451,67 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y4qfqh/",
       "where": "r/switch2hacks",
       "date": "2026-11-24",
-      "score": 1221,
-      "comments": 220,
-      "topic": "Backups",
+      "score": 1222,
+      "comments": 219,
+      "topic": "backups",
       "theme": true,
       "match": null
     },
     {
+      "id": "1y4u3sq",
+      "title": "Thank you Longshot team",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4u3sq/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-11-25",
+      "score": 976,
+      "comments": 47,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
+    },
+    {
+      "id": "1ybu9za",
+      "title": "I'm so happy that I can finally play this game at a comfortable frame rate. Gratitude for the Devs of Longshot for their amazing work!",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybu9za/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-03",
+      "score": 866,
+      "comments": 115,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
+    },
+    {
       "id": "1ye72cq",
       "title": "Star Fox Recomp Ultrawide",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ye72cq/",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-06",
       "score": 809,
       "comments": 55,
-      "topic": "Recomp",
+      "topic": "recomp",
+      "theme": true,
+      "match": null
+    },
+    {
+      "id": "1y229ox",
+      "title": "Rekarina is the first recomp I tried that is actually smoothly playable!",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y229ox/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-11-21",
+      "score": 780,
+      "comments": 304,
+      "topic": "recomp",
       "theme": true,
       "match": null
     },
@@ -398,6 +524,18 @@
       "score": 763,
       "comments": 78,
       "topic": "GTA",
+      "theme": false,
+      "match": null
+    },
+    {
+      "id": "1y5al5x",
+      "title": "What a time to be alive! Virtually all games ever made playable on #PCMasterRace",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5al5x/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-11-25",
+      "score": 729,
+      "comments": 152,
+      "topic": "PCMasterRace",
       "theme": false,
       "match": null
     },
@@ -419,25 +557,13 @@
       }
     },
     {
-      "id": "1y5j1hq",
-      "title": "The Legend of Zelda: Ocarina of Time Remake - Switch V1 Port",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
-      "where": "r/SwitchHacks",
-      "date": "2026-11-25",
-      "score": 658,
-      "comments": 63,
-      "topic": "port",
-      "theme": true,
-      "match": null
-    },
-    {
-      "id": "1yephy5",
-      "title": "Longshot 4.0, with RAYTRAYCING",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yephy5/",
+      "id": "1y95ht9",
+      "title": "Ocarina Of time en GTX 1060 6gb longshot 3.2.0",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y95ht9/",
       "where": "r/SwitchPirates2",
-      "date": "2026-12-07",
-      "score": 614,
-      "comments": 84,
+      "date": "2026-11-30",
+      "score": 679,
+      "comments": 86,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -448,155 +574,34 @@
       }
     },
     {
-      "id": "1xzs1vf",
-      "title": "What a fun way to become the most hated guy in the community lmao",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzs1vf/",
-      "where": "r/switch2hacks",
-      "date": "2026-11-18",
-      "score": 583,
-      "comments": 82,
-      "topic": "Community",
-      "theme": false,
-      "match": null
-    },
-    {
-      "id": "1ybzk3w",
-      "title": "NS2 Loader (unreleased) Launching Game From External Nvme Drive Over USB",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybzk3w/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-03",
-      "score": 526,
-      "comments": 60,
-      "topic": "NS2",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "xc3-ns2-recomp",
-        "name": "Xc3 Ns2 Recomp",
-        "href": "/projects/xc3-ns2-recomp/"
-      }
-    },
-    {
-      "id": "1yk33q3",
-      "title": "Hey everyone, I’ve got SmileBASIC now—what’s next?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-13",
-      "score": 521,
-      "comments": 23,
-      "topic": "smilebasic",
-      "theme": false,
-      "match": {
-        "type": "game",
-        "slug": "smilebasic-4-4-9",
-        "name": "SmileBASIC 4.4.9",
-        "href": "/games/smilebasic-4-4-9/"
-      }
-    },
-    {
-      "id": "1yf17d3",
-      "title": "Lonshot 4.0 en gtx 1060 6gb",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yf17d3/",
+      "id": "1y8mu0f",
+      "title": "Rekarina 2.0: ~90-120 fps at native 1440p with no upscaling, Linux and Steam Deck builds, and 40+ new features and fixes",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8mu0f/",
       "where": "r/SwitchPirates2",
-      "date": "2026-12-07",
-      "score": 517,
-      "comments": 97,
-      "topic": "GTX",
-      "theme": false,
-      "match": null
-    },
-    {
-      "id": "1ygjj80",
-      "title": "Thank you, Longshot Team",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ygjj80/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-12-09",
-      "score": 510,
-      "comments": 117,
-      "topic": "Longshot",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
-    },
-    {
-      "id": "1y5qn7f",
-      "title": "Launching NUP Directly From SD Card...",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5qn7f/",
-      "where": "r/switch2hacks",
-      "date": "2026-11-26",
-      "score": 474,
-      "comments": 83,
-      "topic": "nup",
+      "date": "2026-11-29",
+      "score": 669,
+      "comments": 214,
+      "topic": "FPS",
       "theme": true,
       "match": null
     },
     {
-      "id": "1yet4xr",
-      "title": "Playing at 5K2K at at over 100FPS is insane.....game looks amazing!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yet4xr/",
+      "id": "1ybcz1r",
+      "title": "Decisions, decisions...",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybcz1r/",
       "where": "r/SwitchPirates2",
-      "date": "2026-12-07",
-      "score": 465,
-      "comments": 84,
-      "topic": "fps",
-      "theme": true,
-      "match": null
-    },
-    {
-      "id": "1yfl2k6",
-      "title": "Whoever is behind Longshot needs to be knighted.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yfl2k6/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-12-08",
-      "score": 430,
-      "comments": 92,
-      "topic": "Longshot",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
-    },
-    {
-      "id": "1yhkdp5",
-      "title": "New Switch 2 exploit entry point discovered.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-10",
-      "score": 420,
-      "comments": 108,
-      "topic": "exploit",
-      "theme": true,
-      "match": null
-    },
-    {
-      "id": "1yg45bu",
-      "title": "Longshot devs are absolutely cracked",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yg45bu/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-12-08",
-      "score": 410,
+      "date": "2026-12-02",
+      "score": 662,
       "comments": 123,
-      "topic": "Longshot",
+      "topic": "Decisions",
       "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
+      "match": null
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 35,
+      "mentions": 82,
       "tracked": true,
       "match": {
         "type": "project",
@@ -615,7 +620,7 @@
     },
     {
       "name": "nx2-flow",
-      "mentions": 9,
+      "mentions": 26,
       "tracked": true,
       "match": {
         "type": "project",
@@ -633,8 +638,27 @@
       }
     },
     {
+      "name": "n launcher",
+      "mentions": 9,
+      "tracked": true,
+      "match": {
+        "type": "project",
+        "slug": "n-launcher",
+        "name": "N Launcher",
+        "href": "/projects/n-launcher/"
+      },
+      "sample": {
+        "title": "N Launcher v0.0.39 - Current Switch 2 & Switch 1 Compatibility List (28 working games) + Looking for Community Testers for Remaining Titles!",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yeyxfr/",
+        "where": "Reddit",
+        "date": "2026-12-07",
+        "score": 89,
+        "comments": 0
+      }
+    },
+    {
       "name": "bedrop",
-      "mentions": 7,
+      "mentions": 8,
       "tracked": true,
       "match": {
         "type": "project",
@@ -652,8 +676,27 @@
       }
     },
     {
+      "name": "brerun",
+      "mentions": 7,
+      "tracked": true,
+      "match": {
+        "type": "project",
+        "slug": "brerun",
+        "name": "NX2-Brerun",
+        "href": "/projects/brerun/"
+      },
+      "sample": {
+        "title": "Luminecent Platinum thanks to izmysh an the NX2-Brerun",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ycp5au/",
+        "where": "Reddit",
+        "date": "2026-12-04",
+        "score": 285,
+        "comments": 0
+      }
+    },
+    {
       "name": "kaivesper",
-      "mentions": 6,
+      "mentions": 7,
       "tracked": true,
       "match": {
         "type": "project",
@@ -671,46 +714,28 @@
       }
     },
     {
-      "name": "brerun",
-      "mentions": 3,
-      "tracked": true,
+      "name": "eden nx2",
+      "mentions": 6,
+      "tracked": false,
       "match": {
-        "type": "project",
-        "slug": "brerun",
-        "name": "NX2-Brerun",
-        "href": "/projects/brerun/"
+        "type": "tool",
+        "slug": null,
+        "name": "eden nx2",
+        "href": null,
+        "tracked": false
       },
       "sample": {
-        "title": "Luminecent Platinum thanks to izmysh an the NX2-Brerun",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ycp5au/",
+        "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhgpns/",
         "where": "Reddit",
-        "date": "2026-12-04",
-        "score": 286,
-        "comments": 0
-      }
-    },
-    {
-      "name": "n launcher",
-      "mentions": 3,
-      "tracked": true,
-      "match": {
-        "type": "project",
-        "slug": "n-launcher",
-        "name": "N Launcher",
-        "href": "/projects/n-launcher/"
-      },
-      "sample": {
-        "title": "Could anyone get Mario Kart World running with the 1.8 update? Even with the updated .nup file, it only boots on v1.0.1. I've tried nx2-flow",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjpjre/",
-        "where": "Reddit",
-        "date": "2026-12-13",
-        "score": 4,
+        "date": "2026-12-10",
+        "score": 44,
         "comments": 0
       }
     },
     {
       "name": "kanso",
-      "mentions": 3,
+      "mentions": 5,
       "tracked": true,
       "match": {
         "type": "project",
@@ -719,11 +744,31 @@
         "href": "/projects/kanso/"
       },
       "sample": {
-        "title": "I made Kanso, a clean Switch 2 homebrew launcher with 3D Cover Flow & a desktop companion app",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydmeqg/",
+        "title": "Kanso v0.2.0 is out - donor-free Switch 1 & Switch 2 loader, NVN to Vulkan, and why I went the Proton route",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkijs/",
         "where": "Reddit",
-        "date": "2026-12-05",
-        "score": 57,
+        "date": "2026-12-10",
+        "score": 76,
+        "comments": 0
+      }
+    },
+    {
+      "name": "kaimods",
+      "mentions": 3,
+      "tracked": false,
+      "match": {
+        "type": "tool",
+        "slug": null,
+        "name": "kaimods",
+        "href": null,
+        "tracked": false
+      },
+      "sample": {
+        "title": "In a spectacular fashion, I BRICKED my switch attempting the SEEDSOW EXPLOIT SAVE",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/",
+        "where": "Reddit",
+        "date": "2026-12-13",
+        "score": 25,
         "comments": 0
       }
     }
@@ -732,63 +777,63 @@
     {
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
-      "signal": "works",
-      "mentions": 27,
-      "works": 10,
-      "issues": 5,
-      "asks": 17,
+      "signal": "mixed",
+      "mentions": 148,
+      "works": 40,
+      "issues": 24,
+      "asks": 100,
       "samples": [
+        {
+          "id": "1ybr8c2",
+          "title": "DO NOT DOWNLOAD TRIFORCE",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybr8c2/",
+          "createdAt": "2026-12-03T10:56:28Z",
+          "score": 204,
+          "verdict": "works",
+          "quote": "This might be repetitive because some of you guys are seeing people complain that there’s malware on this recomp and others claiming there isn’t. I’m here to tell you that there 100% is. I downloaded Triforce to play ocarina of Time, and th"
+        },
+        {
+          "id": "1y3775g",
+          "title": "Thank you to the Longshot team!",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3775g/",
+          "createdAt": "2026-11-23T02:50:54Z",
+          "score": 158,
+          "verdict": "mixed",
+          "quote": "Just finished OOT remake on the longshot recomp. Thanks to their work i was able to enjoy the game at 120fps on 4k usIng DLSS! I ran into virtually no issues, glitches and very little dips in fps or stuttering. I am lucky to have a prett"
+        },
         {
           "id": "1yfba1v",
           "title": "Ultimate review of OOT recomp projects and recommendations",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfba1v/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfba1v/",
           "createdAt": "2026-12-07T18:53:05Z",
           "score": 97,
           "verdict": "mixed",
           "quote": "I tested a lot of different ways of playing Ocarina of Time Remake on PC, joined some project Discord servers, opened issues on Github repos, wandered through most areas, dungeons and quests in Hyrule, and now I finally have a bigger pictur"
         },
         {
-          "id": "1xyxhyn",
-          "title": "I'm helping create modding tools for Ocarina of Time based off KaeGae mod loader! We're working on custom maps! Here's a Minecraft map proto",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1xyxhyn/",
-          "createdAt": "2026-11-17T21:55:58Z",
-          "score": 76,
+          "id": "1y5hje2",
+          "title": "20-25% more FPS in Ocarina of Time by launching longshot.exe directly instead of the build launcher (ROG Ally X)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5hje2/",
+          "createdAt": "2026-11-25T20:14:34Z",
+          "score": 79,
           "verdict": "works",
-          "quote": "I'm helping create modding tools for Ocarina of Time based off KaeGae mod loader! We're working on custom maps! Here's a Minecraft map prototype in OoT (wip)"
-        },
-        {
-          "id": "1ygbgse",
-          "title": "Playing OOT LongShot 4.1 At 4k Is incredible",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygbgse/",
-          "createdAt": "2026-12-08T23:26:34Z",
-          "score": 37,
-          "verdict": "works",
-          "quote": "Playing OOT LongShot 4.1 At 4k Is incredible"
-        },
-        {
-          "id": "1xyit90",
-          "title": "I made Hyrule Tracker, a free open-source companion for the Ocarina of Time remake that reads your save and tracks your 100% run (think Zeld",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1xyit90/",
-          "createdAt": "2026-11-17T12:08:51Z",
-          "score": 21,
-          "verdict": "works",
-          "quote": "I made Hyrule Tracker, a free open-source companion for the Ocarina of Time remake that reads your save and tracks your 100% run (think Zelda Notes, on PC)"
+          "quote": "Quick performance tip for anyone playing Zelda Ocarina of Time (Longshot builds) on handhelds, especially tested on my setup, ROG Ally X. I’ve been testing this a lot on my Ally X (Z1 Extreme) and the difference is pretty consistent. If I s"
         }
       ]
     },
     {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
-      "signal": "works",
-      "mentions": 5,
-      "works": 3,
-      "issues": 1,
-      "asks": 2,
+      "signal": "mixed",
+      "mentions": 12,
+      "works": 6,
+      "issues": 4,
+      "asks": 4,
       "samples": [
         {
           "id": "1yfxb9v",
           "title": "Xenoblade Chronicles 3(Switch 2 version) Recomp available",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfxb9v/",
           "createdAt": "2026-12-08T13:28:09Z",
           "score": 112,
           "verdict": "works",
@@ -797,7 +842,7 @@
         {
           "id": "1yejrze",
           "title": "Xenoblade Chronicles DE (Switch 2 version) Recomp available",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yejrze/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yejrze/",
           "createdAt": "2026-12-06T20:25:02Z",
           "score": 54,
           "verdict": "works",
@@ -806,31 +851,78 @@
         {
           "id": "1ygqva4",
           "title": "Xenoblade Chronicles 3 NS2E Recomp/Dump",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygqva4/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygqva4/",
           "createdAt": "2026-12-09T14:08:03Z",
           "score": 2,
           "verdict": "asked",
           "quote": "Xenoblade Chronicles 3 NS2E Recomp/Dump"
         },
         {
-          "id": "1ydp5dd",
-          "title": "Xenoblade chronicles 3 wont boot on any sw2 emulator",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydp5dd/",
-          "createdAt": "2026-12-05T18:51:23Z",
+          "id": "1y88i9r",
+          "title": "Xenoblade chronicles 1 and 2 switch 2 editions and X",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y88i9r/",
+          "createdAt": "2026-11-29T07:12:01Z",
+          "score": 2,
+          "verdict": "works",
+          "quote": "Have these been tested Yet? Do they work good on The new emulators?"
+        }
+      ]
+    },
+    {
+      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
+      "name": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+      "signal": "works",
+      "mentions": 14,
+      "works": 5,
+      "issues": 1,
+      "asks": 9,
+      "samples": [
+        {
+          "id": "1ygit7h",
+          "title": "I found some amazing Switch recomps!",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygit7h/",
+          "createdAt": "2026-12-09T05:53:40Z",
+          "score": 88,
+          "verdict": "works",
+          "quote": "For Zelda, which is my favorite Nintendo series of all time. I've found some amazing recomps and all run fantastic. I have BOTW, TOTK, Twilight Princess, Links Awakening, Echoes of Wisdom (NEW), Windwaker, Skyward Sword. Others I have are M"
+        },
+        {
+          "id": "1yes5d7",
+          "title": "Ok, Now that I've finished with OoT through Longshot, Are there any Recomps of the Switch 2 Versions of BotW and / or TotK?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yes5d7/",
+          "createdAt": "2026-12-07T02:54:28Z",
+          "score": 26,
+          "verdict": "asked",
+          "quote": "Ok, Now that I've finished with OoT through Longshot, Are there any Recomps of the Switch 2 Versions of BotW and / or TotK?"
+        },
+        {
+          "id": "1y1lto9",
+          "title": "Help with .cai blueprints in the TotK recompilation.",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1lto9/",
+          "createdAt": "2026-11-21T02:31:03Z",
+          "score": 2,
+          "verdict": "works",
+          "quote": "Does anyone know how to merge .cai files into a save file when playing with the TotK PC recomp (by valentderah)? I found the site by marcrobledo for modifying save files, but it doesn't seem to accept the 7kb .cai files from HyruleWorks. I’"
+        },
+        {
+          "id": "1yax1cn",
+          "title": "TOTK recomp 0.5.1 & game 1.4.3 modds",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yax1cn/",
+          "createdAt": "2026-12-02T12:12:27Z",
           "score": 1,
           "verdict": "mixed",
-          "quote": "Xenoblade chronicles 3 wont boot on any sw2 emulator"
+          "quote": "Some reason they don't want to uplod cause this version ? Mods from gamebanana Anyone encountered this problem before ? Trying to run linkle mod where it replaces link with a female version and unbreakable weapons too."
         }
       ]
     },
     {
       "slug": "civilization-vii",
       "name": "Sid Meier's Civilization VII",
-      "signal": "mixed",
-      "mentions": 5,
-      "works": 2,
+      "signal": "works",
+      "mentions": 12,
+      "works": 5,
       "issues": 2,
-      "asks": 2,
+      "asks": 6,
       "samples": [
         {
           "id": "1yad58b",
@@ -851,6 +943,15 @@
           "quote": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)"
         },
         {
+          "id": "1ykgq09",
+          "title": "Guide to Mod Switch 2",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/",
+          "createdAt": "2026-12-14T07:06:35Z",
+          "score": 7,
+          "verdict": "works",
+          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
+        },
+        {
           "id": "1y9o6r5",
           "title": "Did civ 7 and got it working but my micro SD express died on me",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/",
@@ -865,15 +966,15 @@
       "slug": "donkey-kong-bananza",
       "name": "Donkey Kong Bananza",
       "signal": "mixed",
-      "mentions": 4,
-      "works": 2,
-      "issues": 2,
-      "asks": 2,
+      "mentions": 20,
+      "works": 4,
+      "issues": 3,
+      "asks": 15,
       "samples": [
         {
           "id": "1yfiep5",
           "title": "Donkey Kong Bananza Recomp run awesome.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfiep5/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfiep5/",
           "createdAt": "2026-12-07T23:51:02Z",
           "score": 328,
           "verdict": "mixed",
@@ -882,7 +983,7 @@
         {
           "id": "1yg0doh",
           "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yg0doh/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/",
           "createdAt": "2026-12-08T15:43:45Z",
           "score": 286,
           "verdict": "asked",
@@ -891,11 +992,302 @@
         {
           "id": "1yea19z",
           "title": "Donkey Kong Bananza Recomp v0.57 - RTX 3070 4K60",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yea19z/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yea19z/",
           "createdAt": "2026-12-06T13:25:09Z",
           "score": 274,
           "verdict": "mixed",
           "quote": "Actual link: [https://github.com/Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) Unless you have a very high end PC, it gets much worse as you get to later stages. I also had locked 60 in the starting cave but"
+        },
+        {
+          "id": "1y6n0wa",
+          "title": "problems with dkb recomp.",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6n0wa/",
+          "createdAt": "2026-11-27T07:14:39Z",
+          "score": 0,
+          "verdict": "issues",
+          "quote": "problems with dkb recomp."
+        }
+      ]
+    },
+    {
+      "slug": "the-legend-of-zelda-breath-of-the-wild",
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "signal": "works",
+      "mentions": 11,
+      "works": 4,
+      "issues": 1,
+      "asks": 7,
+      "samples": [
+        {
+          "id": "1ygit7h",
+          "title": "I found some amazing Switch recomps!",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygit7h/",
+          "createdAt": "2026-12-09T05:53:40Z",
+          "score": 88,
+          "verdict": "works",
+          "quote": "For Zelda, which is my favorite Nintendo series of all time. I've found some amazing recomps and all run fantastic. I have BOTW, TOTK, Twilight Princess, Links Awakening, Echoes of Wisdom (NEW), Windwaker, Skyward Sword. Others I have are M"
+        },
+        {
+          "id": "1yg17ib",
+          "title": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality.",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg17ib/",
+          "createdAt": "2026-12-08T16:16:49Z",
+          "score": 74,
+          "verdict": "mixed",
+          "quote": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality."
+        },
+        {
+          "id": "1ygokc2",
+          "title": "Honestly, BotW on Cemu is the definitive way to play...",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygokc2/",
+          "createdAt": "2026-12-09T12:10:23Z",
+          "score": 69,
+          "verdict": "asked",
+          "quote": "Honestly, BotW on Cemu is the definitive way to play..."
+        },
+        {
+          "id": "1y8h6s1",
+          "title": "Zelda BOTW ROMs",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8h6s1/",
+          "createdAt": "2026-11-29T15:23:22Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "So im currently trying to run Zelda BOTW natively on my computer, but i dont have the roms. Does anyone know how I could get them? I didnt choose to do emulation because I have a potato Laptop, that doesnt even have a dedicated GP"
+        }
+      ]
+    },
+    {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "signal": "works",
+      "mentions": 14,
+      "works": 3,
+      "issues": 0,
+      "asks": 11,
+      "samples": [
+        {
+          "id": "1yls0q7",
+          "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
+          "createdAt": "2026-12-15T21:34:33Z",
+          "score": 64,
+          "verdict": "works",
+          "quote": "Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously, "
+        },
+        {
+          "id": "1yjt248",
+          "title": "Is Seedsow Lullaby a good exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/",
+          "createdAt": "2026-12-13T11:39:47Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
+        },
+        {
+          "id": "1y0dttm",
+          "title": "Script seedsow error Port 8080",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/",
+          "createdAt": "2026-11-19T16:32:36Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network)."
+        },
+        {
+          "id": "1xzj9az",
+          "title": "Question about seedsow FS exploit.",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/",
+          "createdAt": "2026-11-18T16:16:16Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid"
+        }
+      ]
+    },
+    {
+      "slug": "pokemon-pokopia",
+      "name": "Pokémon Pokopia",
+      "signal": "mixed",
+      "mentions": 10,
+      "works": 3,
+      "issues": 2,
+      "asks": 7,
+      "samples": [
+        {
+          "id": "1ygt58f",
+          "title": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygt58f/",
+          "createdAt": "2026-12-09T15:47:13Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?"
+        },
+        {
+          "id": "1yemwlj",
+          "title": "How Low Can You Go (Specs)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yemwlj/",
+          "createdAt": "2026-12-06T22:42:07Z",
+          "score": 2,
+          "verdict": "mixed",
+          "quote": "For science, for shits and giggles, for whatever, what's the lowest end machine that you have tested Switch emulation or a recomp on? I'll go first: I managed to get a respectable 25 FPS at near 480p internal res with Pokopia on a Intel HD "
+        },
+        {
+          "id": "1yf1xv4",
+          "title": "Can I run fire emblem and pokopia on longshot?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yf1xv4/",
+          "createdAt": "2026-12-07T12:27:05Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "Can I run fire emblem and pokopia on longshot?"
+        },
+        {
+          "id": "1y402bt",
+          "title": "Switch 2 DKB Recomp",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y402bt/",
+          "createdAt": "2026-11-24T01:17:10Z",
+          "score": 0,
+          "verdict": "mixed",
+          "quote": " an ok ssd. 2k monitor, widescreen. Ethernet connected. Concerta prescribed. DL. Fan of Howard Stern. The DKB Recomp has been a flawless experience for me. About 6 hours in, and have had very far and few issues. Runs just as good as Pokopia"
+        }
+      ]
+    },
+    {
+      "slug": "smilebasic-4-4-9",
+      "name": "SmileBASIC 4.4.9",
+      "signal": "works",
+      "mentions": 8,
+      "works": 3,
+      "issues": 0,
+      "asks": 5,
+      "samples": [
+        {
+          "id": "1y1h7kp",
+          "title": "seedsow2kaihen: one guide from Seedsow to hbmenu for today",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y1h7kp/",
+          "createdAt": "2026-11-20T22:48:28Z",
+          "score": 23,
+          "verdict": "works",
+          "quote": "stalled, which save you have, chain uploaded, kaiHEN on SD) and it tells you which step to start at. You don't have to start from step 1 if you're already halfway. The steps: Get an exploit save into Seedsow (hacked Switch 1 + save transfer"
+        },
+        {
+          "id": "1ydrk7c",
+          "title": "SmileBASIC error BOOT FAILED 58",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydrk7c/",
+          "createdAt": "2026-12-05T20:35:33Z",
+          "score": 2,
+          "verdict": "works",
+          "quote": "SmileBASIC error BOOT FAILED 58"
+        },
+        {
+          "id": "1y9mkkl",
+          "title": "Steps forward on a v23.0.1 Switch 2?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9mkkl/",
+          "createdAt": "2026-11-30T22:54:07Z",
+          "score": 1,
+          "verdict": "asked",
+          "quote": "I have my Switch 2 offline on v23.0.1. I also have the demo for both Seedsow and SmileBasic 4, what are my paths forward to play Switch 1 and Switch 2 backups? Unfortunately I don't have access to a Switch 1. But I do have a Windows PC, and"
+        },
+        {
+          "id": "1xzj9az",
+          "title": "Question about seedsow FS exploit.",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/",
+          "createdAt": "2026-11-18T16:16:16Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid"
+        }
+      ]
+    },
+    {
+      "slug": "fire-emblem-fortunes-weave",
+      "name": "Fire Emblem: Fortune's Weave",
+      "signal": "works",
+      "mentions": 4,
+      "works": 3,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1y6nm06",
+          "title": "[Release] Dark Emblem v1.0 — Native Windows PC Recompiler for Fire Emblem: Fortune's Weave",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nm06/",
+          "createdAt": "2026-11-27T07:51:57Z",
+          "score": 22,
+          "verdict": "works",
+          "quote": "Dark Emblem v1.0 is out now — a native Windows x86-64 static recompilation runtime, Vulkan 1.3 shader compiler, and desktop launcher for Fire Emblem: Fortune's Weave (v1.2.0 / 131072). Instead of running through an emulator or JIT, Dark Emb"
+        },
+        {
+          "id": "1y2alnu",
+          "title": "Fire Emblem: Fortune's Weave runs smoothly on Lichii",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2alnu/",
+          "createdAt": "2026-11-21T23:29:00Z",
+          "score": 15,
+          "verdict": "works",
+          "quote": "Just a reference post to say that I'm having a lot of fun playing Fire Emblem: Fortune's Weave on Lichii nx2 build 366 (20/11/2026). Consistently get 60fps, though there are frame drops at times, infrequently Granted I am using an RTX 4090 "
+        },
+        {
+          "id": "1ye3nrm",
+          "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3nrm/",
+          "createdAt": "2026-12-06T06:56:25Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "only have version 1.0.0 and need it to help with downloading mods and making the game run better"
+        },
+        {
+          "id": "1y5y5b5",
+          "title": "Fire Emblem Fortune's Weave on GTX 1650",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5y5b5/",
+          "createdAt": "2026-11-26T10:38:00Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "Hi, iam running a GTX 1650 4gb with 16gb ram laptop, can you share your experience with the game on similar devices, and what is better and more stable during gameplay the emulated or compiled version?"
+        }
+      ]
+    },
+    {
+      "slug": "mario-kart-world",
+      "name": "Mario Kart World",
+      "signal": "mixed",
+      "mentions": 15,
+      "works": 2,
+      "issues": 3,
+      "asks": 11,
+      "samples": [
+        {
+          "id": "1ygmzyh",
+          "title": "MKW local multiplayer lichi",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygmzyh/",
+          "createdAt": "2026-12-09T10:33:19Z",
+          "score": 4,
+          "verdict": "issues",
+          "quote": "I tried to play multiplayer local but inmediatly the game turn into a black screen anyone happen too? how do i fix? im using lichii build 596"
+        },
+        {
+          "id": "1ybmzqd",
+          "title": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmzqd/",
+          "createdAt": "2026-12-03T06:32:32Z",
+          "score": 2,
+          "verdict": "issues",
+          "quote": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)"
+        },
+        {
+          "id": "1yf6qe9",
+          "title": "MKW Running at 20 FPS on RX5700XT 16GB Ram",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yf6qe9/",
+          "createdAt": "2026-12-07T15:57:53Z",
+          "score": 1,
+          "verdict": "mixed",
+          "quote": "MKW Running at 20 FPS on RX5700XT 16GB Ram"
+        },
+        {
+          "id": "1y8a62j",
+          "title": "I got it while I could!",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8a62j/",
+          "createdAt": "2026-11-29T08:56:09Z",
+          "score": 1,
+          "verdict": "works",
+          "quote": "Since Hookshot is gone and NotRexed website is down. I'm glad I grabbed ''Blueshell''. It's a recomp of Mario Kart World from Switch 2. He didn't update much but it does run. Anyone else have it?"
         }
       ]
     },
@@ -911,16 +1303,16 @@
         {
           "id": "1yfxb9v",
           "title": "Xenoblade Chronicles 3(Switch 2 version) Recomp available",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfxb9v/",
           "createdAt": "2026-12-08T13:28:09Z",
           "score": 112,
           "verdict": "works",
-          "quote": "ecomp available Hey everyone! Some early gifts for Christmas! I'm happy to share that my recompilation project for Xenoblade Chronicles 3 (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Ch"
+          "quote": "omp available Hey everyone! Some early gifts for Christmas! I'm happy to share that my recompilation project for Xenoblade Chronicles 3 (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Chro"
         },
         {
           "id": "1yejrze",
           "title": "Xenoblade Chronicles DE (Switch 2 version) Recomp available",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yejrze/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yejrze/",
           "createdAt": "2026-12-06T20:25:02Z",
           "score": 54,
           "verdict": "works",
@@ -929,7 +1321,7 @@
         {
           "id": "1yeuy6z",
           "title": "Planning to get Xenoblade Chronicles 2 Recomp. Which one should I get?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yeuy6z/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yeuy6z/",
           "createdAt": "2026-12-07T05:21:43Z",
           "score": 3,
           "verdict": "asked",
@@ -938,98 +1330,69 @@
       ]
     },
     {
-      "slug": "mario-kart-world",
-      "name": "Mario Kart World",
-      "signal": "issues",
-      "mentions": 6,
+      "slug": "hyrule-warriors-age-of-imprisonment",
+      "name": "Hyrule Warriors: Age of Imprisonment",
+      "signal": "works",
+      "mentions": 5,
       "works": 1,
-      "issues": 2,
+      "issues": 0,
       "asks": 4,
       "samples": [
         {
-          "id": "1ygmzyh",
-          "title": "MKW local multiplayer lichi",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygmzyh/",
-          "createdAt": "2026-12-09T10:33:19Z",
-          "score": 4,
-          "verdict": "issues",
-          "quote": "I tried to play multiplayer local but inmediatly the game turn into a black screen anyone happen too? how do i fix? im using lichii build 596"
+          "id": "1yat0w9",
+          "title": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builde",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat0w9/",
+          "createdAt": "2026-12-02T08:10:00Z",
+          "score": 41,
+          "verdict": "asked",
+          "quote": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builder AppImage)"
         },
         {
-          "id": "1yf6qe9",
-          "title": "MKW Running at 20 FPS on RX5700XT 16GB Ram",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yf6qe9/",
-          "createdAt": "2026-12-07T15:57:53Z",
-          "score": 1,
-          "verdict": "mixed",
-          "quote": "MKW Running at 20 FPS on RX5700XT 16GB Ram"
+          "id": "1yagnnc",
+          "title": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yagnnc/",
+          "createdAt": "2026-12-01T22:05:25Z",
+          "score": 14,
+          "verdict": "asked",
+          "quote": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)"
         },
         {
-          "id": "1yfsqk7",
-          "title": "Mario Kart World via MkW Recomp - native support of Xbox Controller like Longshot?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfsqk7/",
-          "createdAt": "2026-12-08T08:56:29Z",
+          "id": "1y3v9tz",
+          "title": "How far along is NS1 and NS2 emulation in running most popular exclusives well? Please, be clear and honest.",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3v9tz/",
+          "createdAt": "2026-11-23T21:48:51Z",
           "score": 0,
-          "verdict": "asked",
-          "quote": "Mario Kart World via MkW Recomp - native support of Xbox Controller like Longshot?"
+          "verdict": "works",
+          "quote": "I get a bunch of mixed messages about both. Please, give me some clarity. How well do the 3 Hyrule Warriors game run for example? Please, be clear and honest. Same question for all of the Xenoblade games. How well does OOT Remake run? How w"
         }
       ]
     },
     {
-      "slug": "the-legend-of-zelda-breath-of-the-wild",
-      "name": "The Legend of Zelda: Breath of the Wild",
-      "signal": "mixed",
-      "mentions": 4,
-      "works": 1,
-      "issues": 1,
-      "asks": 3,
-      "samples": [
-        {
-          "id": "1yg17ib",
-          "title": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yg17ib/",
-          "createdAt": "2026-12-08T16:16:49Z",
-          "score": 74,
-          "verdict": "mixed",
-          "quote": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality."
-        },
-        {
-          "id": "1ygokc2",
-          "title": "Honestly, BotW on Cemu is the definitive way to play...",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygokc2/",
-          "createdAt": "2026-12-09T12:10:23Z",
-          "score": 69,
-          "verdict": "asked",
-          "quote": "Honestly, BotW on Cemu is the definitive way to play..."
-        }
-      ]
-    },
-    {
-      "slug": "seedsow-lullaby",
-      "name": "Seedsow Lullaby",
+      "slug": "metroid-prime-4-beyond",
+      "name": "Metroid Prime 4: Beyond",
       "signal": "works",
-      "mentions": 2,
+      "mentions": 3,
       "works": 1,
       "issues": 0,
-      "asks": 1,
+      "asks": 2,
       "samples": [
         {
-          "id": "1yls0q7",
-          "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
-          "createdAt": "2026-12-15T21:34:33Z",
-          "score": 64,
+          "id": "1ygit7h",
+          "title": "I found some amazing Switch recomps!",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygit7h/",
+          "createdAt": "2026-12-09T05:53:40Z",
+          "score": 88,
           "verdict": "works",
-          "quote": "# Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously"
+          "quote": "da, which is my favorite Nintendo series of all time. I've found some amazing recomps and all run fantastic. I have BOTW, TOTK, Twilight Princess, Links Awakening, Echoes of Wisdom (NEW), Windwaker, Skyward Sword. Others I have are Metroid "
         },
         {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
+          "id": "1yepfc2",
+          "title": "Is there ANY downside in the current build of Longshot ?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yepfc2/",
+          "createdAt": "2026-12-07T00:38:08Z",
+          "score": 27,
           "verdict": "asked",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
+          "quote": "want to know before fully committing to doing a playthrough so I don't ruin my experience if I come across something mid-game I'll happily wait if there are still things to be ironed out My specs: 5070 7800x3D 64 GB RAM Sidenote: When Metro"
         }
       ]
     },
@@ -1037,10 +1400,10 @@
       "slug": "minecraft",
       "name": "Minecraft",
       "signal": "works",
-      "mentions": 1,
+      "mentions": 3,
       "works": 1,
       "issues": 0,
-      "asks": 0,
+      "asks": 2,
       "samples": [
         {
           "id": "1xyxhyn",
@@ -1050,6 +1413,111 @@
           "score": 76,
           "verdict": "works",
           "quote": "I'm helping create modding tools for Ocarina of Time based off KaeGae mod loader! We're working on custom maps! Here's a Minecraft map prototype in OoT (wip)"
+        },
+        {
+          "id": "1ykxzff",
+          "title": "Anyone else getting this error?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykxzff/",
+          "createdAt": "2026-12-14T20:58:03Z",
+          "score": 3,
+          "verdict": "asked",
+          "quote": "[Error] FileNotFoundError: [Errno 2] No such file or directory: ‘server/bedrock_server’? Anyone else run into that? Using a Steamdeck to run the Linux script btw."
+        },
+        {
+          "id": "1yji211",
+          "title": "Any way of getting kaiHEN on my Switch 2?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yji211/",
+          "createdAt": "2026-12-13T00:34:26Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "right now. Tried doing Seedsow Lullaby (demo) FS exploit for kaiHEN with my modded switch 1 (via JKSV), but I have forgot that my switch 1 was banned, and I cant get the demo because im banned. I dont have CIV VII cartridge at all, or a Min"
+        }
+      ]
+    },
+    {
+      "slug": "star-fox",
+      "name": "Star Fox",
+      "signal": "works",
+      "mentions": 3,
+      "works": 1,
+      "issues": 0,
+      "asks": 2,
+      "samples": [
+        {
+          "id": "1ye72cq",
+          "title": "Star Fox Recomp Ultrawide",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/",
+          "createdAt": "2026-12-06T10:30:45Z",
+          "score": 809,
+          "verdict": "asked",
+          "quote": "Star Fox Recomp Ultrawide"
+        },
+        {
+          "id": "1ygit7h",
+          "title": "I found some amazing Switch recomps!",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygit7h/",
+          "createdAt": "2026-12-09T05:53:40Z",
+          "score": 88,
+          "verdict": "works",
+          "quote": "e Nintendo series of all time. I've found some amazing recomps and all run fantastic. I have BOTW, TOTK, Twilight Princess, Links Awakening, Echoes of Wisdom (NEW), Windwaker, Skyward Sword. Others I have are Metroid Prime 4 Beyond, Star Fo"
+        }
+      ]
+    },
+    {
+      "slug": "pokemon-legends-z-a",
+      "name": "Pokémon Legends: Z-A",
+      "signal": "works",
+      "mentions": 2,
+      "works": 1,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1yfeczg",
+          "title": "Where can I download a safe ROM for Legends ZA for Recomp Launcher",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfeczg/",
+          "createdAt": "2026-12-07T20:54:40Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "Hey, Have been trying for a few hours now to get Legends ZA running on Recomp Launcher but I am not able to find a safe ROM neither to set it up on Recomp. Does anybody has a safe website and/or any instructions on how I can set it up on Re"
+        },
+        {
+          "id": "1y8ab12",
+          "title": "Domanda da ignorante",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8ab12/",
+          "createdAt": "2026-11-29T09:04:31Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "Ciao a tutti, Recentemente ho scaricato Longshot per giocare OoT in modo nativo sul mio PC (funziona egregiamente, ve lo consiglio). Mi chiedevo, fin ora ho giocato a giochi come Tomodachi Life, Pokemon ZA, Hyrule Warriors, ecc tramite emul"
+        }
+      ]
+    },
+    {
+      "slug": "zelda-echoes-of-wisdom",
+      "name": "The Legend of Zelda: Echoes of Wisdom",
+      "signal": "works",
+      "mentions": 2,
+      "works": 1,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1ybmyj8",
+          "title": "[WIP] The Legend of Zelda: Echoes of Wisdom [PPSA99203] — Native PS5 Static Recompilation running at 1440p / 60 FPS on real hardware",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmyj8/",
+          "createdAt": "2026-12-03T06:30:31Z",
+          "score": 8,
+          "verdict": "works",
+          "quote": "[WIP] The Legend of Zelda: Echoes of Wisdom [PPSA99203] — Native PS5 Static Recompilation running at 1440p / 60 FPS on real hardware"
+        },
+        {
+          "id": "1ybqn7h",
+          "title": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybqn7h/",
+          "createdAt": "2026-12-03T10:20:00Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder"
         }
       ]
     },
@@ -1074,8 +1542,8 @@
       ]
     },
     {
-      "slug": "pokemon-legends-z-a",
-      "name": "Pokémon Legends: Z-A",
+      "slug": "super-mario-bros-wonder",
+      "name": "Super Mario Bros. Wonder",
       "signal": "works",
       "mentions": 1,
       "works": 1,
@@ -1083,33 +1551,13 @@
       "asks": 0,
       "samples": [
         {
-          "id": "1yfeczg",
-          "title": "Where can I download a safe ROM for Legends ZA for Recomp Launcher",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfeczg/",
-          "createdAt": "2026-12-07T20:54:40Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "Hey, Have been trying for a few hours now to get Legends ZA running on Recomp Launcher but I am not able to find a safe ROM neither to set it up on Recomp. Does anybody has a safe website and/or any instructions on how I can set it up on Re"
-        }
-      ]
-    },
-    {
-      "slug": "smilebasic-4-4-9",
-      "name": "SmileBASIC 4.4.9",
-      "signal": "works",
-      "mentions": 1,
-      "works": 1,
-      "issues": 0,
-      "asks": 0,
-      "samples": [
-        {
-          "id": "1ydrk7c",
-          "title": "SmileBASIC error BOOT FAILED 58",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydrk7c/",
-          "createdAt": "2026-12-05T20:35:33Z",
+          "id": "1y8jvsc",
+          "title": "Super Mario Bros. Wonder DLC",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8jvsc/",
+          "createdAt": "2026-11-29T17:15:35Z",
           "score": 2,
           "verdict": "works",
-          "quote": "SmileBASIC error BOOT FAILED 58"
+          "quote": "I have the game in nup form. Tried multiple emulators. The base game works fine, but no dlc. Tried nup extractor in order to create folders for base, update, and dlc. Tried emulators again. No luck. Tried NSP box to create nsp files for bas"
         }
       ]
     },
@@ -1125,7 +1573,7 @@
         {
           "id": "1yejrze",
           "title": "Xenoblade Chronicles DE (Switch 2 version) Recomp available",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yejrze/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yejrze/",
           "createdAt": "2026-12-06T20:25:02Z",
           "score": 54,
           "verdict": "works",
@@ -1134,31 +1582,22 @@
       ]
     },
     {
-      "slug": "pokemon-pokopia",
-      "name": "Pokémon Pokopia",
-      "signal": "asked",
-      "mentions": 4,
-      "works": 0,
-      "issues": 0,
-      "asks": 4,
+      "slug": "yoshi-and-the-mysterious-book",
+      "name": "Yoshi and the Mysterious Book",
+      "signal": "mixed",
+      "mentions": 1,
+      "works": 1,
+      "issues": 1,
+      "asks": 0,
       "samples": [
         {
-          "id": "1ygt58f",
-          "title": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygt58f/",
-          "createdAt": "2026-12-09T15:47:13Z",
-          "score": 2,
-          "verdict": "asked",
-          "quote": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?"
-        },
-        {
-          "id": "1yf1xv4",
-          "title": "Can I run fire emblem and pokopia on longshot?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yf1xv4/",
-          "createdAt": "2026-12-07T12:27:05Z",
+          "id": "1y8ynka",
+          "title": "I need a Yoshi and the mysterious book 1.0.2 nup rom",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8ynka/",
+          "createdAt": "2026-11-30T04:20:09Z",
           "score": 0,
-          "verdict": "asked",
-          "quote": "Can I run fire emblem and pokopia on longshot?"
+          "verdict": "mixed",
+          "quote": "So I found a a pc recomp for Yoshi and the mysterious book at https://github.com/STS78721/YATMB but the issue is it needs update 1.0.2 to work but I can only find base game if anybody has a website of some sort with this version please dm m"
         }
       ]
     },
@@ -1174,7 +1613,7 @@
         {
           "id": "1yic2tx",
           "title": "[Release] SilkSync – two-way Hollow Knight: Silksong save sync between Switch (homebrew) and Steam over Wi-Fi",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yic2tx/",
+          "url": "https://www.reddit.com/r/SwitchHacks/comments/1yic2tx/",
           "createdAt": "2026-12-11T13:56:11Z",
           "score": 32,
           "verdict": "asked",
@@ -1192,31 +1631,51 @@
       ]
     },
     {
-      "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
-      "name": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
-      "signal": "asked",
+      "slug": "kirby-air-riders",
+      "name": "Kirby Air Riders",
+      "signal": "issues",
       "mentions": 2,
       "works": 0,
-      "issues": 0,
-      "asks": 2,
+      "issues": 1,
+      "asks": 1,
       "samples": [
         {
-          "id": "1yes5d7",
-          "title": "Ok, Now that I've finished with OoT through Longshot, Are there any Recomps of the Switch 2 Versions of BotW and / or TotK?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yes5d7/",
-          "createdAt": "2026-12-07T02:54:28Z",
-          "score": 26,
-          "verdict": "asked",
-          "quote": "Ok, Now that I've finished with OoT through Longshot, Are there any Recomps of the Switch 2 Versions of BotW and / or TotK?"
+          "id": "1y6uybb",
+          "title": "People should be doing a recomp of Kirby Air Riders, no emulators can play this properly",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6uybb/",
+          "createdAt": "2026-11-27T14:44:55Z",
+          "score": 13,
+          "verdict": "issues",
+          "quote": "Out of all the dumped Switch 2 games, this is the one game that cannot be play properly. I think the only way to play this is a recomp, emulators can't seem to solve the technical issue of the constant shader caching in the game."
         },
         {
-          "id": "1yecf0o",
-          "title": "why isnt there an easy and good recomp for tears of the kingdom like in the ocarina of time remake?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yecf0o/",
-          "createdAt": "2026-12-06T15:18:05Z",
+          "id": "1ya4ho4",
+          "title": "G3 Extreme Intel chip handhelds, what's your performance with emulators?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ya4ho4/",
+          "createdAt": "2026-12-01T14:19:22Z",
+          "score": 1,
+          "verdict": "asked",
+          "quote": "I own an onexplayer X2 mini with that very good chip. PC gaming and high end emulation is superb on that device. But S2 emulation is crap, I have jumped from Fritch v4.1 to Lichii 4.53 and in OOT, DKB or Kirby AIr riders I am getting low 10"
+        }
+      ]
+    },
+    {
+      "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition",
+      "name": "Animal Crossing: New Horizons - Nintendo Switch 2 Edition",
+      "signal": "asked",
+      "mentions": 1,
+      "works": 0,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1y5rjt9",
+          "title": "ACNH ROM?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5rjt9/",
+          "createdAt": "2026-11-26T04:10:21Z",
           "score": 0,
           "verdict": "asked",
-          "quote": "every recomp is a pain in the ass to set up, runs terrible,and needs specific versions and a lot of stupid stuff,is there a good one like longshot?"
+          "quote": "ACNH ROM?"
         }
       ]
     },
@@ -1232,7 +1691,7 @@
         {
           "id": "1yga1t4",
           "title": "Anybody got the Switch 2 NUP for Cyberpunk 2077's voices packs ?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yga1t4/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yga1t4/",
           "createdAt": "2026-12-08T22:21:09Z",
           "score": 0,
           "verdict": "asked",
@@ -1241,8 +1700,8 @@
       ]
     },
     {
-      "slug": "fire-emblem-fortunes-weave",
-      "name": "Fire Emblem: Fortune's Weave",
+      "slug": "metroid-ravenous",
+      "name": "Metroid Ravenous",
       "signal": "asked",
       "mentions": 1,
       "works": 0,
@@ -1250,19 +1709,19 @@
       "asks": 1,
       "samples": [
         {
-          "id": "1ye3nrm",
-          "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ye3nrm/",
-          "createdAt": "2026-12-06T06:56:25Z",
-          "score": 2,
+          "id": "1yepfc2",
+          "title": "Is there ANY downside in the current build of Longshot ?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yepfc2/",
+          "createdAt": "2026-12-07T00:38:08Z",
+          "score": 27,
           "verdict": "asked",
-          "quote": "only have version 1.0.0 and need it to help with downloading mods and making the game run better"
+          "quote": "want to know before fully committing to doing a playthrough so I don't ruin my experience if I come across something mid-game I'll happily wait if there are still things to be ironed out My specs: 5070 7800x3D 64 GB RAM Sidenote: When Metro"
         }
       ]
     },
     {
-      "slug": "star-fox",
-      "name": "Star Fox",
+      "slug": "outbound",
+      "name": "Outbound",
       "signal": "asked",
       "mentions": 1,
       "works": 0,
@@ -1270,13 +1729,33 @@
       "asks": 1,
       "samples": [
         {
-          "id": "1ye72cq",
-          "title": "Star Fox Recomp Ultrawide",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ye72cq/",
-          "createdAt": "2026-12-06T10:30:45Z",
-          "score": 809,
+          "id": "1y2549m",
+          "title": "Triforce - Possible cryptominer infection using fake Windows executables",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2549m/",
+          "createdAt": "2026-11-21T19:20:08Z",
+          "score": 44,
           "verdict": "asked",
-          "quote": "Star Fox Recomp Ultrawide"
+          "quote": "knowingly use crypto mining software, and i have not used any other recomps to build my game be safe Process reported: C:\\Windows\\System32\\charmap.exe Domain: atomicplanets.cc IP: 104.21.68.62 Port: 443 Classification: Trojan Direction: Out"
+        }
+      ]
+    },
+    {
+      "slug": "splatoon-raiders",
+      "name": "Splatoon Raiders",
+      "signal": "asked",
+      "mentions": 1,
+      "works": 0,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1y6zux6",
+          "title": "Rec settings for splatoon raiders on steamdeck",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6zux6/",
+          "createdAt": "2026-11-27T18:07:07Z",
+          "score": 1,
+          "verdict": "asked",
+          "quote": "Rec settings for splatoon raiders on steamdeck"
         }
       ]
     },
@@ -1292,7 +1771,7 @@
         {
           "id": "1ygixtw",
           "title": "I'm on a desperate search to find the .nup dump for title \"0400341027E14000\" Stellar Blade Complete Edition.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygixtw/",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygixtw/",
           "createdAt": "2026-12-09T06:01:20Z",
           "score": 0,
           "verdict": "asked",
@@ -1301,7 +1780,36 @@
       ]
     }
   ],
-  "blindSpots": [],
+  "blindSpots": [
+    {
+      "name": "eden nx2",
+      "mentions": 6,
+      "score": 44,
+      "sample": {
+        "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhgpns/",
+        "where": "Reddit",
+        "date": "2026-12-10",
+        "score": 44,
+        "comments": 0
+      },
+      "kind": "tool"
+    },
+    {
+      "name": "kaimods",
+      "mentions": 3,
+      "score": 25,
+      "sample": {
+        "title": "In a spectacular fashion, I BRICKED my switch attempting the SEEDSOW EXPLOIT SAVE",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/",
+        "where": "Reddit",
+        "date": "2026-12-13",
+        "score": 25,
+        "comments": 0
+      },
+      "kind": "tool"
+    }
+  ],
   "threads": [
     {
       "title": "AIO_nx2-local-updater_1.0.1 software to support game updates",
@@ -1347,10 +1855,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T19:13:45Z",
+    "updatedAt": "2026-12-16T19:44:04Z",
     "servers": 6,
-    "members": 336385,
-    "online": 70295,
+    "members": 336388,
+    "online": 71710,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1358,7 +1866,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276553,
-        "online": 55980,
+        "online": 57186,
         "change7d": 0.0002423269170952598
       },
       {
@@ -1366,18 +1874,18 @@
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19360,
-        "online": 5138,
-        "change7d": 0.0005167958656330749
+        "members": 19361,
+        "online": 5227,
+        "change7d": 0.0005684754521963825
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15713,
-        "online": 4646,
-        "change7d": 0
+        "members": 15715,
+        "online": 4717,
+        "change7d": 0.00012728314134792846
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1385,7 +1893,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13367,
-        "online": 2502,
+        "online": 2555,
         "change7d": 0.0007486711087819121
       },
       {
@@ -1394,7 +1902,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5901,
-        "online": 1063,
+        "online": 1057,
         "change7d": 0.0008480325644504749
       },
       {
@@ -1403,7 +1911,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5491,
-        "online": 966,
+        "online": 968,
         "change7d": 0.0010938924339106654
       }
     ],

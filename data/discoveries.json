@@ -1,13 +1,253 @@
 {
-  "updatedAt": "2026-12-16T19:13:47Z",
+  "updatedAt": "2026-12-16T19:44:06Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 27,
-    "newThisRun": 0,
-    "stored": 22
+    "seen": 108,
+    "newThisRun": 12,
+    "stored": 34
   },
   "items": [
+    {
+      "host": "github",
+      "repo": "SeanHeuc/Civ-Autoloader",
+      "url": "https://github.com/SeanHeuc/Civ-Autoloader",
+      "description": "Fully automatic Civ VII autoloader for Switch 2: one-time save install, then Load Game boots kaiHEN",
+      "stars": 148,
+      "pushedAt": "2026-12-08",
+      "pushedAtIso": "2026-12-08T13:06:04Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 4,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "Has anyone used the new Civ Autoloader homebrew to update the save that wasn’t first made with Autoloader?",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhe42a/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "jasdhfafdsf-web/KaiMods",
+      "url": "https://github.com/jasdhfafdsf-web/KaiMods",
+      "description": "Mod manager for Switch 2 with kaiHEN: browse GameBanana and Nexus Mods, see what works, install and toggle mods on the console.",
+      "stars": 9,
+      "pushedAt": "2026-12-13",
+      "pushedAtIso": "2026-12-13T01:11:56Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "KaiMods 1.0.3: get mods from your phone with one QR code, a simpler dump menu (Switch 2, kaiHEN)",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjiwua/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "toadharvard/amiipad",
+      "url": "https://github.com/toadharvard/amiipad",
+      "description": "Wireless Nintendo Switch Pro Controller + Virtual NFC (amiibo) + 6-axis Gyro over native Bluetooth",
+      "stars": 6,
+      "pushedAt": "2026-12-05",
+      "pushedAtIso": "2026-12-05T20:27:39Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "Amiipad — use a CFW Switch as a wireless Pro Controller with virtual amiibo + gyro (Switch 2 / Switch / PC)",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1ydnalk/",
+        "where": "r/SwitchHacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "dxmxlxtxxn/mw3nx",
+      "url": "https://github.com/dxmxlxtxxn/mw3nx",
+      "description": "Call of Duty: Modern Warfare 3 (Xbox 360) natively recompiled for Nintendo Switch. Campaign + multiplayer, no emulator.",
+      "stars": 9,
+      "pushedAt": "2026-12-08",
+      "pushedAtIso": "2026-12-08T03:08:51Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "MW3NX – a native static recompilation of Modern Warfare 3 (Xbox 360) for the Switch",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1ybf2km/",
+        "where": "r/SwitchHacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "mizuiroame/kaivideo",
+      "url": "https://github.com/mizuiroame/kaivideo",
+      "description": "Video player for Switch 2 homebrew (kaiHEN): films and series from the SD card, a network folder (SMB, WebDAV) or Jellyfin, Emby and Plex. Hardware H.264, VP9 and AV1, HEVC on the CPU, offline downloa",
+      "stars": 13,
+      "pushedAt": "2026-12-02",
+      "pushedAtIso": "2026-12-02T18:46:27Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "KaiVideo 1.15: Emby and Plex, downloads, network folders, IPTV and Stremio addons",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1y3nr01/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "BlafKing/KaiDump",
+      "url": "https://github.com/BlafKing/KaiDump",
+      "description": "A graphical Switch 2 title dumper for kaiHEN, with SD, FTP, and USB export support.",
+      "stars": 44,
+      "pushedAt": "2026-11-28",
+      "pushedAtIso": "2026-11-28T23:42:11Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "Is there any way to get the exFAT update/functionality on a switch 2 through homebrew methods?",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1y0kf55/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "flex36ty/switch2-gamevault",
+      "url": "https://github.com/flex36ty/switch2-gamevault",
+      "description": "Game Vault for Switch 2 — game and save backup/restore, decrypted backups, USB MTP, FTP and SMB storage.",
+      "stars": 66,
+      "pushedAt": "2026-11-19",
+      "pushedAtIso": "2026-11-19T03:17:59Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "A helpful complilation for those who wish to make dumps",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1y04qqv/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "gitlab",
+      "repo": "kurumuz/ns2jb",
+      "url": "https://gitlab.com/kurumuz/ns2jb",
+      "description": "jailbreak for the switch 2",
+      "stars": 30,
+      "pushedAt": "2026-11-27",
+      "pushedAtIso": "2026-11-27T04:27:49.073Z",
+      "archived": false,
+      "fork": true,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "Is this a correct semi-tethered setup?",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1xz8zj3/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "identity"
+    },
+    {
+      "host": "github",
+      "repo": "Simonko-912/CivSwitchFS-kaiHEN",
+      "url": "https://github.com/Simonko-912/CivSwitchFS-kaiHEN",
+      "description": "Fork of s8n/CivSwitchFS-kaiHEN (slop): CivSwitchFS + kaiHEN chain adapted for LDN delivery via civswitch-ldn-nx",
+      "stars": 22,
+      "pushedAt": "2026-12-08",
+      "pushedAtIso": "2026-12-08T00:12:33Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "list of current kaihen launchpoints [resource linking so its less messy all over]",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1xyx4oe/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "identity"
+    },
+    {
+      "host": "github",
+      "repo": "SiteRegionTRfreeServer/HUKOYEN",
+      "url": "https://github.com/SiteRegionTRfreeServer/HUKOYEN",
+      "description": "A switch 2 exploit provides kernel escalation and kaihen for all firmwere version, using CVE-2025-10263",
+      "stars": 4,
+      "pushedAt": "2026-12-06",
+      "pushedAtIso": "2026-12-06T15:42:24Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "Hukoyen: What's your thoughts on this ?",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yk8c8i/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "RAM-1EL/trishula",
+      "url": "https://github.com/RAM-1EL/trishula",
+      "description": "Asura's Wrath (Xbox 360) on the Nintendo Switch 2, as a kaiHEN homebrew",
+      "stars": 2,
+      "pushedAt": "2026-12-14",
+      "pushedAtIso": "2026-12-14T02:46:01Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "Trishula 1.1.0: Asura's Wrath (Xbox 360) running natively on the Switch 2 through kaiHEN",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yk7cnd/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "ppkantorski/sys-haze",
+      "url": "https://github.com/ppkantorski/sys-haze",
+      "description": "MTP system module for Nintendo Switch 1 & 2 w/ 4GB+ support for FAT32",
+      "stars": 10,
+      "pushedAt": "2026-12-15",
+      "pushedAtIso": "2026-12-15T11:08:48Z",
+      "archived": false,
+      "fork": true,
+      "mentions": 1,
+      "firstSeen": "2026-12-16T19:44:06Z",
+      "lastSeen": "2026-12-16T19:44:06Z",
+      "sample": {
+        "title": "sys-haze v1.0.2 MTP plugin with 4GB+ FAT32 support (update)",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjyqca/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "fork"
+    },
     {
       "host": "github",
       "repo": "oakosb/xc3-ns2-recomp",
