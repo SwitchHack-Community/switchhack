@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T22:40:04Z",
-  "collectedAt": "2026-12-16T22:40:04Z",
+  "updatedAt": "2026-12-16T23:19:22Z",
+  "collectedAt": "2026-12-16T23:19:22Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-16T22:40:06.543Z",
+      "checkedAt": "2026-12-16T23:19:25.249Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T22:05:24.679Z",
       "lastOlderAt": "2026-12-16T19:41:25.101Z",
       "lastReconciledAt": "2026-12-16T19:41:25.101Z",
-      "posts": 1005
+      "posts": 1004
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-16T22:40:07.108Z",
+      "checkedAt": "2026-12-16T23:19:25.831Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-16T22:40:07.954Z",
+      "checkedAt": "2026-12-16T23:19:26.661Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:42.735Z",
       "lastOlderAt": "2026-12-16T19:42:42.735Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-16T22:55:43Z",
+    "from": "2026-11-16T23:25:20Z",
     "to": "2026-12-16T21:58:26Z",
-    "posts": 2078
+    "posts": 2077
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2078,
+    "posts": 2077,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -72,19 +72,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:58:26Z",
       "score": 1,
-      "comments": 6,
+      "comments": 11,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Pretty sure for 23.0.1 offline update you only need a switch game that can do local version matching. I just used civ 7 and pushed the update with a modded switch 1. As for switch backup projects like nx2-flow its been really hit or miss for me using mkw as donor. I use game loader (since I cant make layeredfs to work) and 70% of games I tried load and play fine. Some crash in specific areas in game like OOT. Elden ring, Resident evil 4 remake and Mario Odyssey worked very well. Also big tip if "
         },
         {
-          "score": 1,
-          "body": "Thank you! Any guide for using civ vii to push the update? Directly Gemini? So there is no \"perfect and universal\" donor then?"
+          "score": 2,
+          "body": "I used method 2 which I found the easiest to do with my setup (modded sw1 + civ7 + sw2 on firmware 22.5.0) https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/ The only thing civ 7 is doing afaik is just so the sw2 can get the local version match option up so the modded sw1 can connect and send it. Game stays 1.0.0 and dont get nagged as long as you dont connect to normal wifi."
         },
         {
-          "score": 1,
-          "body": "i dont know that was in the beginning, projects have evolved and now donor is not that important anymore. But you still want to use a solid donor (mkw is one) I use zelda oot and it loads everything i have tried."
+          "score": 2,
+          "body": "if you plan on doing same as me make sure to do same as this dude https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/post-10966472"
         }
       ],
       "depth": "full"
@@ -99,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
       "score": 5,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -3117,7 +3117,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 129,
-      "comments": 179,
+      "comments": 180,
       "topReplies": [
         {
           "score": 29,
@@ -30839,20 +30839,6 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-11-16T23:25:20Z",
       "score": 2,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy3zgr",
-      "title": "Activate SD Card Without Updating?",
-      "authorHash": "acb5671f555376a8",
-      "externalUrl": null,
-      "body": "Is it possible to activate the sd card slot without updating? I bought a new switch and its on firmware 20.4.0.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy3zgr/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T22:55:43Z",
-      "score": 0,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
