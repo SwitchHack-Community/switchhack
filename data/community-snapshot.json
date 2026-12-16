@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-16T16:43:52Z",
+  "updatedAt": "2026-12-16T17:16:56Z",
   "collectedAt": "2026-12-16T16:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 1016
+      "posts": 1013
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 271
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 104
+      "posts": 103
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-16T16:51:01Z",
+    "from": "2026-11-16T17:21:53Z",
     "to": "2026-12-16T15:25:51Z",
-    "posts": 1391
+    "posts": 1387
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1391,
+    "posts": 1387,
     "gamesTracked": 30,
     "gamingWorks": 11,
     "gamingIssues": 2
@@ -20989,62 +20989,6 @@
       "createdAt": "2026-11-16T17:21:53Z",
       "score": 178,
       "comments": 105,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxv4iy",
-      "title": "Kaihen not loading Error",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/West_Wealth6049",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxv4iy/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T17:16:21Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxv4am",
-      "title": "Minecraft Switch 2 Edition: Can it be played completely offline?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/mintblack82",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxv4am/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T17:16:05Z",
-      "score": 5,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxv22n",
-      "title": "Zelda Botw extreme low budget pc",
-      "authorHash": "4c0c0e172db6d491",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxv22n/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-16T17:13:33Z",
-      "score": 13,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1xxuf4z",
-      "title": "someone has achieved themes on the home menu",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/Visual_Huckleberry_7",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxuf4z/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T16:51:01Z",
-      "score": 67,
-      "comments": 9,
       "topReplies": [],
       "depth": "full"
     }
