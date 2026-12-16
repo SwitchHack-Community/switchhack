@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T09:43:54Z",
+  "updatedAt": "2026-12-16T10:13:48Z",
   "sourceTimes": {
-    "community": "2026-12-16T09:35:04Z",
+    "community": "2026-12-16T10:05:06Z",
     "gbatemp": "2026-12-16T09:14:01Z",
-    "discords": "2026-12-16T09:43:49Z"
+    "discords": "2026-12-16T10:13:44Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-16T09:56:18Z",
+    "from": "2026-11-16T13:56:54Z",
     "to": "2026-12-16T07:16:24Z"
   },
   "stats": {
-    "posts": 1374,
+    "posts": 1373,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 336372,
-    "online": 47415
+    "online": 47084
   },
   "lead": {
     "name": "Longshot",
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 40,
-      "score": 1942,
+      "score": 1943,
       "comments": 207,
       "firstSeen": "2026-11-16T14:17:27Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -175,7 +175,7 @@
       "name": "Seedsow",
       "mentions": 32,
       "score": 827,
-      "comments": 761,
+      "comments": 763,
       "firstSeen": "2026-11-17T03:25:07Z",
       "lastSeen": "2026-12-15T21:34:33Z",
       "sample": {
@@ -853,6 +853,35 @@
       ]
     },
     {
+      "slug": "the-legend-of-zelda-breath-of-the-wild",
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "signal": "mixed",
+      "mentions": 5,
+      "works": 1,
+      "issues": 1,
+      "asks": 4,
+      "samples": [
+        {
+          "id": "1yg17ib",
+          "title": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality.",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yg17ib/",
+          "createdAt": "2026-12-08T16:16:49Z",
+          "score": 74,
+          "verdict": "mixed",
+          "quote": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality."
+        },
+        {
+          "id": "1ygokc2",
+          "title": "Honestly, BotW on Cemu is the definitive way to play...",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygokc2/",
+          "createdAt": "2026-12-09T12:10:23Z",
+          "score": 69,
+          "verdict": "asked",
+          "quote": "Honestly, BotW on Cemu is the definitive way to play..."
+        }
+      ]
+    },
+    {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
       "signal": "mixed",
@@ -887,35 +916,6 @@
           "score": 1,
           "verdict": "issues",
           "quote": "Xenoblade chronicles 3 wont boot on any sw2 emulator"
-        }
-      ]
-    },
-    {
-      "slug": "the-legend-of-zelda-breath-of-the-wild",
-      "name": "The Legend of Zelda: Breath of the Wild",
-      "signal": "mixed",
-      "mentions": 4,
-      "works": 1,
-      "issues": 1,
-      "asks": 3,
-      "samples": [
-        {
-          "id": "1yg17ib",
-          "title": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yg17ib/",
-          "createdAt": "2026-12-08T16:16:49Z",
-          "score": 74,
-          "verdict": "mixed",
-          "quote": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality."
-        },
-        {
-          "id": "1ygokc2",
-          "title": "Honestly, BotW on Cemu is the definitive way to play...",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygokc2/",
-          "createdAt": "2026-12-09T12:10:23Z",
-          "score": 69,
-          "verdict": "asked",
-          "quote": "Honestly, BotW on Cemu is the definitive way to play..."
         }
       ]
     },
@@ -1280,28 +1280,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T09:43:49Z",
+    "updatedAt": "2026-12-16T10:13:44Z",
     "servers": 6,
     "members": 336372,
-    "online": 47415,
+    "online": 47084,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276547,
-        "online": 37244,
-        "change7d": 0.00022062599914643056
+        "members": 276546,
+        "online": 36855,
+        "change7d": 0.00021700917948829236
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19354,
-        "online": 3629,
-        "change7d": 0.00020671834625322997
+        "members": 19355,
+        "online": 3650,
+        "change7d": 0.00025839793281653745
       },
       {
         "name": "ReSwitched",
@@ -1309,7 +1309,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15714,
-        "online": 3423,
+        "online": 3450,
         "change7d": 0.00006364157067396423
       },
       {
@@ -1318,7 +1318,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13367,
-        "online": 1701,
+        "online": 1715,
         "change7d": 0.0007486711087819121
       },
       {
@@ -1327,7 +1327,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5899,
-        "online": 801,
+        "online": 773,
         "change7d": 0.0005088195386702849
       },
       {
@@ -1336,7 +1336,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5491,
-        "online": 617,
+        "online": 641,
         "change7d": 0.0010938924339106654
       }
     ],
