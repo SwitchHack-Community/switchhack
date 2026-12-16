@@ -25,8 +25,13 @@ export async function dispatch(now = Date.now(), cli = gh, get = fetch) {
   if (!due(status?.coverage, now)) return "Already refreshed";
   const runs = JSON.parse(cli("run", "list", "--repo", repo, "--workflow", "refresh.yml",
     "--branch", "main", "--limit", "10", "--json", "status,createdAt,conclusion"));
-  if (runs.some(r => r.status !== "completed")) return "Refresh already running";
-  if (runs.some(r => now - Date.parse(r.createdAt) < 4 * 60_000)) return "Waiting for deployment";
+  // A run from the preceding window may still be finishing. GitHub serializes
+  // the next request and rechecks main after the preceding push.
+  if (runs.some(r => r.status !== "completed" &&
+      (r.status !== "in_progress" || !r.createdAt || !due({startedAt: r.createdAt}, now))))
+    return "Refresh already running";
+  if (runs.some(r => !due({startedAt: r.createdAt}, now) && now - Date.parse(r.createdAt) < 4 * 60_000))
+    return "Waiting for deployment";
   cli("workflow", "run", "refresh.yml", "--repo", repo, "--ref", "main", "-f", "automatic=true");
   return "Requested refresh";
 }

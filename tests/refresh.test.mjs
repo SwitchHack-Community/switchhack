@@ -153,4 +153,11 @@ test("scheduled requests share UTC slots, skip duplicates and recover missed run
   assert.ok(calls[1].includes("automatic=true"));
   const busy = await dispatch(now, ()=>JSON.stringify([{status:"in_progress"}]), async()=>new Response("{}"));
   assert.match(busy,/already running/);
+  const previous = [{status:"completed",createdAt:new Date(now - 120000).toISOString()}];
+  assert.equal(await dispatch(now, () => JSON.stringify(previous), async()=>new Response("{}")), "Requested refresh");
+  previous[0].status = "in_progress";
+  assert.equal(await dispatch(now, () => JSON.stringify(previous), async()=>new Response("{}")), "Requested refresh");
+  previous[0].status = "completed";
+  assert.equal(await dispatch(now + 60000, () => JSON.stringify([{...previous[0],createdAt:health.startedAt}]),
+    async()=>new Response("{}")), "Waiting for deployment");
 });
