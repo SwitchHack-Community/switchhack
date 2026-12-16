@@ -423,6 +423,18 @@ const enrichWithComments = async (posts, index) => {
 
 /* ------------------------------------------------------------------ */
 
+// Only a complete collection can replace a live check. The saved clock
+// belongs to the collector, never to the runner that reprocesses the posts.
+export function freshFeed(doc, previous, now = Date.now()) {
+  const at = Date.parse(doc?.collectedAt);
+  const last = Date.parse(previous?.collectedAt);
+  return at <= now && now - at <= 25 * 60000 && (!Number.isFinite(last) || at >= last)
+    && Array.isArray(doc.posts) && doc.posts.length > 0 && doc.posts.length <= MAX_STORED_POSTS
+    && Array.isArray(doc.subreddits) && SUBREDDITS.every(sub => doc.subreddits.some(s =>
+      s?.name === sub.name && s.fresh > 0 && ["browser", "browser-dom", "public", "oauth"].includes(s.transport))
+      && doc.posts.some(post => post?.subreddit === sub.name && post.id && post.title && Date.parse(post.createdAt) <= now));
+}
+
 export const runReddit = async () => {
   const [gamesDoc, projectsDoc, rawPrevious, snapshot] = await Promise.all([
     readJson("games"),
@@ -432,14 +444,20 @@ export const runReddit = async () => {
       ? readJson("community-snapshot").catch(() => null)
       : Promise.resolve(null),
   ]);
-  const previous = rawPrevious?.posts?.length ? rawPrevious : snapshot || rawPrevious || { posts: [] };
+  const stored = rawPrevious?.posts?.length ? rawPrevious : snapshot || rawPrevious || { posts: [] };
+  const macFeed = process.env.COMMUNITY_FEED_FILE
+    ? await readFile(process.env.COMMUNITY_FEED_FILE, "utf8").then(JSON.parse).catch(() => null)
+    : null;
+  const reuse = freshFeed(macFeed, stored);
+  const previous = reuse ? macFeed : stored;
+  if (reuse) logStep("community: using complete Mac collection from " + macFeed.collectedAt);
   const review = [];
   const now = nowIso();
   const since = Date.now() - WINDOW_DAYS * 86400000;
 
   const loaded = [];
   for (const sub of SUBREDDITS) {
-    const result = await loadPosts(sub, review, previous);
+    const result = reuse ? { posts: [], transport: "snapshot" } : await loadPosts(sub, review, previous);
     loaded.push({ ...sub, ...result });
   }
   const fresh = loaded.flatMap((item) => item.posts);
@@ -470,7 +488,7 @@ export const runReddit = async () => {
   const posts = kept.slice(0, MAX_STORED_POSTS);
 
   const index = buildIndex(gamesDoc.games || []);
-  await enrichWithComments(posts, index);
+  if (!reuse) await enrichWithComments(posts, index);
   const bySlug = new Map();
   const matchedIds = new Set();
 
@@ -648,7 +666,7 @@ export const runReddit = async () => {
 
   const doc = {
     updatedAt: now,
-    collectedAt: loaded.every(item => item.transport !== "none" && item.transport !== "capture")
+    collectedAt: !reuse && loaded.every(item => item.transport !== "none" && item.transport !== "capture")
       ? now : previous.collectedAt || previous.updatedAt || null,
     subreddit: SUBREDDITS[0].name,
     url: `https://www.reddit.com/r/${SUBREDDITS[0].name}/`,

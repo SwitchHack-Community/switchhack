@@ -69,6 +69,8 @@ async function projects() {
   const first = original.projects.find((p) => p.host === "github" && p.repo && !p.repoStatus);
   const base = {
     ...first,
+    // A synthetic repository must not inherit production identity or history.
+    repositoryIdentity: undefined, releaseHistory: [], releaseEvents: [], upstream: undefined,
     slug: "sample",
     name: "Sample",
     repo: "studio/sample",
@@ -971,7 +973,12 @@ async function transitions() {
   before.projects[0].checkedAt = iso(2);
   const wrote = await writeJsonIfChanged("projects", before);
   check("T04", "Avoid rewriting a project solely for a check timestamp", !wrote, wrote);
-  const selected = { ...target, latest: { ...target.latest, version: "release-A" } };
+  const selected = {
+    ...target, slug: "transition-sample",
+    repositoryIdentity: { provider: "api.github.com", id: "700" },
+    releaseHistory: ["release-A"], releaseEvents: [], upstream: undefined,
+    latest: { version: "release-A", publishedOn: iso(-10).slice(0, 10), downloads: 0 },
+  };
   await save("projects", { projects: [selected] });
   await snapshotData();
   const day = iso().slice(0, 10);

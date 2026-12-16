@@ -1,5 +1,5 @@
 import { repository } from "../lib/repository.mjs";
-import { readJson, writeJsonIfChanged, nowIso, logStep } from "../lib/refresh-utils.mjs";
+import { fetchText, readJson, writeJsonIfChanged, nowIso, logStep } from "../lib/refresh-utils.mjs";
 
 /**
  * Reddit/GBAtemp links → data/discoveries.json
@@ -52,13 +52,14 @@ const apiFor = ({ host, repo }) =>
     : `https://api.github.com/repos/${repo}`;
 
 const checkRepo = async (candidate) => {
-  const response = await fetch(apiFor(candidate), {
-    headers: { "user-agent": "S2Signal/1.0 (+https://switchhack.com)", accept: "application/json" },
-    signal: AbortSignal.timeout(12000),
+  // Use the same origin-scoped GitHub authentication and retry policy as tracked projects.
+  const response = await fetchText(apiFor(candidate), {
+    headers: { accept: "application/json" },
+    timeoutMs: 12000,
   });
   if (response.status === 404) return null;
-  if (!response.ok) throw new Error("HTTP " + response.status);
-  const json = await response.json();
+  if (response.status !== 200 || response.stale) throw new Error("HTTP " + response.status);
+  const json = JSON.parse(response.text);
   if (!json || json.message || typeof json !== "object") throw new Error("Invalid repository response");
   return {
     host: candidate.host,
@@ -145,6 +146,8 @@ export const runDiscoveries = async () => {
     try {
       repo = await checkRepo(candidate);
     } catch (error) {
+      logStep("discoveries: " + candidate.host + " lookup failed (" +
+        (/^HTTP \d+$/.test(error.message) ? error.message : "request or parse error") + ")");
       review.push({ kind: "source", refreshFailed: true, title: "Discovery lookup failed", detail: error.message });
       continue;
     }

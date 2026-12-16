@@ -49,6 +49,19 @@ jobs:
           fi
           echo "due=$due" >> "$GITHUB_OUTPUT"
 
+      - name: Read optional Mac collection as data only
+        if: steps.window.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          feed="$RUNNER_TEMP/community-feed.json"
+          if timeout 30 gh api -H "Accept: application/vnd.github.raw+json" \
+            "repos/$GITHUB_REPOSITORY/contents/data/community-snapshot.json?ref=codex/community-feed" > "$feed"; then
+            echo "COMMUNITY_FEED_FILE=$feed" >> "$GITHUB_ENV"
+          else
+            echo "Mac collection unavailable, using normal transports."
+          fi
+
       - name: Refresh live sources
         if: steps.window.outputs.due == 'true'
         env:

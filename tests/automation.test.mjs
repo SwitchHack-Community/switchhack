@@ -539,3 +539,38 @@ esac
   assert.match(ok.calls, /^commit --only .* -- data assets\/projects assets\/rooms$/m);
   assert.match(ok.calls, /^push origin HEAD:main$/m);
 });
+
+test("only complete sanitized collections are reused with their original clock", async t => {
+  const { dir, mod, save, load } = await copySite(t);
+  const { freshFeed, COMMUNITY_SUBREDDITS } = await mod("refresh/reddit");
+  const { encodeFeed } = await mod("community-feed");
+  const clock = Date.now();
+  const collectedAt = new Date(clock - 8 * 60000).toISOString();
+  const feed = {
+    collectedAt,
+    subreddits: COMMUNITY_SUBREDDITS.map(name => ({ name, fresh: 1, transport: "browser-dom" })),
+    posts: COMMUNITY_SUBREDDITS.map((subreddit, i) => ({
+      subreddit, id: "post" + i, title: "example", createdAt: collectedAt, body: "u/example",
+    })),
+  };
+  assert.ok(freshFeed(feed, {}, clock));
+  assert.ok(!freshFeed(feed, { collectedAt: new Date(clock).toISOString() }, clock));
+  assert.ok(!freshFeed(feed, {}, clock - 9 * 60000));
+  assert.ok(!freshFeed(feed, {}, clock + 18 * 60000));
+  assert.ok(!freshFeed({ ...feed, subreddits: feed.subreddits.slice(1) }, {}, clock));
+  assert.throws(() => encodeFeed(feed, new Date(clock).toISOString(), clock), /complete/);
+  assert.throws(() => encodeFeed({ ...feed, replies: [{ author: "private" }] }, collectedAt), /Private/);
+  assert.deepEqual(JSON.parse(Buffer.from(encodeFeed(feed, collectedAt), "base64")), feed);
+  await save("feed", feed);
+  const result = spawnSync(process.execPath, ["--input-type=module", "-e",
+    'globalThis.fetch = () => process.exit(42); await (await import("./scripts/refresh/reddit.mjs")).runReddit()'], {
+    cwd: dir, encoding: "utf8", timeout: 8000,
+    env: { CI: "true", PATH: process.env.PATH, COMMUNITY_FEED_FILE: join(dir, "data/feed.json") },
+  });
+  assert.equal(result.status, 0, result.stderr);
+  const doc = await load("community-snapshot");
+  assert.equal(doc.collectedAt, collectedAt);
+  assert.equal(doc.posts.length, 3);
+  assert.equal(doc.posts[0].body, "u/example");
+  assert.equal((await load("community")).collectedAt, collectedAt);
+});
