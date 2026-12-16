@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-16T22:45:43Z",
+  "updatedAt": "2026-12-16T23:20:00Z",
   "collectedAt": "2026-12-16T22:40:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 1005
+      "posts": 1004
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 972
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 101
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-16T22:55:43Z",
+    "from": "2026-11-16T23:25:20Z",
     "to": "2026-12-16T21:58:26Z",
-    "posts": 2078
+    "posts": 2077
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2078,
+    "posts": 2077,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -30818,20 +30818,6 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-11-16T23:25:20Z",
       "score": 2,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy3zgr",
-      "title": "Activate SD Card Without Updating?",
-      "authorHash": "acb5671f555376a8",
-      "externalUrl": null,
-      "body": "Is it possible to activate the sd card slot without updating? I bought a new switch and its on firmware 20.4.0.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy3zgr/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T22:55:43Z",
-      "score": 0,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
