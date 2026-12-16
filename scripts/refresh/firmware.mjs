@@ -29,21 +29,22 @@ export const runFirmware = async () => {
   const review = [];
   let latest = null;
   let observedOn = todayIso();
-  let officialText = "";
 
   try {
-    const { text, status } = await fetchText(NINTENDO_URL, {
+    const { text, status, stale } = await fetchText(NINTENDO_URL, {
       cacheKey: "nintendo-switch2-update",
       ttlMs: 6 * 60 * 60 * 1000,
       timeoutMs: 30000,
     });
-    if (status >= 400) throw new Error(`HTTP ${status}`);
-    officialText = text;
+    if (status !== 200 || stale) throw new Error(`HTTP ${status}`);
     const stripped = text.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
     const match = stripped.match(/Ver\.\s*(\d{1,2}\.\d{1,2}\.\d{1,2})\s*\(Released\s+([^)]+)\)/i);
     if (match) {
-      latest = match[1];
-      observedOn = parseHumanDate(match[2]) || todayIso();
+      const date = parseHumanDate(match[2]);
+      if (date && date <= todayIso() && Number.isFinite(Date.parse(date)) && new Date(date).toISOString().startsWith(date)) {
+        latest = match[1];
+        observedOn = date;
+      }
     }
   } catch (error) {
     logStep(`firmware: Nintendo page failed (${error.message}); falling back to yls8`);
@@ -57,7 +58,11 @@ export const runFirmware = async () => {
         timeoutMs: 30000,
       });
       latest = latestFromYls8(text.replace(/<[^>]+>/g, " "));
-      if (latest) observedOn = todayIso();
+      if (latest) return [{
+        kind: "firmware", refreshFailed: true, title: "Firmware source needs confirmation",
+        detail: "Secondary feed suggests " + latest + ". No dated Nintendo match, keeping existing releases.",
+        url: YLS8_URL,
+      }];
     } catch (error) {
       logStep(`firmware: yls8 failed (${error.message})`);
     }
@@ -85,6 +90,20 @@ export const runFirmware = async () => {
   let release = releases.find((item) => item.version === latest);
   let changed = false;
 
+  if (releases.some(row => versionWeight(row.version) > versionWeight(latest))) {
+    return [{kind:"firmware", refreshFailed:true, title:"Older firmware appeared as latest", detail:latest}];
+  }
+  if (observedOn < (await readJson("meter")).launch) {
+    return [{ kind: "firmware", refreshFailed: true, title: "Firmware date predates console launch", detail: latest }];
+  }
+  if (releases.some(row => row.version !== latest && row.releasedOn > observedOn)) {
+    // A dated official listing can arrive late. Record a new version only as
+    // unverified and keep any existing date until the discrepancy is reviewed.
+    review.push({
+      kind: "firmware", refreshFailed: true, title: "Firmware dates are out of order", detail: latest,
+    });
+    if (release) return review;
+  }
   if (!release) {
     release = {
       version: latest,
@@ -92,10 +111,10 @@ export const runFirmware = async () => {
       state: "unverified",
       entry: "unknown",
       homebrew: "unknown",
-      persistence: false,
-      coldboot: false,
-      donorGameRequired: true,
-      pcRequired: true,
+      persistence: null,
+      coldboot: null,
+      donorGameRequired: null,
+      pcRequired: null,
       works: "Not verified yet. Check the scene sources before updating or attempting a hack.",
       needs: "A scene report and a public source before this firmware gets a verdict.",
       breaksOnUpdate: "Unknown until the scene tests the new firmware.",
@@ -121,20 +140,6 @@ export const runFirmware = async () => {
       release.evidence = next;
       changed = true;
     }
-  }
-
-  const latestKnown = releases
-    .map((item) => item.version)
-    .sort((a, b) => versionWeight(a) - versionWeight(b))
-    .at(-1);
-
-  if (latestKnown && versionWeight(latestKnown) > versionWeight(latest)) {
-    review.push({
-      kind: "firmware",
-      title: `Firmware list has a newer row than the official page`,
-      detail: `The data file has ${latestKnown}; the official page reports ${latest}. Confirm the newer row is still valid.`,
-      url: NINTENDO_URL,
-    });
   }
 
   if (changed) {

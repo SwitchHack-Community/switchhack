@@ -3,11 +3,11 @@ name: Refresh data
 on:
   schedule:
     # Every 30 minutes. GitHub may delay scheduled runs under load.
-    - cron: "*/30 * * * *"
+    - cron: "13,43 * * * *"
   workflow_dispatch:
     inputs:
       only:
-        description: "Optional comma-separated steps: projects,downloads,pulse,pcLane,firmware,games,physical,emulation,sources,changes"
+        description: "Optional comma-separated steps: projects,downloads,pulse,pcLane,firmware,games,physical,emulation,compat,gbatempRss,discords,roomIcons,discordMessages,discoveries,sources,changes"
         required: false
         default: ""
 
@@ -34,10 +34,20 @@ jobs:
 
       - name: Refresh live sources
         env:
+          ONLY: ${{ inputs.only }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CI_COLLECTORS: community
+          S2_COOKIES: ${{ secrets.S2_COOKIES }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          COMMUNITY_HASH_SALT: ${{ secrets.COMMUNITY_HASH_SALT }}
+          USE_COMMUNITY_SNAPSHOT: "1"
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_USER_TOKEN: ${{ secrets.DISCORD_USER_TOKEN }}
+          DISCORD_CHANNELS: ${{ secrets.DISCORD_CHANNELS }}
         run: |
-          if [ -n "${{ inputs.only }}" ]; then
-            npm run refresh -- --only=${{ inputs.only }}
+          if [ -n "$ONLY" ]; then
+            npm run refresh -- --only="$ONLY"
           else
             npm run refresh
           fi
@@ -48,10 +58,15 @@ jobs:
       - name: Validate refreshed data
         run: npm run validate
 
+      - name: Check links and run regression tests
+        run: |
+          npm run check:links
+          node --test tests/*.test.mjs
+
       - name: Detect data changes
         id: diff
         run: |
-          if [ -z "$(git status --porcelain -- data assets/projects)" ]; then
+          if [ -z "$(git status --porcelain -- data assets/projects assets/rooms)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -62,46 +77,20 @@ jobs:
         run: |
           git config user.name "s2-signal-bot"
           git config user.email "s2-signal-bot@users.noreply.github.com"
-          git add data assets/projects
+          git add data assets/projects assets/rooms
           git commit -m "chore: refresh SwitchHack data $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
-
-      - name: Build review issue body
-        id: review
-        shell: bash
-        run: |
-          node -e '
-            const fs = require("fs");
-            const path = ".cache/review.json";
-            let items = [];
-            try { items = JSON.parse(fs.readFileSync(path, "utf8")).items || []; } catch (e) {}
-            fs.writeFileSync("/tmp/review.md", [
-              "The refresh found facts that need a human or editorial verdict.",
-              "",
-              ...items.map((item) => `- **[${item.kind}] ${item.title}** — ${item.detail || ""}${item.url ? `\n  ${item.url}` : ""}`),
-              "",
-              "Auto-updated facts: releases, downloads, commits, firmware versions, physical lists, PC lane status from public compatibility pages.",
-              "Verdicts, safe-combo claims, and the homepage answer still need review."
-            ].join("\n"));
-            console.log(`count=${items.length}`);
-          ' >> "$GITHUB_OUTPUT"
-
-      - name: Open or update the review issue
-        if: steps.review.outputs.count != '0' && steps.diff.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          TITLE="[s2-review] Data review"
-          BODY=/tmp/review.md
-          NUMBER=$(gh issue list --state open --limit 100 --search "[s2-review] in:title" --json number --jq '.[0].number // empty')
-          if [ -n "$NUMBER" ]; then
-            gh issue comment "$NUMBER" --body-file "$BODY"
-          else
-            gh issue create --title "$TITLE" --body-file "$BODY"
-          fi
 
       - name: Deploy when data changed
         if: steps.diff.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run deploy.yml --ref main
+
+      - name: Report coverage even on failure or an unchanged checkout
+        if: always()
+        env:
+          JOB_RESULT: ${{ job.status }}
+          ONLY: ${{ inputs.only }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/refresh-report.mjs

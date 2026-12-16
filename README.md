@@ -71,24 +71,28 @@ Standings use `data/readiness.json` for reviewed quarter fills. The older projec
 
 `scripts/refresh/all.mjs` implements the Tier A ingestion spine. It currently updates:
 
-- project releases, stars, last commit and download counts (GitHub/GitLab);
+- repository identity, release channels and activity for direct and linked GitHub, GitLab and Forgejo repositories. Linked releases go in `upstream` to preserve the original report. GitLab activity is distinct from a commit.
 - `data/downloads.json`: one download count per project per day, kept for five weeks, so the Scene page can name the most downloaded project this week;
-- the official Switch 2 firmware version (Nintendo support, with yls8 as fallback);
+- dated official firmware from Nintendo Support. A secondary-only number goes to review.
 - Eglantine wiki compatibility (the best-build string lives on the game row);
-- unknown PC lanes filled from a strong community PC/recomp report cluster, with the Reddit thread as tier-2 evidence (a tier-1 Eglantine result always wins);
+- PC report clusters for review. Only a matching maintainer result can automatically change a rating.
 - 60+ full-game physical releases (Nintendo Life) and 120+ Game Key Cards (Nintendo Everything and Nintendo Life);
 - 73 game rows are collected; the site features the top 20 by popularity, with unverified Switch and PC lanes explicitly marked;
 - `data/community.json` and `data/gbatemp.json`, on a local run only. They are raw research: gitignored, never pushed, never copied into `dist/`;
-- `data/pulse.json`, the interpreted community layer: recurring topics, hot threads, untracked tools, per-game PC signals and public Discord room counts derived from the raw files. It is public and committed, so a GitHub run that cannot reach Reddit still renders the last good pulse and can still fill a PC lane;
+- `data/pulse.json` for community signals and Discord room counts. Derived pulse and discovery records remain Git-tracked and can be visible in the public repository. The build excludes both files. A fresh topic can select a known project, but the headline comes from the project record.
 - `data/compat.json` and the Switch lane verdicts — merged from the N Launcher and Kanso maintainer compatibility tables (tier 0), with `data/source-audit.json` recording every endpoint's live status;
 - `data/source-health.json` and the local-only `docs/source-health.md`;
 - `data/changes.json` from the previous snapshot, only when facts changed.
 
 Responses are cached in `.cache/http/` with a last-good fallback. The cache is gitignored. A fetch failure keeps the last good value instead of blanking the page.
 
-`refresh.yml` runs every 30 minutes, commits only when data changed, opens or updates a `[s2-review]` issue for verdict-level changes, and triggers the deploy workflow. `verify.yml` runs the validator, build and internal link check daily. `heartbeat.yml` keeps the schedules alive.
+`refresh.yml` requests runs at minutes 13 and 43 UTC. Build, validation, links and tests precede the bot push. A separate final step reports sanitized counts, even on unchanged or failed runs. A failed source check holds the success timestamp back. An expired community window stops topic promotion without blocking independent source updates. Deploy checks the revision on the live domain. Verify checks freshness daily when Pages is enabled.
 
-Reddit, GBAtemp thread HTML and eBay sold listings remain browser/OAuth-gated. GBAtemp's forum RSS and the raw compatibility sources are already in the Tier A path. The optional Python helper (`tools/gbatemp.py`) uses the local `curl_cffi` venv for full thread HTML when needed.
+The first full refresh seeds a comparison in `data/changes.json`. Later News runs use that state across clean checkouts to spot firmware, project stage, game, physical and ban changes. Project releases also carry a bounded event history, so multiple releases between checks can be reported. Other sections compare the last and current states. The build strips comparison data from the public News file.
+
+Run `node --test tests/*.test.mjs` for offline regression tests. Inspect `.cache/review.json` after each local refresh. Keep that file local. Review candidates against maintainer evidence before editing projects, readiness or game results. A new public tag never grants approval. To confirm a historical community PC rating, record matching evidence and the actual editorial date in `pcLane.reviewedOn`. `featured.watch` pins existing pages and new catalog entries carry `published: true`. Only icons with matching provenance and bytes in `data/managed-icons.json` can be refreshed automatically.
+
+Reddit and GBAtemp HTML remain browser/OAuth-gated. GBAtemp's public RSS feed is now ingested directly (`gbatempRss`) and supplies thread bodies and links to discovery from CI. Reddit does **not** require OAuth credentials: the local Chrome profile/scraper and exported `S2_COOKIES` work without an API app (OAuth env vars remain optional if ever available). The workflow can opt in with `CI_COLLECTORS=community`; a local launchd job is the zero-secret alternative. Cold runners fall back to a sanitized `data/community-snapshot.json` committed for the window. Raw `data/community.json` stays local/private and captures salted `authorHash` values, never usernames. The optional Python helper (`tools/gbatemp.py`) still supports local full thread HTML.
 
 ### Gated sources: Reddit and GBAtemp
 
@@ -116,28 +120,38 @@ replies, which is what the verdict classifier reads. Those fetches are throttled
 (six per run) because Reddit rate-limits the JSON endpoints aggressively; the
 stored window accumulates the detail across runs.
 
-**Discord** is read through the public invite API — no bot token: `scripts/refresh/discords.mjs` records member and online counts for Nintendo Homebrew, r/switch2hacks, SwitchPirates, ReSwitched, SwitchModders and r/NintendoSwitch2, and flags a server that grows more than 5% in a week.
+**Discord** is read through the public invite API — no bot token: `scripts/refresh/discords.mjs` records member and online counts for Nintendo Homebrew, r/switch2hacks, SwitchPirates, ReSwitched, SwitchModders and r/NintendoSwitch2, and flags a server that grows more than 5% in a week. Stored guild IDs and icon hashes feed `scripts/refresh/room-icons.mjs`, which downloads versioned local room icons from the public Discord CDN (`https://cdn.discordapp.com/icons/<guildId>/<icon>.png?size=128`) and falls back to the CDN URL if a fetch fails. Optional opt-in announcement ingestion runs in `scripts/refresh/discord-messages.mjs`. It is optional and requires a configured account with access to the selected channels. `data/discord-channels.json` already lists the six guilds, and the script auto-discovers their announcement/news channels (type 5). Messages stay private and short excerpts appear in `pulse.json`.
 
-**GBAtemp** is read by `scripts/refresh/gbatemp.mjs` through the same browser: the
-first two pages of the Switch 2 forum, parsed into `data/gbatemp.json` with a
-30-day thread index and review items for new scene-relevant threads. A sign-in is
-optional for public threads.
+**GBAtemp** is read by `scripts/refresh/gbatemp.mjs` through the same browser for
+the first two pages of the Switch 2 forum, and by `scripts/refresh/gbatemp-rss.mjs`
+from the public RSS feed in CI. The two merges keep reply counts from the browser
+and bodies/links from RSS in `data/gbatemp.json`, with review items for new
+scene-relevant threads. A sign-in is optional for public threads.
 
-Both steps are skipped on GitHub, because their output stays on this machine. Do not
-store a login cookie as a repository secret: nothing on GitHub uses one.
+`community`, `gbatemp` HTML and `art` still default to local-only on GitHub;
+setting `CI_COLLECTORS=community` opts the Reddit collector into CI. `S2_COOKIES`,
+OAuth secrets and the optional Discord bot token are read from repository secrets
+and are never committed.
 
 ```bash
 npm run refresh:community   # refresh data/community.json only
 npm run refresh:compat      # refresh data/compat.json + Switch lanes only
-npm run refresh:gbatemp     # refresh the GBAtemp thread index
-npm run refresh:discords    # refresh the Discord pulse
+npm run refresh:gbatemp     # refresh the GBAtemp thread index (browser + RSS)
+npm run refresh:gbatemp-rss # refresh only the public GBAtemp RSS index
+npm run refresh:discords    # refresh Discord pulse + room icons
+npm run refresh:discord-messages # collect opt-in Discord announcements (user token or bot)
+npm run monitor             # external freshness check (status.json age/revision)
+npm run inspect:release     # download/hash/inspect one release without running it
+npm run record:device-test  # append a first-party device/emulator test result
 npm run refresh:pulse       # re-interpret community + forum + Discord into data/pulse.json
-npm run refresh:pclane      # fill unknown PC lanes from strong community PC reports
+npm run refresh:pclane      # collect PC results needing review
 npm run refresh:downloads   # append today's download counts to data/downloads.json
 npm run audit:sources       # probe every source, rewrite data/source-audit.json
 ```
 
 `SOURCES.md` is the provenance map: which script writes which file, which source backs which claim, what is gated, and what is still missing.
+
+For an independent 30-minute trigger, the zero-cost default is `scripts/local-refresh.sh` via launchd (`ops/com.switchhack.local-refresh.plist`). Optionally, `ops/cloudflare-cron-worker.mjs` runs on the **free** Cloudflare Workers plan Cron Triggers (no paid plan required). Run `scripts/external-monitor.mjs` from either scheduler to alert on stale or wrong-revision `api/status.json` through a Discord webhook. `scripts/inspect-release.mjs` and `scripts/record-device-test.mjs` support release inspection and first-party test records without adding a new runner.
 
 ## Deploying to switchhack.com
 

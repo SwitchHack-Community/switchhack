@@ -6,7 +6,7 @@ import { communityRooms } from "./pulse.mjs";
 const isPc = (project) => PC_KINDS.has(project.kind);
 
 /* Some projects tag a moving build instead of a number. */
-const version = (project) => String(project.latest.version).replace(new RegExp(`^${project.slug}-`, "i"), "");
+const version = (project) => String(project.latest.version).replace(new RegExp(`^${project.slug}-`, "i"), "") + (project.latest.prerelease ? " (preview)" : "");
 
 /* Community-watch entries use labels like "Release" or "Public" instead of a version. */
 const reportVersion = (project) => {
@@ -43,7 +43,7 @@ const activity = (projects, changesSorted) => {
   const bySlug = new Map(projects.map((project) => [project.slug, project]));
   const events = [];
   for (const project of projects) {
-    if (project.watching) {
+    if (project.watching && !project.upstream) {
       events.push({
         date: project.latest.publishedOn.slice(0, 10),
         project,
@@ -54,7 +54,7 @@ const activity = (projects, changesSorted) => {
       continue;
     }
     events.push({ date: project.latest.publishedOn.slice(0, 10), project, text: `released ${version(project)}`, kind: "Release" });
-    events.push({ date: project.momentum.lastCommit.slice(0, 10), project, text: "pushed new code", kind: "Code" });
+    events.push({ date: project.momentum.lastCommit.slice(0, 10), project, text: project.host === "gitlab" ? "repository activity" : "pushed new code", kind: "Code" });
   }
   for (const entry of changesSorted) {
     const project = entry.type === "project" && bySlug.get(entry.touches?.[0]?.href?.split("/")[2]);
@@ -79,7 +79,7 @@ const shiftDay = (date, days) => new Date(Date.parse(`${date}T12:00:00Z`) + days
 
 /**
  * The project downloaded most over the last seven days of the daily counts.
- * A new version restarts its count, so its whole total belongs to the window.
+ * Only count a new release's total if it first appeared inside this interval.
  * Null until the history reaches back a full week.
  * The pill picks by this week's downloads but shows the release's total.
  */
@@ -94,7 +94,12 @@ const topThisWeek = (history, projects) => {
       const before = history.days[span[i - 1]][project.slug];
       const after = history.days[span[i]][project.slug];
       if (!after) continue;
-      total += before && before.version === after.version ? Math.max(0, after.downloads - before.downloads) : after.downloads;
+      if (before && before.version === after.version &&
+          (!before.releaseId || !after.releaseId || before.releaseId === after.releaseId)) {
+        total += Math.max(0, after.downloads - before.downloads);
+      } else if (after.publishedOn > span[i - 1] && after.publishedOn <= span[i]) {
+        total += after.downloads;
+      }
     }
     return { project, total };
   });
@@ -104,7 +109,7 @@ const topThisWeek = (history, projects) => {
 
 /* Until a week of counts exists: the release from the last seven days with the most downloads. */
 const topNewRelease = (projects) => {
-  const newest = projects.map((project) => project.latest.publishedOn.slice(0, 10)).sort().at(-1);
+  const newest = new Date().toISOString().slice(0, 10);
   const top = projects
     .filter((project) => project.latest.publishedOn.slice(0, 10) > shiftDay(newest, -7) && project.latest.downloads > 0)
     .sort((a, b) => b.latest.downloads - a.latest.downloads)[0];
@@ -200,7 +205,7 @@ export const projectPage = ({ changesSorted, icons }, project) => {
     <section class="cd"><h2>What it does</h2>${list(project.unlocks)}
       ${facts([
         ["Latest version", version(project)],
-        [project.watching ? "Reported" : "Released", day(project.latest.publishedOn)],
+        [project.watching && !project.upstream ? "Reported" : "Released", day(project.latest.publishedOn)],
         project.latest.downloads > 0 && ["Downloads", fmtNumber(project.latest.downloads)],
         [project.watching ? "Last seen" : "Last code change", day(project.momentum.lastCommit)],
       ])}

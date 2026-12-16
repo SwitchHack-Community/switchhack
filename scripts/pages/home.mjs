@@ -141,17 +141,6 @@ const gamesBand = ({ gamesSorted, imageFor }) => `<section class="wrap sec" id="
 /* Order within one day. Types not listed here are never shown as news. */
 const NEWS_ORDER = ["firmware", "game", "project", "physical", "community"];
 
-/* Community posts that read as news: a release or launch for something with a page here. */
-const NEWSY = /\bis out\b|\bnow available\b|\breleased?\b|\bv\d+\.\d/i;
-const communityNews = (pulse) => {
-  const lead = pulse?.lead?.sample?.id;
-  const seen = new Set();
-  return (pulse?.hot || [])
-    .filter((post) => post.id !== lead && post.match?.href && !post.theme && NEWSY.test(post.title))
-    .filter((post) => !seen.has(post.title) && seen.add(post.title))
-    .map((post) => ({ date: post.date, type: "community", title: plain(post.title), detail: `${post.where} · ${fmtNumber(post.score)} upvotes`, href: post.url }));
-};
-
 const moreNews = ({ changesSorted, news, pulse }) => {
   const items = changesSorted
     .filter((entry) => NEWS_ORDER.includes(entry.type) && !(entry.type === "game" && entry.date === news.date && entry.touches?.[0]?.href === news.href))
@@ -162,8 +151,7 @@ const moreNews = ({ changesSorted, news, pulse }) => {
     items.push({ date: news.date, type: "game", title: news.title, detail: news.note, href: news.href });
   }
   const byDate = (a, b) => b.date.localeCompare(a.date) || NEWS_ORDER.indexOf(a.type) - NEWS_ORDER.indexOf(b.type);
-  /* Eight site updates plus up to two community posts, so the scene's own news always shows. */
-  return [...items.sort(byDate).slice(0, 8), ...communityNews(pulse).slice(0, 2)].sort(byDate);
+  return items.sort(byDate).slice(0, 8);
 };
 
 const newsBand = (ctx) => `<section class="wrap sec news" id="changes" aria-labelledby="news-title">

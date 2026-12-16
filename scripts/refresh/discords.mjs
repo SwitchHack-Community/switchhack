@@ -1,4 +1,5 @@
 import { fetchJson, logStep, nowIso, readJson, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
+import { autoRoomLogo, cdnRoomIcon } from "./room-icons.mjs";
 
 /**
  * Discord pulse → data/discords.json
@@ -44,30 +45,38 @@ export const runDiscords = async () => {
   for (const server of SERVERS) {
     const prior = priorByName.get(server.name);
     try {
-      const { json } = await fetchJson(API(server.code), {
+      const { json, status, stale } = await fetchJson(API(server.code), {
         timeoutMs: 15000,
         retries: 1,
         headers: { "user-agent": "S2Signal/1.0 (+https://switchhack.com)" },
       });
+      if (status !== 200 || stale || (prior?.guildId && prior.guildId !== json?.guild?.id)) {
+        const problem = new Error(status !== 200 ? "HTTP " + status : "Invite identity changed or unverified");
+        problem.hideInvite = status === 404 || status === 410 || status === 200;
+        throw problem;
+      }
       if (!json?.guild?.id) throw new Error(json?.message || "invite returned no guild");
       const point = {
         at: now,
         members: Number(json.approximate_member_count || 0),
         online: Number(json.approximate_presence_count || 0),
       };
-      const history = [...(prior?.history || []).filter((entry) => entry && entry.members), point]
+      const history = [...(prior?.history || []).filter((entry) => entry && entry.members && day(entry.at) !== day(now)), point]
         .filter((entry, index, list) => list.findIndex((other) => day(other.at) === day(entry.at)) === index)
         .sort((a, b) => a.at.localeCompare(b.at))
         .slice(-HISTORY_DAYS);
+      const icon = json.guild.icon || null;
       const next = {
         name: server.name,
         note: server.note,
-        logo: server.logo,
+        // A versioned local path lets the icon step replace changed room art.
+        // If the CDN fetch fails, room-icons falls back to the public CDN URL.
+        logo: icon ? autoRoomLogo(server.name, icon) : prior?.logo || server.logo,
         code: server.code,
         invite: `https://discord.gg/${server.code}`,
         guildId: json.guild.id,
         guildName: json.guild.name,
-        icon: json.guild.icon || null,
+        icon,
         members: point.members,
         online: point.online,
         lastSeen: now,
@@ -94,6 +103,8 @@ export const runDiscords = async () => {
     } catch (error) {
       logStep(`discords: ${server.name} failed (${error.message})`);
       const fallback = prior ? { ...prior } : { name: server.name, note: server.note, logo: server.logo, code: server.code, invite: `https://discord.gg/${server.code}` };
+      if (fallback.guildId && fallback.icon && process.env.DISCORD_CDN_FALLBACK === "1") fallback.logo = cdnRoomIcon(fallback.guildId, fallback.icon);
+      if (error.hideInvite || !prior) fallback.invite = null;
       servers.push(fallback);
       review.push({
         kind: "source", refreshFailed: true,

@@ -1,32 +1,122 @@
-import { repository } from "../lib/repository.mjs";
-import { readdir, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { crc32, inflateSync } from "node:zlib";
+import { readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { ROOT, readJson, logStep } from "../lib/refresh-utils.mjs";
+import { repository } from "../lib/repository.mjs";
+import { ROOT, readJson, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
 
-// Local project marks always win. Only use an owner avatar for one unambiguous repository.
-export async function runIcons() {
+const MAX = 256000;
+const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
+const dimension = (n) => n > 0 && n <= 512;
+
+// Reject truncated downloads, malformed chunks and oversized dimensions.
+// This is a structural check, not a complete JPEG decoder.
+export function avatarType(b) {
+  if (b.length < 40 || b.length > MAX) return null;
+  if (b.subarray(0, 8).toString("hex") === "89504e470d0a1a0a") {
+    const width = b.readUInt32BE(16),
+      height = b.readUInt32BE(20);
+    if (!dimension(width) || !dimension(height) || b[28] !== 0) return null;
+    const channels = { 0: 1, 2: 3, 3: 1, 4: 2, 6: 4 }[b[25]];
+    if (!channels || ![1, 2, 4, 8, 16].includes(b[24])) return null;
+    const chunks = [];
+    for (let i = 8; i + 12 <= b.length;) {
+      const end = i + 8 + b.readUInt32BE(i);
+      if (end + 4 > b.length || crc32(b.subarray(i + 4, end)) !== b.readUInt32BE(end)) return null;
+      const type = b.toString("ascii", i + 4, i + 8);
+      if (i === 8 && (type !== "IHDR" || end !== 29)) return null;
+      if (type === "IDAT") chunks.push(b.subarray(i + 8, end));
+      if (type === "IEND" && end === i + 8 && end + 4 === b.length && chunks.length) {
+        const size = height * (1 + Math.ceil((width * channels * b[24]) / 8));
+        try {
+          return inflateSync(Buffer.concat(chunks), { maxOutputLength: size }).length === size ? "png" : null;
+        } catch {
+          return null;
+        }
+      }
+      i = end + 4;
+    }
+  }
+  if (b.readUInt16BE(0) === 0xffd8 && b.readUInt16BE(b.length - 2) === 0xffd9) {
+    let sized = false;
+    for (let i = 2; i + 9 < b.length && b[i] === 255;) {
+      const size = b.readUInt16BE(i + 2);
+      if (size < 2 || i + size + 2 >= b.length - 2) return null;
+      if ([192, 193, 194].includes(b[i + 1]))
+        sized = size >= 8 && dimension(b.readUInt16BE(i + 5)) && dimension(b.readUInt16BE(i + 7));
+      if (b[i + 1] === 218) return sized && size >= 6 ? "jpg" : null;
+      i += 2 + size;
+    }
+  }
+  return null;
+}
+
+async function limitedBytes(res) {
+  const chunks = [];
+  let size = 0;
+  for await (const part of res.body) {
+    size += part.length;
+    if (size > MAX) throw Error("Oversized image");
+    chunks.push(part);
+  }
+  return Buffer.concat(chunks);
+}
+
+export async function runIcons(blocked = new Set()) {
   const { projects } = await readJson("projects");
   const dir = join(ROOT, "assets/projects");
-  const existing = new Set((await readdir(dir)).map((name) => name.replace(/\.(png|jpg)$/, "")));
+  const files = await readdir(dir);
+  const managed = await readJson("managed-icons").catch((error) => {
+    if (error.code === "ENOENT") return {};
+    throw error;
+  });
   const owner = (p) => {
     const ref = repository(p);
     return ref?.host === "github" && ref.repo.split("/")[0].toLowerCase();
   };
-  for (const project of projects) {
-    const user = owner(project);
-    if (!user || !/^[a-z0-9-]+$/.test(user) || !/^[a-z0-9-]+$/.test(project.slug)) continue;
-    if (existing.has(project.slug) || project.repoStatus === "moved" || projects.filter(p => owner(p) === user).length > 1) continue;
+  const review = [];
+  for (const p of projects) {
+    const user = owner(p),
+      slug = p.slug;
+    if (
+      blocked.has(slug) ||
+      !user ||
+      !/^[a-z0-9-]+$/.test(user) ||
+      !/^[a-z0-9-]+$/.test(slug) ||
+      projects.filter((x) => owner(x) === user).length > 1
+    )
+      continue;
+    const old = managed[slug];
+    const names = files.filter((n) => n === slug + ".png" || n === slug + ".jpg");
+    if (names.length > 1 || (names.length && (!old || old.owner !== user))) continue;
+    const path = names.length ? join(dir, names[0]) : null;
+    if (path && hash(await readFile(path)) !== old.sha256) continue; // hand-edited
+    const tmp = join(dir, "." + slug + ".tmp");
     try {
-      const res = await fetch(`https://avatars.githubusercontent.com/${user}?s=96`, { signal: AbortSignal.timeout(8000), redirect: "error" });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const bytes = Buffer.from(await res.arrayBuffer());
-      const signature = bytes.subarray(0, 8).toString("hex");
-      const ext = signature === "89504e470d0a1a0a" ? "png" : signature.startsWith("ffd8ff") ? "jpg" : null;
-      if (!ext || bytes.length > 256000) throw new Error("Invalid avatar");
-      await writeFile(join(dir, project.slug + "." + ext), bytes, { flag: "wx" });
-      logStep(`Saved ${project.slug} avatar`);
+      const res = await fetch("https://avatars.githubusercontent.com/" + user + "?s=96", {
+        signal: AbortSignal.timeout(8000),
+        redirect: "error",
+        headers: path && old.etag ? { "If-None-Match": old.etag } : {},
+      });
+      if (path && res.status === 304) continue;
+      if (res.status !== 200) throw Error("HTTP " + res.status);
+      const bytes = await limitedBytes(res);
+      const ext = avatarType(bytes);
+      if (!ext) throw Error("Invalid avatar");
+      const sha256 = hash(bytes);
+      const dest = join(dir, slug + "." + ext);
+      if (!path || old.sha256 !== sha256) {
+        await writeFile(tmp, bytes);
+        await rename(tmp, dest);
+        if (path && path !== dest) await rm(path);
+      }
+      managed[slug] = { owner: user, sha256, etag: res.headers.get("etag") };
     } catch (error) {
-      logStep(`Keeping initials for ${project.slug}: ${error.message}`);
+      review.push({ kind: "image", title: "Keeping existing icon for " + p.name, detail: error.message });
+    } finally {
+      await rm(tmp, { force: true });
     }
   }
+  if (Object.keys(managed).length) await writeJsonIfChanged("managed-icons", managed);
+  return review;
 }

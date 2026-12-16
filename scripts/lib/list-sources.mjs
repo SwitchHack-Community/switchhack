@@ -38,12 +38,12 @@ const cleanTitle = (value) =>
     .trim();
 
 export const fetchFullGameList = async () => {
-  const { text, status } = await fetchText(FULL_GAME_URL, {
+  const { text, status, stale } = await fetchText(FULL_GAME_URL, {
     cacheKey: "nintendo-life-full-games",
     ttlMs: 6 * 60 * 60 * 1000,
     timeoutMs: 30000,
   });
-  if (status >= 400) throw new Error(`Nintendo Life returned HTTP ${status}`);
+  if (status !== 200 || stale) throw new Error(`Nintendo Life returned HTTP ${status}`);
 
   const plain = htmlToText(text);
   let start = plain.indexOf("We'll keep this list updated");
@@ -52,6 +52,9 @@ export const fetchFullGameList = async () => {
   if (start < 0) start = plain.indexOf("Confirmed 'Real' Nintendo Switch 2 Physical Games");
   let end = plain.indexOf("'Proper' Switch 2 Physical Games FAQ", start);
   if (end < 0) end = plain.indexOf("Related", start);
+  if (start < 0 && (!/<(?:p|li)\b/i.test(text) || /temporarily unavailable|access denied|service unavailable|just a moment/i.test(plain))) {
+    throw new Error("Missing key-card list");
+  }
   const section = plain.slice(start >= 0 ? start : 0, end > start ? end : undefined);
   const lines = section
     .split("\n")
@@ -76,16 +79,17 @@ export const fetchFullGameList = async () => {
       sourceName: "Nintendo Life full-game list",
     });
   }
+  if (!entries.length) throw new Error("No game list entries parsed");
   return entries;
 };
 
 export const fetchKeyCardList = async () => {
-  const { text, status } = await fetchText(KEY_CARD_URL, {
+  const { text, status, stale } = await fetchText(KEY_CARD_URL, {
     cacheKey: "nintendo-everything-key-cards",
     ttlMs: 6 * 60 * 60 * 1000,
     timeoutMs: 30000,
   });
-  if (status >= 400) throw new Error(`Nintendo Everything returned HTTP ${status}`);
+  if (status !== 200 || stale) throw new Error(`Nintendo Everything returned HTTP ${status}`);
 
   const plain = htmlToText(text);
   let start = plain.indexOf("Every Nintendo Switch 2 game with a game-key card release");
@@ -94,6 +98,9 @@ export const fetchKeyCardList = async () => {
   if (end < 0) end = plain.indexOf("We'll keep this post updated", start);
   if (end < 0) end = plain.indexOf("We’ll keep this post updated", start);
   if (end < 0) end = plain.indexOf("Related", start);
+  if (start < 0 && (!/<(?:p|li)\b/i.test(text) || /temporarily unavailable|access denied|service unavailable|just a moment/i.test(plain))) {
+    throw new Error("Missing key-card list");
+  }
   const section = plain.slice(start >= 0 ? start : 0, end > start ? end : undefined);
   const lines = section
     .split("\n")
@@ -116,16 +123,17 @@ export const fetchKeyCardList = async () => {
       sourceName: "Nintendo Everything key-card list",
     });
   }
+  if (!entries.length) throw new Error("No game list entries parsed");
   return entries;
 };
 
 export const fetchKeyCardListNL = async () => {
-  const { text, status } = await fetchText(NL_KEY_CARD_URL, {
+  const { text, status, stale } = await fetchText(NL_KEY_CARD_URL, {
     cacheKey: "nintendolife-key-cards",
     ttlMs: 6 * 60 * 60 * 1000,
     timeoutMs: 30000,
   });
-  if (status >= 400) throw new Error(`Nintendo Life returned HTTP ${status}`);
+  if (status !== 200 || stale) throw new Error(`Nintendo Life returned HTTP ${status}`);
 
   const lines = htmlToText(text)
     .split("\n")
@@ -149,6 +157,7 @@ export const fetchKeyCardListNL = async () => {
       sourceName: "Nintendo Life key-card list",
     });
   }
+  if (!entries.length) throw new Error("No game list entries parsed");
   return entries;
 };
 

@@ -30,6 +30,13 @@ jobs:
       - name: Check internal links
         run: npm run check:links
 
+      - name: Run regression tests
+        run: node --test tests/*.test.mjs
+
+      - name: Check live data freshness
+        if: github.event_name == 'schedule' && vars.PAGES_ENABLED == 'true'
+        run: node scripts/check-published.mjs
+
       - name: Audit sources
         run: npm run audit:sources -- --check
 

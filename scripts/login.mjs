@@ -14,6 +14,7 @@ import { logStep } from "./lib/refresh-utils.mjs";
 const TARGETS = [
   { name: "Reddit", url: "https://www.reddit.com/login/" },
   { name: "GBAtemp", url: "https://gbatemp.net/login/" },
+  { name: "Discord", url: "https://discord.com/login" },
 ];
 
 const timeoutArg = process.argv.find((item) => item.startsWith("--timeout="));
@@ -58,7 +59,7 @@ const main = async () => {
   }
 
   if (reddit) {
-    logStep("Reddit session detected. Cookies are stored in .cache/chrome; the pipeline can read it now.");
+    logStep("Reddit session detected. Cookies are stored in .cache/chrome; the pipeline can read it now. Discord sign-in is optional for user-token reads.");
   } else {
     logStep("No Reddit session detected yet. Sign in, then run `npm run refresh:community` to check.");
   }

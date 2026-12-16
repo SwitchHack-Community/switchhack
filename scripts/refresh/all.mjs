@@ -1,4 +1,12 @@
-import { logStep, nowIso, readJson, readPrevious, snapshotData, writeReview } from "../lib/refresh-utils.mjs";
+import {
+  logStep,
+  nowIso,
+  readJson,
+  readPrevious,
+  snapshotData,
+  writeJsonIfChanged,
+  writeReview,
+} from "../lib/refresh-utils.mjs";
 import { recordRefresh } from "../lib/freshness.mjs";
 import { runIcons } from "./icons.mjs";
 import { runProjects } from "./projects.mjs";
@@ -9,6 +17,9 @@ import { runEmulation } from "./emulation.mjs";
 import { runCompat } from "./compat.mjs";
 import { runReddit } from "./reddit.mjs";
 import { runGbatemp } from "./gbatemp.mjs";
+import { runGbatempRss } from "./gbatemp-rss.mjs";
+import { runRoomIcons } from "./room-icons.mjs";
+import { runDiscordMessages } from "./discord-messages.mjs";
 import { runDiscords } from "./discords.mjs";
 import { runDiscoveries } from "./discoveries.mjs";
 import { runPulse } from "./pulse.mjs";
@@ -27,26 +38,48 @@ const steps = [
   ["compat", runCompat],
   ["community", runReddit],
   ["gbatemp", runGbatemp],
+  ["gbatempRss", runGbatempRss],
   ["discords", runDiscords],
+  ["roomIcons", runRoomIcons],
+  ["discordMessages", runDiscordMessages],
   ["discoveries", runDiscoveries],
   ["icons", runIcons],
   ["pulse", runPulse],
   ["pcLane", runPcLane],
   ["art", runArt],
   ["sources", runSources],
-  /* After discoveries, so projects it adds are counted the same day. */
   ["downloads", runDownloads],
   ["changes", runChanges],
 ];
 
 /* These write private research files that are never pushed, so a CI run would throw the result away. */
 const LOCAL_ONLY = new Set(["community", "gbatemp", "art"]);
+const CI_COLLECTORS = new Set(
+  String(process.env.CI_COLLECTORS || "")
+    .split(",")
+    .map((name) => name.trim())
+    .filter(Boolean),
+);
 
 const arg = process.argv.find((item) => item.startsWith("--only="));
-const only = arg ? new Set(arg.slice("--only=".length).split(",").map((item) => item.trim())) : null;
+const only = arg
+  ? new Set(
+      arg
+        .slice("--only=".length)
+        .split(",")
+        .map((item) => item.trim()),
+    )
+  : null;
 
 const main = async () => {
   const started = Date.now();
+  if (only) {
+    const invalid = [...only].filter((name) => !steps.some(([step]) => step === name));
+    if (invalid.length) {
+      await writeReview([{ kind: "source", refreshFailed: true, title: "Unknown refresh step" }]);
+      throw new Error("Unknown steps: " + invalid.join(", "));
+    }
+  }
   const hasChanges = !only || only.has("changes");
   logStep(`refresh started${only ? ` (${[...only].join(", ")})` : ""}`);
 
@@ -59,24 +92,41 @@ const main = async () => {
   }
 
   const review = [];
+  const coverage = {};
   for (const [name, run] of steps) {
     if (only && !only.has(name)) continue;
-    if (process.env.CI && LOCAL_ONLY.has(name)) continue;
+    if (process.env.CI && LOCAL_ONLY.has(name) && !CI_COLLECTORS.has(name)) {
+      coverage[name] = "local-only";
+      if (only) logStep("Skipping local-only step in CI: " + name);
+      continue;
+    }
+    const startIndex = review.length;
     const startedStep = Date.now();
     try {
-      const result = await run();
+      const result =
+        name === "icons"
+          ? await run(
+              new Set(
+                review.filter((item) => item.step === "projects" && item.refreshFailed).map((item) => item.slug),
+              ),
+            )
+          : await run();
       if (Array.isArray(result)) review.push(...result);
       else if (result && Array.isArray(result.review)) review.push(...result.review);
     } catch (error) {
       logStep(`${name} failed: ${error.stack || error.message}`);
       review.push({
         kind: "source",
+        refreshFailed: true,
         title: `${name} step failed`,
         detail: error.message,
         url: "/",
       });
-      if (!only) process.exitCode = 1;
+      process.exitCode = 1;
     }
+    const reports = review.slice(startIndex);
+    for (const entry of reports) entry.step = name;
+    coverage[name] = reports.some((item) => item.refreshFailed) ? "degraded" : "completed";
     logStep(`${name} done in ${Date.now() - startedStep}ms`);
   }
 
@@ -93,7 +143,19 @@ const main = async () => {
     }
   }
 
-  await writeReview(review.filter((item) => item.kind !== "source"));
+  if (only && review.some((item) => item.refreshFailed)) process.exitCode = 1;
+  await writeReview(review);
+  if (!only) {
+    const pulse = await readJson("pulse").catch(() => null);
+    const sourceTimes = pulse?.sourceTimes || {};
+    await writeJsonIfChanged("refresh-health", {
+      attemptedAt: nowIso(),
+      coverage,
+      communityAt: sourceTimes.community || null,
+      forumAt: sourceTimes.gbatemp || null,
+      degraded: Boolean(process.exitCode || review.some((item) => item.refreshFailed)),
+    });
+  }
 
   /* Advance the baseline only after the changes step has consumed the diff.
      A `--only=community` run leaves it alone, so a later `--only=changes` can
@@ -105,7 +167,9 @@ const main = async () => {
   await recordRefresh({ only, failed: process.exitCode, review });
   logStep(`refresh finished in ${Date.now() - started}ms; ${review.length} review item(s)`);
   if (review.length) {
-    for (const item of review.slice(0, 12)) console.log(`  • [${item.kind}] ${item.title}${item.detail ? ` — ${item.detail}` : ""}`);
+    if (!process.env.CI)
+      for (const item of review.slice(0, 12))
+        console.log(`  • [${item.kind}] ${item.title}${item.detail ? ` — ${item.detail}` : ""}`);
   }
   if (!process.exitCode) logStep(`review written at ${nowIso()}`);
 };

@@ -14,19 +14,22 @@ Last audit: **41 endpoints · 36 cited in data · 33 cited and live · 2 gated �
 
 | Step | Reads | Writes | Primary sources |
 |---|---|---|---|
-| `projects` | GitHub / GitLab APIs | `projects.json` | repo metadata, releases, commits (tier 0) |
+| `projects` | GitHub / GitLab / Forgejo APIs | `projects.json` | repo metadata, releases, commits (tier 0) |
 | `downloads` | `projects.json` | `downloads.json` | daily download counts, not a source |
-| `firmware` | Nintendo support, yls8 | `firmware.json` | official update page (tier 0), yls8 reports (fallback) |
+| `firmware` | Nintendo support, yls8 | `firmware.json` | official update page (tier 0), yls8 reports (review only) |
 | `games` | Nintendo Life, Nintendo Everything, Wikipedia | `games.json` | full-game physical list (tier 1), key-card list (tier 1), best-sellers (tier 1) |
 | `physical` | same two lists | `physical.json` | as above |
 | `emulation` | Eglantine wiki | `games.json` PC lane | compatibility wiki (tier 1) |
-| `compat` | N Launcher + Kanso compatibility tables | `games.json` Switch lane, `compat.json` | maintainer tables (tier 0) |
-| `community` | r/switch2hacks, r/SwitchPirates2, r/SwitchHacks | `community.json` | community reports (tier 2) + thread bodies/replies, via local Chrome |
+| `compat` | N Launcher, Kanso and nx2-over-civ7 tables | `games.json` Switch lane, `compat.json` | maintainer tables (tier 0) |
+| `community` | r/switch2hacks, r/SwitchPirates2, r/SwitchHacks | `community.json` + `community-snapshot.json` | community reports (tier 2) + thread bodies/replies, via local Chrome/OAuth/CI opt-in; salted author hashes |
 | `gbatemp` | GBAtemp Switch 2 forum | `gbatemp.json` | forum thread index (tier 1), via local Chrome |
-| `discords` | Discord public invite API | `discords.json` | member/online pulse for 6 server rooms (tier 2) |
+| `gbatempRss` | GBAtemp Switch 2 forum RSS | `gbatemp.json` | public RSS bodies/links for discovery (tier 1), CI-safe |
+| `discords` | Discord public invite API | `discords.json` | member/online pulse + icon hashes for 6 server rooms (tier 2) |
+| `roomIcons` | Discord public CDN | `assets/rooms/auto-*`, `discords.json` | versioned local room icons; CDN fallback |
+| `discordMessages` | Discord bot API (opt-in channels) | `discord-messages.json` (private) | announcement excerpts in `pulse.json` |
 | `pulse` | `community.json`, `gbatemp.json`, `discords.json` | `pulse.json` | interpreted topics, hot threads, untracked tools, PC game signals, room counts (tier 2) |
-| `pcLane` | `pulse.json` PC signal, `projects.json` | `games.json` PC lane | fills an unknown PC lane only when a strong public report cluster exists (tier 2) |
-| `discoveries` | GitHub/GitLab links in community posts | `discoveries.json` + `projects.json` | new repos (tier 0 after verification) |
+| `pcLane` | `pulse.json` PC signal and existing game ratings | local review queue | reports flag possible changes and regressions (tier 2) |
+| `discoveries` | GitHub/GitLab links in community posts | `discoveries.json` | candidates for ownership and evidence review |
 | `art` | Nintendo Store search + product pages | `assets/games/*.jpg`, `art.json` | official box art (tier 1) |
 | `sources` | `sources.json` registry | `source-health.json` | probes every registered URL |
 | `changes` | previous snapshot | `changes.json` | diffs, not a source |
@@ -69,7 +72,7 @@ beside them.
   through `writeJsonIfChanged`, which hashes the document without `updatedAt`, so
   an unchanged run produces no commit.
 - **A step throws.** `all.mjs` catches per step, logs it, records a review item,
-  and continues. `refresh.yml` only opens an issue when the data diff is real.
+  and continues collecting. Unhandled step errors fail the run. The summary runs even if no data changed.
 - **A site is bot-gated.** `scripts/lib/browser.mjs` reads it through a local Chrome
   over CDP (port 9222, profile in `.cache/chrome`). Without a browser, the step
   keeps the stored window and logs one review item per run.
@@ -81,28 +84,12 @@ beside them.
 
 ## Known gaps
 
-1. **Switch lane is only as wide as the maintainer tables.** Two lists (N Launcher,
-   Kanso) cover ~70 tested titles; the rest of the index stays unverified. The
-   nx2-over-civ7 and nx2-flow test sets are the next adapters.
-2. **Reddit, GBAtemp, Discord are not uniform.** Reddit and GBAtemp are browser-gated and read through a local Chrome
-   over CDP (`.cache/chrome`). No sign-in is required: Reddit is read by scraping
-   the rendered `/new/` page (~250 posts per run) and GBAtemp reads public threads
-   directly. A signed-in profile additionally unlocks Reddit's JSON endpoint, which
-   is faster and includes post bodies. Both steps run locally only: the files are
-   gitignored and GitHub skips them. The interpreted `data/pulse.json` is public
-   and committed, so the site keeps the last good pulse; its `sourceTimes` fields
-   and the review queue show when it is stale. Recurring topics with no page are
-   listed as **blind spots** on the Scene page and opened as `signal` review items.
-3. **Physical lists have a single source each.** Both pages are scraped with a 6 h
-   cache; a layout change breaks parsing and only the last-good copy survives.
-4. **PC lane has one wiki plus community reports.** Eglantine is the tier-1
-   source. Recomp and community PC results are tier 2 and fill a lane only when
-   the pulse sees at least two working PC reports; a known tier-1 result is never
-   overwritten. The Ocarina of Time recomp was the first case.
-5. **The ban ledger is editorial.** It is not scraped; GBAtemp RSS could feed
-   discovery candidates.
-6. **`projects.json` hard-codes repos.** A moved repo silently 404s until the
-   audit is run.
+1. **Console coverage** depends on N Launcher, nx2-over-civ7 and Kanso. Conflicting rows prompt review. No new result is inferred from an empty table.
+2. **Social sources** have different coverage. Reddit can run locally or opt into CI with `CI_COLLECTORS=community` plus OAuth/cookie secrets, and cold runners fall back to a sanitized committed `community-snapshot.json`. GBAtemp RSS is ingested in CI; GBAtemp HTML stays local. A stale community window suppresses Trending after 72 hours. Discord provides invite metadata plus CDN room icons; opt-in announcement messages require a bot token and channel allowlist. The Git-tracked pulse and candidate records remain accessible to repository readers. They are excluded from the built site.
+3. **Game listings** depend on third-party physical lists. Key-card-only additions need edition matching. Digital releases can be missed. A new catalog page does not establish a compatibility result.
+4. **PC coverage** relies on the Eglantine wiki for automatic changes. Community reports identify review candidates. A historical community-only rating needs explicit confirmation or a maintainer result before display.
+5. **Ban reports and hardware milestones** remain editorial decisions.
+6. **Repository continuity** relies on the first accepted provider ID. Transfers and possible replacements require review. GitHub Actions may encounter rate limits. A blocked endpoint is distinct from an empty response.
 
 ## Adding a source
 

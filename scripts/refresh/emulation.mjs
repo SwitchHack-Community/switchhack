@@ -78,12 +78,14 @@ export const runEmulation = async () => {
   let wikiRows = [];
 
   try {
-    const { text } = await fetchText(WIKI_URL, {
+    const { text, status, stale } = await fetchText(WIKI_URL, {
       cacheKey: "eglantine-wiki",
       ttlMs: 2 * 60 * 60 * 1000,
       timeoutMs: 30000,
     });
+    if (status !== 200 || stale) throw new Error("Wiki unavailable or stale, HTTP " + status);
     wikiRows = parseWiki(text);
+    if (!wikiRows.length) throw new Error("No compatibility rows parsed");
     logStep(`emulation: parsed ${wikiRows.length} Eglantine wiki rows`);
   } catch (error) {
     review.push({
@@ -109,9 +111,14 @@ export const runEmulation = async () => {
       continue;
     }
 
+    if (game.releasedOn && (game.releasedOn > nowIso().slice(0,10) || row.date < game.releasedOn)) {
+      review.push({kind:"game",title:"Pre-release PC result: " + game.name, detail:"Confirm the retail build before applying this result."});
+      continue;
+    }
     const before = JSON.stringify(game.pcLane);
-    const reports = Number(game.pcLane.reports || 0);
-    const knownFps = row.fps || game.pcLane.best?.fps || "Unknown";
+    const sameBuild = game.pcLane.best?.project === "Eglantine" && game.pcLane.best.build === row.build;
+    const reports = sameBuild ? Number(game.pcLane.reports || 0) : 0;
+    const knownFps = row.fps || (sameBuild && game.pcLane.best?.fps) || "Unknown";
     const evidence = addEvidence(
       addEvidence(game.pcLane.evidence, {
         id: "eglantine-wiki",
@@ -145,17 +152,17 @@ export const runEmulation = async () => {
       state: row.state,
       best: {
         project: "Eglantine",
-        build: row.build || game.pcLane.best?.build || "unknown",
-        gpu: game.pcLane.best?.gpu || "Unknown",
+        build: row.build || "unknown",
+        gpu: (sameBuild && game.pcLane.best?.gpu) || "Unknown",
         fps: knownFps,
       },
       confidence: confidenceFor(reports),
       reports,
       summary:
-        game.pcLane.state === row.state
+        sameBuild && game.pcLane.state === row.state
           ? game.pcLane.summary
           : `${game.name} is ${row.state === "ingame" ? "in-game" : row.state} on Eglantine build ${row.build || "unknown"}.`,
-      notes: row.notes || game.pcLane.notes,
+      notes: row.notes || (sameBuild && game.pcLane.notes) || "Eglantine compatibility table.",
       evidence,
     };
     game.checkedAt = nowIso();

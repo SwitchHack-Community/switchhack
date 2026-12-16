@@ -11,15 +11,30 @@ const KEEP_DAYS = 35;
 export const runDownloads = async () => {
   const { projects } = await readJson("projects");
   const history = await readJson("downloads").catch(() => ({ days: {} }));
-  const checked = projects.map((project) => project.checkedAt).filter(Boolean).sort().at(-1);
-  const day = (checked || todayIso()).slice(0, 10);
+  const checked = projects
+    .map((project) => project.checkedAt)
+    .filter(Boolean)
+    .sort()
+    .at(-1);
+  const day = todayIso();
   const counts = Object.fromEntries(
-    projects.map((project) => [project.slug, { version: String(project.latest.version), downloads: Number(project.latest.downloads || 0) }])
+    projects.map((project) => {
+      const item = project.upstream || project.latest;
+      return [
+        project.slug,
+        {
+          version: item.version,
+          publishedOn: item.publishedOn,
+          releaseId: item.releaseId,
+          downloads: Number(item.downloads || 0),
+        },
+      ];
+    }),
   );
   const days = Object.fromEntries(
     Object.entries({ ...history.days, [day]: counts })
       .sort(([a], [b]) => a.localeCompare(b))
-      .slice(-KEEP_DAYS)
+      .slice(-KEEP_DAYS),
   );
   const changed = await writeJsonIfChanged("downloads", { updatedAt: checked || `${day}T00:00:00Z`, days });
   logStep(`downloads: ${Object.keys(days).length} day(s) kept${changed ? ", updated" : ""}`);

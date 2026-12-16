@@ -9,7 +9,7 @@ import { homePage } from "./pages/home.mjs";
 import { methodPage } from "./pages/method.mjs";
 import { headline, LABELS, shortName } from "./pages/parts.mjs";
 import { projectPage, scenePage } from "./pages/scene.mjs";
-import { selectBuiltGames } from "./lib/selection.mjs";
+import { needsPcReview, selectBuiltGames } from "./lib/selection.mjs";
 
 /* `npm run dev` passes --preview to show the parts that are still waiting on a real link or number. */
 const preview = process.argv.includes("--preview");
@@ -25,7 +25,11 @@ const DIST = join(ROOT, preview ? ".preview" : "dist");
 const ASSETS = join(ROOT, "assets");
 
 /* Raw research. Never copied into the public build. */
-const PRIVATE_DATA = new Set(["community.json", "gbatemp.json", "discords.json"]);
+const PRIVATE_DATA = new Set(["community.json", "gbatemp.json", "gbatemp-snapshot.json", "discords.json", "discord-messages.json", "discord-channels.json", "community-snapshot.json", "pulse.json", "discoveries.json"]);
+const PUBLIC_DATA = new Set([
+  "answer", "art", "bans", "compat", "downloads", "featured", "firmware", "meter",
+  "news", "physical", "projects", "readiness", "redirects", "refresh", "site", "source-health", "sources",
+].map(key => key + ".json"));
 
 const readJson = async (name) => JSON.parse(await readFile(join(DATA_DIR, `${name}.json`), "utf8"));
 const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, sourcesDoc, featuredDoc, redirects, news, artDoc, pulse] = await Promise.all([
@@ -33,6 +37,7 @@ const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, so
   readJson("art").catch(() => ({ items: [] })),
   readJson("pulse").catch(() => null),
 ]);
+const coverage = await readJson("refresh-health").catch(() => null);
 const refreshedAt = await readJson("refresh").then(data => data.refreshedAt ?? null).catch(() => null);
 const art = new Map((artDoc.items || []).map((item) => [item.slug, item]));
 
@@ -42,15 +47,32 @@ const downloads = await readJson("downloads").catch(() => null);
 /* The home progress bars. The timeline runs to the day the data was last checked. */
 const meter = readMeter(await readJson("meter"), firmwareDoc.releases, answer.checkedAt);
 
+// Preserve historical community findings in the source records. A legacy
+// auto-rating alone must not continue to serve as a tested PC result.
+const heldGames = new Set();
+for (const game of gamesDoc.games) {
+  const lane = game.pcLane;
+  if (!needsPcReview(lane)) continue;
+  heldGames.add(game.slug);
+  game.published = true;
+  game.pcLane = {
+    state:"unknown", pendingReview:true, best:{}, confidence:"unknown", reports:0,
+    summary:"Community-reported result awaiting independent confirmation.", notes:"Community reports await independent confirmation.",
+    evidence:[]
+  };
+}
 const { featured, games: gamesSorted } = selectBuiltGames(gamesDoc, featuredDoc);
 const builtSlugs = new Set(gamesSorted.map((game) => game.slug));
 const readiness = await readJson("readiness");
-const projectsSorted = projectsDoc.projects.map(project => ({ ...project, readiness: readiness[project.slug] })).sort(
+const projectsSorted = projectsDoc.projects.map(project => ({ ...project, latest: project.upstream || project.latest, readiness: readiness[project.slug] })).sort(
   (a, b) => b.score - a.score || b.momentum.lastCommit.localeCompare(a.momentum.lastCommit) || a.name.localeCompare(b.name)
 );
 /* Changes to games outside the built list have no page to point at. */
 const hasPage = ({ href = "" }) => !href.startsWith("/games/") || href === "/games/" || builtSlugs.has(href.split("/")[2]);
+// Never turn raw social text into an RSS, JSON or homepage headline.
 const changesSorted = changesDoc.entries
+  .filter(entry => !(/ PC lane is now /.test(entry.title) && entry.touches.some(t => heldGames.has(t.href.split("/")[2]))))
+  .filter(entry => entry.type !== "community" && !/^Community reports on |^Reddit signal /i.test(entry.title) && !/^Reddit signal /i.test(entry.diff))
   .filter((entry) => (entry.touches || []).every(hasPage))
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 const bansSorted = [...bansDoc.events].sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
@@ -72,6 +94,20 @@ const js = await readFile(join(ASSETS, "js", "site.js"), "utf8");
 const cssFile = `site.${sha(css)}.css`;
 const jsFile = `site.${sha(js)}.js`;
 
+// The topic may select an established project. Its headline, date and link
+// must come from that record, never from unreviewed post text.
+const observed = Date.parse(pulse?.sourceTimes?.community);
+const trending = pulse?.lead;
+const selected = trending?.match?.type === "project" && projectsSorted.find(p => p.slug === trending.match.slug);
+const age = Date.now() - observed;
+const sampleAge = Date.now() - Date.parse(trending?.sample?.date);
+const lead = selected && (!selected.discovered || selected.readiness?.reviewedOn) && !selected.repoStatus && !selected.archived &&
+  (selected.website || selected.repoUrl) && age >= 0 && age <= 72 * 3600000 &&
+  sampleAge >= 0 && sampleAge <= 30 * 86400000 && trending.mentions >= 2
+  ? {name: selected.name, mentions: trending.mentions, match: trending.match,
+     sample: {title: selected.name + " " + selected.latest.version + (selected.latest.prerelease ? " (preview)" : ""), date: selected.latest.publishedOn}}
+  : null;
+
 const ctx = {
   site,
   refreshedAt,
@@ -86,7 +122,7 @@ const ctx = {
   downloads,
   meter,
   bansSorted,
-  pulse,
+  pulse: {lead, discord: pulse?.discord},
   imageFor: (game) => art.get(game.slug)?.image || featured.get(game.slug)?.image || `/assets/games/${game.slug}.svg`,
   icons: new Map((await readdir(join(ASSETS, "projects"))).sort().filter((file) => /\.(png|jpg)$/.test(file)).map((file) => [file.slice(0, -4), file])),
   cssFile,
@@ -175,6 +211,8 @@ const statusJson = {
   headline: answer.headline,
   checkedAt: answer.checkedAt,
   refreshedAt,
+  revision: process.env.GITHUB_SHA || null,
+  coverage,
   url: `${site.origin}/`,
   builtAt,
 };
@@ -314,7 +352,9 @@ for (const folder of ["fonts", "games", "hero", "projects", "rooms"]) {
   await copy(join(ASSETS, folder), join(DIST, "assets", folder), (name) => !name.endsWith(".md") && !name.startsWith("."));
 }
 await cp(join(ASSETS, "og.png"), join(DIST, "og.png"));
-await copy(DATA_DIR, join(DIST, "data"), (name) => !name.startsWith(".") && !PRIVATE_DATA.has(name));
+await copy(DATA_DIR, join(DIST, "data"), name => name === "data" || (PUBLIC_DATA.has(name) && !PRIVATE_DATA.has(name)));
+await write("/data/games.json", JSON.stringify(gamesDoc, null, 2) + "\n");
+await write("/data/changes.json", JSON.stringify({updatedAt: changesDoc.updatedAt, entries:changesSorted}, null, 2) + "\n");
 
 console.log(`SwitchHack built at ${fmtDateTime(builtAt)}${preview ? " (preview)" : ""}`);
 console.log(`  ${pages.length} pages, ${moved.length} redirects, CSS ${(Buffer.byteLength(css) / 1024).toFixed(1)} KB, JS ${(Buffer.byteLength(js) / 1024).toFixed(1)} KB`);

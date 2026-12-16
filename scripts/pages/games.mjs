@@ -33,11 +33,12 @@ const capital = (text) => `${text[0].toUpperCase()}${text.slice(1)}`;
 const switchSummary = (game) => {
   const lane = game.switchLane;
   if (lane.state === "unverified") return "No public source confirms this yet.";
+  if (lane.state === "no" || lane.state === "partly") return lane.summary;
   return lane.summary.startsWith(`${game.name} is `) ? `Works with ${lane.method.replace(/ unknown$/, "")}.` : lane.summary;
 };
 const pcSummary = (game) => {
   const { state: value, summary } = game.pcLane;
-  if (value === "unknown") return "No public result yet.";
+  if (value === "unknown") return game.pcLane.pendingReview ? summary : "No public result yet.";
   return summary.startsWith(`${game.name} is `) ? capital(summary.slice(game.name.length + 4)) : summary;
 };
 
@@ -69,6 +70,12 @@ const switchCard = (game) => {
 
 const pcCard = (game) => {
   const lane = game.pcLane;
+  if (lane.pendingReview) {
+    return `<section class="cd" aria-labelledby="pc-title">
+    <h2 id="pc-title">On PC</h2>
+    <p class="sum">${esc(pcSummary(game))}</p>
+  </section>`;
+  }
   const tested = lane.state !== "unknown";
   const best = lane.best || {};
   const fps = /\d/.test(best.fps || "") && lane.reports >= 5;
@@ -106,7 +113,7 @@ export const gamePage = ({ changesSorted, imageFor }, game) => {
     </div>
   </header>
   <div class="two cards">${switchCard(game)}${pcCard(game)}</div>
-  ${news.length ? `<section class="low" aria-labelledby="news-title"><h2 id="news-title">What changed</h2><ul class="ls">${news.map((item) => row(item.date, item.title, item.detail)).join("")}</ul></section>` : ""}
+${news.length ? `<section class="low" aria-labelledby="news-title"><h2 id="news-title">What changed</h2><ul class="ls">${news.map((item) => row(item.date, item.title, item.detail)).join("")}</ul></section>` : ""}
   <section class="low" id="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2>${sourceList(evidence)}</section>
 </div>`;
 };

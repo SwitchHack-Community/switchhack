@@ -1,10 +1,5 @@
-import {
-  logStep,
-  readJson,
-  readPrevious,
-  todayIso,
-  writeJsonIfChanged,
-} from "../lib/refresh-utils.mjs";
+import { selectBuiltGames } from "../lib/selection.mjs";
+import { logStep, readJson, readPrevious, todayIso, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
 
 const byKey = (items, key) => new Map((items || []).map((item) => [item[key], item]));
 
@@ -20,7 +15,7 @@ const makeEntry = ({ type, title, diff, touches, evidence }) => ({
 });
 
 const add = (entries, seen, entry) => {
-  const key = `${entry.date}|${entry.type}|${entry.title}`;
+  const key = entry.eventId || `${entry.date}|${entry.type}|${entry.title}`;
   if (seen.has(key)) return;
   if (!entry.evidence.length) return;
   seen.add(key);
@@ -35,16 +30,16 @@ export const runChanges = async () => {
     bans: await readJson("bans"),
     physical: await readJson("physical").catch(() => ({ titles: [] })),
     changes: await readJson("changes"),
-    community: await readJson("community").catch(() => null),
   };
-  const previous = {
+  // The private snapshot seeds this once. After that, the comparison state and
+  // its News entries travel in the same write, even across two CI checkouts.
+  // Persist only the fields used by this diff. Never copy raw source records.
+  const previous = current.changes.comparison || {
     firmware: await readPrevious("firmware"),
     projects: await readPrevious("projects"),
     games: await readPrevious("games"),
     bans: await readPrevious("bans"),
     physical: await readPrevious("physical"),
-    changes: await readPrevious("changes"),
-    community: await readPrevious("community"),
   };
 
   if (!previous.firmware || !previous.projects || !previous.games || !previous.bans) {
@@ -53,7 +48,9 @@ export const runChanges = async () => {
   }
 
   const entries = [];
-  const seen = new Set((current.changes.entries || []).map((entry) => `${entry.date}|${entry.type}|${entry.title}`));
+  const seen = new Set(
+    (current.changes.entries || []).map((entry) => entry.eventId || `${entry.date}|${entry.type}|${entry.title}`),
+  );
 
   // Firmware
   const oldFirmware = byKey(previous.firmware.releases, "version");
@@ -71,51 +68,74 @@ export const runChanges = async () => {
           { label: "Answer", href: "/" },
         ],
         evidence: evidenceOf(release),
-      })
+      }),
     );
   }
 
   // Projects
   const oldProjects = byKey(previous.projects.projects, "slug");
+  // A durable cursor survives separate --only runs and a fresh runner.
+  const cursors = (current.changes.projectCursors ??= {});
   for (const project of current.projects.projects || []) {
     const old = oldProjects.get(project.slug);
-    if (!old) continue;
-    const versionChanged = old.latest?.version !== project.latest?.version;
-    const stageChanged = old.stage !== project.stage;
-    if (!versionChanged && !stageChanged) continue;
-    add(
-      entries,
-      seen,
-      makeEntry({
+    const latest = project.upstream || project.latest;
+    const cursor = cursors[project.slug];
+    // Initial discovery of an upstream tag is not a change to a community report.
+    const prior = project.upstream && !cursor?.upstream ? old?.upstream : cursor || old?.upstream || old?.latest;
+    const journal = project.releaseEvents || [];
+    const events = journal.filter((event) => event.seq > (cursor?.seq ?? 0));
+    const from = events.at(-1)?.version ?? prior?.version;
+    if (from && (from !== latest.version || (!events.length && prior.publishedOn !== latest.publishedOn))) {
+      events.push({ from, version: latest.version, kind: from === latest.version ? "reissue" : "release" });
+    }
+    const label = { release: "", rollback: "rollback to ", restored: "restored ", reissue: "republished " };
+    for (const event of events) {
+      const title = project.name + " " + label[event.kind] + event.version;
+      const entry = makeEntry({
         type: "project",
-        title: versionChanged ? `${project.name} ${project.latest.version}` : `${project.name} moved to ${project.stage}`,
-        diff: versionChanged
-          ? `Latest release ${old.latest?.version || "unknown"} → ${project.latest.version}; downloads ${project.latest.downloads}.`
-          : `Stage ${old.stage} → ${project.stage}; score ${old.score} → ${project.score}.`,
-        touches: [{ label: project.name, href: `/projects/${project.slug}/` }],
-        evidence: evidenceOf(project),
-      })
-    );
+        title,
+        diff: "Latest release " + event.from + " → " + event.version + ".",
+        touches: [{ label: project.name, href: "/projects/" + project.slug + "/" }],
+        evidence: project.evidence.find((e) => e.kind === "release") || evidenceOf(project),
+      });
+      if (event.seq) entry.eventId = project.slug + ":" + event.seq;
+      add(entries, seen, entry);
+    }
+    if (old && old.stage !== project.stage)
+      add(
+        entries,
+        seen,
+        makeEntry({
+          type: "project",
+          title: project.name + " moved to " + project.stage,
+          diff: "Stage " + old.stage + " → " + project.stage + ".",
+          touches: [{ label: project.name, href: "/projects/" + project.slug + "/" }],
+          evidence: evidenceOf(project),
+        }),
+      );
+    cursors[project.slug] = {
+      version: latest.version,
+      publishedOn: latest.publishedOn,
+      seq: journal.at(-1)?.seq ?? 0,
+      upstream: Boolean(project.upstream),
+    };
   }
 
   // Games
   const oldGames = byKey(previous.games.games, "slug");
-  const newGames = (current.games.games || []).filter((game) => !oldGames.has(game.slug));
-  if (newGames.length) {
-    const first = newGames[0];
+  const { games: listed } = selectBuiltGames(current.games, await readJson("featured"));
+  const oldPages = new Set(previous.pages || oldGames.keys());
+  for (const game of listed.filter((game) => !oldPages.has(game.slug))) {
     add(
       entries,
       seen,
       makeEntry({
         type: "game",
-        title: `${newGames.length} game page${newGames.length === 1 ? "" : "s"} added`,
-        diff: `New indexed pages include ${newGames
-          .slice(0, 3)
-          .map((game) => game.name)
-          .join(", ")}${newGames.length > 3 ? ` and ${newGames.length - 3} more` : ""}. Unverified lanes stay marked unknown.`,
-        touches: [{ label: "Games", href: "/games/" }],
-        evidence: evidenceOf(first.physical) || evidenceOf(first.pcLane) || evidenceOf(first.switchLane),
-      })
+        title: game.name + " game page added",
+        diff: "Newly indexed title. Check individual results for compatibility.",
+        touches: [{ label: game.name, href: "/games/" + game.slug + "/" }],
+        evidence: evidenceOf(game.physical) || evidenceOf(game.pcLane) || evidenceOf(game.switchLane),
+      }),
     );
   }
 
@@ -132,7 +152,7 @@ export const runChanges = async () => {
           diff: `PC state ${old.pcLane?.state || "unknown"} → ${game.pcLane.state} on ${game.pcLane.best?.project || "unknown"} ${game.pcLane.best?.build || ""}.`,
           touches: [{ label: game.name, href: `/games/${game.slug}/` }],
           evidence: evidenceOf(game.pcLane),
-        })
+        }),
       );
     }
     if (old.switchLane?.state !== game.switchLane?.state) {
@@ -145,7 +165,7 @@ export const runChanges = async () => {
           diff: `Switch state ${old.switchLane?.state || "unknown"} → ${game.switchLane.state}.`,
           touches: [{ label: game.name, href: `/games/${game.slug}/` }],
           evidence: evidenceOf(game.switchLane),
-        })
+        }),
       );
     }
     if (old.physical?.format !== game.physical?.format) {
@@ -158,13 +178,13 @@ export const runChanges = async () => {
           diff: `Format ${old.physical?.format || "unknown"} → ${game.physical.format}.`,
           touches: [{ label: game.name, href: `/games/${game.slug}/` }],
           evidence: evidenceOf(game.physical),
-        })
+        }),
       );
     }
   }
 
   // Physical index
-  const oldPhysical = byKey((previous.physical?.titles || []), "slug");
+  const oldPhysical = byKey(previous.physical?.titles || [], "slug");
   const newPhysical = (current.physical.titles || []).filter((title) => !oldPhysical.has(title.slug));
   if (newPhysical.length) {
     add(
@@ -176,7 +196,7 @@ export const runChanges = async () => {
         diff: `The physical index now covers ${current.physical.titles.length} titles.`,
         touches: [{ label: "Physical", href: "/physical/" }],
         evidence: evidenceOf(newPhysical[0]),
-      })
+      }),
     );
   }
 
@@ -193,49 +213,31 @@ export const runChanges = async () => {
         diff: event.summary,
         touches: [{ label: "Bans", href: "/bans/" }],
         evidence: evidenceOf(event),
-      })
+      }),
     );
   }
 
-  // Community (Reddit) signal flips, for every game that has a row here. The
-  // build drops entries whose page is not generated, so a non-featured game that
-  // already has a page still gets its update. The post is the evidence.
-  if (current.community && previous.community) {
-    const knownSlugs = new Set((current.games.games || []).map((game) => game.slug));
-    const oldSignals = new Map((previous.community.games || []).map((game) => [game.slug, game.signal]));
-    for (const game of current.community.games || []) {
-      if (!knownSlugs.has(game.slug)) continue;
-      const before = oldSignals.get(game.slug);
-      if (!before || before === game.signal) continue;
-      const sample = (game.samples || [])[0];
-      add(
-        entries,
-        seen,
-        makeEntry({
-          type: "game",
-          title: `Community reports on ${game.name} are now ${game.signal}`,
-          diff: `Reddit signal ${before} → ${game.signal} across ${game.mentions} mention${game.mentions === 1 ? "" : "s"} in 30 days${sample ? `; latest thread “${sample.title}”` : ""}.`,
-          touches: [{ label: game.name, href: `/games/${game.slug}/` }],
-          evidence: sample
-            ? {
-                id: sample.id,
-                tier: 2,
-                name: `r/${sample.subreddit || "switch2hacks"} thread`,
-                url: sample.url,
-                kind: "report",
-                observedOn: sample.createdAt.slice(0, 10),
-              }
-            : null,
-        })
-      );
-    }
-  }
-
+  // Unverified community signals stay in the review pipeline.
   if (entries.length) {
     current.changes.entries = [...entries, ...(current.changes.entries || [])];
     current.changes.updatedAt = new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
-    await writeJsonIfChanged("changes", current.changes);
   }
+  current.changes.comparison = {
+    firmware: { releases: current.firmware.releases.map(({ version }) => ({ version })) },
+    projects: { projects: current.projects.projects.map(({ slug, stage }) => ({ slug, stage })) },
+    games: {
+      games: current.games.games.map(({ slug, pcLane, switchLane, physical }) => ({
+        slug,
+        pcLane: { state: pcLane.state },
+        switchLane: { state: switchLane.state },
+        physical: { format: physical.format },
+      })),
+    },
+    pages: listed.map((game) => game.slug),
+    physical: { titles: current.physical.titles.map(({ slug }) => ({ slug })) },
+    bans: { events: current.bans.events.map(({ id }) => ({ id })) },
+  };
+  await writeJsonIfChanged("changes", current.changes);
 
   logStep(`changes: ${entries.length} new entries`);
   return entries.map((entry) => ({

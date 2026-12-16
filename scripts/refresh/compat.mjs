@@ -1,14 +1,20 @@
-import { addEvidence, fetchText, logStep, normalizeTitle, nowIso, readJson, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
+import {
+  addEvidence,
+  fetchText,
+  logStep,
+  normalizeTitle,
+  nowIso,
+  readJson,
+  writeJsonIfChanged,
+} from "../lib/refresh-utils.mjs";
 
 /**
  * Maintainer compatibility tables → data/compat.json (+ games.json verdicts).
  *
  * Each source is a hand-maintained list in a project repo: a tier-0 claim by the
  * people who actually boot the games. Tables disagree because they test
- * different loaders on different hosts, so the merge is deliberately generous:
- *
- *   any “working” → yes · else any “partly/ingame” → partly · else any “broken” → no
- *
+ * different loaders on different hosts. Keep the last result and request
+ * review when labelled sources disagree.
  * Only labelled rows are applied. A title with no row keeps its verdict.
  */
 
@@ -54,8 +60,8 @@ const SWITCH_STATE = [
   [/^in-?game$/i, "partly"],
   [/^menus?$/i, "partly"],
   [/^boots?$/i, "partly"],
-  [/^partly|^partially|^issues|^broken$/i, "partly"],
-  [/^not working|^doesn'?t work|^no$/i, "no"],
+  [/^partly|^partially|^issues/i, "partly"],
+  [/^broken$|^not working|^doesn'?t work|^no$/i, "no"],
   [/^untested|^not tested|^unknown$/i, "unverified"],
 ];
 
@@ -100,7 +106,9 @@ const SOURCES = [
     releases: "https://github.com/superzeldalink/nx2-over-civ7/releases",
     parse: (markdown) =>
       tableRows(markdown)
-        .filter(({ cells }) => cells.length >= 4 && !isHeader(cells[0]) && /\d{4}\s*[0-9a-f]{4,}/i.test(cells[1] || ""))
+        .filter(
+          ({ cells }) => cells.length >= 4 && !isHeader(cells[0]) && /\d{4}\s*[0-9a-f]{4,}/i.test(cells[1] || ""),
+        )
         .map(({ cells }) => ({
           title: plain(cells[0]),
           lane: "switch2",
@@ -156,6 +164,7 @@ export const runCompat = async () => {
   const now = nowIso();
   const today = now.slice(0, 10);
 
+  const prior = await readJson("compat");
   const sourceDocs = [];
   const rows = [];
 
@@ -169,26 +178,69 @@ export const runCompat = async () => {
         timeoutMs: 30000,
       });
       status = response.status;
-      if (status >= 400) throw new Error(`HTTP ${status}`);
+      if (status !== 200 || response.stale) throw new Error(`HTTP ${status}`);
       parsed = source.parse(response.text, "").filter((row) => row.title && row.status);
       logStep(`compat: ${parsed.length} rows from ${source.name}`);
     } catch (error) {
-      review.push({ kind: "source", refreshFailed: true, title: `${source.name} failed`, detail: error.message, url: source.url });
+      review.push({
+        kind: "source",
+        refreshFailed: true,
+        title: `${source.name} failed`,
+        detail: error.message,
+        url: source.url,
+      });
     }
     const rowsForSource = parsed
       .map((row) => ({ ...row, state: stateFor(row.status), source: source.id }))
       .filter((row) => row.state !== "unverified" || /not tested|untested/i.test(row.status));
+    if (!rowsForSource.length) {
+      if (status === 200)
+        review.push({ kind: "source", refreshFailed: true, title: source.name + " has no usable rows" });
+      // Retain the last good rows, including contrary evidence during an outage.
+      rowsForSource.push(
+        ...prior.rows.filter((row) => row.source === source.id).map((row) => ({ ...row, stale: true })),
+      );
+    }
     rows.push(...rowsForSource);
-    sourceDocs.push({ id: source.id, name: source.name, url: source.url, repo: source.repo, tier: 0, status, rows: rowsForSource.length });
+    sourceDocs.push({
+      id: source.id,
+      name: source.name,
+      url: source.url,
+      repo: source.repo,
+      tier: 0,
+      status,
+      rows: rowsForSource.length,
+    });
   }
 
   const evidenceFor = (sourceId) => {
     const source = SOURCES.find((item) => item.id === sourceId);
     if (!source) return [];
     return [
-      { id: `${source.id}-compat-list`, tier: 0, name: `${source.name} (maintainer table)`, url: source.url, kind: "repo", observedOn: today },
-      { id: `${source.id}-repo`, tier: 0, name: `${source.name.split(" compatibility")[0]} repository`, url: source.repo, kind: "repo", observedOn: today },
-      { id: `${source.id}-releases`, tier: 0, name: `${source.name.split(" compatibility")[0]} releases`, url: source.releases, kind: "release", observedOn: today },
+      {
+        id: `${source.id}-compat-list`,
+        tier: 0,
+        name: `${source.name} (maintainer table)`,
+        url: source.url,
+        kind: "repo",
+        observedOn: today,
+      },
+      {
+        id: `${source.id}-repo`,
+        tier: 0,
+        name: `${source.name.split(" compatibility")[0]} repository`,
+        url: source.repo,
+        kind: "repo",
+        observedOn: today,
+      },
+      {
+        id: `${source.id}-releases`,
+        tier: 0,
+        name: `${source.name.split(" compatibility")[0]} releases`,
+        url: source.releases,
+        kind: "release",
+        observedOn: today,
+      },
     ];
   };
 
@@ -204,15 +256,56 @@ export const runCompat = async () => {
     const usable = own.filter((row) => !(row.lane === "switch1" && /switch 2 edition/i.test(game.name)));
     if (!usable.length) continue;
 
-    const state = mergeState(usable.map((row) => row.state));
+    if (game.releasedOn && game.releasedOn > today) {
+      review.push({
+        kind: "game",
+        title: "Pre-release console result: " + game.name,
+        detail: "Confirm the edition and retail build before publishing.",
+      });
+      continue;
+    }
+    const labelled = usable.filter((row) => row.state !== "unverified");
+    if (new Set(labelled.map((row) => row.state)).size > 1) {
+      review.push({
+        kind: "game",
+        title: "Compatibility conflict: " + game.name,
+        detail: labelled.map((row) => row.source + " " + row.version + " " + row.state).join(", "),
+      });
+      // A conflict must not flip the verdict. A new version of the same
+      // source can still update the existing method when its result agrees.
+      const lane = game.switchLane;
+      const matching = labelled.find(
+        (row) =>
+          !row.stale &&
+          row.version &&
+          row.state === lane?.state &&
+          lane.method?.startsWith(SOURCES.find((source) => source.id === row.source).short + " "),
+      );
+      if (matching) {
+        const name = SOURCES.find((source) => source.id === matching.source).short;
+        const method = name + " " + matching.version;
+        if (lane.method !== method) {
+          lane.summary = lane.summary.replace(lane.method, method);
+          lane.method = method;
+          changed = true;
+        }
+      }
+      continue;
+    }
+    const active = labelled.filter((row) => !row.stale);
+    if (!active.length) continue;
+    const state = mergeState(active.map((row) => row.state));
     if (state === "unverified") continue;
-    const best = usable.slice().sort((a, b) => RANK[b.state] - RANK[a.state])[0];
+    const best = active.slice().sort((a, b) => RANK[b.state] - RANK[a.state])[0];
     const before = game.switchLane?.state;
-    if (before === state) {
+    const source = SOURCES.find((item) => item.id === best.source);
+    const method = (source.short + " " + (best.version || "unknown")).trim();
+    if (before === state && (game.switchLane.method === method || !best.version)) {
       // Still refresh evidence, so the source stays visible on the page.
       const lane = game.switchLane || {};
       let evidence = lane.evidence || [];
-      for (const row of usable) for (const entry of evidenceFor(row.source)) evidence = addEvidence(evidence, entry);
+      for (const row of active)
+        for (const entry of evidenceFor(row.source)) evidence = addEvidence(evidence, entry);
       if (JSON.stringify(evidence) !== JSON.stringify(lane.evidence)) {
         game.switchLane = { ...lane, evidence };
         changed = true;
@@ -223,20 +316,30 @@ export const runCompat = async () => {
     const lane = game.switchLane || {};
     const placeholder = /not verified yet|needs a public source/i.test(`${lane.summary || ""} ${lane.notes || ""}`);
     let evidence = lane.evidence || [];
-    for (const row of usable) for (const entry of evidenceFor(row.source)) evidence = addEvidence(evidence, entry);
-    const source = SOURCES.find((item) => item.id === best.source);
+    for (const row of active) for (const entry of evidenceFor(row.source)) evidence = addEvidence(evidence, entry);
 
     game.switchLane = {
       ...lane,
       state,
-      method: `${source?.short || "Maintainer table"} ${best.version || "unknown"}`.trim(),
-      summary: placeholder || before !== state ? `${game.name} is ${best.status.toLowerCase()} on ${source?.short || "the maintainer list"} ${best.version || "unknown"}.` : lane.summary,
+      method,
+      summary:
+        placeholder || before !== state || method !== lane.method
+          ? `${game.name} is ${best.status.toLowerCase()} on ${source?.short || "the maintainer list"} ${best.version || "unknown"}.`
+          : lane.summary,
       notes: best.notes || lane.notes,
       evidence,
     };
     game.checkedAt = now;
     changed = true;
-    applied.push({ title: game.name, slug: game.slug, from: before, to: state, source: best.source, version: best.version });
+    if (before === state) continue;
+    applied.push({
+      title: game.name,
+      slug: game.slug,
+      from: before,
+      to: state,
+      source: best.source,
+      version: best.version,
+    });
     review.push({
       kind: "game",
       title: `${game.name}: Switch lane ${before} → ${state}`,
@@ -259,12 +362,14 @@ export const runCompat = async () => {
     rows,
   };
 
-  await writeJsonIfChanged("compat", doc);
+  if (rows.some((row) => !row.stale)) await writeJsonIfChanged("compat", doc);
   if (changed) {
     gamesDoc.updatedAt = now;
     await writeJsonIfChanged("games", gamesDoc);
   }
 
-  logStep(`compat: ${rows.length} rows from ${sourceDocs.length} lists, ${applied.length} verdict changes, ${rows.length ? "" : "no rows "}(${sourceDocs.map((item) => `${item.id}:${item.rows}`).join(", ")})`);
+  logStep(
+    `compat: ${rows.length} rows from ${sourceDocs.length} lists, ${applied.length} verdict changes, ${rows.length ? "" : "no rows "}(${sourceDocs.map((item) => `${item.id}:${item.rows}`).join(", ")})`,
+  );
   return review;
 };

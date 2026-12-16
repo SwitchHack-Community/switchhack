@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { evaluate, fetchAllInPage, fetchJsonInPage, withTab } from "../lib/browser.mjs";
@@ -59,6 +60,17 @@ const PC_RE =
 
 const pageUrl = (id, sub) => `https://www.reddit.com/r/${sub}/comments/${String(id).replace(/^t3_/, "")}/`;
 
+/* A stable, salted hash keeps author-independence checks possible without
+   storing usernames in any committed snapshot or public build. */
+export const hashAuthor = (author) => {
+  const value = String(author || "").trim().toLowerCase();
+  if (!value || value === "[deleted]") return null;
+  return createHash("sha256")
+    .update(`${process.env.COMMUNITY_HASH_SALT || "switchhack-community"}:${value}`)
+    .digest("hex")
+    .slice(0, 16);
+};
+
 const normalizePost = (raw, subreddit) => {
   if (!raw) return null;
   const subName =
@@ -75,9 +87,15 @@ const normalizePost = (raw, subreddit) => {
   const title = String(raw.title || "").replace(/\s+/g, " ").trim();
   if (!title) return null;
   const permalink = raw.permalink || raw.url || "";
+  const author = raw.author ? String(raw.author).replace(/^\/?u\//i, "").trim() || null : null;
   return {
     id,
     title,
+    author,
+    authorHash: raw.authorHash || hashAuthor(author),
+    // Keep the destination separate from the discussion permalink.
+    externalUrl: String(raw.url_overridden_by_dest || raw.externalUrl || raw.url || "")
+      .match(/^https:\/\/(?:www\.)?(?:github|gitlab)\.com\/[\w.-]+\/[\w.-]+/i)?.[0] || null,
     body: String(raw.body || raw.selftext || "").replace(/\s+/g, " ").trim().slice(0, 4000),
     url: /^https?:\/\//.test(permalink) ? permalink.split("?")[0] : pageUrl(id, subName || "switch2hacks"),
     subreddit: subName,
@@ -133,7 +151,7 @@ const fetchBrowser = async (sub) => {
   const json = await fetchJsonInPage(
     `https://www.reddit.com/r/${sub}/`,
     `/r/${sub}/new.json?limit=100&raw_json=1`,
-    { launch: !process.env.CI, waitMs: 800, timeoutMs: 30000 }
+    { launch: true, waitMs: 800, timeoutMs: 30000 }
   );
   const posts = listingToPosts(json, sub);
   if (!posts.length) throw new Error("Reddit browser listing returned no posts");
@@ -163,6 +181,7 @@ const scrapeBrowser = async (sub) => {
                   id,
                   ts: node.getAttribute("created-timestamp"),
                   title: node.getAttribute("post-title"),
+                  author: node.getAttribute("author") || node.getAttribute("data-author"),
                   score: Number(node.getAttribute("score") || 0),
                   comments: Number(node.getAttribute("comment-count") || 0),
                   permalink: node.getAttribute("permalink"),
@@ -184,13 +203,14 @@ const scrapeBrowser = async (sub) => {
       const json = await evaluate(send, "JSON.stringify(Object.values(window.__S2 || {}))");
       return JSON.parse(json || "[]");
     },
-    { launch: !process.env.CI, waitMs: 2000, timeoutMs: 60000 }
+    { launch: true, waitMs: 2000, timeoutMs: 60000 }
   );
   return raw
     .map((post) =>
       normalizePost({
         id: String(post.id || "").replace(/^t3_/, ""),
         title: post.title,
+        author: post.author,
         body: "",
         permalink: post.permalink,
         createdAt: post.ts,
@@ -277,6 +297,10 @@ const classify = (texts) => {
   let works = 0;
   let issues = 0;
   for (const snippet of texts) {
+    if (/\b(?:does not|doesn['’]?t|won['’]?t|cannot|can['’]?t|not|never)\s+(?:work|run|boot|launch|play)|\bunplayable\b|\b(?:[0-9]|1[0-9]|2[0-3])\s*fps\b/i.test(snippet)) {
+      issues += 1;
+      continue;
+    }
     if (WORKS_RE.test(snippet)) works += 1;
     if (ISSUES_RE.test(snippet)) issues += 1;
   }
@@ -326,7 +350,7 @@ const scrapeThread = async (id, sub) => {
       );
       return JSON.parse(json || "{}");
     },
-    { launch: !process.env.CI, waitMs: 2500, timeoutMs: 30000 }
+    { launch: true, waitMs: 2500, timeoutMs: 30000 }
   );
 };
 
@@ -345,7 +369,7 @@ const enrichWithComments = async (posts, index) => {
     results = await fetchAllInPage(
       `https://www.reddit.com/r/${candidates[0].subreddit || "switch2hacks"}/`,
       candidates.map((post) => `/r/${post.subreddit || "switch2hacks"}/comments/${post.id}.json?limit=30&raw_json=1`),
-      { launch: !process.env.CI, waitMs: 600, timeoutMs: 60000, delayMs: 1200 }
+      { launch: true, waitMs: 600, timeoutMs: 60000, delayMs: 1200 }
     );
   } catch (error) {
     logStep(`community: comment enrichment skipped (${error.message})`);
@@ -400,11 +424,15 @@ const enrichWithComments = async (posts, index) => {
 /* ------------------------------------------------------------------ */
 
 export const runReddit = async () => {
-  const [gamesDoc, projectsDoc, previous] = await Promise.all([
+  const [gamesDoc, projectsDoc, rawPrevious, snapshot] = await Promise.all([
     readJson("games"),
     readJson("projects"),
     readJson("community").catch(() => ({ posts: [] })),
+    process.env.USE_COMMUNITY_SNAPSHOT === "1"
+      ? readJson("community-snapshot").catch(() => null)
+      : Promise.resolve(null),
   ]);
+  const previous = rawPrevious?.posts?.length ? rawPrevious : snapshot || rawPrevious || { posts: [] };
   const review = [];
   const now = nowIso();
   const since = Date.now() - WINDOW_DAYS * 86400000;
@@ -505,7 +533,7 @@ export const runReddit = async () => {
       const discussion =
         via === "title" && post.depth === "full" ? (post.topReplies || []).map((reply) => reply.body).join(" ").slice(0, 800) : "";
       const snippets = [via === "title" ? post.title : "", bodySnippet, discussion].filter(Boolean);
-      const verdict = isQuestion && !post.body && !(post.topReplies || []).length ? "asked" : classify(snippets);
+      const verdict = isQuestion ? "asked" : classify(snippets);
 
       /* The same post can describe the console lane or the PC lane. Keep a
          separate count for PC/recomp/emulator language so a PC verdict can be
@@ -620,6 +648,8 @@ export const runReddit = async () => {
 
   const doc = {
     updatedAt: now,
+    collectedAt: loaded.every(item => item.transport !== "none" && item.transport !== "capture")
+      ? now : previous.collectedAt || previous.updatedAt || null,
     subreddit: SUBREDDITS[0].name,
     url: `https://www.reddit.com/r/${SUBREDDITS[0].name}/`,
     subreddits: loaded.map((item) => ({
@@ -678,6 +708,18 @@ export const runReddit = async () => {
   }
 
   const wrote = await writeJsonIfChanged("community", doc);
+  /* Sanitized, committable snapshot: same rolling window without raw usernames. */
+  const snapshotDoc = {
+    updatedAt: doc.updatedAt,
+    collectedAt: doc.collectedAt,
+    subreddits: doc.subreddits,
+    transport: doc.transport,
+    coverage: doc.coverage,
+    windowDays: doc.windowDays,
+    summary: doc.summary,
+    posts: doc.posts.map(({ author, ...post }) => ({ ...post, authorHash: post.authorHash || hashAuthor(author) })),
+  };
+  await writeJsonIfChanged("community-snapshot", snapshotDoc);
   logStep(
     `community: ${posts.length} posts (${doc.coverage.from?.slice(0, 10) || "—"} → ${doc.coverage.to?.slice(0, 10) || "—"}) via ${transport}; ` +
       `${gameSignals.length} games, ${tools.length} tools${wrote ? "" : " (unchanged)"}`

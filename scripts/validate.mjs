@@ -37,7 +37,7 @@ if (errors.length) {
    ------------------------------------------------------------------------- */
 
 const isObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
-const isDate = (value) => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(`${value}T00:00:00Z`));
+const isDate = (value) => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().startsWith(value);
 const isDateTime = (value) => typeof value === "string" && !Number.isNaN(Date.parse(value));
 const isText = (value) => typeof value === "string" && value.trim().length > 0;
 const isNumber = (value) => typeof value === "number" && Number.isFinite(value);
@@ -148,6 +148,13 @@ else
     checkEnum(release.state, STATES, where, "state");
     checkEvidence(release.evidence, `${where}`);
   });
+if (isArray(firmware.releases)) {
+  const versions = new Set();
+  for (const row of firmware.releases) {
+    if (!/^\d+\.\d+\.\d+$/.test(row.version) || versions.has(row.version)) fail("Invalid or repeated firmware version " + row.version);
+    versions.add(row.version);
+  }
+}
 if (isArray(firmware.releases) && !firmware.releases.some((release) => release.version === answer.bestFirmware))
   fail("answer.bestFirmware does not match any firmware row");
 
@@ -190,6 +197,11 @@ else {
     }
     if (!isArray(project.unlocks) || project.unlocks.length === 0) fail(`${where}: unlocks must be a non-empty array`);
     if (!isArray(project.blockers)) fail(`${where}: blockers must be an array`);
+    for (const item of [project.upstream, project.previewRelease].filter(Boolean)) {
+      if (!isText(item.version) || !isDate(item.publishedOn) || !Number.isSafeInteger(item.downloads) || item.downloads < 0) {
+        fail(where + ": invalid upstream release");
+      }
+    }
     if (!isDateTime(project.checkedAt)) fail(`${where}: checkedAt is not a parseable timestamp`);
     if (!isDateTime(project.momentum?.lastCommit)) fail(`${where}: momentum.lastCommit is not a parseable timestamp`);
     if (!isDate(project.latest?.publishedOn)) fail(`${where}: latest.publishedOn is not a parseable date`);
@@ -236,6 +248,9 @@ else {
     checkEvidence(sw?.evidence, `${where}.switchLane`);
 
     const pc = game.pcLane;
+    if (pc.reviewedOn !== undefined && (!isDate(pc.reviewedOn) || pc.reviewedOn > new Date().toISOString().slice(0,10))) {
+      fail(where + ": invalid PC review date");
+    }
     ["state", "best", "confidence", "reports", "summary", "notes", "evidence"].forEach((field) =>
       requireField(pc, field, `${where}.pcLane`)
     );
@@ -360,8 +375,8 @@ if (!isArray(discords.servers)) fail("discords.servers must be an array");
 else
   discords.servers.forEach((server, index) => {
     const where = `discords.servers[${index}]`;
-    ["name", "code", "invite"].forEach((field) => requireField(server, field, where));
-    if (isText(server.invite) && !server.invite.startsWith("https://discord.gg/")) fail(`${where}: invite must be a discord.gg URL`);
+    ["name", "code"].forEach((field) => requireField(server, field, where));
+    if (server.invite !== null && (!isText(server.invite) || server.invite !== "https://discord.gg/" + server.code)) fail(`${where}: invite must be a discord.gg URL`);
     if (server.members !== undefined && !isNumber(server.members)) fail(`${where}: members must be a number`);
     if (server.online !== undefined && !isNumber(server.online)) fail(`${where}: online must be a number`);
   });

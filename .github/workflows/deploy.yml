@@ -38,6 +38,9 @@ jobs:
       - name: Check internal links
         run: npm run check:links
 
+      - name: Run regression tests
+        run: node --test tests/*.test.mjs
+
       - name: Add custom domain file
         run: echo "switchhack.com" > dist/CNAME
 
@@ -64,3 +67,6 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Wait for the expected revision on the public domain
+        run: node scripts/check-published.mjs --revision

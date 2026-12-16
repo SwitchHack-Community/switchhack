@@ -109,14 +109,30 @@ export const runGbatemp = async () => {
     }
   }
 
+  if (!fetched.length) return [{kind:"source", refreshFailed:true, title:"Empty GBAtemp index", url:FORUM}];
   const byId = new Map();
-  for (const thread of [...fetched, ...(previous.threads || [])]) {
-    if (!thread?.id || byId.has(thread.id)) continue;
+  for (const thread of previous.threads || []) {
+    if (!thread?.id) continue;
+    byId.set(String(thread.id), thread);
+  }
+  for (const thread of fetched) {
+    if (!thread?.id) continue;
+    const old = byId.get(String(thread.id));
     const stamp = thread.lastPostAt || thread.startedAt;
     if (stamp && Date.parse(stamp) < since) continue;
-    byId.set(thread.id, thread);
+    byId.set(String(thread.id), {
+      ...old,
+      ...thread,
+      body: thread.body || old?.body || "",
+      links: [...new Set([...(old?.links || []), ...(thread.links || [])])],
+      guid: thread.guid || old?.guid || null,
+    });
   }
   const threads = [...byId.values()]
+    .filter((thread) => {
+      const stamp = thread.lastPostAt || thread.startedAt;
+      return !stamp || Date.parse(stamp) >= since;
+    })
     .sort((a, b) => String(b.lastPostAt || "").localeCompare(String(a.lastPostAt || "")))
     .slice(0, MAX_THREADS);
 

@@ -16,9 +16,8 @@ import { GAME_ALIASES } from "../lib/aliases.mjs";
  *   3. What is the forum watching, and what are the public Discord rooms doing?
  *   4. What should a human look at next?
  *
- * The output is public (titles and links are already public) and is committed,
- * so the build on GitHub can render the last good pulse even when its own run
- * could not reach Reddit or GBAtemp.
+ * The derived file stays in Git. Only approved project facts and room
+ * metadata render on the site. Raw topic text is excluded from dist/.
  */
 
 const WINDOW_DAYS = 30;
@@ -331,7 +330,7 @@ const buildPcGames = (community) =>
 
 /* ------------------------------------------------------------------ discord */
 
-const buildDiscord = (discords) => {
+const buildDiscord = (discords, messages = null) => {
   if (!discords?.servers?.length) return null;
   const rooms = [...discords.servers]
     .filter((server) => server && server.name)
@@ -352,12 +351,27 @@ const buildDiscord = (discords) => {
       };
     })
     .sort((a, b) => b.members - a.members);
+  const announcements = (messages?.messages || [])
+    .filter((message) => message && !message.missingAt && message.content)
+    .slice()
+    .sort((a, b) => String(b.createdAt || "").localeCompare(String(a.createdAt || "")))
+    .slice(0, 12)
+    .map((message) => ({
+      server: message.server || "Discord",
+      text: String(message.content).slice(0, 240),
+      url: message.guildId
+        ? `https://discord.com/channels/${message.guildId}/${message.channelId}/${message.id}`
+        : null,
+      date: String(message.createdAt || "").slice(0, 10),
+      editedAt: message.editedAt || null,
+    }));
   return {
     updatedAt: discords.updatedAt || null,
     servers: rooms.length,
     members: rooms.reduce((sum, room) => sum + room.members, 0),
     online: rooms.reduce((sum, room) => sum + room.online, 0),
     rooms,
+    announcements,
   };
 };
 
@@ -423,15 +437,20 @@ const blindSpotsOf = (topics, tools) => {
 export const runPulse = async () => {
   const now = nowIso();
   const previous = await readJson("pulse").catch(() => null);
-  const [community, gbatemp, discords, gamesDoc, featuredDoc, projectsDoc] = await Promise.all([
+  const [community, gbatemp, discords, discordMessages, gamesDoc, featuredDoc, projectsDoc] = await Promise.all([
     readJson("community").catch(() => null),
     readJson("gbatemp").catch(() => null),
     readJson("discords").catch(() => null),
+    readJson("discord-messages").catch(() => null),
     readJson("games"),
     readJson("featured").catch(() => ({ games: [] })),
     readJson("projects"),
   ]);
 
+  const observed = community && "collectedAt" in community ? community.collectedAt
+    : community?.updatedAt || previous?.sourceTimes?.community;
+  const age = Date.now() - Date.parse(observed);
+  const expired = !Number.isFinite(age) || age < 0 || age > 72 * 3600000;
   const since = Date.now() - WINDOW_DAYS * 86400000;
   const posts = (community?.posts || []).filter((post) => post?.title && Date.parse(post.createdAt) >= since);
   const entities = indexEntities({ gamesDoc, featuredDoc, projectsDoc, community });
@@ -443,7 +462,7 @@ export const runPulse = async () => {
   const tools = hasCommunity ? buildTools(community, entities) : previous?.tools || [];
   const pcGames = hasCommunity ? buildPcGames(community) : previous?.pcGames || [];
   const threads = hasGbatemp ? buildThreads(gbatemp) : previous?.threads || [];
-  const discord = buildDiscord(discords) || previous?.discord || null;
+  const discord = buildDiscord(discords, discordMessages) || previous?.discord || null;
   const blindSpots = hasCommunity ? blindSpotsOf(topics.slice(0, MAX_TOPICS), tools) : previous?.blindSpots || [];
   /* Lead with the topic that drew the most engagement, not the one that happens
      to be untracked. Promoted projects must not push the story off the card. */
@@ -467,7 +486,7 @@ export const runPulse = async () => {
   const doc = {
     updatedAt: now,
     sourceTimes: {
-      community: community?.updatedAt || previous?.sourceTimes?.community || null,
+      community: observed || null,
       gbatemp: gbatemp?.updatedAt || previous?.sourceTimes?.gbatemp || null,
       discords: discords?.updatedAt || previous?.sourceTimes?.discords || null,
     },
@@ -475,7 +494,7 @@ export const runPulse = async () => {
       ? { days: WINDOW_DAYS, from: coverage.from || null, to: coverage.to || null }
       : previous?.window || { days: WINDOW_DAYS, from: null, to: null },
     stats,
-    lead,
+    lead: !expired && Date.parse(lead?.sample?.date) >= since ? lead : null,
     topics: topics.slice(0, MAX_TOPICS),
     hot,
     tools,
@@ -502,16 +521,8 @@ export const runPulse = async () => {
       url: spot.sample?.url || "/projects/",
     });
   }
-  if (community?.updatedAt) {
-    const ageHours = (Date.now() - Date.parse(community.updatedAt)) / 3600000;
-    if (Number.isFinite(ageHours) && ageHours > 72) {
-      review.push({
-        kind: "source",
-        title: `Community window is ${Math.round(ageHours / 24)} days old`,
-        detail: "Reddit did not refresh in this run. The pulse is showing the last stored window.",
-        url: "/projects/",
-      });
-    }
+  if (expired) {
+    review.push({kind:"source", title:"Community window stale or missing", detail:"Run the local community refresh before using new signals."});
   }
 
   return review;

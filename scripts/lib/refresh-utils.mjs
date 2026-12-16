@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { cp, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { cp, mkdir, readFile, readdir, rename, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -22,7 +22,13 @@ export const readJson = async (name, root = DATA_DIR) =>
 export const writeJson = async (name, value, root = DATA_DIR) => {
   const file = join(root, name.endsWith(".json") ? name : `${name}.json`);
   await mkdir(join(file, ".."), { recursive: true });
-  await writeFile(file, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+  const next = file + "." + process.pid + ".tmp";
+  try {
+    await writeFile(next, JSON.stringify(value, null, 2) + "\n", "utf8");
+    await rename(next, file);
+  } finally {
+    await rm(next, {force:true});
+  }
 };
 
 const stripVolatile = (value, key = "") => {
@@ -63,7 +69,7 @@ const authHeaders = (url) => {
     "user-agent": UA,
     accept: "application/json, text/plain, text/html, */*",
   };
-  if (url.includes("api.github.com") && process.env.GITHUB_TOKEN) {
+  if (new URL(url).origin === "https://api.github.com" && process.env.GITHUB_TOKEN) {
     headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
     headers["x-github-api-version"] = "2022-11-28";
   }
@@ -88,7 +94,7 @@ export const fetchText = async (url, options = {}) => {
   if (cacheFile && ttlMs > 0) {
     try {
       const cached = JSON.parse(await readFile(cacheFile, "utf8"));
-      if (cached.savedAt && Date.now() - Date.parse(cached.savedAt) < ttlMs && typeof cached.body === "string") {
+      if (cached.url === url && cached.savedAt && Date.now() - Date.parse(cached.savedAt) < ttlMs && typeof cached.body === "string") {
         return { text: cached.body, status: cached.status || 200, fromCache: true, url: cached.url || url };
       }
     } catch (error) {
@@ -135,7 +141,7 @@ export const fetchText = async (url, options = {}) => {
   if (cacheFile) {
     try {
       const cached = JSON.parse(await readFile(cacheFile, "utf8"));
-      if (typeof cached.body === "string") {
+      if (cached.url === url && typeof cached.body === "string") {
         return { text: cached.body, status: cached.status || 200, fromCache: true, stale: true, url: cached.url || url, error: lastError };
       }
     } catch (error) {

@@ -102,6 +102,9 @@ const FORMAT_HEADLINES = {
  */
 export const headline = (entry) => {
   const href = entry.touches?.[0]?.href;
+  if (entry.type === "firmware" && /^Firmware [\d.]+ added$/.test(entry.title)) {
+    return { title: entry.title, detail: entry.diff, href: "/#check" };
+  }
   const lane = /^(.+) (PC|Switch) lane is now (\S+)$/.exec(entry.title);
   if (lane) {
     const verb = (lane[2] === "PC" ? PC_HEADLINES : SWITCH_HEADLINES)[lane[3]];

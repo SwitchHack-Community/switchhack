@@ -40,6 +40,7 @@ const blankGame = (entry, now) => {
   return {
     slug: slugify(entry.name) || `game-${key.replace(/\s+/g, "-")}`,
     name: entry.name,
+    published: true,
     aliases: [],
     releasedOn: entry.releasedOn,
     publisher: entry.publisher || "Unknown",
@@ -178,6 +179,14 @@ export const runGames = async () => {
     changed = true;
   }
 
+  // Keep a durable record when an upcoming title is indexed.
+  for (const game of games) {
+    if (!game.published && game.releasedOn && game.releasedOn >= todayIso()) {
+      game.published = true;
+      changed = true;
+    }
+  }
+
   // Correct physical format for existing games from the two live lists.
   for (const game of games) {
     const full = fullByKey.get(normalizeTitle(game.name));
@@ -186,7 +195,7 @@ export const runGames = async () => {
       const before = JSON.stringify(game.physical);
       applyPhysical(game, full, "complete", now);
       if (before !== JSON.stringify(game.physical)) changed = true;
-    } else if (keyCard) {
+    } else if (keyCard && fullList.length) {
       const before = JSON.stringify(game.physical);
       applyPhysical(game, keyCard, "key-card", now);
       if (before !== JSON.stringify(game.physical)) changed = true;

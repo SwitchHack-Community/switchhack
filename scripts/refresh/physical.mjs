@@ -50,6 +50,9 @@ export const runPhysical = async () => {
     review.push({ kind: "source", refreshFailed: true, title: "Nintendo Life key-card list failed", detail: error.message, url: NL_KEY_CARD_URL });
   }
 
+  const previous = await readJson("physical");
+  if (!fullList.length && !keyList.length && !nlKeyList.length) return {review, changed: false};
+  const prior = new Map(previous.titles.map(row => [normalizeTitle(row.title), row]));
   const byKey = new Map();
 
   for (const entry of fullList) {
@@ -74,6 +77,10 @@ export const runPhysical = async () => {
   for (const entry of [...keyList, ...nlKeyList]) {
     const key = normalizeTitle(entry.title);
     if (byKey.has(key)) continue;
+    if (!fullList.length && prior.get(key)?.format === "complete") continue;
+    if (!prior.has(key) && !findGameId(games, entry.title)) {
+      review.push({kind:"game", title:"Unmatched key card: " + entry.title, detail:"Check edition and aliases before indexing."});
+    }
     byKey.set(key, {
       slug: slugify(entry.title),
       title: entry.title,
@@ -91,6 +98,11 @@ export const runPhysical = async () => {
     });
   }
 
+  // Absence from a list is not evidence of a withdrawal.
+  if (byKey.size < prior.size / 2) {
+    review.push({kind:"source", refreshFailed:true, title:"Physical list coverage dropped by over half"});
+  }
+  for (const [key, row] of prior) if (!byKey.has(key)) byKey.set(key, row);
   const titles = [...byKey.values()].sort((a, b) => a.title.localeCompare(b.title));
   const doc = {
     seed: false,

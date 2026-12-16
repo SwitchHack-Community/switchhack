@@ -66,7 +66,7 @@ export const runSources = async () => {
       staleAfterHours: staleHours(source.cadence),
     });
 
-    if (!ok && !blocked && source.tier === 0) {
+    if (!ok && source.tier === 0) {
       review.push({
         kind: "source", refreshFailed: true,
         title: `Tier 0 source failed: ${source.name}`,
@@ -77,6 +77,7 @@ export const runSources = async () => {
   }
 
   const health = {
+    attemptedAt: nowIso(),
     checkedAt: nowIso(),
     summary: {
       total: results.length,

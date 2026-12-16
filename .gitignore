@@ -14,6 +14,8 @@ node_modules/
 
 # Raw Reddit and GBAtemp research. Kept on disk, never pushed or published.
 /data/community.json
+# Track gbatemp-snapshot.json for thread IDs, keep the full forum index local.
 /data/gbatemp.json
+/data/discord-messages.json
 /dist/data/community.json
 /dist/data/gbatemp.json
