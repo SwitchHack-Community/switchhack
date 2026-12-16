@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T06:44:03Z",
+  "updatedAt": "2026-12-16T07:13:50Z",
   "sourceTimes": {
-    "community": "2026-12-16T06:35:06Z",
+    "community": "2026-12-16T07:05:06Z",
     "gbatemp": "2026-12-16T02:44:26Z",
-    "discords": "2026-12-16T06:43:59Z"
+    "discords": "2026-12-16T07:13:45Z"
   },
   "window": {
     "days": 30,
@@ -15,8 +15,8 @@
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336361,
-    "online": 56186
+    "members": 336368,
+    "online": 53889
   },
   "lead": {
     "name": "Longshot",
@@ -40,7 +40,7 @@
       "name": "kaihen",
       "mentions": 100,
       "score": 2495,
-      "comments": 1334,
+      "comments": 1335,
       "firstSeen": "2026-11-16T14:53:54Z",
       "lastSeen": "2026-12-16T05:19:49Z",
       "sample": {
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 40,
-      "score": 1936,
+      "score": 1938,
       "comments": 207,
       "firstSeen": "2026-11-16T14:17:27Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -144,7 +144,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
         "where": "r/SwitchHacks",
         "date": "2026-11-25",
-        "score": 655,
+        "score": 656,
         "comments": 63
       },
       "match": null,
@@ -154,7 +154,7 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 32,
-      "score": 842,
+      "score": 843,
       "comments": 706,
       "firstSeen": "2026-11-17T04:08:00Z",
       "lastSeen": "2026-12-15T13:42:11Z",
@@ -174,7 +174,7 @@
       "key": "seedsow",
       "name": "Seedsow",
       "mentions": 32,
-      "score": 819,
+      "score": 820,
       "comments": 756,
       "firstSeen": "2026-11-17T03:25:07Z",
       "lastSeen": "2026-12-15T21:34:33Z",
@@ -264,7 +264,7 @@
       "key": "native",
       "name": "native",
       "mentions": 26,
-      "score": 1306,
+      "score": 1307,
       "comments": 325,
       "firstSeen": "2026-11-16T18:44:08Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -424,7 +424,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
       "where": "r/SwitchHacks",
       "date": "2026-11-25",
-      "score": 655,
+      "score": 656,
       "comments": 63,
       "topic": "port",
       "theme": true,
@@ -884,10 +884,10 @@
     {
       "slug": "donkey-kong-bananza",
       "name": "Donkey Kong Bananza",
-      "signal": "works",
+      "signal": "mixed",
       "mentions": 3,
       "works": 1,
-      "issues": 0,
+      "issues": 1,
       "asks": 2,
       "samples": [
         {
@@ -896,7 +896,7 @@
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yfiep5/",
           "createdAt": "2026-12-07T23:51:02Z",
           "score": 327,
-          "verdict": "works",
+          "verdict": "mixed",
           "quote": "Donkey Kong Bananza Recomp run awesome."
         },
         {
@@ -1271,37 +1271,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T06:43:59Z",
+    "updatedAt": "2026-12-16T07:13:45Z",
     "servers": 6,
-    "members": 336361,
-    "online": 56186,
+    "members": 336368,
+    "online": 53889,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276545,
-        "online": 45265,
-        "change7d": 0.00021339235983015414
+        "members": 276547,
+        "online": 43279,
+        "change7d": 0.00022062599914643056
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19351,
-        "online": 3808,
-        "change7d": 0.00005167958656330749
+        "members": 19353,
+        "online": 3678,
+        "change7d": 0.0001550387596899225
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15712,
-        "online": 3582,
-        "change7d": -0.00006364157067396423
+        "members": 15714,
+        "online": 3522,
+        "change7d": 0.00006364157067396423
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1309,7 +1309,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13366,
-        "online": 1916,
+        "online": 1840,
         "change7d": 0.0006738039979037209
       },
       {
@@ -1318,7 +1318,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5898,
-        "online": 884,
+        "online": 865,
         "change7d": 0.00033921302578018993
       },
       {
@@ -1326,9 +1326,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5489,
-        "online": 731,
-        "change7d": 0.0007292616226071103
+        "members": 5490,
+        "online": 705,
+        "change7d": 0.0009115770282588879
       }
     ],
     "announcements": []
