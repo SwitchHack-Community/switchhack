@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T11:14:11Z",
+  "updatedAt": "2026-12-16T11:43:54Z",
   "sourceTimes": {
-    "community": "2026-12-16T11:05:05Z",
+    "community": "2026-12-16T11:35:05Z",
     "gbatemp": "2026-12-16T10:43:54Z",
-    "discords": "2026-12-16T11:14:06Z"
+    "discords": "2026-12-16T11:43:48Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-16T13:56:54Z",
-    "to": "2026-12-16T07:16:24Z"
+    "to": "2026-12-16T11:33:27Z"
   },
   "stats": {
-    "posts": 1373,
+    "posts": 1374,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336374,
-    "online": 47158
+    "members": 336376,
+    "online": 47491
   },
   "lead": {
     "name": "Longshot",
@@ -38,11 +38,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 100,
-      "score": 2502,
+      "mentions": 101,
+      "score": 2504,
       "comments": 1338,
       "firstSeen": "2026-11-16T14:53:54Z",
-      "lastSeen": "2026-12-16T05:19:49Z",
+      "lastSeen": "2026-12-16T11:33:27Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -154,7 +154,7 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 32,
-      "score": 845,
+      "score": 846,
       "comments": 710,
       "firstSeen": "2026-11-17T04:08:00Z",
       "lastSeen": "2026-12-15T13:42:11Z",
@@ -164,7 +164,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
         "where": "r/switch2hacks",
         "date": "2026-12-10",
-        "score": 418,
+        "score": 419,
         "comments": 108
       },
       "match": null,
@@ -174,8 +174,8 @@
       "key": "seedsow",
       "name": "Seedsow",
       "mentions": 32,
-      "score": 827,
-      "comments": 763,
+      "score": 829,
+      "comments": 764,
       "firstSeen": "2026-11-17T03:25:07Z",
       "lastSeen": "2026-12-15T21:34:33Z",
       "sample": {
@@ -220,7 +220,7 @@
       "name": "jailbreak",
       "mentions": 28,
       "score": 392,
-      "comments": 552,
+      "comments": 554,
       "firstSeen": "2026-11-19T10:46:00Z",
       "lastSeen": "2026-12-13T21:50:48Z",
       "sample": {
@@ -239,7 +239,7 @@
       "key": "oot",
       "name": "OOT",
       "mentions": 27,
-      "score": 947,
+      "score": 948,
       "comments": 721,
       "firstSeen": "2026-11-16T15:15:16Z",
       "lastSeen": "2026-12-15T09:58:38Z",
@@ -569,7 +569,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
       "where": "r/switch2hacks",
       "date": "2026-12-10",
-      "score": 418,
+      "score": 419,
       "comments": 108,
       "topic": "exploit",
       "theme": true,
@@ -615,7 +615,7 @@
     },
     {
       "name": "nx2-flow",
-      "mentions": 8,
+      "mentions": 9,
       "tracked": true,
       "match": {
         "type": "project",
@@ -815,6 +815,91 @@
       ]
     },
     {
+      "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
+      "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
+      "signal": "works",
+      "mentions": 5,
+      "works": 2,
+      "issues": 1,
+      "asks": 2,
+      "samples": [
+        {
+          "id": "1yfxb9v",
+          "title": "Xenoblade Chronicles 3(Switch 2 version) Recomp available",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
+          "createdAt": "2026-12-08T13:28:09Z",
+          "score": 111,
+          "verdict": "works",
+          "quote": "How was the game dumped with there being no exploit for the new firmware? Even still thanks for your hard work. What a gift! I hope you’ll be able to handle two recomps at once! the goat of xenoblade recomps i heard good things on the xb2 s"
+        },
+        {
+          "id": "1yejrze",
+          "title": "Xenoblade Chronicles DE (Switch 2 version) Recomp available",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yejrze/",
+          "createdAt": "2026-12-06T20:25:02Z",
+          "score": 54,
+          "verdict": "works",
+          "quote": "Hey everyone! I'm happy to share that my recompilation project for Xenoblade Chronicles: Definitive Edition (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Chronicles 2 recompil"
+        },
+        {
+          "id": "1ygqva4",
+          "title": "Xenoblade Chronicles 3 NS2E Recomp/Dump",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygqva4/",
+          "createdAt": "2026-12-09T14:08:03Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "Xenoblade Chronicles 3 NS2E Recomp/Dump"
+        },
+        {
+          "id": "1ydp5dd",
+          "title": "Xenoblade chronicles 3 wont boot on any sw2 emulator",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydp5dd/",
+          "createdAt": "2026-12-05T18:51:23Z",
+          "score": 1,
+          "verdict": "issues",
+          "quote": "Xenoblade chronicles 3 wont boot on any sw2 emulator"
+        }
+      ]
+    },
+    {
+      "slug": "xenoblade-chronicles-2",
+      "name": "Xenoblade Chronicles 2",
+      "signal": "works",
+      "mentions": 3,
+      "works": 2,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1yfxb9v",
+          "title": "Xenoblade Chronicles 3(Switch 2 version) Recomp available",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
+          "createdAt": "2026-12-08T13:28:09Z",
+          "score": 111,
+          "verdict": "works",
+          "quote": "ecomp available Hey everyone! Some early gifts for Christmas! I'm happy to share that my recompilation project for Xenoblade Chronicles 3 (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Ch"
+        },
+        {
+          "id": "1yejrze",
+          "title": "Xenoblade Chronicles DE (Switch 2 version) Recomp available",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yejrze/",
+          "createdAt": "2026-12-06T20:25:02Z",
+          "score": 54,
+          "verdict": "works",
+          "quote": "Hey everyone! I'm happy to share that my recompilation project for Xenoblade Chronicles: Definitive Edition (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Chronicles 2 recompilation, usin"
+        },
+        {
+          "id": "1yeuy6z",
+          "title": "Planning to get Xenoblade Chronicles 2 Recomp. Which one should I get?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yeuy6z/",
+          "createdAt": "2026-12-07T05:21:43Z",
+          "score": 3,
+          "verdict": "asked",
+          "quote": "I tried switch 2 version it runs grate with unlocked fps and dlss im thinking of switching all my xenoblade games to the switch 2 recomps. They seems to run better and have less glitches trying to force 60 fps. Just waiting for a xenoblade "
+        }
+      ]
+    },
+    {
       "slug": "mario-kart-world",
       "name": "Mario Kart World",
       "signal": "issues",
@@ -882,44 +967,6 @@
       ]
     },
     {
-      "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
-      "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
-      "signal": "mixed",
-      "mentions": 5,
-      "works": 1,
-      "issues": 1,
-      "asks": 3,
-      "samples": [
-        {
-          "id": "1yfxb9v",
-          "title": "Xenoblade Chronicles 3(Switch 2 version) Recomp available",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
-          "createdAt": "2026-12-08T13:28:09Z",
-          "score": 111,
-          "verdict": "works",
-          "quote": "How was the game dumped with there being no exploit for the new firmware? Even still thanks for your hard work. What a gift! I hope you’ll be able to handle two recomps at once! the goat of xenoblade recomps i heard good things on the xb2 s"
-        },
-        {
-          "id": "1ygqva4",
-          "title": "Xenoblade Chronicles 3 NS2E Recomp/Dump",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygqva4/",
-          "createdAt": "2026-12-09T14:08:03Z",
-          "score": 2,
-          "verdict": "asked",
-          "quote": "Xenoblade Chronicles 3 NS2E Recomp/Dump"
-        },
-        {
-          "id": "1ydp5dd",
-          "title": "Xenoblade chronicles 3 wont boot on any sw2 emulator",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydp5dd/",
-          "createdAt": "2026-12-05T18:51:23Z",
-          "score": 1,
-          "verdict": "issues",
-          "quote": "Xenoblade chronicles 3 wont boot on any sw2 emulator"
-        }
-      ]
-    },
-    {
       "slug": "donkey-kong-bananza",
       "name": "Donkey Kong Bananza",
       "signal": "mixed",
@@ -942,7 +989,7 @@
           "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yg0doh/",
           "createdAt": "2026-12-08T15:43:45Z",
-          "score": 285,
+          "score": 286,
           "verdict": "asked",
           "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
         }
@@ -962,7 +1009,7 @@
           "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
           "createdAt": "2026-12-15T21:34:33Z",
-          "score": 53,
+          "score": 55,
           "verdict": "works",
           "quote": "# Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously"
         },
@@ -974,35 +1021,6 @@
           "score": 0,
           "verdict": "asked",
           "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
-        }
-      ]
-    },
-    {
-      "slug": "xenoblade-chronicles-2",
-      "name": "Xenoblade Chronicles 2",
-      "signal": "works",
-      "mentions": 2,
-      "works": 1,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1yfxb9v",
-          "title": "Xenoblade Chronicles 3(Switch 2 version) Recomp available",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
-          "createdAt": "2026-12-08T13:28:09Z",
-          "score": 111,
-          "verdict": "works",
-          "quote": "ecomp available Hey everyone! Some early gifts for Christmas! I'm happy to share that my recompilation project for Xenoblade Chronicles 3 (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Ch"
-        },
-        {
-          "id": "1yeuy6z",
-          "title": "Planning to get Xenoblade Chronicles 2 Recomp. Which one should I get?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yeuy6z/",
-          "createdAt": "2026-12-07T05:21:43Z",
-          "score": 3,
-          "verdict": "asked",
-          "quote": "I tried switch 2 version it runs grate with unlocked fps and dlss im thinking of switching all my xenoblade games to the switch 2 recomps. They seems to run better and have less glitches trying to force 60 fps. Just waiting for a xenoblade "
         }
       ]
     },
@@ -1083,6 +1101,26 @@
           "score": 2,
           "verdict": "works",
           "quote": "SmileBASIC error BOOT FAILED 58"
+        }
+      ]
+    },
+    {
+      "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
+      "name": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition",
+      "signal": "works",
+      "mentions": 1,
+      "works": 1,
+      "issues": 0,
+      "asks": 0,
+      "samples": [
+        {
+          "id": "1yejrze",
+          "title": "Xenoblade Chronicles DE (Switch 2 version) Recomp available",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yejrze/",
+          "createdAt": "2026-12-06T20:25:02Z",
+          "score": 54,
+          "verdict": "works",
+          "quote": "Hey everyone! I'm happy to share that my recompilation project for Xenoblade Chronicles: Definitive Edition (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Chronicles 2 recompilation, usin"
         }
       ]
     },
@@ -1169,7 +1207,7 @@
           "createdAt": "2026-12-06T15:18:05Z",
           "score": 0,
           "verdict": "asked",
-          "quote": "why isnt there an easy and good recomp for tears of the kingdom like in the ocarina of time remake?"
+          "quote": "every recomp is a pain in the ass to set up, runs terrible,and needs specific versions and a lot of stupid stuff,is there a good one like longshot?"
         }
       ]
     },
@@ -1280,28 +1318,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T11:14:06Z",
+    "updatedAt": "2026-12-16T11:43:48Z",
     "servers": 6,
-    "members": 336374,
-    "online": 47158,
+    "members": 336376,
+    "online": 47491,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276546,
-        "online": 36845,
-        "change7d": 0.00021700917948829236
+        "members": 276547,
+        "online": 36977,
+        "change7d": 0.00022062599914643056
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19356,
-        "online": 3703,
-        "change7d": 0.000310077519379845
+        "members": 19357,
+        "online": 3795,
+        "change7d": 0.00036175710594315246
       },
       {
         "name": "ReSwitched",
@@ -1309,7 +1347,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15715,
-        "online": 3463,
+        "online": 3520,
         "change7d": 0.00012728314134792846
       },
       {
@@ -1318,7 +1356,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13367,
-        "online": 1744,
+        "online": 1798,
         "change7d": 0.0007486711087819121
       },
       {
@@ -1327,7 +1365,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5899,
-        "online": 780,
+        "online": 777,
         "change7d": 0.0005088195386702849
       },
       {
@@ -1336,7 +1374,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5491,
-        "online": 623,
+        "online": 624,
         "change7d": 0.0010938924339106654
       }
     ],
