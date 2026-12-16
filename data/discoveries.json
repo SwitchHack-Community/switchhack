@@ -1,13 +1,53 @@
 {
-  "updatedAt": "2026-12-16T02:48:00Z",
+  "updatedAt": "2026-12-16T02:53:17Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 12,
-    "newThisRun": 0,
-    "stored": 14
+    "seen": 14,
+    "newThisRun": 2,
+    "stored": 16
   },
   "items": [
+    {
+      "host": "github",
+      "repo": "s8n/blacklist-tool",
+      "url": "https://github.com/s8n/blacklist-tool",
+      "description": "switch 2 homebrew for reading and modifying functionblacklist",
+      "stars": 92,
+      "pushedAt": "2026-11-18",
+      "pushedAtIso": "2026-11-18T20:38:17Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T02:53:17Z",
+      "lastSeen": "2026-12-16T02:53:17Z",
+      "sample": {
+        "title": "Zelda TOTK S2 and BOTW S1 wont launch without mandatory update",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ylnvo8/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "jasdhfafdsf-web/VersionForge",
+      "url": "https://github.com/jasdhfafdsf-web/VersionForge",
+      "description": "Switch 2 homebrew for kaiHEN: downgrade Switch and Switch 2 games to 1.0.0 and restore their updates later.",
+      "stars": 9,
+      "pushedAt": "2026-12-08",
+      "pushedAtIso": "2026-12-08T00:40:47Z",
+      "archived": false,
+      "fork": true,
+      "mentions": 2,
+      "firstSeen": "2026-12-16T02:53:17Z",
+      "lastSeen": "2026-12-16T02:53:17Z",
+      "sample": {
+        "title": "Zelda TOTK S2 and BOTW S1 wont launch without mandatory update",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ylnvo8/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "fork"
+    },
     {
       "host": "gitlab",
       "repo": "rushinz/seedsow-semi-untethered",

@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T02:48:01Z",
+  "updatedAt": "2026-12-16T02:53:20Z",
   "sourceTimes": {
-    "community": "2026-12-15T03:35:02Z",
+    "community": "2026-12-16T02:50:50Z",
     "gbatemp": "2026-12-16T02:44:26Z",
-    "discords": "2026-12-16T02:47:58Z"
+    "discords": "2026-12-16T02:53:17Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-16T09:56:18Z",
-    "to": "2026-12-15T00:42:41Z"
+    "to": "2026-12-16T00:02:55Z"
   },
   "stats": {
-    "posts": 1359,
+    "posts": 1371,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336343,
-    "online": 71690
+    "members": 336344,
+    "online": 71685
   },
   "lead": {
     "name": "Longshot",
@@ -27,8 +27,8 @@
       "href": "/projects/longshot/"
     },
     "mentions": 81,
-    "score": 9360,
-    "weightedScore": 4926,
+    "score": 9408,
+    "weightedScore": 4958,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -39,8 +39,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 99,
-      "score": 2487,
-      "comments": 1316,
+      "score": 2494,
+      "comments": 1325,
       "firstSeen": "2026-11-16T14:53:54Z",
       "lastSeen": "2026-12-14T16:53:53Z",
       "sample": {
@@ -64,8 +64,8 @@
       "key": "longshot",
       "name": "Longshot",
       "mentions": 81,
-      "score": 9360,
-      "comments": 2635,
+      "score": 9408,
+      "comments": 2652,
       "firstSeen": "2026-12-04T15:42:42Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
@@ -75,7 +75,7 @@
         "where": "r/SwitchPirates2",
         "date": "2026-12-06",
         "score": 2544,
-        "comments": 468
+        "comments": 469
       },
       "match": {
         "type": "project",
@@ -89,8 +89,8 @@
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 64,
-      "score": 2256,
-      "comments": 661,
+      "score": 2273,
+      "comments": 662,
       "firstSeen": "2026-11-16T14:00:10Z",
       "lastSeen": "2026-12-11T13:56:11Z",
       "sample": {
@@ -134,8 +134,8 @@
       "key": "port",
       "name": "port",
       "mentions": 40,
-      "score": 1831,
-      "comments": 196,
+      "score": 1928,
+      "comments": 207,
       "firstSeen": "2026-11-16T14:17:27Z",
       "lastSeen": "2026-12-14T23:50:11Z",
       "sample": {
@@ -144,28 +144,8 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
         "where": "r/SwitchHacks",
         "date": "2026-11-25",
-        "score": 652,
+        "score": 654,
         "comments": 63
-      },
-      "match": null,
-      "theme": true
-    },
-    {
-      "key": "fps",
-      "name": "fps",
-      "mentions": 31,
-      "score": 5785,
-      "comments": 1080,
-      "firstSeen": "2026-11-18T08:19:02Z",
-      "lastSeen": "2026-12-14T23:07:45Z",
-      "sample": {
-        "id": "1ye3xic",
-        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ye3xic/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-06",
-        "score": 2544,
-        "comments": 468
       },
       "match": null,
       "theme": true
@@ -173,19 +153,19 @@
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 31,
-      "score": 808,
-      "comments": 679,
+      "mentions": 32,
+      "score": 838,
+      "comments": 706,
       "firstSeen": "2026-11-17T04:08:00Z",
-      "lastSeen": "2026-12-14T14:00:35Z",
+      "lastSeen": "2026-12-15T13:42:11Z",
       "sample": {
         "id": "1yhkdp5",
         "title": "New Switch 2 exploit entry point discovered.",
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
         "where": "r/switch2hacks",
         "date": "2026-12-10",
-        "score": 399,
-        "comments": 102
+        "score": 414,
+        "comments": 105
       },
       "match": null,
       "theme": true
@@ -193,11 +173,11 @@
     {
       "key": "seedsow",
       "name": "Seedsow",
-      "mentions": 31,
-      "score": 770,
-      "comments": 727,
+      "mentions": 32,
+      "score": 808,
+      "comments": 756,
       "firstSeen": "2026-11-17T03:25:07Z",
-      "lastSeen": "2026-12-14T02:57:02Z",
+      "lastSeen": "2026-12-15T21:34:33Z",
       "sample": {
         "id": "1xy9ubo",
         "title": "Seedsow FS now public",
@@ -216,11 +196,31 @@
       "theme": false
     },
     {
+      "key": "fps",
+      "name": "fps",
+      "mentions": 31,
+      "score": 5826,
+      "comments": 1091,
+      "firstSeen": "2026-11-18T08:19:02Z",
+      "lastSeen": "2026-12-14T23:07:45Z",
+      "sample": {
+        "id": "1ye3xic",
+        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ye3xic/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-06",
+        "score": 2544,
+        "comments": 469
+      },
+      "match": null,
+      "theme": true
+    },
+    {
       "key": "jailbreak",
       "name": "jailbreak",
       "mentions": 28,
-      "score": 390,
-      "comments": 546,
+      "score": 392,
+      "comments": 549,
       "firstSeen": "2026-11-19T10:46:00Z",
       "lastSeen": "2026-12-13T21:50:48Z",
       "sample": {
@@ -236,33 +236,13 @@
       "theme": true
     },
     {
-      "key": "native",
-      "name": "native",
-      "mentions": 26,
-      "score": 1261,
-      "comments": 323,
-      "firstSeen": "2026-11-16T18:44:08Z",
-      "lastSeen": "2026-12-14T23:50:11Z",
-      "sample": {
-        "id": "1yhrbzv",
-        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhrbzv/",
-        "where": "r/SwitchHacks",
-        "date": "2026-12-10",
-        "score": 188,
-        "comments": 13
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "oot",
       "name": "OOT",
-      "mentions": 26,
-      "score": 927,
-      "comments": 704,
+      "mentions": 27,
+      "score": 946,
+      "comments": 720,
       "firstSeen": "2026-11-16T15:15:16Z",
-      "lastSeen": "2026-12-09T08:35:05Z",
+      "lastSeen": "2026-12-15T09:58:38Z",
       "sample": {
         "id": "1y5eta3",
         "title": "Starting OOT remake from bananza with ns2jb",
@@ -281,11 +261,31 @@
       "theme": false
     },
     {
+      "key": "native",
+      "name": "native",
+      "mentions": 26,
+      "score": 1305,
+      "comments": 325,
+      "firstSeen": "2026-11-16T18:44:08Z",
+      "lastSeen": "2026-12-14T23:50:11Z",
+      "sample": {
+        "id": "1yhrbzv",
+        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhrbzv/",
+        "where": "r/SwitchHacks",
+        "date": "2026-12-10",
+        "score": 196,
+        "comments": 13
+      },
+      "match": null,
+      "theme": true
+    },
+    {
       "key": "recomp",
       "name": "Recomp",
       "mentions": 23,
-      "score": 2224,
-      "comments": 655,
+      "score": 2231,
+      "comments": 658,
       "firstSeen": "2026-11-20T01:36:13Z",
       "lastSeen": "2026-12-09T14:08:03Z",
       "sample": {
@@ -309,7 +309,7 @@
       "where": "r/SwitchPirates2",
       "date": "2026-12-06",
       "score": 2544,
-      "comments": 468,
+      "comments": 469,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -342,8 +342,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yfpbld/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-08",
-      "score": 1464,
-      "comments": 256,
+      "score": 1468,
+      "comments": 262,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -424,7 +424,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
       "where": "r/SwitchHacks",
       "date": "2026-11-25",
-      "score": 652,
+      "score": 654,
       "comments": 63,
       "topic": "port",
       "theme": true,
@@ -483,7 +483,7 @@
       "where": "r/SwitchPirates2",
       "date": "2026-12-07",
       "score": 517,
-      "comments": 99,
+      "comments": 97,
       "topic": "GTX",
       "theme": false,
       "match": null
@@ -494,8 +494,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygjj80/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-09",
-      "score": 489,
-      "comments": 113,
+      "score": 505,
+      "comments": 114,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -503,6 +503,23 @@
         "slug": "longshot",
         "name": "Longshot",
         "href": "/projects/longshot/"
+      }
+    },
+    {
+      "id": "1yk33q3",
+      "title": "Hey everyone, I’ve got SmileBASIC now—what’s next?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-13",
+      "score": 502,
+      "comments": 23,
+      "topic": "smilebasic",
+      "theme": false,
+      "match": {
+        "type": "game",
+        "slug": "smilebasic-4-4-9",
+        "name": "SmileBASIC 4.4.9",
+        "href": "/games/smilebasic-4-4-9/"
       }
     },
     {
@@ -530,47 +547,13 @@
       "match": null
     },
     {
-      "id": "1yk33q3",
-      "title": "Hey everyone, I’ve got SmileBASIC now—what’s next?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-13",
-      "score": 452,
-      "comments": 23,
-      "topic": "SmileBASIC",
-      "theme": false,
-      "match": {
-        "type": "game",
-        "slug": "smilebasic-4-4-9",
-        "name": "SmileBASIC 4.4.9",
-        "href": "/games/smilebasic-4-4-9/"
-      }
-    },
-    {
       "id": "1yfl2k6",
       "title": "Whoever is behind Longshot needs to be knighted.",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yfl2k6/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-08",
-      "score": 426,
-      "comments": 91,
-      "topic": "Longshot",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
-    },
-    {
-      "id": "1yg45bu",
-      "title": "Longshot devs are absolutely cracked",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yg45bu/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-12-08",
-      "score": 404,
-      "comments": 121,
+      "score": 430,
+      "comments": 92,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -586,17 +569,34 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
       "where": "r/switch2hacks",
       "date": "2026-12-10",
-      "score": 399,
-      "comments": 102,
+      "score": 414,
+      "comments": 105,
       "topic": "exploit",
       "theme": true,
       "match": null
+    },
+    {
+      "id": "1yg45bu",
+      "title": "Longshot devs are absolutely cracked",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yg45bu/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-08",
+      "score": 410,
+      "comments": 122,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 34,
+      "mentions": 35,
       "tracked": true,
       "match": {
         "type": "project",
@@ -615,7 +615,7 @@
     },
     {
       "name": "nx2-flow",
-      "mentions": 7,
+      "mentions": 8,
       "tracked": true,
       "match": {
         "type": "project",
@@ -647,7 +647,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/",
         "where": "Reddit",
         "date": "2026-12-09",
-        "score": 310,
+        "score": 311,
         "comments": 0
       }
     },
@@ -752,7 +752,7 @@
           "title": "Playing OOT LongShot 4.1 At 4k Is incredible",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ygbgse/",
           "createdAt": "2026-12-08T23:26:34Z",
-          "score": 34,
+          "score": 37,
           "verdict": "works",
           "quote": "Playing OOT LongShot 4.1 At 4k Is incredible"
         },
@@ -828,7 +828,7 @@
           "title": "Xenoblade Chronicles 3(Switch 2 version) Recomp available",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
           "createdAt": "2026-12-08T13:28:09Z",
-          "score": 110,
+          "score": 111,
           "verdict": "works",
           "quote": "How was the game dumped with there being no exploit for the new firmware? Even still thanks for your hard work. What a gift! I hope you’ll be able to handle two recomps at once! the goat of xenoblade recomps i heard good things on the xb2 s"
         },
@@ -837,7 +837,7 @@
           "title": "Xenoblade Chronicles 3 NS2E Recomp/Dump",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ygqva4/",
           "createdAt": "2026-12-09T14:08:03Z",
-          "score": 1,
+          "score": 2,
           "verdict": "asked",
           "quote": "Xenoblade Chronicles 3 NS2E Recomp/Dump"
         },
@@ -866,7 +866,7 @@
           "title": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality.",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yg17ib/",
           "createdAt": "2026-12-08T16:16:49Z",
-          "score": 73,
+          "score": 74,
           "verdict": "works",
           "quote": "Zelda BotW runs beautifully on PC through Savage Wind, far surpassing the Switch 2's graphical quality."
         },
@@ -875,7 +875,7 @@
           "title": "Honestly, BotW on Cemu is the definitive way to play...",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ygokc2/",
           "createdAt": "2026-12-09T12:10:23Z",
-          "score": 59,
+          "score": 68,
           "verdict": "asked",
           "quote": "Honestly, BotW on Cemu is the definitive way to play..."
         }
@@ -895,7 +895,7 @@
           "title": "Donkey Kong Bananza Recomp run awesome.",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yfiep5/",
           "createdAt": "2026-12-07T23:51:02Z",
-          "score": 325,
+          "score": 327,
           "verdict": "works",
           "quote": "Donkey Kong Bananza Recomp run awesome."
         },
@@ -904,9 +904,38 @@
           "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yg0doh/",
           "createdAt": "2026-12-08T15:43:45Z",
-          "score": 278,
+          "score": 284,
           "verdict": "asked",
           "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
+        }
+      ]
+    },
+    {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "signal": "works",
+      "mentions": 2,
+      "works": 1,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1yls0q7",
+          "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
+          "createdAt": "2026-12-15T21:34:33Z",
+          "score": 35,
+          "verdict": "works",
+          "quote": "# Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously"
+        },
+        {
+          "id": "1yjt248",
+          "title": "Is Seedsow Lullaby a good exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/",
+          "createdAt": "2026-12-13T11:39:47Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
         }
       ]
     },
@@ -924,7 +953,7 @@
           "title": "Xenoblade Chronicles 3(Switch 2 version) Recomp available",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
           "createdAt": "2026-12-08T13:28:09Z",
-          "score": 110,
+          "score": 111,
           "verdict": "works",
           "quote": "ecomp available Hey everyone! Some early gifts for Christmas! I'm happy to share that my recompilation project for Xenoblade Chronicles 3 (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Ch"
         },
@@ -1071,7 +1100,7 @@
           "title": "[Release] SilkSync – two-way Hollow Knight: Silksong save sync between Switch (homebrew) and Steam over Wi-Fi",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yic2tx/",
           "createdAt": "2026-12-11T13:56:11Z",
-          "score": 25,
+          "score": 31,
           "verdict": "asked",
           "quote": "[Release] SilkSync – two-way Hollow Knight: Silksong save sync between Switch (homebrew) and Steam over Wi-Fi"
         },
@@ -1152,26 +1181,6 @@
           "score": 0,
           "verdict": "asked",
           "quote": "Where can I download a safe ROM for Legends ZA for Recomp Launcher"
-        }
-      ]
-    },
-    {
-      "slug": "seedsow-lullaby",
-      "name": "Seedsow Lullaby",
-      "signal": "asked",
-      "mentions": 1,
-      "works": 0,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
         }
       ]
     },
@@ -1262,10 +1271,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T02:47:58Z",
+    "updatedAt": "2026-12-16T02:53:17Z",
     "servers": 6,
-    "members": 336343,
-    "online": 71690,
+    "members": 336344,
+    "online": 71685,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1281,9 +1290,9 @@
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19352,
+        "members": 19353,
         "online": 4594,
-        "change7d": 0.00010335917312661498
+        "change7d": 0.0001550387596899225
       },
       {
         "name": "ReSwitched",
@@ -1291,7 +1300,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15714,
-        "online": 4260,
+        "online": 4254,
         "change7d": 0.00006364157067396423
       },
       {
@@ -1318,7 +1327,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5489,
-        "online": 948,
+        "online": 949,
         "change7d": 0.0007292616226071103
       }
     ],
