@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-16T21:45:02Z",
-  "collectedAt": "2026-12-16T21:05:05Z",
+  "updatedAt": "2026-12-16T22:23:02Z",
+  "collectedAt": "2026-12-16T22:05:23Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 1007
+      "posts": 1006
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 972
     },
@@ -22,25 +22,94 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 101
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-16T21:47:36Z",
-    "to": "2026-12-16T20:35:47Z",
-    "posts": 2080
+    "from": "2026-11-16T22:38:31Z",
+    "to": "2026-12-16T21:58:26Z",
+    "posts": 2079
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2080,
+    "posts": 2079,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymlu9q",
+      "title": "Two questions about carrier and donor games",
+      "authorHash": "b271f3b704517be0",
+      "externalUrl": null,
+      "body": "Hey all! First of all, thank you for the help and sorry if the questions are not super advanced. I swear I did my research, but there are several things that I simply can't find well documented and need some help: For the 23.0.1 offline update process you need a carrier, and I see everywhere they use very specific games for it (MK8D, SMO..). Does any switch 1 game work? Could anyone point out the right resource for me to understand how to do it with other games? I read for launching switch 2 backups you need a native switch 2 cartridge. Everyone seems to be using MKW, but checking kaihen updates it seems as long as the game is native, it will be able to allocate the right resources. Do other native physical games (e.g. solarpunk, Mio) work the same way? Or are there technical reasons why MKW is strongly advised? Thanks!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymlu9q/two_questions_about_carrier_and_donor_games/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T21:58:26Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yml8t2",
+      "title": "WTF I GOT THEMES WORKING NO BRICK RISK/DOESNT SHOW UNLESS KAIHEN LOADED",
+      "authorHash": "99888704f153c1a7",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yml8t2/wtf_i_got_themes_working_no_brick_riskdoesnt_show/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T21:32:05Z",
+      "score": 5,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ymkxqi",
+      "title": "What is the most stable exploit out rn?",
+      "authorHash": "1ad637046d581afc",
+      "externalUrl": null,
+      "body": "Question in title👍",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymkxqi/what_is_the_most_stable_exploit_out_rn/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T21:18:31Z",
+      "score": 0,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ymkwt9",
+      "title": "What can you do right now with hacked S2?",
+      "authorHash": "ced36fe1df108946",
+      "externalUrl": null,
+      "body": "I’m usually up to date with everything but I guess I missed some stuff because I’m seeing some terms I don’t really understand so my question is what are you all doing atm with your hacked S2s, I’m seeing terms like “donor” or “NUPs” but I’m not sure what are those? I have an S2 with modified save of Seedsow and also a Civ7 copy so I’m pretty much ready for whatever but I’m just waiting at the moment.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymkwt9/what_can_you_do_right_now_with_hacked_s2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T21:17:21Z",
+      "score": 0,
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "You can play ports, \"backups,\" mods, and homebrew apps, workin in themes and ultrahand (overclocking), among many other things. The catch, however, remains the risk of bricking your console."
+        },
+        {
+          "score": 1,
+          "body": "I use it for moonlight and emulation"
+        },
+        {
+          "score": 1,
+          "body": "https://www.reddit.com/r/switch2hacks/s/7wSpy2GrNu"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ymjy2j",
       "title": "dude whyd my bedropfs kaihen thing get removed from here",
@@ -50,8 +119,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymjy2j/dude_whyd_my_bedropfs_kaihen_thing_get_removed/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T20:35:47Z",
-      "score": 5,
-      "comments": 7,
+      "score": 4,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -78,7 +147,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymg1jt/regarding_buying_new_games/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T17:58:15Z",
-      "score": 1,
+      "score": 0,
       "comments": 9,
       "topReplies": [
         {
@@ -119,7 +188,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymc9nf/how_can_i_play_animal_crossing_without_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T15:25:51Z",
-      "score": 18,
+      "score": 22,
       "comments": 17,
       "topReplies": [
         {
@@ -139,7 +208,7 @@
       "authorHash": "881f93c5ad9f1ad0",
       "externalUrl": null,
       "body": "Hello friends! My ESP32 is just arrived and I’m installing Civ Autoloader and keiHEN. Then I will format my microsd.The question is: after that, which is the best homebrew to launch NUPs? Can I use Splatoon 2 (NS1) as a donor?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym97km/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym97km/post_civ_autoloaderkaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T13:08:20Z",
       "score": 1,
@@ -153,7 +222,7 @@
       "authorHash": "b644db4dbe05973f",
       "externalUrl": null,
       "body": "I'm thinking about buying an SD Express card. But I can't find any information on whether the Kaihen or Nx2 Flow supports SD Express and, if so, whether it transfers data faster than a regular SD card.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym7hmg/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym7hmg/kaihen_nx2_flow_micro_sd_express_support/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T11:33:27Z",
       "score": 6,
@@ -167,12 +236,25 @@
       "authorHash": "0591545879e8327a",
       "externalUrl": null,
       "body": "I have a Switch 2 on 23.0.1 with Supernag, I just sent my Switch 1 to get modded so I can do BedROP and de-blacklist Civ 7 for a more mature homebrew ecosystem. I'm not sure if i can run BedROP as my cartridge is on 1.4.0, I won't be able to test it until I get my Switch 1 back. I also have a Switch 2 on 22.1.0 with no supernag, it successfully boots Civ 7. Is there any reason for me to keep my 23.0.1 Switch if I already have one capable of homebrew? I ask because I know in other modding scenes like PS4, what firmware version you are on matters a lot for playing game backups that require backporting. Does 22.1.0 or other revisions have known compatibility issues like this? UPDATE: for anyone else in a similar situation w/ a firmware older than 23.0.1, there is a way you can force update it with a modded switch 1 or a linux server and wi-fi dongle https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym3ka5/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym3ka5/does_it_matter_which_firmware_youre_on_as_long_as/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T07:16:24Z",
       "score": 0,
       "comments": 14,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "Every firmware up to 23.0.1 has the fs exploit and will eventually be hackable. However, the current methods only work with 23.0.1 and will need a decent bit of work to be ported to older firmware. But it is at least possible if you are patient. The only exceptions might be 19.0 (it can't play ANY games) and 19.1 (can only play a small number of switch 2 cartridges released around launch) because neither can launch civ7. However, even these 2 firmwares will likely work with the webkit exploit as"
+        },
+        {
+          "score": 2,
+          "body": "No hay nada mejor que tener 3 switches , la switch 1 modificada te va a servir para todo y aún sacan juegos para ella"
+        },
+        {
+          "score": 2,
+          "body": "23.0.1 is the only hackable firmware version currently."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -181,12 +263,25 @@
       "authorHash": "ee299e81f798f9f6",
       "externalUrl": null,
       "body": "I did everything i was supposed to. I turned my wifi off, I got civ 7, i got a pico board 2, and ive done most of the progress for a homebrew nsw2. BUT i never put in the micro express sd card and when i do it prompts me with an update (which i cant get or else i lose the firmware that has the vulnerability) Is there any other way? I figured someone here would know how to get it functioning without risking the Nintendo update",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym1o8g/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym1o8g/im_still_on_2301_but_never_put_an_express_sd_card/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T05:23:49Z",
       "score": 1,
       "comments": 14,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "There's a process from gbatemp they unlocks it"
+        },
+        {
+          "score": 2,
+          "body": "could you point in the direction? first ive heard of this in all ive done so far"
+        },
+        {
+          "score": 2,
+          "body": "Ii did it with my switch 1 and had kaihen runing on switch 2 then i did local update exfat. if you have a modded switch 1 it can be done that way, here is the guide: https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/ just make sure you download the Attachments and set it up on your sdcard fat32 inc kaihen. once done you can now use your exfat"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -195,7 +290,7 @@
       "authorHash": "ee299e81f798f9f6",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym1lpz/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym1lpz/kaihen_not_started_but_why_and_it_only_ever_runs/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T05:19:49Z",
       "score": 9,
@@ -209,7 +304,7 @@
       "authorHash": "1a7a4bcbbc5622b1",
       "externalUrl": null,
       "body": "Currently, my second NSW2 asks me if I want update every single time I try to launch a title. I have already upgraded another NS2 of mibe mine in error. Is there a way to delete the already downloaded firmware just waiting for someone to say yes and perform a firmware update? Is there some sort of cache clear that would delete that firmware download before I eff up on my last remaning NSW2 on 23.0.1?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylvcul/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylvcul/normal_nag_reminder_about_firmware_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T00:02:55Z",
       "score": 1,
@@ -223,11 +318,11 @@
       "authorHash": "45e4710dad68d563",
       "externalUrl": null,
       "body": "I plan to keep the sysNAND in a clean state for legitimate online use, and use an emuNAND for things like mods. Man, I can’t wait!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylv16l/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylv16l/when_do_you_think_an_emunand_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:50:38Z",
       "score": 0,
-      "comments": 28,
+      "comments": 29,
       "topReplies": [],
       "depth": "full"
     },
@@ -237,7 +332,7 @@
       "authorHash": "61a902562b133884",
       "externalUrl": null,
       "body": "Good evening everyone, a few months ago I bought a Nintendo Switch 2 that I kept in the drawer while I was enjoying GTA. It’s been a little over a month since I got it and I hadn’t even turned it on. And I’ve seen posts from people running some Homebrew on the NS2, although I don’t know if the method is too complex or if it’s simply not worth it. Setting it up offline, it comes with version 22.1.0. Honestly, I don’t know where to start. I have a Switch V1 with “Atmosphere,” if that helps, since I understand that such a console is needed. Any advice, or should I wait a bit longer?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylugzu/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylugzu/can_homebrews_be_run_on_a_brandnew_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:23:51Z",
       "score": 0,
@@ -251,12 +346,25 @@
       "authorHash": "63309921878cd857",
       "externalUrl": null,
       "body": "Sorry to bother you, but I've been trying to find a solution to this issue without any luck. I can install Pokopia without any problems by copying the Switch folder to the root of my SD card and installing the NSP. I've tried using DBI both from my Mac Mini and directly from the SD card. In both cases, the game launches, but it gets stuck on the \"jumping buddy\" intro screen. I've waited up to 15 minutes, but the character just keeps jumping endlessly. I've also tried deleting all Pokopia-related files and reinstalling the game from scratch, but the issue remains. I'm running firmware 22.5. All my other regular NSP games work perfectly fine. Has anyone encountered this issue or found a way to fix it?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylu8ts/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylu8ts/pokopia_switch_1_edition/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:13:16Z",
-      "score": 8,
+      "score": 9,
       "comments": 4,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Theres a lot of files, so its possible some of them may not have moved across properly if you were using applet mode, or just bad luck. Try copying with Sphaira's MTP option under Menu and see if that works"
+        },
+        {
+          "score": 1,
+          "body": "It’s your own dump or you found it somewhere ?"
+        },
+        {
+          "score": 1,
+          "body": "Found it in the wild and most comments were saying it's rolling fine."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -265,23 +373,23 @@
       "authorHash": "2be4e657ec988c33",
       "externalUrl": null,
       "body": "Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously, I cannot be held responsible if anything happens to your console. Any kind of jailbreaking involves risks. So, if you're ready, let's do this! What you'll need: A Pico 1 / 1W or 2 / 2W A USB keyboard (not mandatory, but you'll want one) A Switch running 23.0.1 SmileBASIC demo 4.4.6 (Mine was from JPN. Not sure if there was a version from America.) Seedsow demo 1.0.0 (Got mine from America.) Step 1: Learning the basics (pun intended) Follow this page to the letter. Don't skip anything, and take your time to read through it. https://switch2.cfw.guide/preparing-smilebasic/ Thanks to u/emiyl1 for writing this up! Step 2: Fixing SmileBASIC 4 After digging like hell, I found out that you need to delete one line of code from the demo.If you don't delete it, you'll receive ERROR 14 when trying to launch the exploit. Thanks to u/Electrocookie and their post: https://www.reddit.com/r/switch2hacks/comments/1xwz3ob/i_need_help_with_smilebasic4_demo_and_kaihe",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
-      "score": 64,
-      "comments": 47,
+      "score": 66,
+      "comments": 53,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
+          "body": "I’m a total noob; if you’ve made a video tutorial with a step-by-step guide for this jailbreak, I would be eternally grateful to you."
+        },
+        {
+          "score": 3,
           "body": "Glad it helped someone!!"
         },
         {
-          "score": 1,
-          "body": "Thanks!!!"
-        },
-        {
-          "score": 1,
-          "body": "Question. Did you need two ethernet cables (One for the Switch and One for the PC)? I managed to get it working one time before to dump Ocarina of Time back in November with 1 ethernet cable just connected to the Switch. Ever since then, I haven't been able to get past 2/4 as well. I must of have gotten really lucky that first time. I spend hours to get this to work."
+          "score": 2,
+          "body": "Thanks friend 🙏"
         }
       ],
       "depth": "full"
@@ -292,7 +400,7 @@
       "authorHash": "390fb20b6c944fb1",
       "externalUrl": null,
       "body": "If i bought a brand new Zelda ocarina of time switch 2 from the store and installed smilebasic 4 from my nintendo account, what could i do ? Install mods, download games, custom theme, etc or not ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylpir8/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylpir8/i_have_smilebasic_4_on_my_nintendo_account_what/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T19:50:11Z",
       "score": 0,
@@ -319,7 +427,7 @@
       "authorHash": "07b90f49f7a4b4d2",
       "externalUrl": null,
       "body": "Basically title. I cannot launch either of the gamecards and im on 23.0.1 dont want to connect to the internet. Is anyone else facing this issue? Is there any workaround? Are my cards damaged or is it how it is? They are gamecards i’d expect them to work without internet. Thanks",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylnvo8/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylnvo8/zelda_totk_s2_and_botw_s1_wont_launch_without/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T18:43:49Z",
       "score": 13,
@@ -346,7 +454,7 @@
       "authorHash": "8ae32b82fffe0409",
       "externalUrl": null,
       "body": "I have access to both and was wondering which one is safer or better...",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylgl7g/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylgl7g/is_it_safer_to_perform_the_exploit_with/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T13:42:11Z",
       "score": 0,
@@ -373,7 +481,7 @@
       "authorHash": "3025bae6b9e2ee80",
       "externalUrl": null,
       "body": "Hello, my Zelda OoT update 1.1.1 crashes in every version when using nx2-flow. It works fine in Nup Loader, but I prefer nx2-flow because of all its features. Is anyone else experiencing this issue, or does anyone have a solution?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylcpfx/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ylcpfx/nx2flow_zelda_oot_update_111_crash/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T09:58:38Z",
       "score": 4,
@@ -400,10 +508,10 @@
       "authorHash": "e8112f80f73c360a",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl9wwx/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl9wwx/fear_2_project_origins/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T06:50:10Z",
-      "score": 41,
+      "score": 42,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -414,12 +522,25 @@
       "authorHash": "0ae6de8d22e578aa",
       "externalUrl": null,
       "body": "So basically I got a civilization CII 1.0 cartridge, and my console has been in the closet with 20.1.1 software for a while. I moved houses, so the switch does not know any wifi around me. Now, I need to buy the pico 2w, and the microsd express.... - Can I replace the pico 2w with a flipper zero and a wifi board? I'm looking to jailbreak the console in order to play switch 2 games backups, nothing else. I read that in order to do that, you still need a cartridge game installed in the device. Which games people recommend? I'd like to try either OOT or Bonanza. Would this help to achieve my purpose? Meaning game in the cartridge, to be able to install the game, and use it as a donor. I also have an oled jailbreaked, so I can update the FW without issues. I'm still debating if I should update the firmware to run the jailbreak, but I have been waiting so long to use the switch 2 that if this jailbreak guarantees I can run switch 2 exclusives, I'll do it. Opinions? suggestions?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl9szc/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl9szc/some_doubts_about_civswitch_and_first_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T06:43:04Z",
       "score": 4,
       "comments": 9,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "for donor sw2 games, i recommend buy the cheapest non GKC NS2 cartridge you can find"
+        },
+        {
+          "score": 2,
+          "body": "you have the modded switch 1 so no need for the pico, just use the civswitch autoloader from Sean Heuc, very easy and fast to do. regarding the donor sw2 game, best is Mario kart world."
+        },
+        {
+          "score": 2,
+          "body": "thank you! Jesus, MKW is 90 euros. Will need to buy it then."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -428,10 +549,10 @@
       "authorHash": "fe8586a1aef8738b",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl6q6b/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl6q6b/the_orange_box_recreation/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T03:47:33Z",
-      "score": 44,
+      "score": 45,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -456,10 +577,10 @@
       "authorHash": "75064ac1f33fc5f0",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl2vne/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl2vne/sonic_and_shadow_running_shoes_in_sonic_riders/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T00:33:59Z",
-      "score": 4,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -470,7 +591,7 @@
       "authorHash": "2ff7d31b6c3d8e06",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1uy8/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1uy8/sierra_s2_native_gta_san_andreas_port_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:50:11Z",
       "score": 48,
@@ -484,10 +605,10 @@
       "authorHash": "45e4710dad68d563",
       "externalUrl": null,
       "body": "When do you think a stable version of this hack will be released? The current method carries risks; if an error occurs, there is a possibility that the device could become \"bricked\" (rendered completely unusable).",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1qlo/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1qlo/when_do_you_think_a_stable_version_of_the_hack/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:44:39Z",
-      "score": 14,
+      "score": 15,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -498,7 +619,7 @@
       "authorHash": "f5c5bda9053d883d",
       "externalUrl": null,
       "body": "My civ7 game is stuck at preparing software after restarting the console. The only way to get out of it is by pressing the power button but that freezes it. I'm thinking it could be a save issue has anyone experienced this? Would i need to redo the exploit?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1gxm/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1gxm/civ7_stuck_at_preparing_software/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:32:12Z",
       "score": 6,
@@ -525,10 +646,10 @@
       "authorHash": "de4ed76177480d56",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl0xpu/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl0xpu/hw_aoc_60fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:07:45Z",
-      "score": 19,
+      "score": 20,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -539,7 +660,7 @@
       "authorHash": "137dc9c12fc10654",
       "externalUrl": null,
       "body": "Hello! I have a Switch 2 on 23.0.1 and I'm considering buying a Mig Flash to jailbreak it (using CivSwitch or other method that may arise), but I have some questions first: - I know Mig Flash gets your switch banned, but I don't plan on connecting it online anytime soon (It's on airplane mode and I deleted all Wi-fi credentials). My doubt is: if, in the future, I decide that I want to update my console and use it online and all that, is there a way to erase any trails that the Mig may leave behind? Like, for example: if I factory reset my console before connecting it to Nintendo servers, would it still get banned? (Is there a guide for this or something?); - Another question about modchips: has there been any news regarding development on modchips for the Switch 2? Any chinese chip or other? - EDIT: I endend up buying Civilization VII (S1) from Amazon and I'll wait for further development on the JB, maybe until March to try it.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl0gjw/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yl0gjw/some_doubts_about_using_mig_switch_and_mod_chips/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T22:46:01Z",
       "score": 4,
@@ -553,7 +674,7 @@
       "authorHash": "f51d66675bcc4823",
       "externalUrl": null,
       "body": "So I saw switch 2 is getting jailbroken and I want to buy one now. Is there any change new switch 2 will have supported firmware or if I don’t update the console jailbreak for my version will arrive within a year?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykz0vh/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykz0vh/i_have_a_question/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:42:21Z",
       "score": 2,
@@ -567,7 +688,7 @@
       "authorHash": "a058c5c2df569e2f",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykygt4/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykygt4/twilight_princess_dusklight_switch_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:18:01Z",
       "score": 175,
@@ -581,7 +702,7 @@
       "authorHash": "66b7554ff2851a55",
       "externalUrl": null,
       "body": "Hi everyone, I’m trying to identify which physical Switch copy of Minecraft is the correct one for BedROP. I’ve attached a photo of six cartridges. Two of them are Minecraft releases: the one at the top-left with the colorful cover and the “Mojang” logo, and the one at the top-right with the blocky dirt-and-grass cover and the “Mojang” logo. Could someone confirm which of these is the Bedrock Edition / the version required for BedROP",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykyc24/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykyc24/help_confirming_the_correct_minecraft_cartridge/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:12:15Z",
       "score": 31,
@@ -608,7 +729,7 @@
       "authorHash": "d9039e6120947830",
       "externalUrl": null,
       "body": "[Error] FileNotFoundError: [Errno 2] No such file or directory: ‘server/bedrock_server’? Anyone else run into that? Using a Steamdeck to run the Linux script btw.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykxzff/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykxzff/anyone_else_getting_this_error/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T20:58:03Z",
       "score": 3,
@@ -622,7 +743,7 @@
       "authorHash": "bd16945210abefc8",
       "externalUrl": null,
       "body": "I just wonder if there is a safe way to jailbreak it now? And can you reverse it being bricked if that happened?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykumrj/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykumrj/i_might_get_a_switch_2_soon/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T18:43:17Z",
       "score": 0,
@@ -636,7 +757,7 @@
       "authorHash": "25f7a4cb3bf21c9f",
       "externalUrl": null,
       "body": "Hi all, I've been following Switch 2 hacking for a while, and I think I have a clear picture of the current status, but I wanted to confirm. You should be able to get a physical copy of Minecraft for Switch 1 and load it onto the Switch 2, and use Bedrop LDN (https://github.com/Belopode/bedROPldn/) to emulate a Switch 1 Minecraft friend, using a cached friend ID on your Switch 2 that already exists, even offline, to set up the hack, without needing any other game or software? And if Bedrop KaiHEN (https://www.youtube.com/watch?v=3IXR69x-1Vw) works out, you can use that to load KaiHEN with fs support, which would then let you load backups? And backups require an installed large host game, like Mario Kart World, which backups use to run? Assuming all of that is correct, two questions: Which version of Minecraft is the bedrock version? I see multiple covers when looking online. How to ensure you're on version 26.62 without going online? Is that the default physical cartridge version for the Switch 1 edition (running on Switch 2)? What are the firmware requirements for all of this to work? For example, Ocarina installs version 22.5.0, will that work with this, or do you need a very spe",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykty9o/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykty9o/minecraft_questions_and_and_clarifications/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T18:15:48Z",
       "score": 7,
@@ -663,7 +784,7 @@
       "authorHash": "8f7ad920628281f3",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykru30/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykru30/bedrop_kaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T16:53:53Z",
       "score": 74,
@@ -677,7 +798,7 @@
       "authorHash": "366a872b3de7c93d",
       "externalUrl": null,
       "body": "Hey, has anyone tested NX2 BreRun? Wondering if it's actually usable and stable or if it crashes a lot and if .nup games really launch straight from the SD card without a donor.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykpa5t/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykpa5t/anyone_using_nx2_brerun/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T15:11:08Z",
       "score": 3,
@@ -691,7 +812,7 @@
       "authorHash": "792140264da08834",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykopir/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykopir/release_hbmenupro_max_v100_your_hbmenu_in_steroids/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T14:48:04Z",
       "score": 19,
@@ -705,7 +826,7 @@
       "authorHash": "66b7554ff2851a55",
       "externalUrl": "https://github.com/Belopode/bedROPldn",
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yknlx1/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yknlx1/github_belopodebedropldn_ldn_host_for_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T14:00:35Z",
       "score": 31,
@@ -719,7 +840,7 @@
       "authorHash": "4494369a994d9cb7",
       "externalUrl": null,
       "body": "A request to put another stamp to Ports news, for me this is not hacking news",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yklri8/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yklri8/ports_not_as_hacking_news/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T12:28:45Z",
       "score": 31,
@@ -733,7 +854,7 @@
       "authorHash": "e0d1573790bbada4",
       "externalUrl": null,
       "body": "Has anyone tried working on mods to make the game better? Is there a community project for something like this?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yklanq/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yklanq/mods_for_metroid_prime_4/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T12:02:12Z",
       "score": 2,
@@ -756,7 +877,7 @@
       "authorHash": "0ae6de8d22e578aa",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykjak6/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykjak6/what_do_i_need_now/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T09:57:58Z",
       "score": 0,
@@ -770,7 +891,7 @@
       "authorHash": "464a0c46eadda5d7",
       "externalUrl": null,
       "body": "Anyone recently bought a switch 2 on amazon and can tell me if there is a possibility that the firmware version is <= 23.0.1 ?Also if i were to successfully run the exploit and am stuck on the old firmware - Since recompiling is so successful would it not be possible to alter newer games to allow them on older firmware?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykj5gt/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykj5gt/amazon_switch_fw_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T09:48:44Z",
       "score": 0,
@@ -784,7 +905,7 @@
       "authorHash": "a058c5c2df569e2f",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykj4uj/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykj4uj/timesplitters_future_perfect_switch_2_port_xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T09:47:39Z",
       "score": 29,
@@ -798,7 +919,7 @@
       "authorHash": "1c85dd6e16e21585",
       "externalUrl": null,
       "body": "Hi everyone, I've successfully installed the persistent save (XSTRIG.Civ7Save) on my Switch 2 (firmware 23.0.1) using CivSwitch, and it boots into the Awaiting payload at <IP>:9026 screen properly. However, I want to avoid giving the console any real internet access when sending payloads (like kaihen / hbmenu loader) from my PC. Right now, if I connect to a hotspot or local network without internet access, the Switch 2 fails the connection test and drops/doesn't assign a usable IP, or loops network down - waiting for network... Using 90DNS with mobile data works, but I'd prefer a 100% offline/LAN-only method so I don't rely on external DNS servers. What is the recommended way to keep a stable local IP on Switch 2 to send payloads over port 9026 without any WAN/internet access? (e.g., manual IP + dummy gateway, local DNS server on PC, or blocking WAN at the router level?) Thanks in advance!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykisy0/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykisy0/civswitch_switch_2_sending_payloads_over_lan/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T09:25:02Z",
       "score": 5,
@@ -812,7 +933,7 @@
       "authorHash": "b9f1305e2b2d273c",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yki3gi/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yki3gi/how_are_we_looking_soldiers/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T08:37:05Z",
       "score": 0,
@@ -826,7 +947,7 @@
       "authorHash": "f9f28b9c4378ee00",
       "externalUrl": null,
       "body": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just looking for the best possible guide so I can avoid bricking or getting super nag. I checked the cfw but it seems it follows specifically the pico. Please and thank you!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T07:06:35Z",
       "score": 7,
@@ -840,7 +961,7 @@
       "authorHash": "1cd6f0748abb1afe",
       "externalUrl": null,
       "body": "Still translating the shaders from ampere to metal after heavy decompiling Many thanks to @REA people Updates asap",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yket2f/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yket2f/bananza_to_macos/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T05:12:25Z",
       "score": 4,
@@ -867,7 +988,7 @@
       "authorHash": "162e8f3416fa2d8e",
       "externalUrl": null,
       "body": "I heard that Seedsow is the most unsafe hack method, is there any ways not to get bricked if I do everything right(I have hacked switch 1 and installed 90dns, 23.0.1 and seedsow)?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykccqy/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykccqy/how_to_not_get_bricked_if_i_use_seedsow/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T02:57:02Z",
       "score": 3,
@@ -894,7 +1015,7 @@
       "authorHash": "c2f891453bf0366c",
       "externalUrl": null,
       "body": "Is it possible to use an unmodded Switch 1 on the latest firmware to version match Switch 1 games on an unjailbroken Switch 2 (23.0.1)? Will the higher firmwware on the Switch 1 cause the Switch 2 to be nagged about updating? Will it cause a blacklist update? Will seeing the higher firmware on the Switch 1 cause the Switch 2 to update its firmware?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykb1ev/",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ykb1ev/updating_switch_1_games_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T01:46:45Z",
       "score": 3,
@@ -2927,7 +3048,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 129,
-      "comments": 178,
+      "comments": 179,
       "topReplies": [
         {
           "score": 22,
@@ -30678,76 +30799,6 @@
       "createdAt": "2026-11-16T22:38:31Z",
       "score": 0,
       "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy2whm",
-      "title": "Supernagged for Zelda notes",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy2whm/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T22:10:52Z",
-      "score": 0,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy2q8r",
-      "title": "CIv 7 for 25€",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy2q8r/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T22:03:50Z",
-      "score": 0,
-      "comments": 25,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy2pv9",
-      "title": "I’m a bit frustrated with some people here",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy2pv9/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T22:03:24Z",
-      "score": 0,
-      "comments": 43,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy2lh0",
-      "title": "Switch 2 on 22.5.0",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy2lh0/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T21:58:39Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy2buy",
-      "title": "What's left?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy2buy/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T21:47:36Z",
-      "score": 2,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }

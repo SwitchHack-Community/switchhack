@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-16T21:13:56Z",
+  "updatedAt": "2026-12-16T22:23:21Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "type": "project",
+      "title": "Lichii build-715",
+      "diff": "Latest release nightly → build-715.",
+      "touches": [
+        {
+          "label": "Lichii",
+          "href": "/projects/lichii/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-release",
+          "tier": 0,
+          "name": "Lichii releases",
+          "url": "https://github.com/zortos293/Lichii/releases",
+          "kind": "release",
+          "observedOn": "2026-12-10"
+        }
+      ],
+      "eventId": "lichii:4"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "project",
+      "title": "Kanso v0.2.31",
+      "diff": "Latest release v0.2.30 → v0.2.31.",
+      "touches": [
+        {
+          "label": "Kanso",
+          "href": "/projects/kanso/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "kanso-release",
+          "tier": 0,
+          "name": "Kanso releases",
+          "url": "https://github.com/v0lumehi/kanso/releases",
+          "kind": "release",
+          "observedOn": "2026-12-15"
+        }
+      ],
+      "eventId": "kanso:6"
+    },
     {
       "date": "2026-12-16",
       "type": "project",
@@ -1473,9 +1519,9 @@
       "upstream": false
     },
     "lichii": {
-      "version": "nightly",
-      "publishedOn": "2026-12-10",
-      "seq": 3,
+      "version": "build-715",
+      "publishedOn": "2026-12-16",
+      "seq": 4,
       "upstream": false
     },
     "orchid": {
@@ -1587,9 +1633,9 @@
       "upstream": true
     },
     "kanso": {
-      "version": "v0.2.30",
+      "version": "v0.2.31",
       "publishedOn": "2026-12-16",
-      "seq": 5,
+      "seq": 6,
       "upstream": true
     },
     "n-launcher": {

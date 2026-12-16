@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T21:47:49Z",
+  "updatedAt": "2026-12-16T22:23:11Z",
   "sourceTimes": {
-    "community": "2026-12-16T21:05:05Z",
+    "community": "2026-12-16T22:05:23Z",
     "gbatemp": "2026-12-16T21:13:44Z",
-    "discords": "2026-12-16T21:47:41Z"
+    "discords": "2026-12-16T22:23:03Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-16T21:47:36Z",
-    "to": "2026-12-16T20:35:47Z"
+    "from": "2026-11-16T22:38:31Z",
+    "to": "2026-12-16T21:58:26Z"
   },
   "stats": {
-    "posts": 2080,
+    "posts": 2079,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336401,
-    "online": 75203
+    "members": 336404,
+    "online": 75335
   },
   "lead": {
     "name": "Longshot",
@@ -88,11 +88,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 99,
-      "score": 2393,
-      "comments": 1323,
+      "mentions": 100,
+      "score": 2397,
+      "comments": 1326,
       "firstSeen": "2026-11-16T23:52:25Z",
-      "lastSeen": "2026-12-16T20:35:47Z",
+      "lastSeen": "2026-12-16T21:32:05Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -174,7 +174,7 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 61,
-      "score": 12031,
+      "score": 12032,
       "comments": 3008,
       "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-14T23:07:45Z",
@@ -193,10 +193,10 @@
     {
       "key": "civ",
       "name": "Civ",
-      "mentions": 52,
+      "mentions": 51,
       "score": 604,
-      "comments": 857,
-      "firstSeen": "2026-11-16T22:03:50Z",
+      "comments": 832,
+      "firstSeen": "2026-11-17T17:32:19Z",
       "lastSeen": "2026-12-16T13:08:20Z",
       "sample": {
         "id": "1y0qogq",
@@ -256,6 +256,26 @@
       "theme": true
     },
     {
+      "key": "exploit",
+      "name": "exploit",
+      "mentions": 34,
+      "score": 867,
+      "comments": 772,
+      "firstSeen": "2026-11-17T04:08:00Z",
+      "lastSeen": "2026-12-16T21:18:31Z",
+      "sample": {
+        "id": "1yhkdp5",
+        "title": "New Switch 2 exploit entry point discovered.",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-10",
+        "score": 420,
+        "comments": 108
+      },
+      "match": null,
+      "theme": true
+    },
+    {
       "key": "mario",
       "name": "Mario",
       "mentions": 33,
@@ -279,26 +299,6 @@
         "href": "/games/mario-kart-world/"
       },
       "theme": false
-    },
-    {
-      "key": "exploit",
-      "name": "exploit",
-      "mentions": 33,
-      "score": 867,
-      "comments": 767,
-      "firstSeen": "2026-11-17T04:08:00Z",
-      "lastSeen": "2026-12-15T13:42:11Z",
-      "sample": {
-        "id": "1yhkdp5",
-        "title": "New Switch 2 exploit entry point discovered.",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-10",
-        "score": 420,
-        "comments": 108
-      },
-      "match": null,
-      "theme": true
     }
   ],
   "hot": [
@@ -601,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 82,
+      "mentions": 83,
       "tracked": true,
       "match": {
         "type": "project",
@@ -945,7 +945,7 @@
         {
           "id": "1ykgq09",
           "title": "Guide to Mod Switch 2",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
           "createdAt": "2026-12-14T07:06:35Z",
           "score": 7,
           "verdict": "works",
@@ -1053,53 +1053,6 @@
           "score": 0,
           "verdict": "works",
           "quote": "So im currently trying to run Zelda BOTW natively on my computer, but i dont have the roms. Does anyone know how I could get them? I didnt choose to do emulation because I have a potato Laptop, that doesnt even have a dedicated GP"
-        }
-      ]
-    },
-    {
-      "slug": "seedsow-lullaby",
-      "name": "Seedsow Lullaby",
-      "signal": "works",
-      "mentions": 14,
-      "works": 3,
-      "issues": 0,
-      "asks": 11,
-      "samples": [
-        {
-          "id": "1yls0q7",
-          "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
-          "createdAt": "2026-12-15T21:34:33Z",
-          "score": 64,
-          "verdict": "works",
-          "quote": "Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously, "
-        },
-        {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
-        },
-        {
-          "id": "1y0dttm",
-          "title": "Script seedsow error Port 8080",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/",
-          "createdAt": "2026-11-19T16:32:36Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network)."
-        },
-        {
-          "id": "1xzj9az",
-          "title": "Question about seedsow FS exploit.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/",
-          "createdAt": "2026-11-18T16:16:16Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid"
         }
       ]
     },
@@ -1292,6 +1245,53 @@
       ]
     },
     {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "signal": "works",
+      "mentions": 13,
+      "works": 2,
+      "issues": 0,
+      "asks": 11,
+      "samples": [
+        {
+          "id": "1ydy1dt",
+          "title": "Why are many games not starting?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydy1dt/",
+          "createdAt": "2026-12-06T01:46:25Z",
+          "score": 8,
+          "verdict": "asked",
+          "quote": "I've started using both seedswap and nx2 flow, im confused about how these launchers work, why a lot of games don't even start? they just crash at launch? im playing a native sw2 game, there shouldn't be any emulation/recompilation, so why "
+        },
+        {
+          "id": "1yjt248",
+          "title": "Is Seedsow Lullaby a good exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/",
+          "createdAt": "2026-12-13T11:39:47Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
+        },
+        {
+          "id": "1y0dttm",
+          "title": "Script seedsow error Port 8080",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/",
+          "createdAt": "2026-11-19T16:32:36Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network)."
+        },
+        {
+          "id": "1xzj9az",
+          "title": "Question about seedsow FS exploit.",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/",
+          "createdAt": "2026-11-18T16:16:16Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid"
+        }
+      ]
+    },
+    {
       "slug": "xenoblade-chronicles-2",
       "name": "Xenoblade Chronicles 2",
       "signal": "works",
@@ -1417,7 +1417,7 @@
         {
           "id": "1ykxzff",
           "title": "Anyone else getting this error?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykxzff/",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykxzff/anyone_else_getting_this_error/",
           "createdAt": "2026-12-14T20:58:03Z",
           "score": 3,
           "verdict": "asked",
@@ -1855,28 +1855,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T21:47:41Z",
+    "updatedAt": "2026-12-16T22:23:03Z",
     "servers": 6,
-    "members": 336401,
-    "online": 75203,
+    "members": 336404,
+    "online": 75335,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276562,
-        "online": 60430,
-        "change7d": 0.00027487829401850366
+        "members": 276563,
+        "online": 60610,
+        "change7d": 0.00027849511367664185
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19363,
-        "online": 5270,
-        "change7d": 0.0006718346253229974
+        "members": 19364,
+        "online": 5291,
+        "change7d": 0.0007235142118863049
       },
       {
         "name": "ReSwitched",
@@ -1884,7 +1884,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15716,
-        "online": 4808,
+        "online": 4782,
         "change7d": 0.0001909247120218927
       },
       {
@@ -1893,7 +1893,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13371,
-        "online": 2602,
+        "online": 2563,
         "change7d": 0.001048139552294677
       },
       {
@@ -1902,7 +1902,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5899,
-        "online": 1104,
+        "online": 1083,
         "change7d": 0.0005088195386702849
       },
       {
@@ -1910,9 +1910,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5490,
-        "online": 989,
-        "change7d": 0.0009115770282588879
+        "members": 5491,
+        "online": 1006,
+        "change7d": 0.0010938924339106654
       }
     ],
     "announcements": []
