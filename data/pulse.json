@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T09:14:08Z",
+  "updatedAt": "2026-12-16T09:43:54Z",
   "sourceTimes": {
-    "community": "2026-12-16T09:05:03Z",
+    "community": "2026-12-16T09:35:04Z",
     "gbatemp": "2026-12-16T09:14:01Z",
-    "discords": "2026-12-16T09:14:01Z"
+    "discords": "2026-12-16T09:43:49Z"
   },
   "window": {
     "days": 30,
@@ -15,8 +15,8 @@
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336371,
-    "online": 48056
+    "members": 336372,
+    "online": 47415
   },
   "lead": {
     "name": "Longshot",
@@ -39,7 +39,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 100,
-      "score": 2499,
+      "score": 2501,
       "comments": 1336,
       "firstSeen": "2026-11-16T14:53:54Z",
       "lastSeen": "2026-12-16T05:19:49Z",
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 40,
-      "score": 1939,
+      "score": 1942,
       "comments": 207,
       "firstSeen": "2026-11-16T14:17:27Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -144,7 +144,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
         "where": "r/SwitchHacks",
         "date": "2026-11-25",
-        "score": 656,
+        "score": 657,
         "comments": 63
       },
       "match": null,
@@ -155,7 +155,7 @@
       "name": "exploit",
       "mentions": 32,
       "score": 844,
-      "comments": 709,
+      "comments": 710,
       "firstSeen": "2026-11-17T04:08:00Z",
       "lastSeen": "2026-12-15T13:42:11Z",
       "sample": {
@@ -174,8 +174,8 @@
       "key": "seedsow",
       "name": "Seedsow",
       "mentions": 32,
-      "score": 825,
-      "comments": 757,
+      "score": 827,
+      "comments": 761,
       "firstSeen": "2026-11-17T03:25:07Z",
       "lastSeen": "2026-12-15T21:34:33Z",
       "sample": {
@@ -264,7 +264,7 @@
       "key": "native",
       "name": "native",
       "mentions": 26,
-      "score": 1307,
+      "score": 1308,
       "comments": 325,
       "firstSeen": "2026-11-16T18:44:08Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -424,7 +424,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
       "where": "r/SwitchHacks",
       "date": "2026-11-25",
-      "score": 656,
+      "score": 657,
       "comments": 63,
       "topic": "port",
       "theme": true,
@@ -733,9 +733,9 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "works",
-      "mentions": 25,
-      "works": 8,
-      "issues": 2,
+      "mentions": 26,
+      "works": 9,
+      "issues": 3,
       "asks": 17,
       "samples": [
         {
@@ -815,6 +815,44 @@
       ]
     },
     {
+      "slug": "mario-kart-world",
+      "name": "Mario Kart World",
+      "signal": "issues",
+      "mentions": 6,
+      "works": 1,
+      "issues": 2,
+      "asks": 4,
+      "samples": [
+        {
+          "id": "1ygmzyh",
+          "title": "MKW local multiplayer lichi",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygmzyh/",
+          "createdAt": "2026-12-09T10:33:19Z",
+          "score": 4,
+          "verdict": "issues",
+          "quote": "I tried to play multiplayer local but inmediatly the game turn into a black screen anyone happen too? how do i fix? im using lichii build 596"
+        },
+        {
+          "id": "1yf6qe9",
+          "title": "MKW Running at 20 FPS on RX5700XT 16GB Ram",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yf6qe9/",
+          "createdAt": "2026-12-07T15:57:53Z",
+          "score": 1,
+          "verdict": "mixed",
+          "quote": "MKW Running at 20 FPS on RX5700XT 16GB Ram"
+        },
+        {
+          "id": "1yfsqk7",
+          "title": "Mario Kart World via MkW Recomp - native support of Xbox Controller like Longshot?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfsqk7/",
+          "createdAt": "2026-12-08T08:56:29Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "Mario Kart World via MkW Recomp - native support of Xbox Controller like Longshot?"
+        }
+      ]
+    },
+    {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
       "signal": "mixed",
@@ -875,7 +913,7 @@
           "title": "Honestly, BotW on Cemu is the definitive way to play...",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ygokc2/",
           "createdAt": "2026-12-09T12:10:23Z",
-          "score": 68,
+          "score": 69,
           "verdict": "asked",
           "quote": "Honestly, BotW on Cemu is the definitive way to play..."
         }
@@ -924,7 +962,7 @@
           "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
           "createdAt": "2026-12-15T21:34:33Z",
-          "score": 51,
+          "score": 53,
           "verdict": "works",
           "quote": "# Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously"
         },
@@ -1045,35 +1083,6 @@
           "score": 2,
           "verdict": "works",
           "quote": "SmileBASIC error BOOT FAILED 58"
-        }
-      ]
-    },
-    {
-      "slug": "mario-kart-world",
-      "name": "Mario Kart World",
-      "signal": "issues",
-      "mentions": 5,
-      "works": 0,
-      "issues": 1,
-      "asks": 4,
-      "samples": [
-        {
-          "id": "1ygmzyh",
-          "title": "MKW local multiplayer lichi",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ygmzyh/",
-          "createdAt": "2026-12-09T10:33:19Z",
-          "score": 4,
-          "verdict": "issues",
-          "quote": "I tried to play multiplayer local but inmediatly the game turn into a black screen anyone happen too? how do i fix? im using lichii build 596"
-        },
-        {
-          "id": "1yfsqk7",
-          "title": "Mario Kart World via MkW Recomp - native support of Xbox Controller like Longshot?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfsqk7/",
-          "createdAt": "2026-12-08T08:56:29Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "Mario Kart World via MkW Recomp - native support of Xbox Controller like Longshot?"
         }
       ]
     },
@@ -1271,10 +1280,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T09:14:01Z",
+    "updatedAt": "2026-12-16T09:43:49Z",
     "servers": 6,
-    "members": 336371,
-    "online": 48056,
+    "members": 336372,
+    "online": 47415,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1282,7 +1291,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276547,
-        "online": 37923,
+        "online": 37244,
         "change7d": 0.00022062599914643056
       },
       {
@@ -1291,7 +1300,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19354,
-        "online": 3565,
+        "online": 3629,
         "change7d": 0.00020671834625322997
       },
       {
@@ -1300,7 +1309,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15714,
-        "online": 3412,
+        "online": 3423,
         "change7d": 0.00006364157067396423
       },
       {
@@ -1308,9 +1317,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13366,
-        "online": 1714,
-        "change7d": 0.0006738039979037209
+        "members": 13367,
+        "online": 1701,
+        "change7d": 0.0007486711087819121
       },
       {
         "name": "SwitchModders",
@@ -1318,7 +1327,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5899,
-        "online": 808,
+        "online": 801,
         "change7d": 0.0005088195386702849
       },
       {
@@ -1327,7 +1336,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5491,
-        "online": 634,
+        "online": 617,
         "change7d": 0.0010938924339106654
       }
     ],
