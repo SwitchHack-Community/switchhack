@@ -843,5 +843,1898 @@
         }
       ]
     }
-  ]
+  ],
+  "projectCursors": {
+    "kaihen": {
+      "version": "20261201.1",
+      "publishedOn": "2026-12-01",
+      "seq": 0,
+      "upstream": false
+    },
+    "ns2jb": {
+      "version": "0.4.2",
+      "publishedOn": "2026-11-28",
+      "seq": 0,
+      "upstream": false
+    },
+    "nx2-relink": {
+      "version": "v0.1.16",
+      "publishedOn": "2026-11-28",
+      "seq": 0,
+      "upstream": false
+    },
+    "eglantine": {
+      "version": "daily-20261215",
+      "publishedOn": "2026-12-15",
+      "seq": 0,
+      "upstream": false
+    },
+    "lichii": {
+      "version": "nightly",
+      "publishedOn": "2026-12-10",
+      "seq": 0,
+      "upstream": false
+    },
+    "orchid": {
+      "version": "0.9.3",
+      "publishedOn": "2026-12-12",
+      "seq": 0,
+      "upstream": false
+    },
+    "fritchii": {
+      "version": "fritchii-v6.5",
+      "publishedOn": "2026-11-21",
+      "seq": 0,
+      "upstream": false
+    },
+    "switch2recomp": {
+      "version": "v0.4.1",
+      "publishedOn": "2026-11-10",
+      "seq": 0,
+      "upstream": false
+    },
+    "oboromi": {
+      "version": "v0.0.2",
+      "publishedOn": "2026-12-14",
+      "seq": 0,
+      "upstream": false
+    },
+    "civswitchfs-kaihen": {
+      "version": "20261201",
+      "publishedOn": "2026-12-01",
+      "seq": 0,
+      "upstream": false
+    },
+    "xc3-ns2-recomp": {
+      "version": "0.0.3",
+      "publishedOn": "2026-12-12",
+      "seq": 0,
+      "upstream": false
+    },
+    "reset-launch-version": {
+      "version": "latest",
+      "publishedOn": "2026-11-21",
+      "seq": 0,
+      "upstream": false
+    },
+    "silksync": {
+      "version": "v1.0.0",
+      "publishedOn": "2026-12-11",
+      "seq": 0,
+      "upstream": false
+    },
+    "pokopia-save-editor": {
+      "version": "v0.9.0",
+      "publishedOn": "2026-12-12",
+      "seq": 0,
+      "upstream": false
+    },
+    "longshot": {
+      "version": "v4.1.0",
+      "publishedOn": "2026-12-08",
+      "seq": 0,
+      "upstream": true
+    },
+    "bedrop": {
+      "version": "v1.1.0",
+      "publishedOn": "2026-12-09",
+      "seq": 0,
+      "upstream": true
+    },
+    "chromium-nx": {
+      "version": "v0.2.0",
+      "publishedOn": "2026-11-19",
+      "seq": 0,
+      "upstream": true
+    },
+    "toronja": {
+      "version": "transfer-v1.2.0",
+      "publishedOn": "2026-12-07",
+      "seq": 0,
+      "upstream": true
+    },
+    "3ds-nx": {
+      "version": "v0.7.3",
+      "publishedOn": "2026-12-11",
+      "seq": 0,
+      "upstream": true
+    },
+    "kaivesper": {
+      "version": "v0.6.0-beta",
+      "publishedOn": "2026-12-06",
+      "seq": 0,
+      "upstream": false
+    },
+    "seedsow": {
+      "version": "Public",
+      "publishedOn": "2026-11-17",
+      "seq": 0,
+      "upstream": false
+    },
+    "nx2-flow": {
+      "version": "v0.8.2",
+      "publishedOn": "2026-12-15",
+      "seq": 0,
+      "upstream": true
+    },
+    "brerun": {
+      "version": "v1.0.1",
+      "publishedOn": "2026-12-13",
+      "seq": 0,
+      "upstream": true
+    },
+    "kanso": {
+      "version": "v0.2.27",
+      "publishedOn": "2026-12-15",
+      "seq": 0,
+      "upstream": true
+    },
+    "n-launcher": {
+      "version": "v0.0.45",
+      "publishedOn": "2026-12-09",
+      "seq": 0,
+      "upstream": true
+    }
+  },
+  "comparison": {
+    "firmware": {
+      "releases": [
+        {
+          "version": "23.0.1"
+        },
+        {
+          "version": "23.5.0"
+        },
+        {
+          "version": "23.6.0"
+        }
+      ]
+    },
+    "projects": {
+      "projects": [
+        {
+          "slug": "kaihen",
+          "stage": "backups"
+        },
+        {
+          "slug": "ns2jb",
+          "stage": "entry"
+        },
+        {
+          "slug": "nx2-relink",
+          "stage": "backups"
+        },
+        {
+          "slug": "eglantine",
+          "stage": "daily"
+        },
+        {
+          "slug": "lichii",
+          "stage": "proof"
+        },
+        {
+          "slug": "orchid",
+          "stage": "backups"
+        },
+        {
+          "slug": "fritchii",
+          "stage": "entry"
+        },
+        {
+          "slug": "switch2recomp",
+          "stage": "proof"
+        },
+        {
+          "slug": "oboromi",
+          "stage": "proof"
+        },
+        {
+          "slug": "civswitchfs-kaihen",
+          "stage": "proof"
+        },
+        {
+          "slug": "xc3-ns2-recomp",
+          "stage": "proof"
+        },
+        {
+          "slug": "reset-launch-version",
+          "stage": "proof"
+        },
+        {
+          "slug": "silksync",
+          "stage": "proof"
+        },
+        {
+          "slug": "pokopia-save-editor",
+          "stage": "proof"
+        },
+        {
+          "slug": "longshot",
+          "stage": "proof"
+        },
+        {
+          "slug": "bedrop",
+          "stage": "proof"
+        },
+        {
+          "slug": "chromium-nx",
+          "stage": "proof"
+        },
+        {
+          "slug": "toronja",
+          "stage": "proof"
+        },
+        {
+          "slug": "3ds-nx",
+          "stage": "proof"
+        },
+        {
+          "slug": "kaivesper",
+          "stage": "proof"
+        },
+        {
+          "slug": "seedsow",
+          "stage": "proof"
+        },
+        {
+          "slug": "nx2-flow",
+          "stage": "proof"
+        },
+        {
+          "slug": "brerun",
+          "stage": "proof"
+        },
+        {
+          "slug": "kanso",
+          "stage": "proof"
+        },
+        {
+          "slug": "n-launcher",
+          "stage": "proof"
+        }
+      ]
+    },
+    "games": {
+      "games": [
+        {
+          "slug": "mario-kart-world",
+          "pcLane": {
+            "state": "playable"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "donkey-kong-bananza",
+          "pcLane": {
+            "state": "ingame"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "metroid-prime-4-beyond",
+          "pcLane": {
+            "state": "playable"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "pokemon-legends-z-a",
+          "pcLane": {
+            "state": "intro"
+          },
+          "switchLane": {
+            "state": "partly"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "kirby-air-riders",
+          "pcLane": {
+            "state": "playable"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "zelda-echoes-of-wisdom",
+          "pcLane": {
+            "state": "perfect"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "elden-ring-tarnished-edition",
+          "pcLane": {
+            "state": "ingame"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "key-card"
+          }
+        },
+        {
+          "slug": "cyberpunk-2077-ultimate",
+          "pcLane": {
+            "state": "playable"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "hogwarts-legacy",
+          "pcLane": {
+            "state": "playable"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "key-card"
+          }
+        },
+        {
+          "slug": "street-fighter-6",
+          "pcLane": {
+            "state": "perfect"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "key-card"
+          }
+        },
+        {
+          "slug": "split-fiction",
+          "pcLane": {
+            "state": "playable"
+          },
+          "switchLane": {
+            "state": "partly"
+          },
+          "physical": {
+            "format": "key-card"
+          }
+        },
+        {
+          "slug": "civilization-vii",
+          "pcLane": {
+            "state": "playable"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "smilebasic-4-4-9",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "seedsow-lullaby",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "the-legend-of-zelda-ocarina-of-time",
+          "pcLane": {
+            "state": "playable"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "unknown"
+          }
+        },
+        {
+          "slug": "pokemon-pokopia",
+          "pcLane": {
+            "state": "ingame"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "key-card"
+          }
+        },
+        {
+          "slug": "splatoon-raiders",
+          "pcLane": {
+            "state": "ingame"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "nintendo-switch-2-welcome-tour",
+          "pcLane": {
+            "state": "nothing"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "unknown"
+          }
+        },
+        {
+          "slug": "super-mario-bros-wonder",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "the-legend-of-zelda-breath-of-the-wild",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "xenoblade-chronicles-2",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "minecraft",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "key-card"
+          }
+        },
+        {
+          "slug": "super-smash-bros-ultimate",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "unknown"
+          }
+        },
+        {
+          "slug": "absolum-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "chromagun-2-dye-hard",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "culdcept-begins-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "daemon-x-machina-titanic-scion",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "eternal-anima",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "fantasy-life-i-the-girl-who-steals-time-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "fire-emblem-fortunes-weave",
+          "pcLane": {
+            "state": "ingame"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "godzilla-destroy-all-monsters-melee-remastered",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "hades-ii-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "harvest-moon-echoes-of-teradea-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "hello-kitty-island-adventure-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "hollow-knight-silksong-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "hyrule-warriors-age-of-imprisonment",
+          "pcLane": {
+            "state": "ingame"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "indiana-jones-and-the-great-circle",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "lies-of-p-complete-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "mario-tennis-fever",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "marvel-cosmic-invasion",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "metroid-ravenous",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "mio-memories-in-orbit",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "mortal-kombat-legacy-kollection",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "nintendo-switch-sports-resort",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "outbound",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "r-type-dimensions-iii",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "ratatan",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "ravenswatch-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "rune-factory-guardians-of-azuma-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "shuten-order-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "sonic-racing-crossworlds-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "star-fox",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "stardew-valley-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "steins-gate-re-boot",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "stellar-blade-complete-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "the-binding-of-isaac-repentance",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "the-disney-afternoon-collection",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "the-elder-scrolls-iv-oblivion-remastered",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "thief-the-dark-project-remastered-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "truxton-extreme",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "ingame"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "no"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "yooka-replaylee",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        },
+        {
+          "slug": "yoshi-and-the-mysterious-book",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "yes"
+          },
+          "physical": {
+            "format": "complete"
+          }
+        }
+      ]
+    },
+    "pages": [
+      "mario-kart-world",
+      "donkey-kong-bananza",
+      "pokemon-legends-z-a",
+      "the-legend-of-zelda-ocarina-of-time",
+      "pokemon-pokopia",
+      "kirby-air-riders",
+      "splatoon-raiders",
+      "elden-ring-tarnished-edition",
+      "cyberpunk-2077-ultimate",
+      "hogwarts-legacy",
+      "street-fighter-6",
+      "split-fiction",
+      "civilization-vii",
+      "minecraft",
+      "animal-crossing-new-horizons-nintendo-switch-2-edition",
+      "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
+      "hollow-knight-silksong-nintendo-switch-2-edition",
+      "hyrule-warriors-age-of-imprisonment",
+      "xenoblade-chronicles-3-nintendo-switch-2-edition",
+      "star-fox",
+      "eternal-anima",
+      "fire-emblem-fortunes-weave",
+      "mario-tennis-fever",
+      "marvel-cosmic-invasion",
+      "metroid-prime-4-beyond",
+      "metroid-ravenous",
+      "nintendo-switch-2-welcome-tour",
+      "seedsow-lullaby",
+      "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack",
+      "smilebasic-4-4-9",
+      "super-mario-bros-wonder",
+      "super-smash-bros-ultimate",
+      "the-legend-of-zelda-breath-of-the-wild",
+      "zelda-echoes-of-wisdom",
+      "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
+      "yoshi-and-the-mysterious-book"
+    ],
+    "physical": {
+      "titles": [
+        {
+          "slug": "007-first-light"
+        },
+        {
+          "slug": "absolum-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "adorable-adventures"
+        },
+        {
+          "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "assassins-creed-shadows"
+        },
+        {
+          "slug": "attack-on-titan-3"
+        },
+        {
+          "slug": "blueys-happy-snaps"
+        },
+        {
+          "slug": "borderlands-4"
+        },
+        {
+          "slug": "bravely-default-flying-fairy-hd-remaster"
+        },
+        {
+          "slug": "brigandine-abyss"
+        },
+        {
+          "slug": "call-of-the-elder-gods"
+        },
+        {
+          "slug": "chromagun-2-dye-hard"
+        },
+        {
+          "slug": "clive-barkers-hellraiser-revival"
+        },
+        {
+          "slug": "cronos-the-new-dawn"
+        },
+        {
+          "slug": "culdcept-begins-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "cyberpunk-2077-ultimate-edition"
+        },
+        {
+          "slug": "daemon-x-machina-titanic-scion"
+        },
+        {
+          "slug": "danganronpa-2x2"
+        },
+        {
+          "slug": "destroy-all-humans"
+        },
+        {
+          "slug": "destroy-all-humans-2-reprobed"
+        },
+        {
+          "slug": "devil-may-cry-5-devil-hunter-edition"
+        },
+        {
+          "slug": "digimon-story-time-stranger"
+        },
+        {
+          "slug": "disgaea-7-complete"
+        },
+        {
+          "slug": "disgaea-mayhem"
+        },
+        {
+          "slug": "disney-epic-mickey-rebrushed"
+        },
+        {
+          "slug": "donkey-kong-bananza"
+        },
+        {
+          "slug": "dragon-ball-sparking-zero"
+        },
+        {
+          "slug": "dragon-quest-1-and-2-hd-2d-remake"
+        },
+        {
+          "slug": "dragon-quest-11-s"
+        },
+        {
+          "slug": "dragon-quest-7-reimagined"
+        },
+        {
+          "slug": "dragon-quest-i-and-ii-hd-2d-remake"
+        },
+        {
+          "slug": "dragon-quest-monsters-the-withered-world"
+        },
+        {
+          "slug": "dragon-quest-vii-reimagined"
+        },
+        {
+          "slug": "dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition"
+        },
+        {
+          "slug": "dragons-dogma-2-dark-arisen"
+        },
+        {
+          "slug": "dynasty-warriors-3-complete-edition-remastered"
+        },
+        {
+          "slug": "dynasty-warriors-origins"
+        },
+        {
+          "slug": "ea-sports-fc-26"
+        },
+        {
+          "slug": "ea-sports-fc-27"
+        },
+        {
+          "slug": "ea-sports-madden-nfl-26"
+        },
+        {
+          "slug": "ea-sports-madden-nfl-27"
+        },
+        {
+          "slug": "elden-ring-tarnished-edition"
+        },
+        {
+          "slug": "epic-mickey-rebrushed"
+        },
+        {
+          "slug": "eternal-anima"
+        },
+        {
+          "slug": "fantasy-life-i-the-girl-who-steals-time-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "farming-simulator-signature-edition"
+        },
+        {
+          "slug": "final-fantasy-10-10-2-hd-remaster"
+        },
+        {
+          "slug": "final-fantasy-7-rebirth"
+        },
+        {
+          "slug": "final-fantasy-7-remake-intergrade"
+        },
+        {
+          "slug": "final-fantasy-7-revelation"
+        },
+        {
+          "slug": "final-fantasy-resonance"
+        },
+        {
+          "slug": "final-fantasy-vii-rebirth"
+        },
+        {
+          "slug": "final-fantasy-vii-remake-intergrade"
+        },
+        {
+          "slug": "final-fantasy-vii-revelation"
+        },
+        {
+          "slug": "fire-emblem-fortunes-weave"
+        },
+        {
+          "slug": "full-metal-schoolgirl"
+        },
+        {
+          "slug": "gear-club-unlimited-3"
+        },
+        {
+          "slug": "gobble"
+        },
+        {
+          "slug": "godzilla-destroy-all-monsters-melee-remastered"
+        },
+        {
+          "slug": "goodnight-universe"
+        },
+        {
+          "slug": "gothic-3-classic"
+        },
+        {
+          "slug": "gothic-iii-classic"
+        },
+        {
+          "slug": "granblue-fantasy-relink-endless-ragnarok"
+        },
+        {
+          "slug": "hades-ii-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "harvest-moon-echoes-of-teradea-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "hasbro-games-junior-collection"
+        },
+        {
+          "slug": "hela"
+        },
+        {
+          "slug": "hela-of-mice-and-magic"
+        },
+        {
+          "slug": "hell-is-us"
+        },
+        {
+          "slug": "hello-kitty-island-adventure-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "hello-kitty-party-land"
+        },
+        {
+          "slug": "high-on-life-2"
+        },
+        {
+          "slug": "hitman-world-of-assassination-signature-edition"
+        },
+        {
+          "slug": "hogwarts-legacy"
+        },
+        {
+          "slug": "hollow-knight-silksong-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "hot-wheels-infinite-rush"
+        },
+        {
+          "slug": "hyrule-warriors-age-of-calamity-definitive-edition"
+        },
+        {
+          "slug": "hyrule-warriors-age-of-imprisonment"
+        },
+        {
+          "slug": "indiana-jones-and-the-great-circle"
+        },
+        {
+          "slug": "kingdom-come-deliverance-2"
+        },
+        {
+          "slug": "kingdom-hearts-collection"
+        },
+        {
+          "slug": "kingdom-hearts-collection-i-iii"
+        },
+        {
+          "slug": "kirby-air-riders"
+        },
+        {
+          "slug": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world"
+        },
+        {
+          "slug": "kirby-and-the-world-beyond"
+        },
+        {
+          "slug": "kitaria-fables-2"
+        },
+        {
+          "slug": "kunitsu-gami-path-of-the-goddess"
+        },
+        {
+          "slug": "lego-batman-legacy-of-the-dark-knight"
+        },
+        {
+          "slug": "lego-harry-potter-collection"
+        },
+        {
+          "slug": "lets-sing-2027"
+        },
+        {
+          "slug": "lets-sing-abba"
+        },
+        {
+          "slug": "lies-of-p-complete-edition"
+        },
+        {
+          "slug": "little-nightmares-3"
+        },
+        {
+          "slug": "little-nightmares-enhanced-edition"
+        },
+        {
+          "slug": "little-nightmares-iii"
+        },
+        {
+          "slug": "madden-nfl-26"
+        },
+        {
+          "slug": "madden-nfl-27"
+        },
+        {
+          "slug": "mario-kart-world"
+        },
+        {
+          "slug": "mario-tennis-fever"
+        },
+        {
+          "slug": "marvel-cosmic-invasion"
+        },
+        {
+          "slug": "marvels-guardians-of-the-galaxy"
+        },
+        {
+          "slug": "marvels-guardians-of-the-galaxy-encore-edition"
+        },
+        {
+          "slug": "metal-gear-solid-master-collection-vol-2"
+        },
+        {
+          "slug": "metaphor-refantazio"
+        },
+        {
+          "slug": "metroid-prime-4-beyond-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "metroid-ravenous"
+        },
+        {
+          "slug": "middle-earth-the-shadow-bundle"
+        },
+        {
+          "slug": "minecraft"
+        },
+        {
+          "slug": "minecraft-dungeons-2"
+        },
+        {
+          "slug": "minecraft-dungeons-ii"
+        },
+        {
+          "slug": "mio-memories-in-orbit"
+        },
+        {
+          "slug": "monopoly-star-wars-heroes-vs-villains"
+        },
+        {
+          "slug": "monster-hunter-stories-3-twisted-reflection"
+        },
+        {
+          "slug": "monster-hunter-wilds"
+        },
+        {
+          "slug": "mortal-kombat-legacy-kollection"
+        },
+        {
+          "slug": "muramasa-revenant-blades"
+        },
+        {
+          "slug": "my-hero-academia-alls-justice"
+        },
+        {
+          "slug": "my-hero-academia-ones-justice"
+        },
+        {
+          "slug": "nba-2k26"
+        },
+        {
+          "slug": "nba-2k27"
+        },
+        {
+          "slug": "nickelodeon-and-the-dice-of-destiny"
+        },
+        {
+          "slug": "nicktoons-and-the-dice-of-destiny"
+        },
+        {
+          "slug": "nintendo-switch-sports-resort"
+        },
+        {
+          "slug": "no-sleep-for-kaname-date-from-ai-the-somnium-files"
+        },
+        {
+          "slug": "nogunagas-ambition-awakening-complete-edition"
+        },
+        {
+          "slug": "octopath-traveler"
+        },
+        {
+          "slug": "octopath-traveler-octopath-traveler-2"
+        },
+        {
+          "slug": "octopath-traveler-0"
+        },
+        {
+          "slug": "octopath-traveler-ii"
+        },
+        {
+          "slug": "one-piece-grand-gourmet"
+        },
+        {
+          "slug": "onimusha-way-of-the-sword"
+        },
+        {
+          "slug": "outbound"
+        },
+        {
+          "slug": "pac-man-world-2-re-pac"
+        },
+        {
+          "slug": "paw-patrol-dino-world"
+        },
+        {
+          "slug": "persona-3-reload"
+        },
+        {
+          "slug": "pga-tour-2k25"
+        },
+        {
+          "slug": "pokemon-legends-z-a-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "pokemon-pokopia"
+        },
+        {
+          "slug": "pragmata"
+        },
+        {
+          "slug": "puyo-puyo-tetris-2s"
+        },
+        {
+          "slug": "r-type-dimensions-iii"
+        },
+        {
+          "slug": "raidou-remastered-the-mystery-of-the-soulless-army"
+        },
+        {
+          "slug": "ratatan"
+        },
+        {
+          "slug": "ravenswatch-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "rayman-legends-retold"
+        },
+        {
+          "slug": "reanimal"
+        },
+        {
+          "slug": "remothered-red-nuns-legacy"
+        },
+        {
+          "slug": "resident-evil-2-deluxe-edition"
+        },
+        {
+          "slug": "resident-evil-3"
+        },
+        {
+          "slug": "resident-evil-generation-pack"
+        },
+        {
+          "slug": "resident-evil-requiem"
+        },
+        {
+          "slug": "romancing-saga-3-destinies-untied"
+        },
+        {
+          "slug": "rudolph-the-red-nosed-reindeer-holiday-play-edition"
+        },
+        {
+          "slug": "rune-factory-guardians-of-azuma-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack"
+        },
+        {
+          "slug": "shine-post-be-your-idol"
+        },
+        {
+          "slug": "shinobi-art-of-vengeance"
+        },
+        {
+          "slug": "shnobi-art-of-vengeance"
+        },
+        {
+          "slug": "shuten-order-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "snowrunner"
+        },
+        {
+          "slug": "sonic-frontiers-definitive-edition"
+        },
+        {
+          "slug": "sonic-racing-crossworlds-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "sonic-x-shadow-generations"
+        },
+        {
+          "slug": "splatoon-raiders"
+        },
+        {
+          "slug": "spongebob-squarepants-titans-of-the-tide"
+        },
+        {
+          "slug": "squirrel-with-a-gun"
+        },
+        {
+          "slug": "star-fox"
+        },
+        {
+          "slug": "star-wars-outlaws"
+        },
+        {
+          "slug": "starbites"
+        },
+        {
+          "slug": "stardew-valley-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "starship-troopers-ultimate-bug-war"
+        },
+        {
+          "slug": "steins-gate-re-boot"
+        },
+        {
+          "slug": "stellar-blade-complete-edition"
+        },
+        {
+          "slug": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "stray"
+        },
+        {
+          "slug": "street-fighter-6"
+        },
+        {
+          "slug": "street-fighter-6-years-1-2-fighters-edition"
+        },
+        {
+          "slug": "suikoden-1-and-2-hd-remaster"
+        },
+        {
+          "slug": "super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel-park"
+        },
+        {
+          "slug": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv"
+        },
+        {
+          "slug": "survival-kids"
+        },
+        {
+          "slug": "tales-of-arise-beyond-the-dawn-edition"
+        },
+        {
+          "slug": "tales-of-eternia-remastered"
+        },
+        {
+          "slug": "teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants"
+        },
+        {
+          "slug": "teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition"
+        },
+        {
+          "slug": "teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "the-adventures-of-elliot-the-millennium-tales"
+        },
+        {
+          "slug": "the-apothecary-diaries-the-false-imperial-brother"
+        },
+        {
+          "slug": "the-binding-of-isaac-repentance"
+        },
+        {
+          "slug": "the-crew-motorfest"
+        },
+        {
+          "slug": "the-disney-afternoon-collection"
+        },
+        {
+          "slug": "the-duskbloods"
+        },
+        {
+          "slug": "the-elder-scrolls-iv-oblivion-remastered"
+        },
+        {
+          "slug": "the-eminence-in-shadow-phantom-echoes"
+        },
+        {
+          "slug": "the-legend-of-heroes-trails-beyond-the-horizon"
+        },
+        {
+          "slug": "the-legend-of-heroes-trails-from-zero"
+        },
+        {
+          "slug": "the-legend-of-heroes-trails-to-azure"
+        },
+        {
+          "slug": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "the-rogue-prince-of-persia"
+        },
+        {
+          "slug": "the-walking-dead-streets-of-survival"
+        },
+        {
+          "slug": "the-witchs-bakery"
+        },
+        {
+          "slug": "thief-the-dark-project-remastered-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "tomb-raider-legacy-of-atlantis"
+        },
+        {
+          "slug": "tormented-souls-2"
+        },
+        {
+          "slug": "trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "truxton-extreme"
+        },
+        {
+          "slug": "two-point-hospital-full-health-collection"
+        },
+        {
+          "slug": "village-in-the-shade"
+        },
+        {
+          "slug": "virtua-fighter-5-r-e-v-o-world-stage"
+        },
+        {
+          "slug": "warrior-cats-clans-of-the-forest"
+        },
+        {
+          "slug": "wild-hearts-s"
+        },
+        {
+          "slug": "wo-long-2"
+        },
+        {
+          "slug": "wo-long-fallen-dynasty"
+        },
+        {
+          "slug": "wo-long-fallen-dynasty-complete-edition"
+        },
+        {
+          "slug": "wwe-2k26"
+        },
+        {
+          "slug": "xenoblade-chronicles-2-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition"
+        },
+        {
+          "slug": "yakuza-0-directors-cut"
+        },
+        {
+          "slug": "yakuza-kiwami"
+        },
+        {
+          "slug": "yakuza-kiwami-2"
+        },
+        {
+          "slug": "yakuza-kiwami-3-and-dark-ties"
+        },
+        {
+          "slug": "yooka-replaylee"
+        },
+        {
+          "slug": "yoshi-and-the-mysterious-book"
+        },
+        {
+          "slug": "ys-10-proud-nordics"
+        },
+        {
+          "slug": "ys-8"
+        },
+        {
+          "slug": "yu-gi-oh-tag-force-gx"
+        }
+      ]
+    },
+    "bans": {
+      "events": [
+        {
+          "id": "2026-11-14-2124-4508"
+        },
+        {
+          "id": "2026-10-21-2811-1007"
+        },
+        {
+          "id": "2026-09-07-2124-4508"
+        }
+      ]
+    }
+  }
 }
