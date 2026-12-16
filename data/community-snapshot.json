@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T15:08:21Z",
-  "collectedAt": "2026-12-16T15:08:21Z",
+  "updatedAt": "2026-12-16T16:05:05Z",
+  "collectedAt": "2026-12-16T16:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "browser-dom",
       "fresh": 252,
-      "posts": 1018
+      "posts": 1017
     },
     {
       "name": "SwitchPirates2",
@@ -23,24 +23,47 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 246,
+      "fresh": 222,
       "posts": 104
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-16T15:15:16Z",
-    "to": "2026-12-16T13:08:20Z",
-    "posts": 1393
+    "from": "2026-11-16T16:13:45Z",
+    "to": "2026-12-16T15:25:51Z",
+    "posts": 1392
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1393,
+    "posts": 1392,
     "gamesTracked": 30,
     "gamingWorks": 11,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymc9nf",
+      "title": "How can I play Animal Crossing without updating my console?",
+      "authorHash": "771b6ea6f781b65a",
+      "externalUrl": null,
+      "body": "Hi Reddit. Recently (on October 26th), I received a Switch 2 as a gift. After doing some research, I decided to keep it on firmware version 23.0.1 until it becomes easy to jailbreak. The issue now is that my cousin gave me *Animal Crossing*, and I’d like to play it on my Switch 2 while I wait—especially since the cartridge slot on my original Switch has started to fail. However, I keep getting a \"You need to update the software\" screen, and it won't let me play the game without downloading an update. Is there a way to transfer the update from my original console without the Switch 2 itself updating? I know it’s a bit of a silly question, but I really love *Animal Crossing* and I don’t want to wait any longer to play it! That said, I’m worried that the console might update automatically, or that I might end up with a \"super nag\".",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymc9nf/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T15:25:51Z",
+      "score": 2,
+      "comments": 9,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "if you have another switch (switch 1 is fine) you can transfer the update through “match versions with local users” without updating. switch 1 is fine since it cant transfer an firmware update. but theres a homebrew called “local update tool” that will prevent your console from updating if you do it switch 2 to another switch 2"
+        },
+        {
+          "score": 2,
+          "body": "1. You could update and play. 2. If you are interested in jailbreak, use whichever method you prefer (civ7 or minecraft). After the jailbreak, there is a tool (blacklist-tool) that allows you to fix FunctionBlackList. "
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ym97km",
       "title": "Post- Civ Autoloader/kaiHEN",
@@ -64,8 +87,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ym7hmg/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T11:33:27Z",
-      "score": 5,
-      "comments": 7,
+      "score": 6,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -149,7 +172,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:23:51Z",
       "score": 0,
-      "comments": 3,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -162,7 +185,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ylu8ts/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:13:16Z",
-      "score": 7,
+      "score": 6,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -176,7 +199,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
-      "score": 60,
+      "score": 62,
       "comments": 45,
       "topReplies": [
         {
@@ -395,8 +418,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1qlo/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:44:39Z",
-      "score": 13,
-      "comments": 32,
+      "score": 14,
+      "comments": 33,
       "topReplies": [],
       "depth": "full"
     },
@@ -575,7 +598,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T16:53:53Z",
       "score": 73,
-      "comments": 29,
+      "comments": 30,
       "topReplies": [],
       "depth": "full"
     },
@@ -862,7 +885,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T21:50:48Z",
       "score": 25,
-      "comments": 51,
+      "comments": 52,
       "topReplies": [],
       "depth": "full"
     },
@@ -954,7 +977,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T19:30:14Z",
-      "score": 512,
+      "score": 515,
       "comments": 23,
       "topReplies": [
         {
@@ -1794,7 +1817,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yin9z3/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T21:43:14Z",
-      "score": 62,
+      "score": 63,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -2875,7 +2898,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygvs9h/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:33:53Z",
-      "score": 136,
+      "score": 137,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -3415,7 +3438,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T06:38:14Z",
       "score": 510,
-      "comments": 116,
+      "comments": 117,
       "topReplies": [],
       "depth": "full"
     },
@@ -4537,7 +4560,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yfwi0x/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-08T12:46:31Z",
-      "score": 248,
+      "score": 249,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -4821,7 +4844,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-08T07:25:41Z",
       "score": 2,
-      "comments": 17,
+      "comments": 18,
       "topReplies": [
         {
           "score": 2,
@@ -5704,7 +5727,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T19:28:53Z",
       "score": 0,
-      "comments": 8,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -8114,13 +8137,26 @@
       "title": "Do i have any chance of running any oot recomp well",
       "authorHash": "11de9da2677552c5",
       "externalUrl": null,
-      "body": "",
+      "body": "Most likely not, but my specs are GPU: Intel iris xe CPU: 12th gen 17-1265U Ram: 16 gb ram",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ydn8t2/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-05T17:29:07Z",
       "score": 0,
       "comments": 3,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "The 16GB of ram and using an IGPU maybe an issue."
+        },
+        {
+          "score": 1,
+          "body": "Rekarina may be your only shot. I've never tried it but it's spoken as it's the best for shit hardware. "
+        },
+        {
+          "score": 1,
+          "body": "you should buy a gpu and a gpu dock with a psu for your laptop, might be the way to go for you, check if you have thunderbolt on your pc though 4 or 5 is good but i think 3 could work"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -21010,34 +21046,6 @@
       "createdAt": "2026-11-16T16:13:45Z",
       "score": 3,
       "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxsf39",
-      "title": "So, what’s next?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/PhyesiX",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxsf39/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T15:34:35Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxrx1m",
-      "title": "Is buying OOT physical safe from the nag?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/SkyLey2",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxrx1m/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T15:15:16Z",
-      "score": 0,
-      "comments": 5,
       "topReplies": [],
       "depth": "full"
     }
