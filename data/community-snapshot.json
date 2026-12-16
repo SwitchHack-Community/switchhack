@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-16T22:05:23Z",
-  "collectedAt": "2026-12-16T22:05:23Z",
+  "updatedAt": "2026-12-16T22:40:04Z",
+  "collectedAt": "2026-12-16T22:40:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-16T22:05:24.679Z",
-      "newPosts": 4,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-16T22:40:06.543Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-16T22:05:24.679Z",
       "lastOlderAt": "2026-12-16T19:41:25.101Z",
       "lastReconciledAt": "2026-12-16T19:41:25.101Z",
-      "posts": 1007
+      "posts": 1005
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-16T22:05:29.579Z",
+      "checkedAt": "2026-12-16T22:40:07.108Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-16T22:05:30.443Z",
+      "checkedAt": "2026-12-16T22:40:07.954Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:42.735Z",
       "lastOlderAt": "2026-12-16T19:42:42.735Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-16T22:10:52Z",
+    "from": "2026-11-16T22:55:43Z",
     "to": "2026-12-16T21:58:26Z",
-    "posts": 2080
+    "posts": 2078
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2080,
+    "posts": 2078,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -72,8 +72,21 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:58:26Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 6,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Pretty sure for 23.0.1 offline update you only need a switch game that can do local version matching. I just used civ 7 and pushed the update with a modded switch 1. As for switch backup projects like nx2-flow its been really hit or miss for me using mkw as donor. I use game loader (since I cant make layeredfs to work) and 70% of games I tried load and play fine. Some crash in specific areas in game like OOT. Elden ring, Resident evil 4 remake and Mario Odyssey worked very well. Also big tip if "
+        },
+        {
+          "score": 1,
+          "body": "Thank you! Any guide for using civ vii to push the update? Directly Gemini? So there is no \"perfect and universal\" donor then?"
+        },
+        {
+          "score": 1,
+          "body": "i dont know that was in the beginning, projects have evolved and now donor is not that important anymore. But you still want to use a solid donor (mkw is one) I use zelda oot and it loads everything i have tried."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -86,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
       "score": 5,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -686,7 +699,20 @@
       "createdAt": "2026-12-14T22:46:01Z",
       "score": 4,
       "comments": 16,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 5,
+          "body": "Can't answer for the mig switch, but regarding the mod chip, don't expect one anytime soon, the security on the hardware to prevent glitching is UNIVERSES BEYOND the first switch, so it might take a really long time to get a modchip"
+        },
+        {
+          "score": 5,
+          "body": "The Switch 1 was an outlier in terms of its gaping Nvidia hole, the fact that we’ve achieved literally anything on the S2 this early on is a miracle. If you’re at all concerned about ban risks, don’t fuck around with hacking this early on and check back in a year or two."
+        },
+        {
+          "score": 4,
+          "body": "Mig will give you access to any game that released on cartridge, however with it being basically a cartridge emulation device it will NOT work for anytime released digital only. Log files retain a record of everything launched on the console, including the Mig - they are sent the second the console see an online network. They CANNOT be removed via full system reset. Absolutely zero word on chips for the 2. We are still very very early in the scene for it."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -755,7 +781,16 @@
       "createdAt": "2026-12-14T20:58:03Z",
       "score": 3,
       "comments": 2,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "pull latest changes"
+        },
+        {
+          "score": 1,
+          "body": "Thanks dude, you’re super awesome! I just gotta figure out why the Deck is returning errno 16 and 95 when running the script after turning off networkmanager via terminal."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -973,7 +1008,20 @@
       "createdAt": "2026-12-14T07:06:35Z",
       "score": 7,
       "comments": 25,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 6,
+          "body": "https://switch2.cfw.guide/"
+        },
+        {
+          "score": 3,
+          "body": "yea, its oriented towards people using 1 way, if youre using it without a pico then the best other ways are with a pc or a switch 1 console, which would you prefer"
+        },
+        {
+          "score": 2,
+          "body": "windows mac or linux"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -3072,16 +3120,16 @@
       "comments": 179,
       "topReplies": [
         {
-          "score": 22,
-          "body": "Download from here. Base64-decode. aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
+          "score": 29,
+          "body": "Download from here. Base64-decode.aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
         },
         {
-          "score": 17,
-          "body": "we are all looking right now hope someone finds it "
+          "score": 3,
+          "body": "Yes, I am currently playing Part 2 Dazzling Decorations."
         },
         {
-          "score": 8,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "score": 3,
+          "body": "I generally don't post links because I saw someone get bombed by mods on one subreddit. So if you have a link, you can encode it using any online base64 encoder, or you can give it to ChatGPT."
         }
       ],
       "depth": "full"
@@ -30806,34 +30854,6 @@
       "createdAt": "2026-11-16T22:55:43Z",
       "score": 0,
       "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy3kps",
-      "title": "Another \"my situation\" post... Sorry",
-      "authorHash": "665861d9fec2ef03",
-      "externalUrl": null,
-      "body": "Switch 2: 23.0.1 - No nag (as far as i know) - Smilebasic4 demo (still open and work) - seedsaw lullaby demo (no save) No civilization vii atm Modded Switch 1: emu + sysnand, no ban. Main problem: I bought the Switch 2 days before the jailbreak news dropped, with Pokopia and Zelda OOT already pre-ordered. I share the console with my girlfriend so we play and enjoy whatever is available to this day. I want to JB it and wouldn't mind keeping it offline for some time, but I feel it's wrong to limit her to that same situation. Now we have Pokopia and Zelda OOT saves on this console that we don't want to lose. Possible solutions? I want to get some opinions on \"what would you do?\" and figure out what can actually be done. 1- I thought about buying another Switch 2 and updating that new one, but I'd still lose the saves from the first. 2- Maybe I could buy another one and keep this new one offline, but then I wouldn't have access to the Smilebasic4 demo. I don't have Civilization 7, it's too expensive to buy and I can't find it in local shops. I'd like to use the homebrews currently available to at least back up my current saves, even if it's just to play on PC with emulators as well (op",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy3kps/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T22:38:31Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy2whm",
-      "title": "Supernagged for Zelda notes",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy2whm/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T22:10:52Z",
-      "score": 0,
-      "comments": 9,
       "topReplies": [],
       "depth": "full"
     }
