@@ -1723,59 +1723,14 @@
         ]
       },
       "pcLane": {
-        "state": "playable",
-        "best": {
-          "project": "Longshot",
-          "build": "v4.1",
-          "gpu": "Unknown",
-          "fps": "60"
-        },
-        "confidence": "low",
-        "reports": 8,
-        "summary": "The Legend of Zelda: Ocarina of Time is playable on PC in community reports with Longshot v4.1.",
-        "notes": "Community reports from Reddit; no tier-0 compatibility table for this lane yet.",
-        "evidence": [
-          {
-            "id": "reddit-1yg0doh",
-            "tier": 2,
-            "name": "Reddit report",
-            "url": "https://www.reddit.com/r/switch2hacks/comments/1yg0doh/",
-            "kind": "report",
-            "observedOn": "2026-12-08"
-          },
-          {
-            "id": "reddit-1xyxhyn",
-            "tier": 2,
-            "name": "Reddit report",
-            "url": "https://www.reddit.com/r/switch2hacks/comments/1xyxhyn/",
-            "kind": "report",
-            "observedOn": "2026-11-17"
-          },
-          {
-            "id": "reddit-1ygbgse",
-            "tier": 2,
-            "name": "Reddit report",
-            "url": "https://www.reddit.com/r/switch2hacks/comments/1ygbgse/",
-            "kind": "report",
-            "observedOn": "2026-12-08"
-          },
-          {
-            "id": "list-of-best-selling-nintendo-switch-2-games",
-            "tier": 1,
-            "name": "List of best-selling Nintendo Switch 2 games",
-            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
-            "kind": "news",
-            "observedOn": "2026-12-14"
-          },
-          {
-            "id": "reddit-1xyit90",
-            "tier": 2,
-            "name": "Reddit report",
-            "url": "https://www.reddit.com/r/switch2hacks/comments/1xyit90/",
-            "kind": "report",
-            "observedOn": "2026-11-17"
-          }
-        ]
+        "state": "unknown",
+        "pendingReview": true,
+        "best": {},
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Community-reported result awaiting independent confirmation.",
+        "notes": "Community reports await independent confirmation.",
+        "evidence": []
       },
       "physical": {
         "format": "unknown",
@@ -1800,7 +1755,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-15T03:36:35Z"
+      "checkedAt": "2026-12-15T03:36:35Z",
+      "published": true
     },
     {
       "slug": "pokemon-pokopia",
@@ -6241,51 +6197,14 @@
         ]
       },
       "pcLane": {
-        "state": "ingame",
-        "best": {
-          "project": "Community recomp",
-          "build": "various builds",
-          "gpu": "Unknown",
-          "fps": "Unknown"
-        },
-        "confidence": "low",
-        "reports": 2,
-        "summary": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition is ingame on PC in community reports.",
-        "notes": "Community reports from Reddit; no tier-0 compatibility table for this lane yet.",
-        "evidence": [
-          {
-            "id": "reddit-1yfxb9v",
-            "tier": 2,
-            "name": "Reddit report",
-            "url": "https://www.reddit.com/r/switch2hacks/comments/1yfxb9v/",
-            "kind": "report",
-            "observedOn": "2026-12-08"
-          },
-          {
-            "id": "reddit-1ygqva4",
-            "tier": 2,
-            "name": "Reddit report",
-            "url": "https://www.reddit.com/r/switch2hacks/comments/1ygqva4/",
-            "kind": "report",
-            "observedOn": "2026-12-09"
-          },
-          {
-            "id": "reddit-1ydp5dd",
-            "tier": 2,
-            "name": "Reddit report",
-            "url": "https://www.reddit.com/r/switch2hacks/comments/1ydp5dd/",
-            "kind": "report",
-            "observedOn": "2026-12-05"
-          },
-          {
-            "id": "nintendo-life-full-game-list",
-            "tier": 1,
-            "name": "Nintendo Life full-game list",
-            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
-            "kind": "news",
-            "observedOn": "2026-12-14"
-          }
-        ]
+        "state": "unknown",
+        "pendingReview": true,
+        "best": {},
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "Community-reported result awaiting independent confirmation.",
+        "notes": "Community reports await independent confirmation.",
+        "evidence": []
       },
       "physical": {
         "format": "complete",
@@ -6310,7 +6229,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-15T03:36:35Z"
+      "checkedAt": "2026-12-15T03:36:35Z",
+      "published": true
     },
     {
       "slug": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
