@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T04:05:04Z",
-  "collectedAt": "2026-12-16T04:05:04Z",
+  "updatedAt": "2026-12-16T04:35:06Z",
+  "collectedAt": "2026-12-16T04:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -15,7 +15,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 221,
+      "fresh": 246,
       "posts": 246
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
-      "score": 37,
+      "score": 38,
       "comments": 28,
       "topReplies": [
         {
@@ -546,7 +546,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yknlx1/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T14:00:35Z",
-      "score": 30,
+      "score": 31,
       "comments": 30,
       "topReplies": [],
       "depth": "full"
@@ -1517,7 +1517,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-12T07:24:31Z",
       "score": 31,
-      "comments": 3,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -1724,7 +1724,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yin9z3/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T21:43:14Z",
-      "score": 58,
+      "score": 59,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1928,7 +1928,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yi8jhl/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T10:41:52Z",
-      "score": 1458,
+      "score": 1459,
       "comments": 211,
       "topReplies": [],
       "depth": "full"
@@ -2526,7 +2526,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yh888u/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-10T02:56:55Z",
-      "score": 160,
+      "score": 161,
       "comments": 47,
       "topReplies": [],
       "depth": "full"
@@ -2998,7 +2998,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygsfhw/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T15:16:34Z",
-      "score": 21,
+      "score": 22,
       "comments": 8,
       "topReplies": [
         {
@@ -4064,13 +4064,26 @@
       "title": "Transferring OoT saves",
       "authorHash": "fc201bba05fe7eeb",
       "externalUrl": null,
-      "body": "",
+      "body": "So, I have my Switch 2 on firmware 23.0.1 and it is on airplane mode, 90dns timeout until I'm more comfortable trying some things on it. I played through OoT on this switch, borrowed from the library, so I no longer have the game. I just bought a Zelda edition on 23.5 and the guy gave me his Nintendo account with OoT digital on it, and I'm wondering if there's anyway to transfer the save without bringing my OG online?",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yg453t/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-08T18:12:58Z",
       "score": 0,
       "comments": 7,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "I'm on the same boat."
+        },
+        {
+          "score": 2,
+          "body": "Not to my knowledge. My understanding is that, to transfer save data, you have to verify a shared account (with both systems contacting Nintendo's servers). Only workaround I know of is for switch 1 games or switch 2 edition's: get save data onto a hacked switch 1 and use sysnand to transfer the data to a clean system. It might be possible with s2 games once we have kernel on switch 2. "
+        },
+        {
+          "score": 2,
+          "body": "Honestly since the fw was dumped you might be able to prompt an AI agent to create a SW2 \"emulator\" that acts as a console wanting to back up a save to the cloud. You'll probably need to dump your own keys and jump through a bunch of hoops but technically speaking I think it's possible. People have done similar things with gameshare and local updates. "
+        }
+      ],
       "depth": "full"
     },
     {
@@ -4134,13 +4147,26 @@
       "title": "Civ7 Autoloader 1.6 beta",
       "authorHash": "4494369a994d9cb7",
       "externalUrl": null,
-      "body": "",
+      "body": "I have downloaded this package I connect via LDN and transfer the savegame I have a SD express fat32 Kaihen 20261201.1 official in SD card I made 5 attempts. Every time it stops in Msping Memory stage. 1/7 or 2/7 52% Power off 15 sec full power off and again Is it normal? Maybe I need another Kaihen in SD card? The method has a 20261208.1 forked by them",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yg2dbc/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-08T17:03:10Z",
       "score": 3,
       "comments": 13,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "It’s not the kaihen that is the issue. It’s almost always finding the race condition window that needs multiple tries before success. Once you find that window everything else almost never fails unless you did something extremely wrong. Any reason why you trying 1.6 beta over the latest stable releases (1.5 + kaiHEN 20261201.1)?"
+        },
+        {
+          "score": 2,
+          "body": "Once we flash the board to we connect the switch to the boards WiFi network to send payload? Instructions mention nothing about how the switch connects lol "
+        },
+        {
+          "score": 1,
+          "body": "1.6 is buggy. Changes got reverted. Use 1.6.1"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -5716,7 +5742,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yf6emg/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T15:44:35Z",
-      "score": 11,
+      "score": 12,
       "comments": 27,
       "topReplies": [],
       "depth": "full"
