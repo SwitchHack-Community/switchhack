@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-16T02:58:52Z",
+  "updatedAt": "2026-12-16T04:44:10Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "type": "project",
+      "title": "Eglantine daily-20261216",
+      "diff": "Latest release daily-20261215 → daily-20261216.",
+      "touches": [
+        {
+          "label": "Eglantine",
+          "href": "/projects/eglantine/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eglantine-releases",
+          "tier": 0,
+          "name": "Eglantine releases",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+          "kind": "release",
+          "observedOn": "2026-12-14"
+        }
+      ],
+      "eventId": "eglantine:1"
+    },
     {
       "date": "2026-12-16",
       "type": "game",
@@ -1194,9 +1217,9 @@
       "upstream": false
     },
     "eglantine": {
-      "version": "daily-20261215",
-      "publishedOn": "2026-12-15",
-      "seq": 0,
+      "version": "daily-20261216",
+      "publishedOn": "2026-12-16",
+      "seq": 1,
       "upstream": false
     },
     "lichii": {
