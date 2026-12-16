@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T08:13:51Z",
+  "updatedAt": "2026-12-16T08:43:52Z",
   "sourceTimes": {
-    "community": "2026-12-16T08:05:04Z",
+    "community": "2026-12-16T08:35:05Z",
     "gbatemp": "2026-12-16T02:44:26Z",
-    "discords": "2026-12-16T08:13:46Z"
+    "discords": "2026-12-16T08:43:47Z"
   },
   "window": {
     "days": 30,
@@ -15,8 +15,8 @@
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336364,
-    "online": 50368
+    "members": 336366,
+    "online": 49106
   },
   "lead": {
     "name": "Longshot",
@@ -39,7 +39,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 100,
-      "score": 2496,
+      "score": 2498,
       "comments": 1336,
       "firstSeen": "2026-11-16T14:53:54Z",
       "lastSeen": "2026-12-16T05:19:49Z",
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 40,
-      "score": 1938,
+      "score": 1939,
       "comments": 207,
       "firstSeen": "2026-11-16T14:17:27Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -155,7 +155,7 @@
       "name": "exploit",
       "mentions": 32,
       "score": 843,
-      "comments": 708,
+      "comments": 709,
       "firstSeen": "2026-11-17T04:08:00Z",
       "lastSeen": "2026-12-15T13:42:11Z",
       "sample": {
@@ -165,7 +165,7 @@
         "where": "r/switch2hacks",
         "date": "2026-12-10",
         "score": 416,
-        "comments": 107
+        "comments": 108
       },
       "match": null,
       "theme": true
@@ -174,7 +174,7 @@
       "key": "seedsow",
       "name": "Seedsow",
       "mentions": 32,
-      "score": 822,
+      "score": 824,
       "comments": 756,
       "firstSeen": "2026-11-17T03:25:07Z",
       "lastSeen": "2026-12-15T21:34:33Z",
@@ -220,7 +220,7 @@
       "name": "jailbreak",
       "mentions": 28,
       "score": 392,
-      "comments": 549,
+      "comments": 552,
       "firstSeen": "2026-11-19T10:46:00Z",
       "lastSeen": "2026-12-13T21:50:48Z",
       "sample": {
@@ -284,7 +284,7 @@
       "key": "recomp",
       "name": "Recomp",
       "mentions": 23,
-      "score": 2231,
+      "score": 2232,
       "comments": 657,
       "firstSeen": "2026-11-20T01:36:13Z",
       "lastSeen": "2026-12-09T14:08:03Z",
@@ -489,6 +489,23 @@
       "match": null
     },
     {
+      "id": "1yk33q3",
+      "title": "Hey everyone, I’ve got SmileBASIC now—what’s next?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-13",
+      "score": 508,
+      "comments": 23,
+      "topic": "smilebasic",
+      "theme": false,
+      "match": {
+        "type": "game",
+        "slug": "smilebasic-4-4-9",
+        "name": "SmileBASIC 4.4.9",
+        "href": "/games/smilebasic-4-4-9/"
+      }
+    },
+    {
       "id": "1ygjj80",
       "title": "Thank you, Longshot Team",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygjj80/",
@@ -503,23 +520,6 @@
         "slug": "longshot",
         "name": "Longshot",
         "href": "/projects/longshot/"
-      }
-    },
-    {
-      "id": "1yk33q3",
-      "title": "Hey everyone, I’ve got SmileBASIC now—what’s next?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-13",
-      "score": 507,
-      "comments": 23,
-      "topic": "smilebasic",
-      "theme": false,
-      "match": {
-        "type": "game",
-        "slug": "smilebasic-4-4-9",
-        "name": "SmileBASIC 4.4.9",
-        "href": "/games/smilebasic-4-4-9/"
       }
     },
     {
@@ -570,7 +570,7 @@
       "where": "r/switch2hacks",
       "date": "2026-12-10",
       "score": 416,
-      "comments": 107,
+      "comments": 108,
       "topic": "exploit",
       "theme": true,
       "match": null
@@ -895,7 +895,7 @@
           "title": "Donkey Kong Bananza Recomp run awesome.",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yfiep5/",
           "createdAt": "2026-12-07T23:51:02Z",
-          "score": 327,
+          "score": 328,
           "verdict": "mixed",
           "quote": "Donkey Kong Bananza Recomp run awesome."
         },
@@ -924,7 +924,7 @@
           "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
           "createdAt": "2026-12-15T21:34:33Z",
-          "score": 48,
+          "score": 50,
           "verdict": "works",
           "quote": "# Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously"
         },
@@ -1005,6 +1005,26 @@
           "score": 32,
           "verdict": "works",
           "quote": "oboromi now runs the startup loader from Welcome Tour, CPU coverage up to 230 A64 instruction forms."
+        }
+      ]
+    },
+    {
+      "slug": "pokemon-legends-z-a",
+      "name": "Pokémon Legends: Z-A",
+      "signal": "works",
+      "mentions": 1,
+      "works": 1,
+      "issues": 0,
+      "asks": 0,
+      "samples": [
+        {
+          "id": "1yfeczg",
+          "title": "Where can I download a safe ROM for Legends ZA for Recomp Launcher",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfeczg/",
+          "createdAt": "2026-12-07T20:54:40Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "Hey, Have been trying for a few hours now to get Legends ZA running on Recomp Launcher but I am not able to find a safe ROM neither to set it up on Recomp. Does anybody has a safe website and/or any instructions on how I can set it up on Re"
         }
       ]
     },
@@ -1165,26 +1185,6 @@
       ]
     },
     {
-      "slug": "pokemon-legends-z-a",
-      "name": "Pokémon Legends: Z-A",
-      "signal": "asked",
-      "mentions": 1,
-      "works": 0,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1yfeczg",
-          "title": "Where can I download a safe ROM for Legends ZA for Recomp Launcher",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfeczg/",
-          "createdAt": "2026-12-07T20:54:40Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "Where can I download a safe ROM for Legends ZA for Recomp Launcher"
-        }
-      ]
-    },
-    {
       "slug": "star-fox",
       "name": "Star Fox",
       "signal": "asked",
@@ -1271,10 +1271,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T08:13:46Z",
+    "updatedAt": "2026-12-16T08:43:47Z",
     "servers": 6,
-    "members": 336364,
-    "online": 50368,
+    "members": 336366,
+    "online": 49106,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1282,7 +1282,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276543,
-        "online": 40178,
+        "online": 38977,
         "change7d": 0.00020615872051387774
       },
       {
@@ -1290,9 +1290,9 @@
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19353,
-        "online": 3570,
-        "change7d": 0.0001550387596899225
+        "members": 19354,
+        "online": 3582,
+        "change7d": 0.00020671834625322997
       },
       {
         "name": "ReSwitched",
@@ -1300,7 +1300,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15714,
-        "online": 3398,
+        "online": 3381,
         "change7d": 0.00006364157067396423
       },
       {
@@ -1309,7 +1309,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13366,
-        "online": 1741,
+        "online": 1736,
         "change7d": 0.0006738039979037209
       },
       {
@@ -1317,9 +1317,9 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5898,
-        "online": 842,
-        "change7d": 0.00033921302578018993
+        "members": 5899,
+        "online": 812,
+        "change7d": 0.0005088195386702849
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1327,7 +1327,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5490,
-        "online": 639,
+        "online": 618,
         "change7d": 0.0009115770282588879
       }
     ],
