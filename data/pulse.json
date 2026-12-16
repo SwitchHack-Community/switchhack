@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T18:44:00Z",
+  "updatedAt": "2026-12-16T19:13:51Z",
   "sourceTimes": {
-    "community": "2026-12-16T18:35:06Z",
-    "gbatemp": "2026-12-16T17:46:28Z",
-    "discords": "2026-12-16T18:43:53Z"
+    "community": "2026-12-16T19:05:04Z",
+    "gbatemp": "2026-12-16T19:13:44Z",
+    "discords": "2026-12-16T19:13:45Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-16T18:44:08Z",
-    "to": "2026-12-16T17:58:15Z"
+    "from": "2026-11-16T19:13:51Z",
+    "to": "2026-12-16T18:43:24Z"
   },
   "stats": {
     "posts": 1386,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336383,
-    "online": 68830
+    "members": 336385,
+    "online": 70295
   },
   "lead": {
     "name": "Longshot",
@@ -27,8 +27,8 @@
       "href": "/projects/longshot/"
     },
     "mentions": 85,
-    "score": 9557,
-    "weightedScore": 4778.5,
+    "score": 9558,
+    "weightedScore": 4779,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 100,
-      "score": 2492,
-      "comments": 1351,
-      "firstSeen": "2026-11-16T19:13:51Z",
+      "mentions": 99,
+      "score": 2394,
+      "comments": 1323,
+      "firstSeen": "2026-11-16T20:27:56Z",
       "lastSeen": "2026-12-16T13:08:20Z",
       "sample": {
         "id": "1ybpuyc",
@@ -64,7 +64,7 @@
       "key": "longshot",
       "name": "Longshot",
       "mentions": 85,
-      "score": 9557,
+      "score": 9558,
       "comments": 2728,
       "firstSeen": "2026-12-03T23:29:16Z",
       "lastSeen": "2026-12-09T16:55:28Z",
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 41,
-      "score": 1910,
+      "score": 1912,
       "comments": 234,
       "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -261,31 +261,11 @@
       "theme": true
     },
     {
-      "key": "native",
-      "name": "Native",
-      "mentions": 27,
-      "score": 1317,
-      "comments": 325,
-      "firstSeen": "2026-11-16T18:44:08Z",
-      "lastSeen": "2026-12-14T23:50:11Z",
-      "sample": {
-        "id": "1yhrbzv",
-        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhrbzv/",
-        "where": "r/SwitchHacks",
-        "date": "2026-12-10",
-        "score": 197,
-        "comments": 13
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "recomp",
       "name": "Recomp",
       "mentions": 26,
       "score": 2235,
-      "comments": 681,
+      "comments": 682,
       "firstSeen": "2026-11-20T01:36:13Z",
       "lastSeen": "2026-12-09T14:08:03Z",
       "sample": {
@@ -296,6 +276,26 @@
         "date": "2026-12-06",
         "score": 809,
         "comments": 55
+      },
+      "match": null,
+      "theme": true
+    },
+    {
+      "key": "native",
+      "name": "Native",
+      "mentions": 26,
+      "score": 1183,
+      "comments": 282,
+      "firstSeen": "2026-11-18T11:35:37Z",
+      "lastSeen": "2026-12-14T23:50:11Z",
+      "sample": {
+        "id": "1yhrbzv",
+        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhrbzv/",
+        "where": "r/SwitchHacks",
+        "date": "2026-12-10",
+        "score": 197,
+        "comments": 13
       },
       "match": null,
       "theme": true
@@ -634,7 +634,7 @@
     },
     {
       "name": "bedrop",
-      "mentions": 6,
+      "mentions": 7,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1347,19 +1347,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T18:43:53Z",
+    "updatedAt": "2026-12-16T19:13:45Z",
     "servers": 6,
-    "members": 336383,
-    "online": 68830,
+    "members": 336385,
+    "online": 70295,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276551,
-        "online": 54728,
-        "change7d": 0.00023509327777898338
+        "members": 276553,
+        "online": 55980,
+        "change7d": 0.0002423269170952598
       },
       {
         "name": "r/switch2hacks",
@@ -1367,7 +1367,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19360,
-        "online": 5095,
+        "online": 5138,
         "change7d": 0.0005167958656330749
       },
       {
@@ -1376,7 +1376,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15713,
-        "online": 4582,
+        "online": 4646,
         "change7d": 0
       },
       {
@@ -1384,9 +1384,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13368,
-        "online": 2454,
-        "change7d": 0.0008235382196601033
+        "members": 13367,
+        "online": 2502,
+        "change7d": 0.0007486711087819121
       },
       {
         "name": "SwitchModders",
@@ -1394,7 +1394,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5901,
-        "online": 1018,
+        "online": 1063,
         "change7d": 0.0008480325644504749
       },
       {
@@ -1402,9 +1402,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5490,
-        "online": 953,
-        "change7d": 0.0009115770282588879
+        "members": 5491,
+        "online": 966,
+        "change7d": 0.0010938924339106654
       }
     ],
     "announcements": []
