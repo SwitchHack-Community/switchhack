@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T13:13:07Z",
-  "collectedAt": "2026-12-16T13:05:06Z",
+  "updatedAt": "2026-12-16T16:43:52Z",
+  "collectedAt": "2026-12-16T16:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 1023
+      "posts": 1016
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 246
+      "posts": 271
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,60 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 105
+      "posts": 104
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-16T13:56:54Z",
-    "to": "2026-12-16T11:33:27Z",
-    "posts": 1374
+    "from": "2026-11-16T16:51:01Z",
+    "to": "2026-12-16T15:25:51Z",
+    "posts": 1391
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1374,
+    "posts": 1391,
     "gamesTracked": 30,
     "gamingWorks": 11,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymc9nf",
+      "title": "How can I play Animal Crossing without updating my console?",
+      "authorHash": "771b6ea6f781b65a",
+      "externalUrl": null,
+      "body": "Hi Reddit. Recently (on October 26th), I received a Switch 2 as a gift. After doing some research, I decided to keep it on firmware version 23.0.1 until it becomes easy to jailbreak. The issue now is that my cousin gave me *Animal Crossing*, and I’d like to play it on my Switch 2 while I wait—especially since the cartridge slot on my original Switch has started to fail. However, I keep getting a \"You need to update the software\" screen, and it won't let me play the game without downloading an update. Is there a way to transfer the update from my original console without the Switch 2 itself updating? I know it’s a bit of a silly question, but I really love *Animal Crossing* and I don’t want to wait any longer to play it! That said, I’m worried that the console might update automatically, or that I might end up with a \"super nag\".",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymc9nf/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T15:25:51Z",
+      "score": 4,
+      "comments": 9,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "if you have another switch (switch 1 is fine) you can transfer the update through “match versions with local users” without updating. switch 1 is fine since it cant transfer an firmware update. but theres a homebrew called “local update tool” that will prevent your console from updating if you do it switch 2 to another switch 2"
+        },
+        {
+          "score": 2,
+          "body": "1. You could update and play. 2. If you are interested in jailbreak, use whichever method you prefer (civ7 or minecraft). After the jailbreak, there is a tool (blacklist-tool) that allows you to fix FunctionBlackList. "
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1ym97km",
+      "title": "Post- Civ Autoloader/kaiHEN",
+      "authorHash": "881f93c5ad9f1ad0",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ym97km/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T13:08:20Z",
+      "score": 2,
+      "comments": 8,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ym7hmg",
       "title": "Kaihen / nx2 flow - Micro SD Express Support?",
@@ -50,8 +87,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ym7hmg/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T11:33:27Z",
-      "score": 4,
-      "comments": 5,
+      "score": 7,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,7 +102,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T07:16:24Z",
       "score": 0,
-      "comments": 4,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -92,7 +129,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ym1lpz/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T05:19:49Z",
-      "score": 6,
+      "score": 9,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -121,7 +158,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:50:38Z",
       "score": 0,
-      "comments": 24,
+      "comments": 26,
       "topReplies": [],
       "depth": "full"
     },
@@ -135,7 +172,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:23:51Z",
       "score": 0,
-      "comments": 3,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -148,8 +185,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ylu8ts/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:13:16Z",
-      "score": 7,
-      "comments": 2,
+      "score": 6,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -162,8 +199,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
-      "score": 56,
-      "comments": 44,
+      "score": 63,
+      "comments": 45,
       "topReplies": [
         {
           "score": 2,
@@ -216,7 +253,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ylnvo8/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T18:43:49Z",
-      "score": 12,
+      "score": 13,
       "comments": 6,
       "topReplies": [
         {
@@ -297,7 +334,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl9wwx/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T06:50:10Z",
-      "score": 38,
+      "score": 40,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -325,7 +362,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl6q6b/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T03:47:33Z",
-      "score": 41,
+      "score": 42,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -381,8 +418,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1qlo/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:44:39Z",
-      "score": 12,
-      "comments": 32,
+      "score": 14,
+      "comments": 33,
       "topReplies": [],
       "depth": "full"
     },
@@ -422,7 +459,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl0xpu/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:07:45Z",
-      "score": 18,
+      "score": 19,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -464,7 +501,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykygt4/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:18:01Z",
-      "score": 170,
+      "score": 172,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -478,7 +515,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykyc24/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:12:15Z",
-      "score": 30,
+      "score": 31,
       "comments": 38,
       "topReplies": [
         {
@@ -560,8 +597,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykru30/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T16:53:53Z",
-      "score": 72,
-      "comments": 29,
+      "score": 73,
+      "comments": 31,
       "topReplies": [],
       "depth": "full"
     },
@@ -848,7 +885,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T21:50:48Z",
       "score": 25,
-      "comments": 50,
+      "comments": 52,
       "topReplies": [],
       "depth": "full"
     },
@@ -940,7 +977,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T19:30:14Z",
-      "score": 510,
+      "score": 516,
       "comments": 23,
       "topReplies": [
         {
@@ -1009,7 +1046,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yjyap9/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T16:03:59Z",
-      "score": 141,
+      "score": 143,
       "comments": 40,
       "topReplies": [],
       "depth": "full"
@@ -1143,7 +1180,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T09:44:14Z",
       "score": 5,
-      "comments": 47,
+      "comments": 48,
       "topReplies": [],
       "depth": "full"
     },
@@ -1197,7 +1234,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T03:43:47Z",
-      "score": 24,
+      "score": 25,
       "comments": 84,
       "topReplies": [
         {
@@ -1544,7 +1581,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yj4iz2/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-12T14:03:01Z",
-      "score": 37,
+      "score": 38,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -1669,7 +1706,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yipnca/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T23:34:28Z",
-      "score": 79,
+      "score": 80,
       "comments": 44,
       "topReplies": [
         {
@@ -1780,7 +1817,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yin9z3/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T21:43:14Z",
-      "score": 62,
+      "score": 63,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1863,7 +1900,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yic2tx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T13:56:11Z",
-      "score": 31,
+      "score": 32,
       "comments": 8,
       "topReplies": [
         {
@@ -1984,7 +2021,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yi8jhl/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T10:41:52Z",
-      "score": 1480,
+      "score": 1488,
       "comments": 211,
       "topReplies": [],
       "depth": "full"
@@ -2081,7 +2118,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhyl91/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T00:57:25Z",
-      "score": 55,
+      "score": 56,
       "comments": 13,
       "topReplies": [],
       "depth": "body"
@@ -2184,7 +2221,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhrylp/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T19:57:09Z",
-      "score": 69,
+      "score": 70,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -2472,7 +2509,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-10T11:45:43Z",
       "score": 39,
-      "comments": 7,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -2765,7 +2802,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-09T20:38:07Z",
       "score": 189,
-      "comments": 92,
+      "comments": 93,
       "topReplies": [],
       "depth": "full"
     },
@@ -2778,7 +2815,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygxnrf/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
-      "score": 7,
+      "score": 8,
       "comments": 48,
       "topReplies": [],
       "depth": "full"
@@ -2820,7 +2857,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygwdz3/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 127,
+      "score": 128,
       "comments": 178,
       "topReplies": [
         {
@@ -2861,7 +2898,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygvs9h/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:33:53Z",
-      "score": 134,
+      "score": 137,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -3317,7 +3354,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yglp8p/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-09T09:04:38Z",
-      "score": 82,
+      "score": 83,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -3400,8 +3437,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygjj80/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T06:38:14Z",
-      "score": 508,
-      "comments": 114,
+      "score": 510,
+      "comments": 117,
       "topReplies": [],
       "depth": "full"
     },
@@ -3469,7 +3506,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygit7h/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T05:53:40Z",
-      "score": 87,
+      "score": 88,
       "comments": 85,
       "topReplies": [],
       "depth": "full"
@@ -4111,7 +4148,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-08T18:13:12Z",
       "score": 410,
-      "comments": 122,
+      "comments": 123,
       "topReplies": [],
       "depth": "full"
     },
@@ -4523,7 +4560,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yfwi0x/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-08T12:46:31Z",
-      "score": 248,
+      "score": 249,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -4807,7 +4844,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-08T07:25:41Z",
       "score": 2,
-      "comments": 17,
+      "comments": 18,
       "topReplies": [
         {
           "score": 2,
@@ -5690,7 +5727,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T19:28:53Z",
       "score": 0,
-      "comments": 7,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -7494,13 +7531,26 @@
       "title": "Long shot mods for Zelda OOT",
       "authorHash": "93a1b2be40086cb7",
       "externalUrl": null,
-      "body": "",
+      "body": "Just finished it! Wow what an actual masterpiece!!!!! Are there any mods or add ons to have extra levels? I don’t want it to end",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ye5s99/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-06T09:08:28Z",
       "score": 4,
       "comments": 6,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "There are already some smaller versions out, but people are working on tools to create more player-made content... so i expect a lot of player made DLC in the far future."
+        },
+        {
+          "score": 2,
+          "body": " There’s actually a fan-made DLC mod for this game (not official). I finished the base game two days ago with all 100 Gold Skulltulas and every weapon—I just used 7 keys in the Gerudo Training Ground to grab the Ice Arrows and skipped the remaining chests."
+        },
+        {
+          "score": 2,
+          "body": "You could also play the OG version and see how it compares."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -7578,13 +7628,26 @@
       "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
       "authorHash": "4a929f25c8ac3e55",
       "externalUrl": null,
-      "body": "",
+      "body": "only have version 1.0.0 and need it to help with downloading mods and making the game run better",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ye3nrm/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-06T06:56:25Z",
       "score": 2,
       "comments": 10,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "There should only be version 1.1.0, right?"
+        },
+        {
+          "score": 1,
+          "body": "finding updates for switch 2 roms is very difficult, ocarina has 2 updates not released in the wild"
+        },
+        {
+          "score": 1,
+          "body": "some emulator have updated roms but still show 1.0.0 as game version due to text bug only"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -7968,13 +8031,22 @@
       "title": "Has anyone Been able to get Mk world running on Konkr pocket fit?",
       "authorHash": "f06a326d778447ec",
       "externalUrl": null,
-      "body": "",
+      "body": "I’ve tried to get this game running on my konkr pocket for for almost 5 hour, and have tried tons of drivers on banana native but all of them cause the game to crash before it can even get to the main menu. Has anyone gotten it to work?",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ydp683/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-05T18:52:23Z",
       "score": 1,
       "comments": 4,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "It's wild people actually buy that shit"
+        },
+        {
+          "score": 1,
+          "body": "Works on mine fine, at mostly 60fps. Turnip t30"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -7982,13 +8054,26 @@
       "title": "Xenoblade chronicles 3 wont boot on any sw2 emulator",
       "authorHash": "c678e7ce6a7848f0",
       "externalUrl": null,
-      "body": "",
+      "body": "Since we got the xenoblade chronicles 3 switch 2 edition it wont boot on any sw2 emulator what should I do now ??",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ydp5dd/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-05T18:51:23Z",
       "score": 1,
       "comments": 15,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "Wait or play the sw1 version. The sw1 recomp plays really good. "
+        },
+        {
+          "score": 2,
+          "body": "game run using orchid 0.13.0 (FPS in game 10-20) [https://i.imgur.com/BCatxVW.jpeg](https://i.imgur.com/BCatxVW.jpeg) [https://i.imgur.com/eETMTzT.jpeg](https://i.imgur.com/eETMTzT.jpeg)"
+        },
+        {
+          "score": 2,
+          "body": "[https://github.com/oakosb/xc3-ns2-recomp](https://github.com/oakosb/xc3-ns2-recomp) recomp"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -8052,13 +8137,26 @@
       "title": "Do i have any chance of running any oot recomp well",
       "authorHash": "11de9da2677552c5",
       "externalUrl": null,
-      "body": "",
+      "body": "Most likely not, but my specs are GPU: Intel iris xe CPU: 12th gen 17-1265U Ram: 16 gb ram",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ydn8t2/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-05T17:29:07Z",
       "score": 0,
       "comments": 3,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "The 16GB of ram and using an IGPU maybe an issue."
+        },
+        {
+          "score": 1,
+          "body": "Rekarina may be your only shot. I've never tried it but it's spoken as it's the best for shit hardware. "
+        },
+        {
+          "score": 1,
+          "body": "you should buy a gpu and a gpu dock with a psu for your laptop, might be the way to go for you, check if you have thunderbolt on your pc though 4 or 5 is good but i think 3 could work"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -8108,13 +8206,26 @@
       "title": "how to install Pokopia 1st DLC on Lichii ?",
       "authorHash": "3cae3ae2265434d6",
       "externalUrl": null,
-      "body": "",
+      "body": "i alread have the dlc file (nsp), but current Lichi (build 457) menu is confusing no idea how to install this DLC, can someone tell me how to do it ? anyway, i can't switch to recomp, i already spent 60 hours in this game, dont want to play from beginning",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ydlfu0/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-05T16:12:05Z",
       "score": 0,
       "comments": 18,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Such is the pirates life. "
+        },
+        {
+          "score": 1,
+          "body": "Hi could you DM me about the original files, I could use your help."
+        },
+        {
+          "score": 1,
+          "body": "Iirc recompia can import save file from emu"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -9202,7 +9313,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-04T16:16:13Z",
       "score": 88,
-      "comments": 33,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -9333,6 +9444,20 @@
       "depth": "full"
     },
     {
+      "id": "1ycppt7",
+      "title": "Am I dumb? How do I install the dlc and update to dkb recomp?",
+      "authorHash": "1de898b665295118",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ycppt7/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T14:37:04Z",
+      "score": 1,
+      "comments": 12,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1ycpc86",
       "title": "Using regular microsds on sw2?",
       "authorHash": null,
@@ -9401,6 +9526,34 @@
       "comments": 20,
       "topReplies": [],
       "depth": "body"
+    },
+    {
+      "id": "1ycn2lt",
+      "title": "Longshot Nightly 1080 now ships with RenHDrum 0.7.1 (DualSense Adaptive Triggers, context-aware LED ) - What's next for HD Haptics+ ?",
+      "authorHash": "0dd1c6c4a5fa6f72",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ycn2lt/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T12:35:10Z",
+      "score": 138,
+      "comments": 48,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ycn1mw",
+      "title": "Trouble installing gta v (Pipensx)",
+      "authorHash": "fe019cf6137463b4",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ycn1mw/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T12:33:39Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
     },
     {
       "id": "1ycllqn",
@@ -9472,6 +9625,20 @@
       "depth": "full"
     },
     {
+      "id": "1ycl2r1",
+      "title": "Perdí una vez una partida de 60 horas, así que me he pasado noches haciendo una app gratis que guarda todas tus partidas automáticamente",
+      "authorHash": "500eb2191ab40f5f",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ycl2r1/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T10:37:29Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yckbwp",
       "title": "Use recomp saves on official Switch 2?",
       "authorHash": null,
@@ -9482,6 +9649,48 @@
       "createdAt": "2026-12-04T09:49:37Z",
       "score": 1,
       "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yckbj9",
+      "title": "Use recomp saves on official Switch 2?",
+      "authorHash": "ed43bb009c14739a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yckbj9/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T09:48:52Z",
+      "score": 0,
+      "comments": 10,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yck4g2",
+      "title": "Has anyone tried the multiplayer mod for Zelda remake yet?",
+      "authorHash": "c8d31ac57b13fde5",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yck4g2/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T09:36:04Z",
+      "score": 1,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yck0ov",
+      "title": "Anyone know how to get onto nxbrew site?",
+      "authorHash": "3dbce871c1050ccb",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yck0ov/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T09:29:23Z",
+      "score": 0,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -9542,6 +9751,34 @@
       "depth": "full"
     },
     {
+      "id": "1yci0r2",
+      "title": "can someone help me run zelda remake",
+      "authorHash": "f6bd7c918ebb876d",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yci0r2/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T07:19:42Z",
+      "score": 0,
+      "comments": 10,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ych8i7",
+      "title": "[Release v0.2.0-ps5] Orbitals (Switch 2) Native Static Recompilation for PS5 — 1080p & 1440p @ 60 FPS (2× Optical-Flow FrameGen), All-in-One .ffpkg + Builder AppImage",
+      "authorHash": "5901c702614bf028",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ych8i7/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T06:32:14Z",
+      "score": 5,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1ycgw8q",
       "title": "PoC",
       "authorHash": null,
@@ -9570,6 +9807,20 @@
       "depth": "full"
     },
     {
+      "id": "1ycfpsl",
+      "title": "Is it possible to migrate S2 save data without NSO?",
+      "authorHash": "d977b10b50a5981a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ycfpsl/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T05:05:47Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1ycfpbp",
       "title": "Is it possible to migrate S2 save data without NSO?",
       "authorHash": null,
@@ -9580,6 +9831,20 @@
       "createdAt": "2026-12-04T05:05:08Z",
       "score": 4,
       "comments": 8,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yceqgn",
+      "title": "Pokopia port download",
+      "authorHash": "af41a4c3a8b18539",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yceqgn/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T04:14:25Z",
+      "score": 0,
+      "comments": 26,
       "topReplies": [],
       "depth": "full"
     },
@@ -9598,6 +9863,20 @@
       "depth": "full"
     },
     {
+      "id": "1yccxrv",
+      "title": "im new to getting swtich 2 games and idk if stuff is safe",
+      "authorHash": "a470175cbcc2a823",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yccxrv/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T02:44:33Z",
+      "score": 0,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1ycctn4",
       "title": "KaiJam 1.0: a metronome and practice tools for musicians on Switch 2 homebrew",
       "authorHash": null,
@@ -9608,6 +9887,20 @@
       "createdAt": "2026-12-04T02:38:47Z",
       "score": 48,
       "comments": 12,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ycccay",
+      "title": "Saving Progress on Longshot Zelda OOT",
+      "authorHash": "860ef815dc6e7410",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ycccay/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-04T02:14:55Z",
+      "score": 1,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -9636,6 +9929,76 @@
       "createdAt": "2026-12-04T00:58:41Z",
       "score": 2,
       "comments": 7,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc9g9q",
+      "title": "Dragon quest the withered world",
+      "authorHash": "c21268ab4eb52d73",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc9g9q/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T23:59:38Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc8ugx",
+      "title": "Events",
+      "authorHash": "c45ed8db1e9b6e67",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc8ugx/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T23:32:12Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc8s40",
+      "title": "Longshot 3.2.0 travando na RX7600",
+      "authorHash": "5dbea4aa25e26f1f",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc8s40/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T23:29:19Z",
+      "score": 2,
+      "comments": 7,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc8s29",
+      "title": "Stutters with longshot normal?",
+      "authorHash": "9db2febd4fa980aa",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc8s29/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T23:29:16Z",
+      "score": 2,
+      "comments": 16,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc89wa",
+      "title": "how do I play using this rom",
+      "authorHash": null,
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc89wa/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T23:06:41Z",
+      "score": 0,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -9709,6 +10072,20 @@
       "depth": "full"
     },
     {
+      "id": "1yc6fgg",
+      "title": "Whats better for bayonetta 2 recomp. b2recomp or the new moon river one?",
+      "authorHash": "820f0e9f61bd190f",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc6fgg/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T21:47:07Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yc6dcy",
       "title": "KaiPhotos 1.0: a photo viewer for Switch 2 homebrew (SD card, console captures, SMB/WebDAV/Nextcloud)",
       "authorHash": null,
@@ -9719,6 +10096,76 @@
       "createdAt": "2026-12-03T21:44:40Z",
       "score": 9,
       "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc5hka",
+      "title": "Zelda em um pc fraco com uma rx 5500xt 8gb, 16 gb de ram, i5 4590, port do nx2 saria",
+      "authorHash": "03a9823bda49f5e5",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc5hka/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T21:08:15Z",
+      "score": 0,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc4feq",
+      "title": "Does anyone was able to run dragon quest monsters the withered world on eden or ryubing already ?",
+      "authorHash": "6085dbd0192f650d",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc4feq/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T20:24:10Z",
+      "score": 1,
+      "comments": 13,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc3xnb",
+      "title": "White Artifacting All Over. Lighting Shader Problem? Older PC",
+      "authorHash": "f7e623dc49bba089",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc3xnb/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T20:04:26Z",
+      "score": 1,
+      "comments": 14,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc2kvt",
+      "title": "Hyrule Survivors: The Village and the Temple - Ocarina of Time fan-made DLC",
+      "authorHash": "7e255ed10e6cb000",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc2kvt/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T19:11:23Z",
+      "score": 149,
+      "comments": 26,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yc1soj",
+      "title": "Xenoblade chronicles DE switch 2 edition",
+      "authorHash": "cdeb75250e2f55b8",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc1soj/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T18:40:50Z",
+      "score": 1,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -9761,6 +10208,20 @@
           "body": "Yes fully offline switch 2 here with laggy game"
         }
       ],
+      "depth": "full"
+    },
+    {
+      "id": "1yc19aa",
+      "title": "Searching for compiled IPA of oot remake",
+      "authorHash": "c133cea5d4ba9f35",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc19aa/",
+      "subreddit": "SwitchPirates2",
+      "createdAt": "2026-12-03T18:20:11Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
       "depth": "full"
     },
     {
@@ -11773,7 +12234,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y93hpm/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-11-30T09:02:21Z",
-      "score": 12,
+      "score": 13,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -14464,7 +14925,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j1hq/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-11-25T21:16:23Z",
-      "score": 657,
+      "score": 658,
       "comments": 63,
       "topReplies": [],
       "depth": "body"
@@ -20584,146 +21045,6 @@
       "createdAt": "2026-11-16T16:51:01Z",
       "score": 67,
       "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxtfgp",
-      "title": "Is buying Silksong physical safe from the nag?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/Nickflix_N_Chill",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxtfgp/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T16:13:45Z",
-      "score": 3,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxsf39",
-      "title": "So, what’s next?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/PhyesiX",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxsf39/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T15:34:35Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxrx1m",
-      "title": "Is buying OOT physical safe from the nag?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/SkyLey2",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxrx1m/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T15:15:16Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxrd64",
-      "title": "23.0.1 No NAG. I had CIV7 and CivHomebrew installed, but I've uninstalled both.",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/JonathanRSFC",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxrd64/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T14:54:02Z",
-      "score": 0,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxrd1s",
-      "title": "Release: KaiDrop, a FileZilla-style app for sending files to your Switch 2 (kaiHEN)",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/PolicyResponsible744",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxrd1s/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T14:53:54Z",
-      "score": 24,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxqrau",
-      "title": "Is there any benefit on staying on a lower firmware if it’s supernagged?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/ImSeaZe",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxqrau/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T14:29:28Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxqpcv",
-      "title": "Is CivSwitch now preferred over SB4?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/ajcabrera",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxqpcv/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T14:27:13Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxqguk",
-      "title": "[Port Release] Soulcalibur II for Nintendo Switch (Includes all the Console exclusive characters)",
-      "authorHash": "89891426d3afce4c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxqguk/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-16T14:17:27Z",
-      "score": 47,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1xxq1tq",
-      "title": "Feedback search: Homebrew Devs unite!",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/JustLilNeko",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxq1tq/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T14:00:10Z",
-      "score": 7,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxpz4h",
-      "title": "[Help/Technical Question] My Nintendo Switch 2 was stolen — is it possible to track it over the network or force a remote brick?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/Ok-Medicine3252",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxpz4h/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T13:56:54Z",
-      "score": 0,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }

@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-16T13:13:23Z",
+  "updatedAt": "2026-12-16T16:44:10Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "type": "game",
+      "title": "RollerCoaster Tycoon 3: Complete Edition game page added",
+      "diff": "Newly indexed title. Check individual results for compatibility.",
+      "touches": [
+        {
+          "label": "RollerCoaster Tycoon 3: Complete Edition",
+          "href": "/games/rollercoaster-tycoon-3-complete-edition/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendo-life-full-game-list",
+          "tier": 1,
+          "name": "Nintendo Life full-game list",
+          "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+          "kind": "news",
+          "observedOn": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "type": "physical",
+      "title": "2 physical releases added",
+      "diff": "The physical index now covers 231 titles.",
+      "touches": [
+        {
+          "label": "Physical",
+          "href": "/physical/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendolife-physical",
+          "tier": 1,
+          "name": "Nintendo Life full-game list",
+          "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+          "kind": "news",
+          "observedOn": "2026-12-16"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "type": "project",
@@ -2491,6 +2535,18 @@
           "physical": {
             "format": "complete"
           }
+        },
+        {
+          "slug": "rollercoaster-tycoon-3-complete-edition",
+          "pcLane": {
+            "state": "unknown"
+          },
+          "switchLane": {
+            "state": "unverified"
+          },
+          "physical": {
+            "format": "complete"
+          }
         }
       ]
     },
@@ -2524,6 +2580,7 @@
       "metroid-prime-4-beyond",
       "metroid-ravenous",
       "nintendo-switch-2-welcome-tour",
+      "rollercoaster-tycoon-3-complete-edition",
       "seedsow-lullaby",
       "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack",
       "smilebasic-4-4-9",
@@ -2994,6 +3051,9 @@
           "slug": "resident-evil-requiem"
         },
         {
+          "slug": "rollercoaster-tycoon-3-complete-edition"
+        },
+        {
           "slug": "romancing-saga-3-destinies-untied"
         },
         {
@@ -3034,6 +3094,9 @@
         },
         {
           "slug": "spongebob-squarepants-titans-of-the-tide"
+        },
+        {
+          "slug": "spyro-a-realm-beyond"
         },
         {
           "slug": "squirrel-with-a-gun"
