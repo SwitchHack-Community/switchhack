@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T02:50:50Z",
-  "collectedAt": "2026-12-16T02:50:50Z",
+  "updatedAt": "2026-12-16T03:05:06Z",
+  "collectedAt": "2026-12-16T03:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 252,
+      "fresh": 77,
       "posts": 1019
     },
     {
@@ -394,7 +394,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykz0vh/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:42:21Z",
-      "score": 3,
+      "score": 2,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -2128,7 +2128,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhrylp/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T19:57:09Z",
-      "score": 66,
+      "score": 67,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -3644,13 +3644,26 @@
       "title": "Best OOT remake emulator that runs on laptop?",
       "authorHash": "d0bff210e541274e",
       "externalUrl": null,
-      "body": "",
+      "body": "I tried Longshot with my Lenovo Ideapad Gaming 3, but it barely get 10fps with 3x DLSS upscaling and +4x framegen. So I'm wondering if any other emulator works better on low-end specs? The specs: RTX 3050 4GB, i5-11320H 3.2GHz, 16GB RAM",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygd6ri/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T00:47:01Z",
       "score": 0,
       "comments": 16,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 7,
+          "body": "It's cuz you're out of VRAM. The RTX 3050 mobile chip could've run the game well if Nvidia didn't gimp out on the VRAM. Using DLSS FG further increases VRAM usage. Try Rekarina instead. You won't be as VRAM limited. Longshot recommends 8GBs of VRAM afterall."
+        },
+        {
+          "score": 4,
+          "body": "how ? im playing on 1060 gtx , i5 8400 , 16gb ram with 35-40 fps no frame gen build = longshot 4.1"
+        },
+        {
+          "score": 1,
+          "body": "Longshot is not an emulator, it's a recompilation, the source code was reverse engineered using Claude code and rewritten for windows, make sure to update it when new versions come out, you should see significant upgrades in performance over time, so far, OOT recompilation effort average at 15% performance more every week and it has been only few weeks the actual game came out. Your hardware will eventually run it full speed in a few weeks/months"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -3658,7 +3671,7 @@
       "title": "any acnh 3.0.3 update files for yuzu out there ??",
       "authorHash": "1bfc425af4a8630d",
       "externalUrl": null,
-      "body": "",
+      "body": "i'll take any update 3.0.0 and above really, i just want the add ons from that update. ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygcoe6/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T00:21:52Z",
