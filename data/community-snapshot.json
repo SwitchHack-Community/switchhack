@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-16T17:46:27Z",
+  "updatedAt": "2026-12-16T18:20:55Z",
   "collectedAt": "2026-12-16T17:35:24Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 1012
+      "posts": 1011
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 271
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 103
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-16T18:16:55Z",
+    "from": "2026-11-16T18:43:37Z",
     "to": "2026-12-16T15:25:51Z",
-    "posts": 1386
+    "posts": 1385
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1386,
+    "posts": 1385,
     "gamesTracked": 30,
     "gamingWorks": 11,
     "gamingIssues": 2
@@ -20979,20 +20979,6 @@
       "createdAt": "2026-11-16T18:43:37Z",
       "score": 0,
       "comments": 28,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xxwqj7",
-      "title": "Is a 3DS emulator technically possible with the current access at this point?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "u/aguamano",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xxwqj7/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-16T18:16:55Z",
-      "score": 0,
-      "comments": 6,
       "topReplies": [],
       "depth": "full"
     }
