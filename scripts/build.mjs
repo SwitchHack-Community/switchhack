@@ -3,6 +3,8 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { STAGE_LABELS, esc, fmtDate, fmtDateTime, layout, sha } from "./lib/ui.mjs";
+import { trendingProject } from "./refresh/pulse.mjs";
+import { publicAnswer } from "./lib/answer.mjs";
 import { readMeter } from "./lib/meter.mjs";
 import { gamePage, gamesPage } from "./pages/games.mjs";
 import { homePage } from "./pages/home.mjs";
@@ -27,16 +29,17 @@ const ASSETS = join(ROOT, "assets");
 /* Raw research. Never copied into the public build. */
 const PRIVATE_DATA = new Set(["community.json", "gbatemp.json", "gbatemp-snapshot.json", "discords.json", "discord-messages.json", "discord-channels.json", "community-snapshot.json", "pulse.json", "discoveries.json"]);
 const PUBLIC_DATA = new Set([
-  "answer", "art", "bans", "compat", "downloads", "featured", "firmware", "meter",
+  "art", "bans", "compat", "downloads", "featured", "firmware", "meter",
   "news", "physical", "projects", "readiness", "redirects", "refresh", "site", "source-health", "sources",
 ].map(key => key + ".json"));
 
 const readJson = async (name) => JSON.parse(await readFile(join(DATA_DIR, `${name}.json`), "utf8"));
-const [site, answer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, sourcesDoc, featuredDoc, redirects, news, artDoc, pulse] = await Promise.all([
+const [site, reviewedAnswer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, changesDoc, sourcesDoc, featuredDoc, redirects, news, artDoc, pulse] = await Promise.all([
   ...["site", "answer", "firmware", "projects", "games", "bans", "changes", "sources", "featured", "redirects", "news"].map(readJson),
   readJson("art").catch(() => ({ items: [] })),
   readJson("pulse").catch(() => null),
 ]);
+const answer = publicAnswer(reviewedAnswer, firmwareDoc, projectsDoc);
 const coverage = await readJson("refresh-health").catch(() => null);
 const refreshedAt = await readJson("refresh").then(data => data.refreshedAt ?? null).catch(() => null);
 const art = new Map((artDoc.items || []).map((item) => [item.slug, item]));
@@ -97,7 +100,11 @@ const jsFile = `site.${sha(js)}.js`;
 // The topic may select an established project. Its headline, date and link
 // must come from that record, never from unreviewed post text.
 const observed = Date.parse(pulse?.sourceTimes?.community);
-const trending = pulse?.lead;
+// Re-score the matching snapshot at build time too, including on a cold checkout.
+const snapshot = await readJson("community-snapshot").catch(() => null);
+const trending = snapshot?.collectedAt && snapshot.collectedAt === pulse?.sourceTimes?.community
+  ? trendingProject(snapshot.posts, projectsDoc.projects, readiness, epoch)
+  : pulse?.lead;
 const selected = trending?.match?.type === "project" && projectsSorted.find(p => p.slug === trending.match.slug);
 const age = Date.now() - observed;
 const sampleAge = Date.now() - Date.parse(trending?.sample?.date);
@@ -108,9 +115,13 @@ const lead = selected && (!selected.discovered || selected.readiness?.reviewedOn
      sample: {title: selected.name + " " + selected.latest.version + (selected.latest.prerelease ? " (preview)" : ""), date: selected.latest.publishedOn}}
   : null;
 
+const favicon = await readFile(join(ROOT, "favicon.png"));
+const faviconUrl = "/favicon.png?v=" + sha(favicon);
+
 const ctx = {
+  faviconUrl,
   site,
-  refreshedAt,
+  builtAt,
   answer,
   news,
   preview,
@@ -276,12 +287,6 @@ Allow: /
 Sitemap: ${site.origin}/sitemap.xml
 `;
 
-const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
-  <rect width="64" height="64" rx="14" fill="url(#g)"/>
-  <g fill="#fff" shape-rendering="crispEdges"><rect x="23" y="11" width="6" height="6"/><rect x="29" y="11" width="6" height="6"/><rect x="35" y="11" width="6" height="6"/><rect x="41" y="11" width="6" height="6"/><rect x="17" y="17" width="6" height="6"/><rect x="17" y="23" width="6" height="6"/><rect x="23" y="29" width="6" height="6"/><rect x="29" y="29" width="6" height="6"/><rect x="35" y="29" width="6" height="6"/><rect x="41" y="35" width="6" height="6"/><rect x="41" y="41" width="6" height="6"/><rect x="17" y="47" width="6" height="6"/><rect x="23" y="47" width="6" height="6"/><rect x="29" y="47" width="6" height="6"/><rect x="35" y="47" width="6" height="6"/></g>
-</svg>`;
-
 /* Old addresses, plus pages for games that are no longer featured. */
 const moved = [
   ...redirects.map((entry) => ({ from: entry.from, to: entry.to, label: entry.label || "This page moved." })),
@@ -295,6 +300,7 @@ const redirectPage = ({ to, label }) => `<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="${faviconUrl}" type="image/png">
   <meta http-equiv="refresh" content="0; url=${esc(to)}">
   <link rel="canonical" href="${esc(`${site.origin}${to}`)}">
   <title>Redirecting | ${esc(site.name)}</title>
@@ -326,7 +332,7 @@ await write("/badge.svg", badgeSvg);
 await write("/feed.xml", feedXml);
 await write("/sitemap.xml", sitemapXml);
 await write("/robots.txt", robotsTxt);
-await write("/favicon.svg", faviconSvg);
+await write("/favicon.png", favicon);
 
 /* Games without box art get a deterministic placeholder card rather than a broken image. */
 const PALETTE = ["#1d2a4a", "#2a1d3f", "#1f3240", "#33251c", "#243026", "#2c2130"];
@@ -353,6 +359,7 @@ for (const folder of ["fonts", "games", "hero", "projects", "rooms"]) {
 }
 await cp(join(ASSETS, "og.png"), join(DIST, "og.png"));
 await copy(DATA_DIR, join(DIST, "data"), name => name === "data" || (PUBLIC_DATA.has(name) && !PRIVATE_DATA.has(name)));
+await write("/data/answer.json", JSON.stringify(answer, null, 2) + "\n");
 await write("/data/games.json", JSON.stringify(gamesDoc, null, 2) + "\n");
 await write("/data/changes.json", JSON.stringify({updatedAt: changesDoc.updatedAt, entries:changesSorted}, null, 2) + "\n");
 

@@ -2,10 +2,14 @@ name: Refresh data
 
 on:
   schedule:
-    # Every 30 minutes. GitHub may delay scheduled runs under load.
-    - cron: "13,43 * * * *"
+    # Retry delayed slots. Only the first request in each 30-minute window runs.
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
     inputs:
+      automatic:
+        description: "Skip if this half-hour has already refreshed"
+        type: boolean
+        default: false
       only:
         description: "Optional comma-separated steps: projects,downloads,pulse,pcLane,firmware,games,physical,emulation,compat,gbatempRss,discords,roomIcons,discordMessages,discoveries,sources,changes"
         required: false
@@ -23,16 +27,30 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
           node-version: 22
 
+      - name: Check the current refresh window
+        id: window
+        env:
+          AUTOMATIC: ${{ github.event_name == 'schedule' || inputs.automatic }}
+        run: |
+          due=true
+          if [ "$AUTOMATIC" = true ]; then
+            due=$(node scripts/refresh-slot.mjs)
+          fi
+          echo "due=$due" >> "$GITHUB_OUTPUT"
+
       - name: Refresh live sources
+        if: steps.window.outputs.due == 'true'
         env:
           ONLY: ${{ inputs.only }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -53,17 +71,21 @@ jobs:
           fi
 
       - name: Build to verify the data renders
+        if: steps.window.outputs.due == 'true'
         run: npm run build
 
       - name: Validate refreshed data
+        if: steps.window.outputs.due == 'true'
         run: npm run validate
 
       - name: Check links and run regression tests
+        if: steps.window.outputs.due == 'true'
         run: |
           npm run check:links
           node --test tests/*.test.mjs
 
       - name: Detect data changes
+        if: steps.window.outputs.due == 'true'
         id: diff
         run: |
           if [ -z "$(git status --porcelain -- data assets/projects assets/rooms)" ]; then
@@ -88,7 +110,7 @@ jobs:
         run: gh workflow run deploy.yml --ref main
 
       - name: Report coverage even on failure or an unchanged checkout
-        if: always()
+        if: always() && steps.window.outputs.due != 'false'
         env:
           JOB_RESULT: ${{ job.status }}
           ONLY: ${{ inputs.only }}

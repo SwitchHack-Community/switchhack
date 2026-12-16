@@ -178,6 +178,45 @@ const indexEntities = ({ gamesDoc, featuredDoc, projectsDoc, community }) => {
 
 /* ------------------------------------------------------------------- topics */
 
+// Keep the monthly total for the research board. Weight only the hero ranking.
+export const trendWeight = hours => hours <= 48 ? 3 : hours <= 72 ? 2 : hours <= 168 ? 1 : 0.5;
+
+export function trendingProject(posts, projects, readiness, now = Date.now()) {
+  const entities = indexEntities({
+    projectsDoc: { projects }, gamesDoc: { games: [] }, featuredDoc: { games: [] },
+  });
+  const eligible = new Set(projects.filter(p =>
+    (!p.discovered || readiness[p.slug]?.reviewedOn) && !p.archived && !p.repoStatus &&
+    (p.website || p.repoUrl)).map(p => p.slug));
+  const totals = new Map();
+  const seen = new Set();
+  for (const post of posts) {
+    const hours = (now - Date.parse(post.createdAt)) / 3600000;
+    const id = post.id || post.url;
+    if (!id || seen.has(id) || !Number.isFinite(hours) || hours < 0 || hours > WINDOW_DAYS * 24) continue;
+    seen.add(id);
+    const matches = new Set(tokenize(post.title).map(token => entities.get(token.key)));
+    for (const match of matches) {
+      if (!match || !eligible.has(match.slug)) continue;
+      const row = totals.get(match.slug) || {
+        name: match.name, match, mentions: 0, score: 0, weightedScore: 0, lastSeen: "",
+      };
+      const points = Number(post.score) || 0;
+      row.mentions++;
+      row.score += points;
+      row.weightedScore += points * trendWeight(hours);
+      if (post.createdAt > row.lastSeen) {
+        row.lastSeen = post.createdAt;
+        row.sample = { date: post.createdAt.slice(0, 10) };
+      }
+      totals.set(match.slug, row);
+    }
+  }
+  return [...totals.values()].filter(p => p.mentions >= MIN_TOPIC_POSTS && p.weightedScore > 0)
+    .sort((a, b) => b.weightedScore - a.weightedScore || b.lastSeen.localeCompare(a.lastSeen) ||
+      b.mentions - a.mentions || a.name.localeCompare(b.name))[0] || null;
+}
+
 const buildTopics = (posts, entities, since) => {
   const topics = new Map();
 
@@ -464,14 +503,9 @@ export const runPulse = async () => {
   const threads = hasGbatemp ? buildThreads(gbatemp) : previous?.threads || [];
   const discord = buildDiscord(discords, discordMessages) || previous?.discord || null;
   const blindSpots = hasCommunity ? blindSpotsOf(topics.slice(0, MAX_TOPICS), tools) : previous?.blindSpots || [];
-  /* Lead with the topic that drew the most engagement, not the one that happens
-     to be untracked. Promoted projects must not push the story off the card. */
-  const lead =
-    [...topics].filter((topic) => !topic.theme).sort((a, b) => b.score - a.score)[0] ||
-    topics[0] ||
-    hot[0] ||
-    previous?.lead ||
-    null;
+  const lead = community?.posts
+    ? trendingProject(posts, projectsDoc.projects, await readJson("readiness"))
+    : previous?.lead || null;
 
   const coverage = community?.coverage || previous?.window || null;
   const stats = {

@@ -63,9 +63,13 @@ No npm dependencies. Node 22+ (this build was made on Node 25; the browser trans
 
 ## Check time and project stars
 
-The header and `api/status.json` use `data/refresh.json` for the last validated full refresh. The verdict date comes from `data/answer.json`. A build, a failed check or a partial run leaves the previous refresh time in place. A successful full run advances it even if no other data changed.
+The header shows the age of the loaded site build (`builtAt`). The status endpoint at `api/status.json` separately reports the last validated full refresh (`refreshedAt` from `data/refresh.json`) and the editorial verdict date (`checkedAt` from `data/answer.json`). A build, a failed check or a partial run leaves the previous refresh time in place. A successful full run advances it even if no other data changed.
 
 Standings use `data/readiness.json` for reviewed quarter fills. The older project milestone score stays separate. Refreshes read repository stars from the project repository or a verified repository in its evidence. A community thread can remain the primary link. When linking a project manually, add a tier-0 evidence entry with kind `repo` and the repository URL. A confirmed zero displays as zero. Unresolved repositories display a dash and temporary API failures retain the previous count.
+
+The public summary is generated from the firmware rows at build time and saved on firmware and project refreshes. A new official version starts unconfirmed. A newer verified stable kaiHEN, ns2jb or NX2-Relink release flags a compatibility recheck. The verdict, reviewed date and capabilities remain evidence-based editorial inputs. A social post cannot change them.
+
+Trending counts a title once per project and post. Reddit scores get 3× weight through 48 hours, 2× through 72 hours, 1× through a week and 0.5× through 30 days. The winner needs two posts, a positive weighted total and an eligible project link. A community snapshot older than 72 hours falls back to Latest news.
 
 ## Live data refresh
 
@@ -86,7 +90,9 @@ Standings use `data/readiness.json` for reviewed quarter fills. The older projec
 
 Responses are cached in `.cache/http/` with a last-good fallback. The cache is gitignored. A fetch failure keeps the last good value instead of blanking the page.
 
-`refresh.yml` requests runs at minutes 13 and 43 UTC. Build, validation, links and tests precede the bot push. A separate final step reports sanitized counts, even on unchanged or failed runs. A failed source check holds the success timestamp back. An expired community window stops topic promotion without blocking independent source updates. Deploy checks the revision on the live domain. Verify checks freshness daily when Pages is enabled.
+Full refresh windows begin at minutes 13 and 43 UTC. GitHub checks every ten minutes for an unfilled window. The Mac timer installed with `sh ops/install-refresh-timer.sh` independently requests the same workflow at those boundaries, on login and on five-minute retries when the published attempt is missing. It uses the existing GitHub CLI login while the Mac is awake. The checkout rechecks the saved start time on main so duplicate triggers skip collection. A manual run can bypass the window. The timer never pushes local data. Reinstall after changing `scripts/refresh-slot.mjs`. Stop the timer with `launchctl bootout "gui/$(id -u)/com.switchhack.refresh-timer"` and remove its plist from LaunchAgents to disable it at login.
+
+ Build, validation, links and tests precede the bot push. A separate final step reports sanitized counts, even on unchanged or failed runs. A failed source check holds the success timestamp back. An expired community window stops topic promotion without blocking independent source updates. Deploy checks the revision on the live domain. Verify checks freshness daily when Pages is enabled.
 
 The first full refresh seeds a comparison in `data/changes.json`. Later News runs use that state across clean checkouts to spot firmware, project stage, game, physical and ban changes. Project releases also carry a bounded event history, so multiple releases between checks can be reported. Other sections compare the last and current states. The build strips comparison data from the public News file.
 

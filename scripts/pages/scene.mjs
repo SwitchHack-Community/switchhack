@@ -23,10 +23,18 @@ export const blocks = (project) => {
     `<i${i >= fill ? "" : i + 1 <= fill ? ' class="on"' : ' class="on half"'}></i>`).join("")}</span>`;
 };
 
+const starCount = (project) => {
+  const count = project.momentum.stars;
+  return Number.isInteger(count) && count >= 0 && repository(project) ? count : null;
+};
+
+export const byStars = (a, b) =>
+  (starCount(b) ?? -1) - (starCount(a) ?? -1) || a.name.localeCompare(b.name);
+
 export const stars = (project) => {
   const host = { github: "GitHub", gitlab: "GitLab", forgejo: "git.magicbean.dev" }[repository(project)?.host];
-  const count = host ? project.momentum.stars : null;
-  const known = Number.isInteger(count) && count >= 0;
+  const count = starCount(project);
+  const known = count !== null;
   const label = known ? `${fmtNumber(count)} stars on ${host}` : "Repository stars unavailable";
   const number = known ? new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(count).toLowerCase() : "—";
   return `<b title="${esc(label)}" aria-label="${esc(label)}">${STAR}${number}</b>`;
@@ -129,7 +137,7 @@ const eventRow = (event, icons) => {
 
 const standing = (title, projects, icons) =>
   projects.length
-    ? `<h3>${title}</h3><ol>${projects
+    ? `<h3>${title}</h3><ol>${projects.slice().sort(byStars)
         .map(
           (project) => `<li><a href="/projects/${esc(project.slug)}/">${avatar(project, icons)}<span><strong>${esc(project.name)}</strong>${blocks(project)}</span>${stars(project)}</a></li>`
         )

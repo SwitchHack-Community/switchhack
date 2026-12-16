@@ -1092,7 +1092,7 @@ async function transitions() {
 }
 
 async function run() {
-  for (const folder of ["scripts", "assets"])
+  for (const folder of ["scripts", "assets", "favicon.png"])
     await cp(join(root, folder), join(temp, folder), { recursive: true });
   if (process.argv.includes("--holdback-trial")) {
     // Apply the local audit experiment exclusively inside this disposable copy.

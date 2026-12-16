@@ -7,6 +7,7 @@ import {
   writeJsonIfChanged,
   writeReview,
 } from "../lib/refresh-utils.mjs";
+import { publicAnswer } from "../lib/answer.mjs";
 import { recordRefresh } from "../lib/freshness.mjs";
 import { runIcons } from "./icons.mjs";
 import { runProjects } from "./projects.mjs";
@@ -132,6 +133,13 @@ const main = async () => {
 
   const answer = await readJson("answer").catch(() => null);
   if (answer?.checkedAt) {
+    if (!only || only.has("firmware") || only.has("projects")) {
+      const next = publicAnswer(answer, await readJson("firmware"), await readJson("projects"));
+      if (next.headline !== answer.headline) {
+        await writeJsonIfChanged("answer", next);
+        review.push({ kind: "answer", title: "Homepage summary changed", detail: next.headline, url: "/" });
+      }
+    }
     const ageHours = (Date.now() - Date.parse(answer.checkedAt)) / 3600000;
     if (Number.isFinite(ageHours) && ageHours > 7 * 24) {
       review.push({
@@ -149,6 +157,7 @@ const main = async () => {
     const pulse = await readJson("pulse").catch(() => null);
     const sourceTimes = pulse?.sourceTimes || {};
     await writeJsonIfChanged("refresh-health", {
+      startedAt: new Date(started).toISOString(),
       attemptedAt: nowIso(),
       coverage,
       communityAt: sourceTimes.community || null,

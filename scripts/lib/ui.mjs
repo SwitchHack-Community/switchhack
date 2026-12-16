@@ -125,7 +125,7 @@ const page = (ctx, options) => {
   <meta property="og:image:alt" content="${esc(options.image ? title : `${site.name}: ${site.tagline}`)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="${esc(image)}">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="${ctx.faviconUrl}" type="image/png">
   <link rel="alternate" type="application/rss+xml" title="${esc(site.name)} news" href="/feed.xml">
   <link rel="preload" href="/assets/fonts/inter-tight-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${css}">
@@ -134,7 +134,7 @@ const page = (ctx, options) => {
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  ${siteHeader(site, path, ctx.refreshedAt)}
+  ${siteHeader(site, path, ctx.builtAt)}
   <main id="main">
     <noscript><style>.res{display:block!important}[data-res][hidden]{visibility:visible!important;margin-top:28px}.tools{display:none!important}</style></noscript>
     ${options.body}

@@ -58,7 +58,7 @@ async function maybeDispatch(env) {
   const response = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/refresh.yml/dispatches`, {
     method: "POST",
     headers,
-    body: JSON.stringify({ ref: "main" }),
+    body: JSON.stringify({ ref: "main", inputs: { automatic: "true" } }),
   });
   if (!response.ok && response.status !== 204) {
     await postWebhook(env, `Failed to dispatch SwitchHack refresh: HTTP ${response.status}`);

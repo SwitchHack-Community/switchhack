@@ -77,7 +77,7 @@ test("a published game retains its URL even years after release", () => {
 async function copySite(t) {
   const dir = await mkdtemp(join(tmpdir(), "switchhack-fixture-"));
   t.after(() => rm(dir, { recursive: true, force: true }));
-  for (const path of ["scripts", "assets", "data"])
+  for (const path of ["scripts", "assets", "data", "favicon.png"])
     await cp(join(root, path), join(dir, path), {
       recursive: true,
       filter: (file) => !/(?:community|gbatemp|discord-messages)\.json$/.test(file),
@@ -121,6 +121,9 @@ test("each new announcement links to a real game and public output excludes cand
   run("build");
   run("check-links");
   const out = join(dir, "dist");
+  const home = await readFile(join(out, "index.html"), "utf8");
+  assert.match(home, /rel="icon" href="\/favicon\.png\?v=[a-f0-9]{8}" type="image\/png"/);
+  assert.deepEqual(await readFile(join(out, "favicon.png")), await readFile(join(dir, "favicon.png")));
   const data = await readdir(join(out, "data"));
   for (const k of ["pulse", "community", "gbatemp", "gbatemp-snapshot", "discords", "discoveries", "unexpected"])
     assert.ok(!data.includes(k + ".json"));
@@ -238,6 +241,10 @@ test("a full offline outage cannot stamp a successful check or publish raw input
   run("validate");
   const api = await read(join(dir, "dist/api/status.json"));
   assert.equal(api.refreshedAt, before.refreshedAt);
+  const html = await readFile(join(dir, "dist/index.html"), "utf8");
+  assert.equal(html.match(/data-built-at="([^"]+)"/)?.[1], api.builtAt);
+  assert.notEqual(api.builtAt, api.refreshedAt);
+  assert.equal(api.checkedAt, (await load("answer")).checkedAt);
   assert.equal(api.coverage.degraded, true);
   assert.ok(!JSON.stringify(api.coverage).includes("https://"));
 });

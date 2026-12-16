@@ -6,7 +6,7 @@ import { join } from "node:path";
 import { recordRefresh } from "../scripts/lib/freshness.mjs";
 import { readJson } from "../scripts/lib/refresh-utils.mjs";
 import { refreshStars, linkedRepository } from "../scripts/refresh/stars.mjs";
-import { blocks, stars } from "../scripts/pages/scene.mjs";
+import { blocks, byStars, stars } from "../scripts/pages/scene.mjs";
 
 test("only full validated checks advance the clock, including unchanged data", async t => {
   const dir = await mkdtemp(join(tmpdir(), "switchhack-tests-"));
@@ -31,6 +31,17 @@ const response = (count, extra = {}) => async () => ({
   status: 200, json: { full_name: "owner/sample", stargazers_count: count, ...extra }
 });
 const page = async () => ({ status: 200, text: '<a href="https://github.com/owner/sample/releases">repo</a>' });
+
+test("standings use exact stars, break ties by name and keep unknown below zero", () => {
+  const row = (name, count) => ({
+    ...project(), name, repoUrl: "https://github.com/owner/sample", momentum: { stars: count },
+  });
+  const rows = [
+    row("Beta", 1240), row("Missing", null), row("Zero", 0), row("Most", 1241),
+    { ...row("Moved", 9000), repoStatus: "moved" }, row("Alpha", 1240),
+  ];
+  assert.deepEqual(rows.sort(byStars).map(p => p.name), ["Most", "Alpha", "Beta", "Zero", "Missing", "Moved"]);
+});
 
 test("thread to repository to stars preserves the source and distinguishes zero from missing", async () => {
   const p = project();
@@ -75,4 +86,71 @@ test("readiness uses quarter fills independent of legacy score and popularity", 
     p.momentum.stars = 10000;
     assert.equal(blocks(p), html);
   }
+});
+
+import { publicAnswer } from "../scripts/lib/answer.mjs";
+import { trendWeight, trendingProject } from "../scripts/refresh/pulse.mjs";
+import { due, dispatch } from "../scripts/refresh-slot.mjs";
+
+test("the homepage follows firmware and verified releases without promoting unconfirmed access", () => {
+  const base = { headline: "reviewed", state: "partly", checkedAt: "2026-11-01T00:00:00Z" };
+  const before = structuredClone(base);
+  const rows = [
+    { version: "9.0.0", state: "yes", persistence: false, releasedOn: "2026-09-25" },
+    { version: "10.0.0", state: "partly", entry: "inside a game", releasedOn: "2026-10-01" },
+  ];
+  const build = (...projects) => publicAnswer(base, {releases:rows}, {projects});
+  assert.match(build().headline, /9\.0\.0.*until you restart.*10\.0\.0.*inside a game/);
+  const change = {slug:"kaihen", repositoryIdentity:{id:"4"}, evidence:[{tier:0,kind:"release"}],
+    latest:{version:"random claim",publishedOn:"2026-11-10"}};
+  assert.match(build(change).headline, /kaiHEN was updated/);
+  assert.doesNotMatch(build(change).headline, /random claim/);
+  for (const p of [{...change, archived:true}, {...change,repositoryIdentity:null},
+    {...change,latest:{...change.latest,prerelease:true}}, {...change,slug:"other"}])
+    assert.equal(build(p).headline, build().headline);
+  rows.push({version:"11.0.0", state:"unverified", releasedOn:"2026-11-15"});
+  assert.match(build(change).headline, /11\.0\.0 is still unconfirmed/);
+  Object.assign(rows[2], { state: "yes", persistence: true });
+  assert.match(build().headline, /11\.0\.0.*even after a restart/);
+  assert.deepEqual(base, before);
+  assert.equal(build().checkedAt, before.checkedAt);
+});
+
+test("recent posts can overtake older popularity without silencing established topics", () => {
+  assert.deepEqual([48,49,72,73,168,169].map(trendWeight), [3,2,2,1,1,0.5]);
+  const projects = ["FirstTool", "SecondTool", "OtherTool"].map(name => ({name,slug:name.toLowerCase(),website:"https://example.org"}));
+  projects[2].discovered = true;
+  const now = Date.now();
+  const post = (id,title,score,hours) => ({id,title,score,createdAt:new Date(now-hours*3600000).toISOString()});
+  const rows = [post("a","FirstTool",100,200),post("b","FirstTool",100,210),
+    post("c","SecondTool SecondTool",20,48),post("d","SecondTool",25,72),
+    post("e","OtherTool",800,1),post("f","OtherTool",700,1),
+    post("g","FirstTool",1000,750),post("h","FirstTool",1000,-1)];
+  const top = () => trendingProject(rows,projects,{},now);
+  assert.equal(top().name,"SecondTool");
+  assert.equal(top().weightedScore,110);
+  rows.push(rows[2]);
+  assert.equal(top().mentions,2);
+  rows.push(post("i","FirstTool",30,170));
+  assert.equal(top().name,"FirstTool");
+  assert.equal(top().weightedScore,115);
+  assert.equal(trendingProject([rows[0]],projects,{},now),null);
+});
+
+test("scheduled requests share UTC slots, skip duplicates and recover missed runs", async () => {
+  const now = Date.parse("2026-12-16T00:13:00Z");
+  const health = {startedAt:new Date(now).toISOString()};
+  assert.equal(due(null,now), true);
+  assert.equal(due(health,now+1799999), false);
+  assert.equal(due(health,now+1800000), true);
+  assert.equal(due({startedAt:"2026-12-15T23:58:00Z"},now-1), false);
+  const calls=[];
+  const cli = (...args) => { calls.push(args); return "[]"; };
+  await dispatch(now, cli, async()=>new Response(JSON.stringify({coverage:health})));
+  assert.equal(calls.length,0);
+  await dispatch(now, cli, async()=>{throw Error("offline")});
+  assert.equal(calls.length,2);
+  assert.ok(calls[1].includes("automatic=true"));
+  const busy = await dispatch(now, ()=>JSON.stringify([{status:"in_progress"}]), async()=>new Response("{}"));
+  assert.match(busy,/already running/);
 });
