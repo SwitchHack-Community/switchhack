@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T08:43:52Z",
+  "updatedAt": "2026-12-16T09:14:08Z",
   "sourceTimes": {
-    "community": "2026-12-16T08:35:05Z",
-    "gbatemp": "2026-12-16T02:44:26Z",
-    "discords": "2026-12-16T08:43:47Z"
+    "community": "2026-12-16T09:05:03Z",
+    "gbatemp": "2026-12-16T09:14:01Z",
+    "discords": "2026-12-16T09:14:01Z"
   },
   "window": {
     "days": 30,
@@ -15,8 +15,8 @@
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336366,
-    "online": 49106
+    "members": 336371,
+    "online": 48056
   },
   "lead": {
     "name": "Longshot",
@@ -39,7 +39,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 100,
-      "score": 2498,
+      "score": 2499,
       "comments": 1336,
       "firstSeen": "2026-11-16T14:53:54Z",
       "lastSeen": "2026-12-16T05:19:49Z",
@@ -154,7 +154,7 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 32,
-      "score": 843,
+      "score": 844,
       "comments": 709,
       "firstSeen": "2026-11-17T04:08:00Z",
       "lastSeen": "2026-12-15T13:42:11Z",
@@ -164,7 +164,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
         "where": "r/switch2hacks",
         "date": "2026-12-10",
-        "score": 416,
+        "score": 417,
         "comments": 108
       },
       "match": null,
@@ -174,8 +174,8 @@
       "key": "seedsow",
       "name": "Seedsow",
       "mentions": 32,
-      "score": 824,
-      "comments": 756,
+      "score": 825,
+      "comments": 757,
       "firstSeen": "2026-11-17T03:25:07Z",
       "lastSeen": "2026-12-15T21:34:33Z",
       "sample": {
@@ -199,7 +199,7 @@
       "key": "fps",
       "name": "fps",
       "mentions": 31,
-      "score": 5827,
+      "score": 5829,
       "comments": 1091,
       "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-14T23:07:45Z",
@@ -569,7 +569,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/",
       "where": "r/switch2hacks",
       "date": "2026-12-10",
-      "score": 416,
+      "score": 417,
       "comments": 108,
       "topic": "exploit",
       "theme": true,
@@ -734,10 +734,19 @@
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "works",
       "mentions": 25,
-      "works": 7,
-      "issues": 1,
-      "asks": 18,
+      "works": 8,
+      "issues": 2,
+      "asks": 17,
       "samples": [
+        {
+          "id": "1yfba1v",
+          "title": "Ultimate review of OOT recomp projects and recommendations",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfba1v/",
+          "createdAt": "2026-12-07T18:53:05Z",
+          "score": 97,
+          "verdict": "mixed",
+          "quote": "I tested a lot of different ways of playing Ocarina of Time Remake on PC, joined some project Discord servers, opened issues on Github repos, wandered through most areas, dungeons and quests in Hyrule, and now I finally have a bigger pictur"
+        },
         {
           "id": "1xyxhyn",
           "title": "I'm helping create modding tools for Ocarina of Time based off KaeGae mod loader! We're working on custom maps! Here's a Minecraft map proto",
@@ -764,15 +773,6 @@
           "score": 21,
           "verdict": "works",
           "quote": "I made Hyrule Tracker, a free open-source companion for the Ocarina of Time remake that reads your save and tracks your 100% run (think Zelda Notes, on PC)"
-        },
-        {
-          "id": "1ycrzeh",
-          "title": "OoT Longshot stable sample test 4 core cpu",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ycrzeh/",
-          "createdAt": "2026-12-04T16:08:31Z",
-          "score": 1,
-          "verdict": "works",
-          "quote": "OoT Longshot stable sample test 4 core cpu"
         }
       ]
     },
@@ -924,7 +924,7 @@
           "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/",
           "createdAt": "2026-12-15T21:34:33Z",
-          "score": 50,
+          "score": 51,
           "verdict": "works",
           "quote": "# Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously"
         },
@@ -1228,6 +1228,27 @@
   "blindSpots": [],
   "threads": [
     {
+      "title": "nx2-flow",
+      "url": "https://gbatemp.net/threads/nx2-flow.686916/",
+      "replies": 0,
+      "lastPostAt": "2026-12-16T06:36:33Z",
+      "relevant": true
+    },
+    {
+      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
+      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
+      "replies": 0,
+      "lastPostAt": "2026-12-16T06:00:37Z",
+      "relevant": true
+    },
+    {
+      "title": "A new contender for hacking the switch 2! BedROP!",
+      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
+      "replies": 0,
+      "lastPostAt": "2026-12-16T05:31:36Z",
+      "relevant": true
+    },
+    {
       "title": "Switch 2 jailbreak",
       "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
       "replies": 0,
@@ -1247,43 +1268,22 @@
       "replies": 0,
       "lastPostAt": "2026-12-16T00:02:36Z",
       "relevant": true
-    },
-    {
-      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
-      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
-      "replies": 0,
-      "lastPostAt": "2026-12-15T23:21:00Z",
-      "relevant": true
-    },
-    {
-      "title": "A new contender for hacking the switch 2! BedROP!",
-      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
-      "replies": 0,
-      "lastPostAt": "2026-12-15T21:00:34Z",
-      "relevant": true
-    },
-    {
-      "title": "nx2-flow",
-      "url": "https://gbatemp.net/threads/nx2-flow.686916/",
-      "replies": 0,
-      "lastPostAt": "2026-12-15T20:24:13Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T08:43:47Z",
+    "updatedAt": "2026-12-16T09:14:01Z",
     "servers": 6,
-    "members": 336366,
-    "online": 49106,
+    "members": 336371,
+    "online": 48056,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276543,
-        "online": 38977,
-        "change7d": 0.00020615872051387774
+        "members": 276547,
+        "online": 37923,
+        "change7d": 0.00022062599914643056
       },
       {
         "name": "r/switch2hacks",
@@ -1291,7 +1291,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19354,
-        "online": 3582,
+        "online": 3565,
         "change7d": 0.00020671834625322997
       },
       {
@@ -1300,7 +1300,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15714,
-        "online": 3381,
+        "online": 3412,
         "change7d": 0.00006364157067396423
       },
       {
@@ -1309,7 +1309,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13366,
-        "online": 1736,
+        "online": 1714,
         "change7d": 0.0006738039979037209
       },
       {
@@ -1318,7 +1318,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5899,
-        "online": 812,
+        "online": 808,
         "change7d": 0.0005088195386702849
       },
       {
@@ -1326,9 +1326,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5490,
-        "online": 618,
-        "change7d": 0.0009115770282588879
+        "members": 5491,
+        "online": 634,
+        "change7d": 0.0010938924339106654
       }
     ],
     "announcements": []
