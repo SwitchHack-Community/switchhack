@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T01:22:50Z",
+  "updatedAt": "2026-12-16T02:44:29Z",
   "sourceTimes": {
     "community": "2026-12-15T03:35:02Z",
-    "gbatemp": "2026-12-16T01:22:39Z",
-    "discords": "2026-12-16T00:57:51Z"
+    "gbatemp": "2026-12-16T02:44:26Z",
+    "discords": "2026-12-16T02:44:26Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-15T18:41:55Z",
+    "from": "2026-11-16T09:56:18Z",
     "to": "2026-12-15T00:42:41Z"
   },
   "stats": {
-    "posts": 1362,
+    "posts": 1359,
     "subreddits": 3,
-    "threads": 67,
+    "threads": 30,
     "servers": 6,
-    "members": 336341,
-    "online": 72138
+    "members": 336343,
+    "online": 71719
   },
   "lead": {
     "name": "Longshot",
@@ -734,19 +734,10 @@
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "works",
       "mentions": 21,
-      "works": 8,
-      "issues": 1,
-      "asks": 13,
+      "works": 6,
+      "issues": 0,
+      "asks": 15,
       "samples": [
-        {
-          "id": "1yg0doh",
-          "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yg0doh/",
-          "createdAt": "2026-12-08T15:43:45Z",
-          "score": 278,
-          "verdict": "works",
-          "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
-        },
         {
           "id": "1xyxhyn",
           "title": "I'm helping create modding tools for Ocarina of Time based off KaeGae mod loader! We're working on custom maps! Here's a Minecraft map proto",
@@ -773,6 +764,15 @@
           "score": 21,
           "verdict": "works",
           "quote": "I made Hyrule Tracker, a free open-source companion for the Ocarina of Time remake that reads your save and tracks your 100% run (think Zelda Notes, on PC)"
+        },
+        {
+          "id": "1ycrzeh",
+          "title": "OoT Longshot stable sample test 4 core cpu",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ycrzeh/",
+          "createdAt": "2026-12-04T16:08:31Z",
+          "score": 1,
+          "verdict": "works",
+          "quote": "OoT Longshot stable sample test 4 core cpu"
         }
       ]
     },
@@ -817,9 +817,9 @@
     {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
-      "signal": "works",
+      "signal": "mixed",
       "mentions": 5,
-      "works": 2,
+      "works": 1,
       "issues": 1,
       "asks": 3,
       "samples": [
@@ -847,37 +847,8 @@
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ydp5dd/",
           "createdAt": "2026-12-05T18:51:23Z",
           "score": 1,
-          "verdict": "mixed",
+          "verdict": "issues",
           "quote": "Xenoblade chronicles 3 wont boot on any sw2 emulator"
-        }
-      ]
-    },
-    {
-      "slug": "donkey-kong-bananza",
-      "name": "Donkey Kong Bananza",
-      "signal": "works",
-      "mentions": 3,
-      "works": 2,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1yfiep5",
-          "title": "Donkey Kong Bananza Recomp run awesome.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfiep5/",
-          "createdAt": "2026-12-07T23:51:02Z",
-          "score": 325,
-          "verdict": "works",
-          "quote": "Donkey Kong Bananza Recomp run awesome."
-        },
-        {
-          "id": "1yg0doh",
-          "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yg0doh/",
-          "createdAt": "2026-12-08T15:43:45Z",
-          "score": 278,
-          "verdict": "works",
-          "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
         }
       ]
     },
@@ -911,31 +882,31 @@
       ]
     },
     {
-      "slug": "hollow-knight-silksong-nintendo-switch-2-edition",
-      "name": "Hollow Knight: Silksong - Nintendo Switch 2 Edition",
+      "slug": "donkey-kong-bananza",
+      "name": "Donkey Kong Bananza",
       "signal": "works",
-      "mentions": 2,
+      "mentions": 3,
       "works": 1,
       "issues": 0,
-      "asks": 1,
+      "asks": 2,
       "samples": [
         {
-          "id": "1yic2tx",
-          "title": "[Release] SilkSync – two-way Hollow Knight: Silksong save sync between Switch (homebrew) and Steam over Wi-Fi",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yic2tx/",
-          "createdAt": "2026-12-11T13:56:11Z",
-          "score": 25,
-          "verdict": "asked",
-          "quote": "[Release] SilkSync – two-way Hollow Knight: Silksong save sync between Switch (homebrew) and Steam over Wi-Fi"
+          "id": "1yfiep5",
+          "title": "Donkey Kong Bananza Recomp run awesome.",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yfiep5/",
+          "createdAt": "2026-12-07T23:51:02Z",
+          "score": 325,
+          "verdict": "works",
+          "quote": "Donkey Kong Bananza Recomp run awesome."
         },
         {
-          "id": "1yilmjm",
-          "title": "My Switch is on 23.0.1 and I want to hack it, but I also want to update to play the new Silksong DLC. What would you do?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yilmjm/",
-          "createdAt": "2026-12-11T20:31:06Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "I feel lucky to be on 23.0.1 as I’ve always wanted CFW on Switch 2. However I want to wait for it to be less risky and more stable. But at the same time I want to update so I can play the Sea of Sorrow DLC. What would you do in this situati"
+          "id": "1yg0doh",
+          "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yg0doh/",
+          "createdAt": "2026-12-08T15:43:45Z",
+          "score": 278,
+          "verdict": "asked",
+          "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
         }
       ]
     },
@@ -1009,26 +980,6 @@
       ]
     },
     {
-      "slug": "seedsow-lullaby",
-      "name": "Seedsow Lullaby",
-      "signal": "works",
-      "mentions": 1,
-      "works": 1,
-      "issues": 0,
-      "asks": 0,
-      "samples": [
-        {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
-        }
-      ]
-    },
-    {
       "slug": "smilebasic-4-4-9",
       "name": "SmileBASIC 4.4.9",
       "signal": "works",
@@ -1064,7 +1015,7 @@
           "createdAt": "2026-12-09T10:33:19Z",
           "score": 4,
           "verdict": "issues",
-          "quote": "I tried to play multiplayer local but inmediatly the game turn into a black screen anyone happen too? how do i fix? im using lichii build 596 "
+          "quote": "I tried to play multiplayer local but inmediatly the game turn into a black screen anyone happen too? how do i fix? im using lichii build 596"
         },
         {
           "id": "1yfsqk7",
@@ -1103,6 +1054,35 @@
           "score": 0,
           "verdict": "asked",
           "quote": "Can I run fire emblem and pokopia on longshot?"
+        }
+      ]
+    },
+    {
+      "slug": "hollow-knight-silksong-nintendo-switch-2-edition",
+      "name": "Hollow Knight: Silksong - Nintendo Switch 2 Edition",
+      "signal": "asked",
+      "mentions": 2,
+      "works": 0,
+      "issues": 0,
+      "asks": 2,
+      "samples": [
+        {
+          "id": "1yic2tx",
+          "title": "[Release] SilkSync – two-way Hollow Knight: Silksong save sync between Switch (homebrew) and Steam over Wi-Fi",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yic2tx/",
+          "createdAt": "2026-12-11T13:56:11Z",
+          "score": 25,
+          "verdict": "asked",
+          "quote": "[Release] SilkSync – two-way Hollow Knight: Silksong save sync between Switch (homebrew) and Steam over Wi-Fi"
+        },
+        {
+          "id": "1yilmjm",
+          "title": "My Switch is on 23.0.1 and I want to hack it, but I also want to update to play the new Silksong DLC. What would you do?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yilmjm/",
+          "createdAt": "2026-12-11T20:31:06Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "I feel lucky to be on 23.0.1 as I’ve always wanted CFW on Switch 2. However I want to wait for it to be less risky and more stable. But at the same time I want to update so I can play the Sea of Sorrow DLC. What would you do in this situati"
         }
       ]
     },
@@ -1176,6 +1156,26 @@
       ]
     },
     {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "signal": "asked",
+      "mentions": 1,
+      "works": 0,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1yjt248",
+          "title": "Is Seedsow Lullaby a good exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/",
+          "createdAt": "2026-12-13T11:39:47Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
+        }
+      ]
+    },
+    {
       "slug": "star-fox",
       "name": "Star Fox",
       "signal": "asked",
@@ -1221,51 +1221,51 @@
     {
       "title": "Switch 2 jailbreak",
       "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
-      "replies": 2000,
-      "lastPostAt": "2026-12-15T00:04:44Z",
+      "replies": 0,
+      "lastPostAt": "2026-12-16T00:56:35Z",
       "relevant": true
     },
     {
-      "title": "Mig Switch on Switch 2",
-      "url": "https://gbatemp.net/threads/mig-switch-on-switch-2.669389/",
-      "replies": 2000,
-      "lastPostAt": "2026-12-10T16:12:14Z",
-      "relevant": false
+      "title": "How to deal with Virtual Game Card Transfers from Old (hackable) Switch 2 to new (online & updated) switch 2",
+      "url": "https://gbatemp.net/threads/how-to-deal-with-virtual-game-card-transfers-from-old-hackable-switch-2-to-new-online-updated-switch-2.687603/",
+      "replies": 0,
+      "lastPostAt": "2026-12-16T00:27:57Z",
+      "relevant": true
     },
     {
-      "title": "Speculations about Switch 2 hacking",
-      "url": "https://gbatemp.net/threads/speculations-about-switch-2-hacking.665635/",
-      "replies": 1000,
-      "lastPostAt": "2026-12-10T12:20:30Z",
+      "title": "Will We Be Able To Play Switch 2 Games On Modded Switch?",
+      "url": "https://gbatemp.net/threads/will-we-be-able-to-play-switch-2-games-on-modded-switch.671556/",
+      "replies": 0,
+      "lastPostAt": "2026-12-16T00:02:36Z",
       "relevant": true
     },
     {
       "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
       "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
-      "replies": 350,
-      "lastPostAt": "2026-12-14T15:32:17Z",
+      "replies": 0,
+      "lastPostAt": "2026-12-15T23:21:00Z",
       "relevant": true
     },
     {
-      "title": "Nintendo Switch 2: The Current State of Physical Releases",
-      "url": "https://gbatemp.net/threads/nintendo-switch-2-the-current-state-of-physical-releases.678010/",
-      "replies": 307,
-      "lastPostAt": "2026-12-13T22:13:50Z",
-      "relevant": false
+      "title": "A new contender for hacking the switch 2! BedROP!",
+      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
+      "replies": 0,
+      "lastPostAt": "2026-12-15T21:00:34Z",
+      "relevant": true
     },
     {
-      "title": "nx2-relink",
-      "url": "https://gbatemp.net/threads/nx2-relink.686896/",
-      "replies": 122,
-      "lastPostAt": "2026-12-06T01:40:55Z",
-      "relevant": false
+      "title": "nx2-flow",
+      "url": "https://gbatemp.net/threads/nx2-flow.686916/",
+      "replies": 0,
+      "lastPostAt": "2026-12-15T20:24:13Z",
+      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-16T00:57:51Z",
+    "updatedAt": "2026-12-16T02:44:26Z",
     "servers": 6,
-    "members": 336341,
-    "online": 72138,
+    "members": 336343,
+    "online": 71719,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1273,7 +1273,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276527,
-        "online": 58681,
+        "online": 58531,
         "change7d": 0.00014828960598366645
       },
       {
@@ -1282,7 +1282,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19352,
-        "online": 4789,
+        "online": 4629,
         "change7d": 0.00010335917312661498
       },
       {
@@ -1290,27 +1290,27 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15712,
-        "online": 4401,
-        "change7d": -0.00006364157067396423
+        "members": 15714,
+        "online": 4266,
+        "change7d": 0.00006364157067396423
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13364,
-        "online": 2327,
-        "change7d": 0.0005240697761473385
+        "members": 13363,
+        "online": 2304,
+        "change7d": 0.0004492026652691473
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5897,
-        "online": 1009,
-        "change7d": 0.00016960651289009497
+        "members": 5898,
+        "online": 1029,
+        "change7d": 0.00033921302578018993
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1318,7 +1318,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5489,
-        "online": 931,
+        "online": 960,
         "change7d": 0.0007292616226071103
       }
     ],

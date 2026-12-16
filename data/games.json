@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:41:22Z",
+  "updatedAt": "2026-12-16T02:41:44Z",
   "games": [
     {
       "slug": "mario-kart-world",
@@ -13,10 +13,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "A backup loader runs it on the 23.0.1 path.",
+        "method": "N Launcher 0.0.41",
+        "summary": "Mario Kart World is working on N Launcher 0.0.41.",
         "banRisk": "medium",
-        "notes": "No persistence; reboot clears the environment.",
+        "notes": "Community-reported working at 60 FPS (v1.9.0, Automatic memory, thanks to Phillyrider807 & ExpertPiano2503) over Final Fantasy VII Rebirth (256 MB Remote Memory / 80 MB System Resource) and The Legend of Zelda: Ocarina of Time; requires a host title with at least 192 MB Remote Memory and 64 MB System Resource (crashes on lower-resource hosts like FF7 Remake or 48–64 MB hosts).",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -146,7 +146,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "donkey-kong-bananza",
@@ -293,7 +293,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "metroid-prime-4-beyond",
@@ -307,10 +307,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Runs from a backup on the 23.0.1 path.",
+        "method": "N Launcher 0.0.32",
+        "summary": "Metroid Prime 4: Beyond is working on N Launcher 0.0.32.",
         "banRisk": "medium",
-        "notes": "No persistence.",
+        "notes": "Validated on console (010019a01e2f2000 Switch 1 binary packaged as .nup): auto-routed to LayeredFS extraction (exefs/ + romfs.bin) and boots cleanly over a 64-bit Switch 1 donor on kaiHEN 20261201.1.",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -432,7 +432,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "pokemon-legends-z-a",
@@ -531,7 +531,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "kirby-air-riders",
@@ -545,10 +545,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Runs from a backup on the 23.0.1 path.",
+        "method": "N Launcher 0.0.39",
+        "summary": "Kirby Air Riders is working on N Launcher 0.0.39.",
         "banRisk": "medium",
-        "notes": "No persistence.",
+        "notes": "Validated on console over Split Fiction (also community-reported working over Hollow Knight: Silksong – Switch 2 Edition); save creation and reload across boots fixed in 0.0.39 (GetSaveDataSize >= 256 MB data/journal for NUPs without control.nacp, fixes #12 / #19).",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -670,7 +670,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "zelda-echoes-of-wisdom",
@@ -684,10 +684,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Runs from a backup on the 23.0.1 path.",
+        "method": "N Launcher 0.0.44",
+        "summary": "The Legend of Zelda: Echoes of Wisdom is working on N Launcher 0.0.44.",
         "banRisk": "medium",
-        "notes": "No persistence.",
+        "notes": "Validated on console with kaiHEN 20261201.1 (Stand-in + SD saves: On) using Pokémon Legends: Arceus as donor host after adding NCA compression-layer decompression for RomFS (PR #34 by @chinchila). Note: re-extract if previously extracted on 0.0.43 or earlier.",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -785,7 +785,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "elden-ring-tarnished-edition",
@@ -924,7 +924,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "cyberpunk-2077-ultimate",
@@ -1047,7 +1047,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "hogwarts-legacy",
@@ -1178,7 +1178,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "street-fighter-6",
@@ -1277,7 +1277,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "split-fiction",
@@ -1812,8 +1812,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.20",
-        "summary": "Pokémon Pokopia is playable on Kanso 0.2.20.",
+        "method": "Kanso 0.2.27",
+        "summary": "Pokémon Pokopia is playable on Kanso 0.2.27.",
         "banRisk": "unknown",
         "notes": "60 fps.",
         "evidence": [
@@ -1921,7 +1921,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "splatoon-raiders",
@@ -2066,7 +2066,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "nintendo-switch-2-welcome-tour",
@@ -2308,7 +2308,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "the-legend-of-zelda-breath-of-the-wild",
@@ -2413,7 +2413,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "xenoblade-chronicles-2",
@@ -2494,7 +2494,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "minecraft",
@@ -2506,8 +2506,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.20",
-        "summary": "Minecraft is playable on Kanso 0.2.20.",
+        "method": "Kanso 0.2.27",
+        "summary": "Minecraft is playable on Kanso 0.2.27.",
         "banRisk": "unknown",
         "notes": "Vulkan title. 60 fps.",
         "evidence": [
@@ -2607,7 +2607,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "super-smash-bros-ultimate",
@@ -2619,8 +2619,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.20",
-        "summary": "Super Smash Bros. Ultimate is playable on Kanso 0.2.20.",
+        "method": "Kanso 0.2.27",
+        "summary": "Super Smash Bros. Ultimate is playable on Kanso 0.2.27.",
         "banRisk": "unknown",
         "notes": "60 fps.",
         "evidence": [
@@ -2704,7 +2704,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T20:36:20Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "absolum-nintendo-switch-2-edition",
@@ -2777,7 +2777,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition",
@@ -2850,7 +2850,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "chromagun-2-dye-hard",
@@ -2923,7 +2923,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "culdcept-begins-nintendo-switch-2-edition",
@@ -2996,7 +2996,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "daemon-x-machina-titanic-scion",
@@ -3069,7 +3069,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "eternal-anima",
@@ -3142,7 +3142,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z",
+      "published": true
     },
     {
       "slug": "fantasy-life-i-the-girl-who-steals-time-nintendo-switch-2-edition",
@@ -3215,7 +3216,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "fire-emblem-fortunes-weave",
@@ -3352,7 +3353,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "godzilla-destroy-all-monsters-melee-remastered",
@@ -3425,7 +3426,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "hades-ii-nintendo-switch-2-edition",
@@ -3498,7 +3499,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "harvest-moon-echoes-of-teradea-nintendo-switch-2-edition",
@@ -3571,7 +3572,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "hello-kitty-island-adventure-nintendo-switch-2-edition",
@@ -3644,7 +3645,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "hollow-knight-silksong-nintendo-switch-2-edition",
@@ -3741,7 +3742,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "hyrule-warriors-age-of-imprisonment",
@@ -3854,7 +3855,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "indiana-jones-and-the-great-circle",
@@ -3927,7 +3928,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
@@ -4000,7 +4001,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "lies-of-p-complete-edition",
@@ -4073,7 +4074,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "mario-tennis-fever",
@@ -4170,7 +4171,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "marvel-cosmic-invasion",
@@ -4267,7 +4268,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "metroid-ravenous",
@@ -4340,7 +4341,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z",
+      "published": true
     },
     {
       "slug": "mio-memories-in-orbit",
@@ -4413,7 +4415,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "mortal-kombat-legacy-kollection",
@@ -4486,7 +4488,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "nintendo-switch-sports-resort",
@@ -4559,7 +4561,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "outbound",
@@ -4632,7 +4634,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "r-type-dimensions-iii",
@@ -4705,7 +4707,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "ratatan",
@@ -4778,7 +4780,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "ravenswatch-nintendo-switch-2-edition",
@@ -4851,7 +4853,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "rune-factory-guardians-of-azuma-nintendo-switch-2-edition",
@@ -4924,7 +4926,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack",
@@ -4997,7 +4999,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z",
+      "published": true
     },
     {
       "slug": "shuten-order-nintendo-switch-2-edition",
@@ -5070,7 +5073,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "sonic-racing-crossworlds-nintendo-switch-2-edition",
@@ -5143,7 +5146,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "star-fox",
@@ -5240,7 +5243,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "stardew-valley-nintendo-switch-2-edition",
@@ -5313,7 +5316,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "steins-gate-re-boot",
@@ -5386,7 +5389,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "stellar-blade-complete-edition",
@@ -5459,7 +5462,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition",
@@ -5532,7 +5535,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
@@ -5605,7 +5608,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition",
@@ -5678,7 +5681,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "the-binding-of-isaac-repentance",
@@ -5751,7 +5754,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "the-disney-afternoon-collection",
@@ -5824,7 +5827,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "the-elder-scrolls-iv-oblivion-remastered",
@@ -5897,7 +5900,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
@@ -5909,8 +5912,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.20",
-        "summary": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition is playable on Kanso 0.2.20.",
+        "method": "Kanso 0.2.27",
+        "summary": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition is playable on Kanso 0.2.27.",
         "banRisk": "unknown",
         "notes": "A physical release is listed; the hack lane still needs a public source.",
         "evidence": [
@@ -5994,7 +5997,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "thief-the-dark-project-remastered-nintendo-switch-2-edition",
@@ -6067,7 +6070,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition",
@@ -6140,7 +6143,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "truxton-extreme",
@@ -6213,7 +6216,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
@@ -6310,7 +6313,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-15T03:36:35Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
@@ -6383,7 +6386,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
@@ -6480,7 +6483,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "yooka-replaylee",
@@ -6553,7 +6556,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     },
     {
       "slug": "yoshi-and-the-mysterious-book",
@@ -6650,7 +6653,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T02:41:42Z"
     }
   ]
 }
