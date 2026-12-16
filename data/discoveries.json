@@ -1,13 +1,73 @@
 {
-  "updatedAt": "2026-12-16T20:13:57Z",
+  "updatedAt": "2026-12-16T20:43:53Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
     "seen": 107,
-    "newThisRun": 5,
-    "stored": 39
+    "newThisRun": 3,
+    "stored": 42
   },
   "items": [
+    {
+      "host": "github",
+      "repo": "Kupie/game-key-card-placeholder-installer",
+      "url": "https://github.com/Kupie/game-key-card-placeholder-installer",
+      "description": "Switch 2 homebrew that registers an inserted game-key card as a placeholder title, allowing Local Update Tool to receive the update",
+      "stars": 5,
+      "pushedAt": "2026-12-03",
+      "pushedAtIso": "2026-12-03T07:56:27Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2026-12-16T20:43:53Z",
+      "lastSeen": "2026-12-16T20:43:53Z",
+      "sample": {
+        "title": "Is there a Rayman Legends Retold nup online to download?",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg8bum/",
+        "where": "r/SwitchPirates2"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "Kupie/local-update-tool",
+      "url": "https://github.com/Kupie/local-update-tool",
+      "description": "Homebrew tool for modded Switch 2s running kaiHEN to allow installing game updates from other consoles through \"Match Version With Local Users\" that would normally be rejected.",
+      "stars": 2,
+      "pushedAt": "2026-12-03",
+      "pushedAtIso": "2026-12-03T07:54:52Z",
+      "archived": false,
+      "fork": true,
+      "mentions": 1,
+      "firstSeen": "2026-12-16T20:43:53Z",
+      "lastSeen": "2026-12-16T20:43:53Z",
+      "sample": {
+        "title": "Is there a Rayman Legends Retold nup online to download?",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg8bum/",
+        "where": "r/SwitchPirates2"
+      },
+      "reason": "fork"
+    },
+    {
+      "host": "github",
+      "repo": "Sank-kab/KaiClear",
+      "url": "https://github.com/Sank-kab/KaiClear",
+      "description": "Minimal Switch 2 homebrew utility for inspecting, backing up, and clearing Horizon OS erpt error reports under kaiHEN",
+      "stars": 12,
+      "pushedAt": "2026-12-07",
+      "pushedAtIso": "2026-12-07T18:27:04Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2026-12-16T20:43:53Z",
+      "lastSeen": "2026-12-16T20:43:53Z",
+      "sample": {
+        "title": "[Release] KaiClear (v0.1.0-beta): Clear Switch 2 crash & error reports (erpt) on kaiHEN",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yfarph/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
     {
       "host": "github",
       "repo": "ouncebrew/kaihen-updater",
