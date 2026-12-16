@@ -465,13 +465,16 @@ async function games() {
     "Physical index entry present",
   );
   const announcements = (await load("changes")).entries.filter((e) => e.date === today && /game page added$/.test(e.title));
-  const announcedPagesExist = announcements.length > 0 && announcements.every((e) => {
-    const slug = e.touches?.[0]?.href?.split("/")[2];
-    const announced = doc.games.find((g) => g.slug === slug);
-    return Boolean(announced && page(announced));
-  });
-  check("G05", "Announce only pages that actually exist", announcedPagesExist, announcements.map((e) => e.title));
   await build();
+  // Check the emitted pages, including titles selected by compatibility sources.
+  const pages = await Promise.all(announcements.map(async (e) => {
+    const path = e.touches?.[0]?.href;
+    if (!/^\/games\/[a-z0-9-]+\/$/.test(path)) return false;
+    const html = await read("dist" + path + "index.html").catch(() => "");
+    return html.includes('id="pc-title"') && !html.includes('http-equiv="refresh"');
+  }));
+  const announcedPagesExist = pages.length > 0 && pages.every(Boolean);
+  check("G05", "Announce only pages that actually exist", announcedPagesExist, announcements.map((e) => e.title));
   check(
     "G06",
     "Build a placeholder for a game without cover art",

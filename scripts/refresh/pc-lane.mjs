@@ -1,12 +1,13 @@
+import { readPcGames } from "../lib/pc-results.mjs";
 import { needsPcReview } from "../lib/selection.mjs";
 import { readJson } from "../lib/refresh-utils.mjs";
 
 // Counts can prioritize a retest, but cannot prove independent authors,
-// a matching retail build or sustained gameplay. Only emulation.mjs writes
-// automatic PC verdicts from the maintainer table.
+// a matching retail build or sustained gameplay. The wiki, READMEs and Lichii
+// data are resolved separately from these discussion signals.
 export async function runPcLane() {
   const pulse = await readJson("pulse");
-  const { games } = await readJson("games");
+  const { games } = await readPcGames();
   const review = games
     .filter((game) => needsPcReview(game.pcLane))
     .map((game) => ({ kind: "game", title: "Historical PC result needs confirmation: " + game.name }));

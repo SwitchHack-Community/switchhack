@@ -100,6 +100,7 @@ test("each new announcement links to a real game and public output excludes cand
   const { snapshotData } = await mod("lib/refresh-utils");
   const { runChanges } = await mod("refresh/changes");
   await snapshotData();
+  await runChanges(); // consume any catalog additions before the two synthetic announcements
   const doc = await load("games");
   const blank = doc.games.find((g) => g.pcLane.state === "unknown" && g.switchLane.state === "unverified");
   const slugs = ["sample-launch-one", "sample-launch-two"];
@@ -125,7 +126,7 @@ test("each new announcement links to a real game and public output excludes cand
   assert.match(home, /rel="icon" href="\/favicon\.png\?v=[a-f0-9]{8}" type="image\/png"/);
   assert.deepEqual(await readFile(join(out, "favicon.png")), await readFile(join(dir, "favicon.png")));
   const data = await readdir(join(out, "data"));
-  for (const k of ["pulse", "community", "gbatemp", "gbatemp-snapshot", "discords", "discoveries", "unexpected"])
+  for (const k of ["pulse", "community", "gbatemp", "gbatemp-snapshot", "discords", "discoveries", "pc-evidence", "unexpected"])
     assert.ok(!data.includes(k + ".json"));
   assert.ok(data.includes("games.json"));
   for (const slug of slugs) {

@@ -1,4 +1,5 @@
-import { selectBuiltGames } from "../lib/selection.mjs";
+import { readPcGames } from "../lib/pc-results.mjs";
+import { needsPcReview, selectBuiltGames } from "../lib/selection.mjs";
 import { logStep, readJson, readPrevious, todayIso, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
 
 const byKey = (items, key) => new Map((items || []).map((item) => [item[key], item]));
@@ -26,7 +27,7 @@ export const runChanges = async () => {
   const current = {
     firmware: await readJson("firmware"),
     projects: await readJson("projects"),
-    games: await readJson("games"),
+    games: await readPcGames(),
     bans: await readJson("bans"),
     physical: await readJson("physical").catch(() => ({ titles: [] })),
     changes: await readJson("changes"),
@@ -142,14 +143,21 @@ export const runChanges = async () => {
   for (const game of current.games.games || []) {
     const old = oldGames.get(game.slug);
     if (!old) continue;
-    if (old.pcLane?.state !== game.pcLane?.state) {
+    const pc = game.pcLane;
+    const pcState = needsPcReview(pc) ? "unknown" : pc.state;
+    const newSource = pc.attributed && old.pcLane?.source !== pc.evidence[0].id;
+    if (old.pcLane?.state !== pcState || newSource) {
       add(
         entries,
         seen,
         makeEntry({
           type: "game",
-          title: `${game.name} PC lane is now ${game.pcLane.state}`,
-          diff: `PC state ${old.pcLane?.state || "unknown"} → ${game.pcLane.state} on ${game.pcLane.best?.project || "unknown"} ${game.pcLane.best?.build || ""}.`,
+          title: pc.attributed
+            ? game.name + " " + ({ playable: "is reported playable", loads: "loads", intro: "reaches the opening",
+                ingame: "reaches gameplay" })[pcState] + " on " + pc.best.project
+            : `${game.name} PC lane is now ${pcState}`,
+          diff: pc.attributed || pcState === "unknown" ? pc.summary :
+            `PC state ${old.pcLane?.state || "unknown"} → ${pcState} on ${pc.best?.project || "unknown"} ${pc.best?.build || ""}.`,
           touches: [{ label: game.name, href: `/games/${game.slug}/` }],
           evidence: evidenceOf(game.pcLane),
         }),
@@ -228,7 +236,7 @@ export const runChanges = async () => {
     games: {
       games: current.games.games.map(({ slug, pcLane, switchLane, physical }) => ({
         slug,
-        pcLane: { state: pcLane.state },
+        pcLane: { state: needsPcReview(pcLane) ? "unknown" : pcLane.state, source: pcLane.attributed ? pcLane.evidence[0].id : undefined },
         switchLane: { state: switchLane.state },
         physical: { format: physical.format },
       })),

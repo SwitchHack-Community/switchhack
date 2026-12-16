@@ -24,6 +24,7 @@ import { runDiscordMessages } from "./discord-messages.mjs";
 import { runDiscords } from "./discords.mjs";
 import { runDiscoveries } from "./discoveries.mjs";
 import { runPulse } from "./pulse.mjs";
+import { runPcEvidence } from "./pc-evidence.mjs";
 import { runPcLane } from "./pc-lane.mjs";
 import { runArt } from "./art.mjs";
 import { runSources } from "./sources.mjs";
@@ -37,6 +38,7 @@ const steps = [
   ["physical", runPhysical],
   ["emulation", runEmulation],
   ["compat", runCompat],
+  ["pcEvidence", runPcEvidence],
   ["community", runReddit],
   ["gbatemp", runGbatemp],
   ["gbatempRss", runGbatempRss],

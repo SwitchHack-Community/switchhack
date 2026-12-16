@@ -1,3 +1,4 @@
+import { readPcGames } from "../lib/pc-results.mjs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { evaluate, withTab } from "../lib/browser.mjs";
@@ -95,7 +96,7 @@ const download = async (url, file) => {
 
 export const runArt = async () => {
   const [gamesDoc, featuredDoc, artDoc] = await Promise.all([
-    readJson("games"),
+    readPcGames(),
     readJson("featured"),
     readJson("art").catch(() => ({ items: [] })),
   ]);

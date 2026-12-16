@@ -1,3 +1,4 @@
+import { readPcGames } from "../lib/pc-results.mjs";
 import { logStep, nowIso, readJson, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
 import { selectBuiltGames } from "../lib/selection.mjs";
 import { GAME_ALIASES } from "../lib/aliases.mjs";
@@ -481,7 +482,7 @@ export const runPulse = async () => {
     readJson("gbatemp").catch(() => null),
     readJson("discords").catch(() => null),
     readJson("discord-messages").catch(() => null),
-    readJson("games"),
+    readPcGames(),
     readJson("featured").catch(() => ({ games: [] })),
     readJson("projects"),
   ]);

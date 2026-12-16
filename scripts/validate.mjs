@@ -1,3 +1,4 @@
+import { applyPcResults } from "./lib/pc-results.mjs";
 import { readFile, access } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -13,7 +14,7 @@ const warn = (message) => warnings.push(message);
 
 const REQUIRED = ["site", "answer", "firmware", "projects", "readiness", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse", "meter"];
 /* Private research: checked when present, absent on GitHub. Download history starts empty. */
-const OPTIONAL = ["community", "gbatemp", "discoveries", "art", "downloads"];
+const OPTIONAL = ["pc-evidence", "community", "gbatemp", "discoveries", "art", "downloads"];
 const data = {};
 
 for (const name of [...REQUIRED, ...OPTIONAL]) {
@@ -223,7 +224,7 @@ else {
    games.json
    ------------------------------------------------------------------------- */
 
-const games = data.games;
+const games = applyPcResults(data.games, data.projects, data["pc-evidence"]);
 if (!isArray(games.games) || games.games.length < 40) fail("games.games must contain at least 40 games");
 else {
   const slugs = new Set();

@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 
 import { STAGE_LABELS, esc, fmtDate, fmtDateTime, layout, sha } from "./lib/ui.mjs";
 import { trendingProject } from "./refresh/pulse.mjs";
+import { applyPcResults } from "./lib/pc-results.mjs";
 import { publicAnswer } from "./lib/answer.mjs";
 import { readMeter } from "./lib/meter.mjs";
 import { gamePage, gamesPage } from "./pages/games.mjs";
@@ -27,7 +28,7 @@ const DIST = join(ROOT, preview ? ".preview" : "dist");
 const ASSETS = join(ROOT, "assets");
 
 /* Raw research. Never copied into the public build. */
-const PRIVATE_DATA = new Set(["community.json", "gbatemp.json", "gbatemp-snapshot.json", "discords.json", "discord-messages.json", "discord-channels.json", "community-snapshot.json", "pulse.json", "discoveries.json"]);
+const PRIVATE_DATA = new Set(["pc-evidence.json", "community.json", "gbatemp.json", "gbatemp-snapshot.json", "discords.json", "discord-messages.json", "discord-channels.json", "community-snapshot.json", "pulse.json", "discoveries.json"]);
 const PUBLIC_DATA = new Set([
   "art", "bans", "compat", "downloads", "featured", "firmware", "meter",
   "news", "physical", "projects", "readiness", "redirects", "refresh", "site", "source-health", "sources",
@@ -39,6 +40,10 @@ const [site, reviewedAnswer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, change
   readJson("art").catch(() => ({ items: [] })),
   readJson("pulse").catch(() => null),
 ]);
+applyPcResults(gamesDoc, projectsDoc, await readJson("pc-evidence").catch(error => {
+  if (error.code !== "ENOENT") throw error;
+  return null;
+}));
 const answer = publicAnswer(reviewedAnswer, firmwareDoc, projectsDoc);
 const coverage = await readJson("refresh-health").catch(() => null);
 const refreshedAt = await readJson("refresh").then(data => data.refreshedAt ?? null).catch(() => null);
@@ -74,7 +79,9 @@ const projectsSorted = projectsDoc.projects.map(project => ({ ...project, latest
 const hasPage = ({ href = "" }) => !href.startsWith("/games/") || href === "/games/" || builtSlugs.has(href.split("/")[2]);
 // Never turn raw social text into an RSS, JSON or homepage headline.
 const changesSorted = changesDoc.entries
-  .filter(entry => !(/ PC lane is now /.test(entry.title) && entry.touches.some(t => heldGames.has(t.href.split("/")[2]))))
+  .filter(entry => !(/ PC lane is now /.test(entry.title) && (
+    entry.touches.some(t => heldGames.has(t.href.split("/")[2])) ||
+    entry.evidence?.some(e => /^https:\/\/(?:www\.)?reddit\.com\//i.test(e.url)))))
   .filter(entry => entry.type !== "community" && !/^Community reports on |^Reddit signal /i.test(entry.title) && !/^Reddit signal /i.test(entry.diff))
   .filter((entry) => (entry.touches || []).every(hasPage))
   .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));

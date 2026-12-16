@@ -38,7 +38,7 @@ const switchSummary = (game) => {
 };
 const pcSummary = (game) => {
   const { state: value, summary } = game.pcLane;
-  if (value === "unknown") return game.pcLane.pendingReview ? summary : "No public result yet.";
+  if (value === "unknown") return game.pcLane.pendingReview || game.pcLane.reported ? summary : "No public result yet.";
   return summary.startsWith(`${game.name} is `) ? capital(summary.slice(game.name.length + 4)) : summary;
 };
 
@@ -82,7 +82,7 @@ const pcCard = (game) => {
   return `<section class="cd" aria-labelledby="pc-title">
     <h2 id="pc-title">On PC</h2>
     <p class="sum">${esc(pcSummary(game))}</p>
-    ${tested ? facts([
+    ${tested && !lane.attributed ? facts([
       known(best.project) && ["Best build", `${best.project} ${best.build}`],
       ["Graphics card", known(best.gpu) ? best.gpu : "Unknown"],
       ["Frame rate", fps ? `${best.fps.replace("–", " to ")} fps` : "Unknown"],
