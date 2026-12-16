@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-16T11:44:01Z",
+  "updatedAt": "2026-12-16T13:13:23Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "type": "project",
+      "title": "Lichii republished nightly",
+      "diff": "Latest release nightly → nightly.",
+      "touches": [
+        {
+          "label": "Lichii",
+          "href": "/projects/lichii/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-release",
+          "tier": 0,
+          "name": "Lichii releases",
+          "url": "https://github.com/zortos293/Lichii/releases",
+          "kind": "release",
+          "observedOn": "2026-12-10"
+        }
+      ],
+      "eventId": "lichii:1"
+    },
     {
       "date": "2026-12-16",
       "type": "project",
@@ -1340,7 +1363,7 @@
     "lichii": {
       "version": "nightly",
       "publishedOn": "2026-12-10",
-      "seq": 0,
+      "seq": 1,
       "upstream": false
     },
     "orchid": {
