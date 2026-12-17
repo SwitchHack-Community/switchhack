@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-17T15:12:31Z",
+  "updatedAt": "2026-12-17T15:46:42Z",
   "sourceTimes": {
     "community": "2026-12-17T11:35:05Z",
-    "gbatemp": "2026-12-17T13:38:34Z",
-    "discords": "2026-12-17T15:12:13Z"
+    "gbatemp": "2026-12-17T15:45:57Z",
+    "discords": "2026-12-17T15:46:33Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-17T15:40:02Z",
+    "from": "2026-11-17T16:17:20Z",
     "to": "2026-12-17T11:04:35Z"
   },
   "stats": {
-    "posts": 2064,
+    "posts": 2062,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336446,
-    "online": 56766
+    "members": 336448,
+    "online": 58748
   },
   "lead": {
     "name": "Longshot",
@@ -441,7 +441,7 @@
       "date": "2026-11-22",
       "score": 1283,
       "comments": 155,
-      "topic": "JAILBROKEN",
+      "topic": "Jailbroken",
       "theme": false,
       "match": null
     },
@@ -966,10 +966,10 @@
       "slug": "civilization-vii",
       "name": "Sid Meier's Civilization VII",
       "signal": "works",
-      "mentions": 12,
+      "mentions": 11,
       "works": 5,
       "issues": 2,
-      "asks": 6,
+      "asks": 5,
       "samples": [
         {
           "id": "1yad58b",
@@ -1812,17 +1812,31 @@
   ],
   "threads": [
     {
+      "title": "Fire Emblem: Myriad Purples, a Thousand Crimsons Re-translation mod (Fortune's Weave)",
+      "url": "https://gbatemp.net/threads/fire-emblem-myriad-purples-a-thousand-crimsons-re-translation-mod-fortunes-weave.687332/",
+      "replies": 0,
+      "lastPostAt": "2026-12-17T14:54:10Z",
+      "relevant": false
+    },
+    {
       "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
       "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
       "replies": 0,
-      "lastPostAt": "2026-12-17T12:38:35Z",
+      "lastPostAt": "2026-12-17T14:52:51Z",
       "relevant": true
     },
     {
       "title": "nx2-flow",
       "url": "https://gbatemp.net/threads/nx2-flow.686916/",
       "replies": 0,
-      "lastPostAt": "2026-12-17T12:35:52Z",
+      "lastPostAt": "2026-12-17T14:27:38Z",
+      "relevant": true
+    },
+    {
+      "title": "switch2.cfw.guide",
+      "url": "https://gbatemp.net/threads/switch2-cfw-guide.686861/",
+      "replies": 0,
+      "lastPostAt": "2026-12-17T13:40:01Z",
       "relevant": true
     },
     {
@@ -1838,63 +1852,49 @@
       "replies": 0,
       "lastPostAt": "2026-12-17T03:01:57Z",
       "relevant": true
-    },
-    {
-      "title": "A new contender for hacking the switch 2! BedROP!",
-      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
-      "replies": 0,
-      "lastPostAt": "2026-12-16T22:15:36Z",
-      "relevant": true
-    },
-    {
-      "title": "Switch 2 jailbreak",
-      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
-      "replies": 0,
-      "lastPostAt": "2026-12-16T21:45:28Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-17T15:12:13Z",
+    "updatedAt": "2026-12-17T15:46:33Z",
     "servers": 6,
-    "members": 336446,
-    "online": 56766,
+    "members": 336448,
+    "online": 58748,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276586,
-        "online": 44322,
-        "change7d": 0.0003616819658138206
+        "members": 276585,
+        "online": 45965,
+        "change7d": 0.00035806514615568236
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19376,
-        "online": 4541,
-        "change7d": 0.0013436692506459949
+        "members": 19378,
+        "online": 4624,
+        "change7d": 0.0014470284237726098
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15712,
-        "online": 4063,
-        "change7d": -0.00006364157067396423
+        "members": 15711,
+        "online": 4158,
+        "change7d": -0.00012728314134792846
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13377,
-        "online": 2109,
-        "change7d": 0.0014973422175638242
+        "members": 13378,
+        "online": 2214,
+        "change7d": 0.0015722093284420153
       },
       {
         "name": "SwitchModders",
@@ -1902,7 +1902,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5899,
-        "online": 894,
+        "online": 919,
         "change7d": 0.0005088195386702849
       },
       {
@@ -1910,9 +1910,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5496,
-        "online": 837,
-        "change7d": 0.0020054694621695532
+        "members": 5497,
+        "online": 868,
+        "change7d": 0.0021877848678213308
       }
     ],
     "announcements": []
