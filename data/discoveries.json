@@ -1,13 +1,33 @@
 {
-  "updatedAt": "2026-12-17T21:42:13Z",
+  "updatedAt": "2026-12-17T23:15:12Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 150,
-    "newThisRun": 0,
-    "stored": 96
+    "seen": 147,
+    "newThisRun": 1,
+    "stored": 97
   },
   "items": [
+    {
+      "host": "github",
+      "repo": "TheAJLive/Cemu-NX2",
+      "url": "https://github.com/TheAJLive/Cemu-NX2",
+      "description": "Cemu - Wii U emulator for Nintendo Switch 2",
+      "stars": 30,
+      "pushedAt": "2026-11-21",
+      "pushedAtIso": "2026-11-21T04:50:56Z",
+      "archived": false,
+      "fork": true,
+      "mentions": 2,
+      "firstSeen": "2026-12-17T23:15:12Z",
+      "lastSeen": "2026-12-17T23:15:12Z",
+      "sample": {
+        "title": "cemu-nx2 now supports gameshare allowing you to use a second switch as the gamepad",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1y0wa12/cemunx2_now_supports_gameshare_allowing_you_to/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "fork"
+    },
     {
       "host": "github",
       "repo": "cfw-guide/switch2.cfw.guide",

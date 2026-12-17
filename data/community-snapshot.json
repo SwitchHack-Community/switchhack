@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:48:21Z",
+  "updatedAt": "2026-12-17T23:14:38Z",
   "collectedAt": "2026-12-17T16:05:00Z",
   "subreddits": [
     {
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 967
+      "posts": 964
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-17T22:52:25Z",
+    "from": "2026-11-17T23:30:40Z",
     "to": "2026-12-17T15:48:01Z",
-    "posts": 2049
+    "posts": 2046
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2049,
+    "posts": 2046,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
@@ -31179,58 +31179,6 @@
       "createdAt": "2026-11-17T23:30:40Z",
       "score": 0,
       "comments": 22,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyzbxu",
-      "title": "SW2Transfer - 5x faster than FTP for large file transfers. Includes web browser file manager",
-      "authorHash": "e6cfd658f607edb2",
-      "sourceLinks": [
-        "https://github.com/Rodpad/SW2Transfer"
-      ],
-      "externalUrl": null,
-      "body": "SW2Transfer – multi-connection file transfer and file management server for Switch 2 (hbmenu, kaiHEN) Edit: Now up to 10x faster than FTP at 100 MB/s. Features Web browser interface, no install needed on the computer Each file split across multiple connections (default 8, chunk size 2 MB, both adjustable) Upload files and folders, including drag and drop Download single or multiple files File list with Name, Size, Created and Modified columns, sortable New folder, rename, delete Multi-select copy and move, with a folder picker Cancel all transfers and copies from the web page, Switch (X) or command line; unfinished uploads are deleted Optional password, set on the Switch; off by default; sign-in lasts 12 hours Python 3 command-line client: upload, download, ls, mkdir, rm, mv, cancel, logout, bench Switch screen showing address, speed graph, per-file progress, and help **Install:** copy `sw2transfer.nro` to `/switch/sw2transfer/` on your SD card and launch from hbmenu. https://github.com/Rodpad/SW2Transfer",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyzbxu/sw2transfer_5x_faster_than_ftp_for_large_file/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T23:11:55Z",
-      "score": 32,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyywox",
-      "title": "Release: Brewstore 1.0 - Homebrew Store",
-      "authorHash": "ebf0acd6c864ba63",
-      "sourceLinks": [
-        "https://github.com/HerXayah/brewstore"
-      ],
-      "externalUrl": "https://github.com/HerXayah/brewstore",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyywox/release_brewstore_10_homebrew_store/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T22:53:47Z",
-      "score": 45,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyyvhp",
-      "title": "Migrate from Seedsow Lua Editor to Switch Artemis Launcher",
-      "authorHash": "36f23e4988ad7cac",
-      "sourceLinks": [
-        "https://github.com/alula/switch-artemis-launcher",
-        "https://github.com/KhunakornSinthudech/Pico-LuaEditorPayload"
-      ],
-      "externalUrl": null,
-      "body": "As Switch Artemis Launcher is managed to be able to do the FS exploit. Here is how I migrate it prerequisits downlaod the release from herehttps://github.com/alula/switch-artemis-launcher Steps Edit the http.lua add this as first line of code _G.print=print dofile(\"save:/core.lua\") coment or delete the last line and edit with this --e:setEventHandler{ onEnterFrame = \"n2h_http_frame\" } return n2h_http_frame then write to any free save slot ( I use slot 20) 2. write core.lua to save slot none or whatever save slot just place in in save:/ 3. open the seedsow turn guard off and load save slot in 1. 4. test connection (change 192.168.1.200 to your switch IP) curl http://192.168.1.200:8080/status 5. Once it load and run server, On your computer send the files to it as temp name. curl.exe -X PUT --data-binary \"@core.lua\" \"http://192.168.1.200:8080/save?path=save:/core_tmp.lua\" curl.exe -X PUT --data-binary \"@http.lua\" \"http://192.168.1.200:8080/save?path=save:/http_tmp.lua\" curl.exe -X PUT --data-binary \"@inject.lua\" \"http://192.168.1.200:8080/save?path=save:/inject_tmp.lua\" curl.exe -X PUT --data-binary \"@inject.iet\" \"http://192.168.1.200:8080/save?path=save:/inject_tmp.iet\" curl.exe -X",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyyvhp/migrate_from_seedsow_lua_editor_to_switch_artemis/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T22:52:25Z",
-      "score": 4,
-      "comments": 20,
       "topReplies": [],
       "depth": "full"
     }
