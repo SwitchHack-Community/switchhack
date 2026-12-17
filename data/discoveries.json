@@ -1,13 +1,113 @@
 {
-  "updatedAt": "2026-12-17T06:43:53Z",
+  "updatedAt": "2026-12-17T07:13:54Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 122,
-    "newThisRun": 0,
-    "stored": 75
+    "seen": 152,
+    "newThisRun": 5,
+    "stored": 80
   },
   "items": [
+    {
+      "host": "gitlab",
+      "repo": "a/90dns",
+      "url": "https://gitlab.com/a/90dns",
+      "description": "NX DNS setup with BIND9 and nginx for blocking all Nintendo servers.",
+      "stars": 109,
+      "pushedAt": "2026-11-23",
+      "pushedAtIso": "2026-11-23T19:53:17.664Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 4,
+      "firstSeen": "2026-12-17T07:13:54Z",
+      "lastSeen": "2026-12-17T07:13:54Z",
+      "sample": {
+        "title": "ns2bridge – a Raspberry Pi gateway that lets your Switch 2 pass the connectivity check and blocks everything you haven't allowed",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yg7ipz/ns2bridge_a_raspberry_pi_gateway_that_lets_your/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "Sank-kab/KaiVesper-Prep",
+      "url": "https://github.com/Sank-kab/KaiVesper-Prep",
+      "description": "Windows companion tool for KaiVesper — .nup & Switch 1/2 ExeFS/RomFS SD prep (zero WSL) + 1-click kaiHEN patcher & WSL2 launcher",
+      "stars": 16,
+      "pushedAt": "2026-12-09",
+      "pushedAtIso": "2026-12-09T15:55:09Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 4,
+      "firstSeen": "2026-12-17T07:13:54Z",
+      "lastSeen": "2026-12-17T07:13:54Z",
+      "sample": {
+        "title": "KaiVesper & KaiVesper-Prep v0.6.0-beta: SD Direct Saves (zero NAND save swapping), built-in Service Stand-in, and Switch 2 Edition / AOC support",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydwlqf/kaivesper_kaivesperprep_v060beta_sd_direct_saves/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "jackspence7/CivSwitch-SerialBridge",
+      "url": "https://github.com/jackspence7/CivSwitch-SerialBridge",
+      "description": "ESP32 serial bridge for CivSwitch. (or raspberry pi, or hardwired with linux) send payloads to your Switch over USB without taking your PC off its network. The ESP32 hosts an AP for the console and re",
+      "stars": 64,
+      "pushedAt": "2026-11-28",
+      "pushedAtIso": "2026-11-28T20:58:22Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 3,
+      "firstSeen": "2026-12-17T07:13:54Z",
+      "lastSeen": "2026-12-17T07:13:54Z",
+      "sample": {
+        "title": "ns2bridge – a Raspberry Pi gateway that lets your Switch 2 pass the connectivity check and blocks everything you haven't allowed",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yg7ipz/ns2bridge_a_raspberry_pi_gateway_that_lets_your/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "ygecesefa/Switchboard",
+      "url": "https://github.com/ygecesefa/Switchboard",
+      "description": "Swissboard — Android keyboard multi-tool: live keyboard, touchpad, auto-typing and Ducky Script over USB or Bluetooth, plus a Nintendo Switch controller mode",
+      "stars": 2,
+      "pushedAt": "2026-12-16",
+      "pushedAtIso": "2026-12-16T01:19:03Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 3,
+      "firstSeen": "2026-12-17T07:13:54Z",
+      "lastSeen": "2026-12-17T07:13:54Z",
+      "sample": {
+        "title": "[RELEASE]SwitchBoard USB-HID Android keyboard for Switch 2 and more",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yajq47/releaseswitchboard_usbhid_android_keyboard_for/",
+        "where": "r/SwitchHacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "kyokoxdev/mw2nx",
+      "url": "https://github.com/kyokoxdev/mw2nx",
+      "description": "Call of Duty: Modern Warfare 2 for the Nintendo Switch, recompiled from the Xbox 360.",
+      "stars": 43,
+      "pushedAt": "2026-12-16",
+      "pushedAtIso": "2026-12-16T04:01:52Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-17T07:13:54Z",
+      "lastSeen": "2026-12-17T07:13:54Z",
+      "sample": {
+        "title": "MW3NX – a native static recompilation of Modern Warfare 3 (Xbox 360) for the Switch",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1ybf2km/mw3nx_a_native_static_recompilation_of_modern/",
+        "where": "r/SwitchHacks"
+      },
+      "reason": "candidate"
+    },
     {
       "host": "github",
       "repo": "v0lumehi/nxkit",
