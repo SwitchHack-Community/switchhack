@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-17T10:44:04Z",
+  "updatedAt": "2026-12-17T11:13:54Z",
   "sourceTimes": {
-    "community": "2026-12-17T10:35:04Z",
+    "community": "2026-12-17T11:05:06Z",
     "gbatemp": "2026-12-17T08:43:43Z",
-    "discords": "2026-12-17T10:43:54Z"
+    "discords": "2026-12-17T11:13:46Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-17T11:01:10Z",
-    "to": "2026-12-17T08:28:31Z"
+    "from": "2026-11-17T11:27:20Z",
+    "to": "2026-12-17T11:04:35Z"
   },
   "stats": {
-    "posts": 2075,
+    "posts": 2076,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 336435,
-    "online": 47173
+    "online": 47462
   },
   "lead": {
     "name": "Longshot",
@@ -88,10 +88,10 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 95,
-      "score": 2220,
-      "comments": 1249,
-      "firstSeen": "2026-11-17T11:01:10Z",
+      "mentions": 94,
+      "score": 2198,
+      "comments": 1233,
+      "firstSeen": "2026-11-17T21:17:25Z",
       "lastSeen": "2026-12-16T21:32:05Z",
       "sample": {
         "id": "1ybpuyc",
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 66,
-      "score": 2306,
+      "score": 2308,
       "comments": 600,
       "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -638,6 +638,25 @@
       }
     },
     {
+      "name": "bedrop",
+      "mentions": 9,
+      "tracked": true,
+      "match": {
+        "type": "project",
+        "slug": "bedrop",
+        "name": "BedROP",
+        "href": "/projects/bedrop/"
+      },
+      "sample": {
+        "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/bedrop_a_minecraft_bedrock_switch_1_edition/",
+        "where": "Reddit",
+        "date": "2026-12-09",
+        "score": 312,
+        "comments": 0
+      }
+    },
+    {
       "name": "n launcher",
       "mentions": 9,
       "tracked": true,
@@ -657,27 +676,8 @@
       }
     },
     {
-      "name": "bedrop",
-      "mentions": 8,
-      "tracked": true,
-      "match": {
-        "type": "project",
-        "slug": "bedrop",
-        "name": "BedROP",
-        "href": "/projects/bedrop/"
-      },
-      "sample": {
-        "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/bedrop_a_minecraft_bedrock_switch_1_edition/",
-        "where": "Reddit",
-        "date": "2026-12-09",
-        "score": 312,
-        "comments": 0
-      }
-    },
-    {
       "name": "brerun",
-      "mentions": 7,
+      "mentions": 8,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1855,10 +1855,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-17T10:43:54Z",
+    "updatedAt": "2026-12-17T11:13:46Z",
     "servers": 6,
     "members": 336435,
-    "online": 47173,
+    "online": 47462,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276583,
-        "online": 36744,
+        "online": 36898,
         "change7d": 0.00035083150683940596
       },
       {
@@ -1875,7 +1875,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19370,
-        "online": 3734,
+        "online": 3832,
         "change7d": 0.0010335917312661498
       },
       {
@@ -1883,9 +1883,9 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15714,
-        "online": 3538,
-        "change7d": 0.00006364157067396423
+        "members": 15713,
+        "online": 3558,
+        "change7d": 0
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1893,7 +1893,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13375,
-        "online": 1740,
+        "online": 1748,
         "change7d": 0.0013476079958074417
       },
       {
@@ -1902,7 +1902,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5899,
-        "online": 785,
+        "online": 777,
         "change7d": 0.0005088195386702849
       },
       {
@@ -1910,9 +1910,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5494,
-        "online": 632,
-        "change7d": 0.0016408386508659982
+        "members": 5495,
+        "online": 649,
+        "change7d": 0.0018231540565177757
       }
     ],
     "announcements": []
