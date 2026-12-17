@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-17T16:13:16Z",
+  "updatedAt": "2026-12-17T17:08:28Z",
   "collectedAt": "2026-12-17T16:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 984
+      "posts": 982
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 972
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 113
+      "posts": 112
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-17T16:17:20Z",
+    "from": "2026-11-17T17:19:46Z",
     "to": "2026-12-17T15:48:01Z",
-    "posts": 2069
+    "posts": 2066
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2069,
+    "posts": 2066,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -31480,48 +31480,6 @@
       "createdAt": "2026-11-17T17:19:46Z",
       "score": 7,
       "comments": 25,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xypnxp",
-      "title": "Questions about modding cuz I’m thinking of modding mine",
-      "authorHash": "3e09fafd3a60223d",
-      "externalUrl": null,
-      "body": "Is it like the original switch where you can have 2 firmwares and play online with the original firmware and still have all ur modded stuff on the cfw? Is it safe from bans or bricking? Should I mod mine Rn or wait a little longer?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xypnxp/questions_about_modding_cuz_im_thinking_of/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T16:55:50Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xypjdh",
-      "title": "[Release] Godot 4.7.2 for Nintendo Switch Homebrew",
-      "authorHash": "9eb900b602e1f54d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1xypjdh/release_godot_472_for_nintendo_switch_homebrew/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-17T16:51:03Z",
-      "score": 49,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1xyonc0",
-      "title": "Well this is unfortunate",
-      "authorHash": "caf25df9a079123c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyonc0/well_this_is_unfortunate/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T16:17:20Z",
-      "score": 127,
-      "comments": 89,
       "topReplies": [],
       "depth": "full"
     }
