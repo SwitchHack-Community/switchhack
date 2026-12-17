@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-17T02:05:04Z",
-  "collectedAt": "2026-12-17T02:05:04Z",
+  "updatedAt": "2026-12-17T02:35:05Z",
+  "collectedAt": "2026-12-17T02:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 177,
-      "mode": "week",
-      "pages": 8,
-      "checkedAt": "2026-12-17T02:05:06.010Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-17T02:35:07.297Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T02:05:06.010Z",
       "lastOlderAt": "2026-12-17T02:05:06.010Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T02:05:22.708Z",
+      "checkedAt": "2026-12-17T02:35:07.924Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -37,10 +37,10 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "week",
-      "pages": 2,
-      "checkedAt": "2026-12-17T02:05:23.540Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-17T02:35:08.753Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T02:05:23.540Z",
       "lastOlderAt": "2026-12-17T02:05:23.540Z",
@@ -58,7 +58,7 @@
   "summary": {
     "posts": 2083,
     "gamesTracked": 40,
-    "gamingWorks": 19,
+    "gamingWorks": 21,
     "gamingIssues": 2
   },
   "posts": [
@@ -99,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymoekh/i_bypassed_the_ldn_restrictions_using_guest_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:55:32Z",
-      "score": 9,
+      "score": 11,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -305,8 +305,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 3,
-      "comments": 0,
+      "score": 4,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -636,7 +636,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 3,
+      "score": 4,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -1285,7 +1285,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -2346,7 +2346,20 @@
       "createdAt": "2026-12-12T00:21:31Z",
       "score": 2,
       "comments": 18,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 10,
+          "body": "Hmm we'll contact you later"
+        },
+        {
+          "score": 6,
+          "body": "I turned my console back on, immediately disabled Wi-Fi and checked my firmware version. i think you get supernag already.. unless you turned off your router before turning on ur S2"
+        },
+        {
+          "score": 3,
+          "body": "You don’t even need a Switch 1 anymore, the dev created a new method."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -2415,7 +2428,20 @@
       "createdAt": "2026-12-11T23:21:53Z",
       "score": 0,
       "comments": 25,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "i don't know if you're following other scenes like PS5 or xbox. PS5 is looking good but xbox is not at all. If you want to hack your switch in the next few months to play switch 2 games, you should drop the idea. This scene is slightly better than xbox but way too far from the PS5 scene."
+        },
+        {
+          "score": 2,
+          "body": "What don't they have? They have gtv 6 running on recent firmwares. Rumor is the latest firmware will see some light soon too."
+        },
+        {
+          "score": 2,
+          "body": "If you can afford it, get a new switch 2 before the ones with fw 25.0.0 is no longer on the shelves. You can set it up offline and update it to 23.0.1 offline. Sell the current one you have. It ll cost you only about $100-150 difference. That s exactly what I did. Is it worth it? It all depends on what you are looking for. To me, it s totally worth it. 95% of the games I own are physical. The fact that I can have all of my S1 and S2 games dumped into the micro sd card is a major plus. And I have"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -2443,7 +2469,20 @@
       "createdAt": "2026-12-11T22:17:39Z",
       "score": 2,
       "comments": 7,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "Yes, you can send the persistent trigger ando stop there without installing kaiHEN. No, you dont need a previous save, the CivSwtch exploit its gonna create a new in the process. Civ VII Is not the best Civ so you arent missing much lol."
+        },
+        {
+          "score": 2,
+          "body": "Then you're all set. Doing it bit by bit is the best way to avoid mistakes."
+        },
+        {
+          "score": 1,
+          "body": "Thank you, exactly what I was hoping to hear👍"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -2709,7 +2748,20 @@
       "createdAt": "2026-12-11T08:21:08Z",
       "score": 0,
       "comments": 5,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "Sell the family. Keep the Switch 2."
+        },
+        {
+          "score": 1,
+          "body": "FWIW, I’ve been able to run my backups after dumping with Kaidump and using NX2-Flow. I personally would keep it because it’s new and guaranteed exploits with Smilebasic and Seedsow."
+        },
+        {
+          "score": 1,
+          "body": "First, you need to understand that there's no way of knowing if there will be another jailbreak. The question should be on if you want to play games or not, since future games will need newer firmware."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -2750,7 +2802,20 @@
       "createdAt": "2026-12-11T03:13:18Z",
       "score": 0,
       "comments": 4,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "Looking for \"enable express sd\" on this subreddit, 5th result https://www.reddit.com/r/switch2hacks/comments/1y6zdks/enabling_exfat_support_on_a_already_2301_switch_2/"
+        },
+        {
+          "score": 1,
+          "body": "whats the firmware?"
+        },
+        {
+          "score": 1,
+          "body": "One of the safest ways involves using a Linux or modded switch 1 to update to 23.0.1, then once you're on 23.0.1, you run the exploit, Kaihen, then with kaihen on you can do a similar process to install the SD card update."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -2992,7 +3057,20 @@
       "createdAt": "2026-12-10T17:11:16Z",
       "score": 0,
       "comments": 6,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Literally my same questions, maybe if we have Minecraft in switch 1 modded with that specific version and you can get to install the same version in the switch 2 by local version sharing? Not sure Also could be a way of getting to connect to the same WiFi like switch bridge???, could work to get in the world and be friends? How that works even to be friends, I have never played that game and I don’t know how to add friends"
+        },
+        {
+          "score": 2,
+          "body": "yes you can do the bedrop exploit."
+        },
+        {
+          "score": 2,
+          "body": "1-Neither console is currently friends with the other. Is there any way to add them as friends without connecting my Switch 2 to Nintendo's servers? NO, They need to be friends beforehand.2- Can I get Minecraft version 26.62 on my Switch 2 through Local Version Sharing using my modded Switch 1? Yes, that is, in fact, the correct way. Download the NSP 26.62 file and perform the pairing locally.3-Is it possible to do all of this while keeping my Switch 2 completely offline and staying on firmware "
+        }
+      ],
       "depth": "full"
     },
     {
