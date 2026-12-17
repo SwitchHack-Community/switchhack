@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-17T15:46:42Z",
+  "updatedAt": "2026-12-17T16:13:54Z",
   "sourceTimes": {
-    "community": "2026-12-17T11:35:05Z",
+    "community": "2026-12-17T16:05:00Z",
     "gbatemp": "2026-12-17T15:45:57Z",
-    "discords": "2026-12-17T15:46:33Z"
+    "discords": "2026-12-17T16:13:45Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-17T16:17:20Z",
-    "to": "2026-12-17T11:04:35Z"
+    "to": "2026-12-17T15:48:01Z"
   },
   "stats": {
-    "posts": 2062,
+    "posts": 2069,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336448,
-    "online": 58748
+    "members": 336453,
+    "online": 60723
   },
   "lead": {
     "name": "Longshot",
@@ -65,7 +65,7 @@
       "name": "OOT",
       "mentions": 116,
       "score": 1656,
-      "comments": 1900,
+      "comments": 1903,
       "firstSeen": "2026-11-17T21:55:58Z",
       "lastSeen": "2026-12-17T07:37:47Z",
       "sample": {
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 94,
-      "score": 2198,
-      "comments": 1233,
+      "score": 2199,
+      "comments": 1238,
       "firstSeen": "2026-11-17T21:17:25Z",
       "lastSeen": "2026-12-16T21:32:05Z",
       "sample": {
@@ -114,7 +114,7 @@
       "key": "recomp",
       "name": "recomp",
       "mentions": 72,
-      "score": 4149,
+      "score": 4151,
       "comments": 1933,
       "firstSeen": "2026-11-20T01:36:13Z",
       "lastSeen": "2026-12-15T01:08:43Z",
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 66,
-      "score": 2308,
+      "score": 2314,
       "comments": 600,
       "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -153,11 +153,11 @@
     {
       "key": "homebrew",
       "name": "homebrew",
-      "mentions": 63,
-      "score": 1950,
+      "mentions": 64,
+      "score": 1953,
       "comments": 571,
       "firstSeen": "2026-11-17T16:51:03Z",
-      "lastSeen": "2026-12-14T15:09:45Z",
+      "lastSeen": "2026-12-17T15:48:01Z",
       "sample": {
         "id": "1y0cnqv",
         "title": "FINALLY MY UNCHARTED IN JAILBROKEN SWITCH 2 - VITA3K HOMEBREW",
@@ -219,7 +219,7 @@
       "key": "native",
       "name": "native",
       "mentions": 44,
-      "score": 2602,
+      "score": 2604,
       "comments": 790,
       "firstSeen": "2026-11-18T11:35:37Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -283,18 +283,18 @@
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 32,
-      "score": 870,
-      "comments": 761,
+      "mentions": 33,
+      "score": 901,
+      "comments": 770,
       "firstSeen": "2026-11-17T17:32:19Z",
-      "lastSeen": "2026-12-16T21:18:31Z",
+      "lastSeen": "2026-12-17T11:57:54Z",
       "sample": {
         "id": "1yhkdp5",
         "title": "New Switch 2 exploit entry point discovered.",
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
         "where": "r/switch2hacks",
         "date": "2026-12-10",
-        "score": 426,
+        "score": 429,
         "comments": 109
       },
       "match": null,
@@ -1104,6 +1104,53 @@
       ]
     },
     {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "signal": "works",
+      "mentions": 14,
+      "works": 3,
+      "issues": 0,
+      "asks": 11,
+      "samples": [
+        {
+          "id": "1yls0q7",
+          "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
+          "createdAt": "2026-12-15T21:34:33Z",
+          "score": 73,
+          "verdict": "works",
+          "quote": "Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously, "
+        },
+        {
+          "id": "1yjt248",
+          "title": "Is Seedsow Lullaby a good exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
+          "createdAt": "2026-12-13T11:39:47Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
+        },
+        {
+          "id": "1y0dttm",
+          "title": "Script seedsow error Port 8080",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/script_seedsow_error_port_8080/",
+          "createdAt": "2026-11-19T16:32:36Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network)."
+        },
+        {
+          "id": "1xzj9az",
+          "title": "Question about seedsow FS exploit.",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/question_about_seedsow_fs_exploit/",
+          "createdAt": "2026-11-18T16:16:16Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid"
+        }
+      ]
+    },
+    {
       "slug": "smilebasic-4-4-9",
       "name": "SmileBASIC 4.4.9",
       "signal": "works",
@@ -1241,53 +1288,6 @@
           "score": 1,
           "verdict": "works",
           "quote": "Since Hookshot is gone and NotRexed website is down. I'm glad I grabbed ''Blueshell''. It's a recomp of Mario Kart World from Switch 2. He didn't update much but it does run. Anyone else have it?"
-        }
-      ]
-    },
-    {
-      "slug": "seedsow-lullaby",
-      "name": "Seedsow Lullaby",
-      "signal": "works",
-      "mentions": 13,
-      "works": 2,
-      "issues": 0,
-      "asks": 11,
-      "samples": [
-        {
-          "id": "1ydy1dt",
-          "title": "Why are many games not starting?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydy1dt/why_are_many_games_not_starting/",
-          "createdAt": "2026-12-06T01:46:25Z",
-          "score": 8,
-          "verdict": "asked",
-          "quote": "I've started using both seedswap and nx2 flow, im confused about how these launchers work, why a lot of games don't even start? they just crash at launch? im playing a native sw2 game, there shouldn't be any emulation/recompilation, so why "
-        },
-        {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
-        },
-        {
-          "id": "1y0dttm",
-          "title": "Script seedsow error Port 8080",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/script_seedsow_error_port_8080/",
-          "createdAt": "2026-11-19T16:32:36Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network)."
-        },
-        {
-          "id": "1xzj9az",
-          "title": "Question about seedsow FS exploit.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/question_about_seedsow_fs_exploit/",
-          "createdAt": "2026-11-18T16:16:16Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid"
         }
       ]
     },
@@ -1855,19 +1855,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-17T15:46:33Z",
+    "updatedAt": "2026-12-17T16:13:45Z",
     "servers": 6,
-    "members": 336448,
-    "online": 58748,
+    "members": 336453,
+    "online": 60723,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276585,
-        "online": 45965,
-        "change7d": 0.00035806514615568236
+        "members": 276590,
+        "online": 47679,
+        "change7d": 0.0003761492444463734
       },
       {
         "name": "r/switch2hacks",
@@ -1875,7 +1875,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19378,
-        "online": 4624,
+        "online": 4698,
         "change7d": 0.0014470284237726098
       },
       {
@@ -1884,7 +1884,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15711,
-        "online": 4158,
+        "online": 4276,
         "change7d": -0.00012728314134792846
       },
       {
@@ -1893,7 +1893,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13378,
-        "online": 2214,
+        "online": 2246,
         "change7d": 0.0015722093284420153
       },
       {
@@ -1902,7 +1902,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5899,
-        "online": 919,
+        "online": 947,
         "change7d": 0.0005088195386702849
       },
       {
@@ -1911,7 +1911,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5497,
-        "online": 868,
+        "online": 877,
         "change7d": 0.0021877848678213308
       }
     ],

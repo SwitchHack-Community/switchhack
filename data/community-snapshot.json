@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-17T15:45:40Z",
-  "collectedAt": "2026-12-17T11:35:05Z",
+  "updatedAt": "2026-12-17T16:13:16Z",
+  "collectedAt": "2026-12-17T16:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 977
+      "posts": 984
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 972
     },
@@ -22,25 +22,123 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 113
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-17T16:17:20Z",
-    "to": "2026-12-17T11:04:35Z",
-    "posts": 2062
+    "to": "2026-12-17T15:48:01Z",
+    "posts": 2069
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2062,
+    "posts": 2069,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1yn5txt",
+      "title": "[Release] MurdoSX — A free, 100% offline Murdoku-style murder-mystery logic game for Nintendo Switch (Homebrew) & Android",
+      "authorHash": "f8865646823de828",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yn5txt/release_murdosx_a_free_100_offline_murdokustyle/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T15:48:01Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yn5htq",
+      "title": "Switch 2 dumps",
+      "authorHash": "f5c5bda9053d883d",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yn5htq/switch_2_dumps/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T15:34:04Z",
+      "score": 8,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yn4spo",
+      "title": "Question about future games running on 23.0.1",
+      "authorHash": "5e59bcf8de0e3c8d",
+      "externalUrl": null,
+      "body": "Hi all, looking to jailbreak my switch 2, but I am wondering will future games run on 23.0.1? Or Big N will require new games to be run on newer firmware, which the current jailbreak won't support",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4spo/question_about_future_games_running_on_2301/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T15:04:32Z",
+      "score": 4,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yn4rca",
+      "title": "Wish me luck guys.",
+      "authorHash": "c9f8e0e9c27c375e",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T15:02:58Z",
+      "score": 39,
+      "comments": 18,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yn3bas",
+      "title": "SmileBasic4 checking for online license",
+      "authorHash": "9643f48593f49935",
+      "externalUrl": null,
+      "body": "I have SmileBasic4 v4.4.9 on a 23.0.1 NS2. I started it once back in October, then put the S2 in airplane mode. I now added 90DNS, and attempted to start the game. It shows a message saying g something about an online license. Since 90DNS blocks Nintendo servers, it does not connect, but the game does not start. I cannot turn off the option for online license either. I tried various users on that system, including the one that originally purchased the game. Did I cook myself and messed something up?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yn3bas/smilebasic4_checking_for_online_license/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T13:59:45Z",
+      "score": 4,
+      "comments": 9,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yn3aap",
+      "title": "FEAR 2 Project Origin - Progress update",
+      "authorHash": "e8112f80f73c360a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yn3aap/fear_2_project_origin_progress_update/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T13:58:25Z",
+      "score": 8,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yn0ycc",
+      "title": "Some thoughts on testing the fs exploit safely (via Switch 1)",
+      "authorHash": "6fa3cca0310193b1",
+      "externalUrl": null,
+      "body": "People are testing the fs exploit on Switch 2, but since the NS2 is basically a black box right now, there have been quite a few reports of bricking. Why don't we test the fs exploit on Switch 1 under extreme conditions first? Even if it bricks, we can just reflash and unbrick it. Then we could analyze what actually causes the bricks, add some safety limits to the exploit, and get a much safer version to use—especially since NS1 and NS2 run on almost the same underlying HOS？",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yn0ycc/some_thoughts_on_testing_the_fs_exploit_safely/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T11:57:54Z",
+      "score": 28,
+      "comments": 9,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yn03sx",
       "title": "Switch 2 on 23.0.1 won’t launch any physical Switch 1 games — forced system update?",
@@ -64,7 +162,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymzr9u/can_someone_please_explain_in_laymens_terms_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T10:42:18Z",
-      "score": 4,
+      "score": 10,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -93,11 +191,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T07:37:47Z",
       "score": 1,
-      "comments": 1,
+      "comments": 4,
       "topReplies": [
         {
           "score": 1,
           "body": "How’d you manage that and why can’t you just load an older auto save? Anyhow, I’m not sure updating the game will necessarily get you out of the softlock, you’d still have to load an older save. The only way to update your game without going online would be via local version matching using another Switch 2. The problem is the latest Ocarina update might require you to be on a firmware higher than 23.0.1, in which case it would update your firmware along with the game"
+        },
+        {
+          "score": 1,
+          "body": "Thats my worst case to load an older save. IF that save would be available."
+        },
+        {
+          "score": 1,
+          "body": "The game has autosaves. You won't lose much. There aren't any softlocks as far as I know, though. Why do you think you're softlocked?"
         }
       ],
       "depth": "full"
@@ -140,7 +246,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T03:56:10Z",
       "score": 0,
-      "comments": 12,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -181,8 +287,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymoekh/i_bypassed_the_ldn_restrictions_using_guest_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:55:32Z",
-      "score": 28,
-      "comments": 9,
+      "score": 29,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -195,8 +301,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymo90c/kaidump_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:48:02Z",
-      "score": 13,
-      "comments": 15,
+      "score": 14,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -213,8 +319,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymnsn5/silksong_save_trapped_on_an_offline_stock_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:26:17Z",
-      "score": 3,
-      "comments": 6,
+      "score": 5,
+      "comments": 7,
       "topReplies": [
         {
           "score": 3,
@@ -268,7 +374,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
       "score": 11,
-      "comments": 13,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -322,8 +428,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymjy2j/dude_whyd_my_bedropfs_kaihen_thing_get_removed/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T20:35:47Z",
-      "score": 25,
-      "comments": 17,
+      "score": 26,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -392,7 +498,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
       "score": 7,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "body"
     },
@@ -405,20 +511,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymc9nf/how_can_i_play_animal_crossing_without_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T15:25:51Z",
-      "score": 30,
-      "comments": 18,
+      "score": 33,
+      "comments": 19,
       "topReplies": [
         {
-          "score": 9,
+          "score": 13,
           "body": "if you have another switch (switch 1 is fine) you can transfer the update through “match versions with local users” without updating. switch 1 is fine since it cant transfer an firmware update. but theres a homebrew called “local update tool” that will prevent your console from updating if you do it switch 2 to another switch 2"
         },
         {
-          "score": 9,
+          "score": 10,
           "body": "You could update and play. If you are interested in jailbreak, use whichever method you prefer (civ7 or minecraft). After the jailbreak, there is a tool (blacklist-tool) that allows you to fix FunctionBlackList."
         },
         {
           "score": 4,
-          "body": "Do you have fs access? If yes, you can reset the version via hbmenu. https://github.com/MaxLiebe/VersionForge"
+          "body": "Yes, you'd need Atmosphère on your Switch 1 to get around 2211-0520 without updating the Switch 2. Because New Horizons has a Switch 2 Edition, a stock Switch 1 sends a compatibility flag that makes the Switch 2 reject local updates unless you're matching the newer 3.0+ update line. This is what I did: If your Switch 1 can run Atmosphère: Install a backup of the 3.0+ update onto your Switch 1 using a title installer like DBI (which also gets around your failing Switch 1 cartridge slot). Before t"
         }
       ],
       "depth": "full"
@@ -491,7 +597,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T05:23:49Z",
       "score": 1,
-      "comments": 15,
+      "comments": 16,
       "topReplies": [
         {
           "score": 4,
@@ -574,7 +680,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:13:16Z",
       "score": 9,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [
         {
           "score": 2,
@@ -586,7 +692,7 @@
         },
         {
           "score": 1,
-          "body": "It’s your own dump or you found it somewhere ?"
+          "body": "After deleting everything 2 times, I transfered the files again and installed the NSP via DBI and it finally worked. Not sure if the problem was the file transfer or the NSP install."
         }
       ],
       "depth": "full"
@@ -604,8 +710,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
-      "score": 72,
-      "comments": 55,
+      "score": 73,
+      "comments": 54,
       "topReplies": [
         {
           "score": 3,
@@ -617,7 +723,7 @@
         },
         {
           "score": 2,
-          "body": "I’d say that’s your only option for the moment"
+          "body": "I looked into this and the reason you need to comment out that line in Smilebasic4 is because the .uf2 file in switch2.cfw.guide hasn’t been updated to use the bootstrap.bas file https://gitlab.com/kurumuz/ns2jb has. It seems too noob friendly for its own good. I typed it with Gadgetdeck on my Steam deck."
         }
       ],
       "depth": "full"
@@ -685,7 +791,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylmky2/nfs_most_wanted_2012_android_for_switch_040/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T17:52:55Z",
-      "score": 0,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -726,8 +832,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 10,
-      "comments": 4,
+      "score": 16,
+      "comments": 6,
       "topReplies": [],
       "depth": "body"
     },
@@ -768,7 +874,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T06:50:10Z",
       "score": 42,
-      "comments": 7,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -822,7 +928,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl52ur/release_stremio_nx_unofficial_stremio_client_for/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T02:23:02Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -836,7 +942,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl3lc2/aliens_vs_predator_2_switch_recomp/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T01:08:43Z",
-      "score": 12,
+      "score": 14,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -906,7 +1012,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1qlo/when_do_you_think_a_stable_version_of_the_hack/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:44:39Z",
-      "score": 17,
+      "score": 18,
       "comments": 35,
       "topReplies": [],
       "depth": "full"
@@ -1002,7 +1108,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykygt4/twilight_princess_dusklight_switch_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:18:01Z",
-      "score": 184,
+      "score": 185,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -1379,7 +1485,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
-      "score": 9,
+      "score": 11,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1448,7 +1554,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yk9ifo/vitasim_nx_v100_a_port_of_the_sims_1_pc_to_the_nsw/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T00:26:19Z",
-      "score": 8,
+      "score": 10,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1465,7 +1571,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yk8c8i/hukoyen_whats_your_thoughts_on_this/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T23:31:43Z",
-      "score": 32,
+      "score": 31,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -1498,7 +1604,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T21:50:48Z",
       "score": 25,
-      "comments": 54,
+      "comments": 55,
       "topReplies": [],
       "depth": "full"
     },
@@ -1599,7 +1705,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/hey_everyone_ive_got_smilebasic_nowwhats_next/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T19:30:14Z",
-      "score": 534,
+      "score": 537,
       "comments": 23,
       "topReplies": [
         {
@@ -1671,7 +1777,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yjyap9/what_a_time_to_be_alive/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T16:03:59Z",
-      "score": 149,
+      "score": 151,
       "comments": 40,
       "topReplies": [],
       "depth": "full"
@@ -1725,7 +1831,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yjuc1j/orre_launcher_port_for_switch_pokemon_colosseum_xd/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-13T12:55:51Z",
-      "score": 6,
+      "score": 8,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1793,7 +1899,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yjsfyx/question_about_virtual_game_card/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T11:00:57Z",
-      "score": 7,
+      "score": 8,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -1903,7 +2009,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yjl7qv/lineageos_22_on_switch_crunchyrollnetflix_stutter/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-13T03:30:39Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2130,7 +2236,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yj78v6/i_got_arch_linux_arm_and_kde_plasma_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-12T16:09:49Z",
-      "score": 400,
+      "score": 401,
       "comments": 95,
       "topReplies": [],
       "depth": "full"
@@ -2502,7 +2608,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yipi10/bully_anniversary_edition/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T23:27:04Z",
-      "score": 90,
+      "score": 91,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -2808,8 +2914,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yi8jhl/1tb_30_games_with_100gb_available_space/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T10:41:52Z",
-      "score": 1509,
-      "comments": 211,
+      "score": 1520,
+      "comments": 212,
       "topReplies": [],
       "depth": "full"
     },
@@ -3045,7 +3151,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrylp/the_gran_turismo_4_port_on_nintendo_switch_is_now/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T19:57:09Z",
-      "score": 70,
+      "score": 71,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -3059,7 +3165,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T19:30:43Z",
-      "score": 203,
+      "score": 205,
       "comments": 13,
       "topReplies": [],
       "depth": "body"
@@ -3299,7 +3405,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-10T14:44:26Z",
-      "score": 426,
+      "score": 429,
       "comments": 109,
       "topReplies": [],
       "depth": "full"
@@ -3761,7 +3867,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 129,
-      "comments": 182,
+      "comments": 183,
       "topReplies": [
         {
           "score": 29,
