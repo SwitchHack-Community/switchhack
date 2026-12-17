@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T02:35:05Z",
-  "collectedAt": "2026-12-17T02:35:05Z",
+  "updatedAt": "2026-12-17T03:05:05Z",
+  "collectedAt": "2026-12-17T03:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,7 +10,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T02:35:07.297Z",
+      "checkedAt": "2026-12-17T03:05:07.442Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T02:05:06.010Z",
       "lastOlderAt": "2026-12-17T02:05:06.010Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T02:35:07.924Z",
+      "checkedAt": "2026-12-17T03:05:08.032Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T02:35:08.753Z",
+      "checkedAt": "2026-12-17T03:05:08.864Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T02:05:23.540Z",
       "lastOlderAt": "2026-12-17T02:05:23.540Z",
@@ -86,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T01:00:11Z",
       "score": 1,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -99,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymoekh/i_bypassed_the_ldn_restrictions_using_guest_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:55:32Z",
-      "score": 11,
+      "score": 15,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -305,7 +305,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 4,
+      "score": 5,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -595,7 +595,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylmky2/nfs_most_wanted_2012_android_for_switch_040/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T17:52:55Z",
-      "score": 1,
+      "score": 0,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -3084,7 +3084,20 @@
       "createdAt": "2026-12-10T16:58:14Z",
       "score": 2,
       "comments": 3,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "What if i already have fs access through SB4 and kaihen? Modded switch 1 with minecraft 26.62 and switch2 kaihen and minecraft physical and updated to 26.62 Would like to have anpther entrypoint ready."
+        },
+        {
+          "score": 0,
+          "body": "Yes. No way around that for now"
+        },
+        {
+          "score": -1,
+          "body": "Se puede llegar tarde también a este punto de entrada?"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -3157,7 +3170,20 @@
       "createdAt": "2026-12-10T14:50:25Z",
       "score": 75,
       "comments": 55,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 7,
+          "body": "This is amazing"
+        },
+        {
+          "score": 6,
+          "body": "Thank you!"
+        },
+        {
+          "score": 5,
+          "body": "You need one game to start the launcher but then you don’t need to switch"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -3563,7 +3589,20 @@
       "createdAt": "2026-12-09T20:44:08Z",
       "score": 10,
       "comments": 19,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "Oblivion works best for me on S2, MKW can't load some games, for games I have, Oblivion didn't"
+        },
+        {
+          "score": 2,
+          "body": "Theere was two one which I can't remember and Stellar Bkades"
+        },
+        {
+          "score": 2,
+          "body": "Wow, that’s crazy because i try multiple games and none of them started with DKB. I had to get MKW in order to get any game running."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -3710,7 +3749,7 @@
       "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
       "authorHash": "b8ce69f307faa3e0",
       "externalUrl": null,
-      "body": "[https://github.com/falsidge/bedROP](https://github.com/falsidge/bedROP) Requires Minecraft on version 26.62 (so the update before the current latest), a modded switch, an unmodded switch 2 that is friends with the modded switch (needed to host a local wireless play world to transfer the resource pack). both need to have minecraft (you can local version share if you are using as switch 1 with mc version 26.62 to share the version to the switch 2) I used a cart on the switch 2 and a digital copy on the switch 1. I think only the switch 2 needs 26.62 but I haven't tried updating Minecraft on the modded switch to 26.70 yet. Tested with a switch 1 on 23.5.0 and switch 2 on 23.0.1 but will probably work on 23.5.0 for switch 2 as well. This Installs a global resource pack that lets you run the JS loader by pressing Play on the main menu. It is somewhat buggy and crashes at times when installing on the switch 2 but this is hard for me to debug as it's on the switch 2 and only randomly happens. Achieved by using Gezine's v8 exploit with the Minecraft resource pack bug that loads ui js files in the resource pack. UI js files are run through v8 instead of behavior pack's quickjs engine allo",
+      "body": "https://github.com/falsidge/bedROP Requires Minecraft on version 26.62 (so the update before the current latest), a modded switch, an unmodded switch 2 that is friends with the modded switch (needed to host a local wireless play world to transfer the resource pack). both need to have minecraft (you can local version share if you are using as switch 1 with mc version 26.62 to share the version to the switch 2) I used a cart on the switch 2 and a digital copy on the switch 1. I think only the switch 2 needs 26.62 but I haven't tried updating Minecraft on the modded switch to 26.70 yet. Tested with a switch 1 on 23.5.0 and switch 2 on 23.0.1 but will probably work on 23.5.0 for switch 2 as well. This Installs a global resource pack that lets you run the JS loader by pressing Play on the main menu. It is somewhat buggy and crashes at times when installing on the switch 2 but this is hard for me to debug as it's on the switch 2 and only randomly happens. Achieved by using Gezine's v8 exploit with the Minecraft resource pack bug that loads ui js files in the resource pack. UI js files are run through v8 instead of behavior pack's quickjs engine allowing the bug to happen. If you can find",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/bedrop_a_minecraft_bedrock_switch_1_edition/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-09T17:10:37Z",
@@ -3718,7 +3757,7 @@
       "comments": 156,
       "topReplies": [
         {
-          "score": 68,
+          "score": 66,
           "body": "Literal Bugrock moment"
         },
         {
@@ -3726,8 +3765,8 @@
           "body": "Supernag incoming, everybody turn off their fucking WiFi NOW"
         },
         {
-          "score": 13,
-          "body": "I agree this should probably work on 23.5.0, up to a point, because it's a game exploit, not an OS exploit. Getting the FS exploit working is another story, since Nintendo patched that in 23.5.0... right? Amazing job either way! Seems like it could help a few people, perhaps."
+          "score": 19,
+          "body": "Genuinely have given up.More than once have recommended people disable WiFi instead of 90DNS. Each time someone responds \"doesn't happen if you do it properly\".Each time I open the subreddit the following day to some non-zero number of \"I fucked up.\" posts.It just falls on deaf ears!"
         }
       ],
       "depth": "full"
