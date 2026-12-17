@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T07:35:02Z",
-  "collectedAt": "2026-12-17T07:35:02Z",
+  "updatedAt": "2026-12-17T08:05:02Z",
+  "collectedAt": "2026-12-17T08:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T07:35:04.517Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-17T08:05:04.116Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-17T07:05:02.992Z",
       "lastOlderAt": "2026-12-17T07:05:02.992Z",
       "lastReconciledAt": "2026-12-17T07:05:02.992Z",
-      "posts": 991
+      "posts": 992
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T07:35:05.107Z",
+      "checkedAt": "2026-12-17T08:05:04.721Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T07:06:32.005Z",
       "lastOlderAt": "2026-12-17T07:06:32.005Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T07:35:06.015Z",
+      "checkedAt": "2026-12-17T08:05:05.545Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T07:07:51.881Z",
       "lastOlderAt": "2026-12-17T07:07:51.881Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-17T08:26:57Z",
-    "to": "2026-12-17T05:51:41Z",
-    "posts": 2077
+    "to": "2026-12-17T07:37:47Z",
+    "posts": 2078
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2077,
+    "posts": 2078,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymx04i",
+      "title": "Help wanted! Zelda OOT",
+      "authorHash": "b2cd667617dc188c",
+      "externalUrl": null,
+      "body": "I am softlocked on zelda ocarina of time. I need to update my game but i am offline on fw 22.5.0(no kaiHEN). Is it possible with an older switch?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymx04i/help_wanted_zelda_oot/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T07:37:47Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ymv9f6",
       "title": "How do I bypass updating my firmware in order to use my SD Card",
@@ -72,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T05:51:41Z",
       "score": 0,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -351,7 +365,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 6,
+      "score": 7,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -19950,7 +19964,7 @@
       "title": "RenHDrum 0.6.0 is out: Contextual DualSense adaptive triggers for Longshot (Zelda OoT) + experimental Switch 2 Pro HD rumble",
       "authorHash": "0dd1c6c4a5fa6f72",
       "externalUrl": null,
-      "body": "In case you haven't seen my posts before, I make RenHDrum, an open-source HD rumble core for PC ports and emulators. RenHDrum 0.6.0 is out now. Here is what's new in this update: Contextual DualSense Adaptive Triggers in Longshot (Zelda: OoT) In v0.5.0, I upgraded DualSense HD haptics by pairing the two grip voice coils with the controller's built-in speaker for sharper, more varied textures, along with trigger vibration on L2/R2. That three-part setup (grips + speaker + triggers) is the same combination PS5 first-party games use to get that extra layer of detail. This update focuses on the adaptive triggers themselves. I took familiar trigger patterns from PS5 games and brought them into Ocarina of Time: Hookshot / Longshot: R2 now has two distinct resistance stages. Pulling to the first stop puts Link into aiming mode; pulling past it fires the Hookshot with a quick kickback sequence on the trigger designed to feel like launching a grapple chain. Bow & Slingshot: Drawing now builds progressive tension on R2 (similar to Ghost of Tsushima) with a light snap when you release. If you run out of arrows or Deku Seeds, R2 goes completely slack to let you know you're empty (like Horizon ",
+      "body": "In case you haven't seen my posts before, I make RenHDrum, an open-source HD rumble core for PC ports and emulators. RenHDrum 0.6.0 is out now. Here is what's new in this update: Contextual DualSense Adaptive Triggers in Longshot (Zelda: OoT) In v0.5.0, I upgraded DualSense HD haptics by pairing the two grip voice coils with the controller's built-in speaker for sharper, more varied textures, along with trigger vibration on L2/R2. That three-part setup (grips + speaker + triggers) is the same combination PS5 first-party games use to get that extra layer of detail. This update focuses on the adaptive triggers themselves. I took familiar trigger patterns from PS5 games and brought them into Ocarina of Time: Hookshot / Longshot: R2 now has two distinct resistance stages. Pulling to the first stop puts Link into aiming mode; pulling past it fires the Hookshot with a quick kickback sequence on the trigger designed to feel like launching a grapple chain. Bow & Slingshot: Drawing now builds progressive tension on R2 (similar to Ghost of Tsushima) with a light snap when you release. If you run out of arrows or Deku Seeds, R2 goes completely slack to let you know you're empty (like Horizon",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y67hgh/renhdrum_060_is_out_contextual_dualsense_adaptive/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-11-26T17:57:15Z",
