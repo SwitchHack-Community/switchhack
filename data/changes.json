@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-17T07:44:08Z",
+  "updatedAt": "2026-12-17T19:58:28Z",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "type": "project",
+      "title": "Kanso v0.2.32",
+      "diff": "Latest release v0.2.31 → v0.2.32.",
+      "touches": [
+        {
+          "label": "Kanso",
+          "href": "/projects/kanso/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "kanso-release",
+          "tier": 0,
+          "name": "Kanso releases",
+          "url": "https://github.com/v0lumehi/kanso/releases",
+          "kind": "release",
+          "observedOn": "2026-12-15"
+        }
+      ],
+      "eventId": "kanso:8"
+    },
     {
       "date": "2026-12-17",
       "type": "project",
@@ -1724,9 +1747,9 @@
       "upstream": true
     },
     "kanso": {
-      "version": "v0.2.31",
-      "publishedOn": "2026-12-16",
-      "seq": 7,
+      "version": "v0.2.32",
+      "publishedOn": "2026-12-17",
+      "seq": 8,
       "upstream": true
     },
     "n-launcher": {
