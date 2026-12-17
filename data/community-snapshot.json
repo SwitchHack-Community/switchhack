@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T07:13:15Z",
-  "collectedAt": "2026-12-17T07:05:01Z",
+  "updatedAt": "2026-12-17T07:43:14Z",
+  "collectedAt": "2026-12-17T07:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 993
+      "posts": 991
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-17T07:17:15Z",
+    "from": "2026-11-17T08:26:57Z",
     "to": "2026-12-17T05:51:41Z",
-    "posts": 2079
+    "posts": 2077
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2079,
+    "posts": 2077,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T05:51:41Z",
       "score": 0,
-      "comments": 3,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymuwwm/por_qué_la_switch_oled_sigue_siendo_inhackeable/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T05:31:24Z",
-      "score": 1,
-      "comments": 4,
+      "score": 0,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -79,7 +79,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T03:56:10Z",
       "score": 0,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -330,7 +330,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 5,
+      "score": 6,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -10827,7 +10827,20 @@
       "createdAt": "2026-12-04T04:14:25Z",
       "score": 0,
       "comments": 28,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 15,
+          "body": "You don't run ports in Lichii. Lichii is an emulator and it runs ROMs."
+        },
+        {
+          "score": 7,
+          "body": "Why is this down voted aren't you right"
+        },
+        {
+          "score": 7,
+          "body": "Who knows. This guy is way ouy of his depth though."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -13325,7 +13338,20 @@
       "createdAt": "2026-12-01T21:30:42Z",
       "score": 27,
       "comments": 49,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 38,
+          "body": "No, there is no technical reason. People have only dumped exclusives for the Switch 2. Since both those games can be played on Switch 1 emulators and recomps, there has been no desire to dump them"
+        },
+        {
+          "score": 16,
+          "body": "There's no reason to. You can install hd texture packs for both recomps and it will look much better than the ns2 version. Also mod compatibility, ton of gameplay mods for replay value."
+        },
+        {
+          "score": 15,
+          "body": "Not true, the Xenoblade Switch 2 editions got dumped."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -19903,13 +19929,26 @@
       "title": "RenHDrum 0.6.0 is out: Contextual DualSense adaptive triggers for Longshot (Zelda OoT) + experimental Switch 2 Pro HD rumble",
       "authorHash": "0dd1c6c4a5fa6f72",
       "externalUrl": null,
-      "body": "",
+      "body": "In case you haven't seen my posts before, I make RenHDrum, an open-source HD rumble core for PC ports and emulators. RenHDrum 0.6.0 is out now. Here is what's new in this update: Contextual DualSense Adaptive Triggers in Longshot (Zelda: OoT) In v0.5.0, I upgraded DualSense HD haptics by pairing the two grip voice coils with the controller's built-in speaker for sharper, more varied textures, along with trigger vibration on L2/R2. That three-part setup (grips + speaker + triggers) is the same combination PS5 first-party games use to get that extra layer of detail. This update focuses on the adaptive triggers themselves. I took familiar trigger patterns from PS5 games and brought them into Ocarina of Time: Hookshot / Longshot: R2 now has two distinct resistance stages. Pulling to the first stop puts Link into aiming mode; pulling past it fires the Hookshot with a quick kickback sequence on the trigger designed to feel like launching a grapple chain. Bow & Slingshot: Drawing now builds progressive tension on R2 (similar to Ghost of Tsushima) with a light snap when you release. If you run out of arrows or Deku Seeds, R2 goes completely slack to let you know you're empty (like Horizon",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y67hgh/renhdrum_060_is_out_contextual_dualsense_adaptive/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-11-26T17:57:15Z",
       "score": 71,
       "comments": 31,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 6,
+          "body": "i love these type of details, good work!"
+        },
+        {
+          "score": 6,
+          "body": "Not yet, I've only sent it to Hckrman101 to take a look. He'll decide which ones to integrate."
+        },
+        {
+          "score": 5,
+          "body": "Tks Bro"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -21622,13 +21661,26 @@
       "title": "Does anyone have the Mario Kart World 1.9.0 nup rom file or a link to it?",
       "authorHash": "cf1f5769fcf85633",
       "externalUrl": null,
-      "body": "",
+      "body": "Does anyone have the Mario Kart World 1.9.0 nup rom file. I was just wondering because now to pc dump is pointless without this update.",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5c8vx/does_anyone_have_the_mario_kart_world_190_nup_rom/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-11-25T16:49:10Z",
       "score": 28,
       "comments": 76,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 34,
+          "body": "No, it can't be dumped until a new exploit is found"
+        },
+        {
+          "score": 17,
+          "body": "Incorrect. It can be dumped. Pre-reqs:Switch A: Spare Switch 2 on 23.5.0.Switch B: Jailbroken Switch 2 on 23.0.1 with access to KaiHENGame with desirable update How to:Switch A: Open the game and update the game title, e.g. OoT to 1.1.2Switch B: Install local-update-tool.nro from: https://github.com/AlexTech01/local-update-toolSwitch B: Launch LUT and create a room.Switch A: Highlight the game, press (+) --> Software Update --> Match Version With Local UsersSwitch A: Join the room created by Swi"
+        },
+        {
+          "score": 15,
+          "body": "aHR0cHM6Ly9nb2ZpbGUuaW8vZC9rRmpRZ1N6cg=="
+        }
+      ],
       "depth": "full"
     },
     {
@@ -28102,7 +28154,20 @@
       "createdAt": "2026-11-21T09:40:02Z",
       "score": 0,
       "comments": 74,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 11,
+          "body": "It's easy, you jailbreak a Switch 2 and dump the game files from your legally purchased copy!"
+        },
+        {
+          "score": 9,
+          "body": "you buy the game of course"
+        },
+        {
+          "score": 9,
+          "body": "babys first piracy :,("
+        }
+      ],
       "depth": "full"
     },
     {
@@ -31565,34 +31630,6 @@
       "createdAt": "2026-11-17T08:26:57Z",
       "score": 18,
       "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xye9r2",
-      "title": "Accidently went online to try to set the DNS, but was too late",
-      "authorHash": "c4f02409971d2a45",
-      "externalUrl": null,
-      "body": "Hey Guys. if i was to accidently go online and changed the DNS. then tried the Civ 7. it now pops up with the supernag to only update but doesnt give me the option to Start Software. Does that mean.. i cannot start again even if i reformated my switch?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xye9r2/accidently_went_online_to_try_to_set_the_dns_but/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T07:32:21Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xye13h",
-      "title": "Why can't something like PS5's NanoDNS be built/ported to the Switch 2?",
-      "authorHash": "e0d1573790bbada4",
-      "externalUrl": null,
-      "body": "I've been wondering why something like NanoDNS on the PS5 hasn't been developed or ported over to the Switch 2. For those unfamiliar, the idea would be to block Nintendo's servers at the DNS/network level, ideally blocking all communication with Nintendo's servers and preventing system update nagging, update prompts, telemetry, etc., without breaking local functionality or anything that doesn't actually need Nintendo's servers. Is there a technical reason this would be particularly difficult on the Switch 2 compared to the PS5? For example, does the Switch 2 handle DNS differently? I know you can block individual domains through a custom DNS or router-level firewall, but I'm wondering whether a NanoDNS-style solution could be developed specifically for the Switch 2. Would be interested to hear from anyone who understands the Switch 2's networking architecture or has looked into this. Seems like it would be a pretty useful tool for people who want to keep their console offline from Nintendo while still retaining local functionality or even access to the Homebrew stores.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xye13h/why_cant_something_like_ps5s_nanodns_be/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T07:17:15Z",
-      "score": 0,
-      "comments": 10,
       "topReplies": [],
       "depth": "full"
     }
