@@ -107,6 +107,19 @@
       ]
     },
     {
+      "id": "final fantasy vii remake intergrade",
+      "slug": null,
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "attempts": [
+        "https://lichii.zortos.me/games/final-fantasy-vii-remake-intergrade-5310669"
+      ],
+      "pc": "unknown",
+      "console": "unverified",
+      "conflict": false,
+      "pcSource": null,
+      "consoleSources": []
+    },
+    {
       "id": "fire emblem fortune s weave",
       "slug": "fire-emblem-fortunes-weave",
       "name": "Fire Emblem: Fortune's Weave",
@@ -840,8 +853,8 @@
     }
   ],
   "attention": {
-    "titles": 38,
-    "reports": 976,
+    "titles": 39,
+    "reports": 977,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
       "count": 569,
@@ -854,7 +867,7 @@
     {
       "id": "pc",
       "title": "On PC",
-      "points": 40.773809523809526,
+      "points": 40.69767441860465,
       "parts": [
         {
           "id": "setup",
@@ -907,13 +920,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.2619047619047619,
+              "credit": 0.2558139534883721,
               "demonstrated": 11,
-              "attempted": 42,
+              "attempted": 43,
               "eligible": true
             }
           ],
-          "points": 15.773809523809524,
+          "points": 15.697674418604652,
           "weight": 25
         },
         {
@@ -1049,6 +1062,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-17T21:42:28Z",
+      "version": 2,
+      "scores": {
+        "pc": 40.69767441860465,
+        "console": 44.75524475524476
+      },
+      "moves": [
+        {
+          "bar": "pc",
+          "part": "play",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": -0.07613510520487268
+        }
+      ]
+    },
     {
       "at": "2026-12-17T03:36:19Z",
       "version": 2,
