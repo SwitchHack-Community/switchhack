@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:33:21Z",
+  "updatedAt": "2026-12-17T13:38:19Z",
   "collectedAt": "2026-12-17T11:35:05Z",
   "subreddits": [
     {
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 985
+      "posts": 982
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-17T13:03:44Z",
+    "from": "2026-11-17T13:42:10Z",
     "to": "2026-12-17T11:04:35Z",
-    "posts": 2071
+    "posts": 2068
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2071,
+    "posts": 2068,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -31505,51 +31505,6 @@
       "comments": 3,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1xyk5av",
-      "title": "How to know if I am super nagged with new Switch without Nintendo account",
-      "authorHash": "bf061f675f8736ce",
-      "externalUrl": null,
-      "body": "Hi everyone, I just bought a brand-new European Switch 2 on firmware 22.5. Before connecting it to Wi-Fi for the very first time, I configured my router and Pi-hole to drop all requests to Nintendo domains, disabled IPv6 completely, and set up a local response returning 200 OK only for ctest. Right now, when I open the eShop, it prompts me to sign in or create a Nintendo Account, and continuing throws error code 2155-8007. Since I don't have any physical games on hand to test whether an update prompt triggers, I wanted to double-check two things: Does this Pi-hole + local ctest + disabled IPv6 setup look solid for blocking telemetry and silent updates? Is reaching the Nintendo Account prompt and getting 2155-8007 enough to confirm the console isn't supernagged? I wanted to clarify it since I think the majority have a Nintendo account and my case might be different",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyk5av/how_to_know_if_i_am_super_nagged_with_new_switch/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T13:14:42Z",
-      "score": 2,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyk1c6",
-      "title": "Can someone guide me?",
-      "authorHash": "0e7c1e4e38bfe821",
-      "externalUrl": null,
-      "body": "I have smile Basic bought and installed, on version 13.0.1. What should I do next? Is there any guide or someone who has a YouTube channel or website? The steps for me are a little difficult when I read them on my own.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyk1c6/can_someone_guide_me/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T13:09:39Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyjwvi",
-      "title": "YouTube on Switch2!",
-      "authorHash": "eae5bd535bcd0885",
-      "sourceLinks": [
-        "https://github.com/Sank-kab/KaiTube"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone! I’ve been working on a YouTube client for Switch 2 called KaiTube, and I finally released the first (and second) beta!It’s based on Switch-NewPipe and runs natively through KaiHEN. You can search for videos, watch them in up to 1080p, change playback speed, enable subtitles and use all the usual player controls.You can also import your YouTube cookies to access your personalized home page, subscriptions and watch history. It’s a bit annoying to set up, but I’ve included a guide on GitHub.I’ve been testing it on my own Switch 2 and it’s working pretty well so far. There might still be some bugs, though, since this is beta.If anyone wants to try it out, here’s the GitHub Repo.Big thanks to the Switch-NewPipe developers and the ouncebrew team for making this possible!Let me know what you think or if you run into any issues. Feedback would be really helpful!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyjwvi/youtube_on_switch2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T13:03:44Z",
-      "score": 28,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
