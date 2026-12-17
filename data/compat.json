@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:22:47Z",
+  "updatedAt": "2026-12-17T03:37:55Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -603,12 +603,12 @@
       "source": "n-launcher"
     },
     {
-      "title": "The Legend of Zelda: Ocarina of Time",
+      "title": "The Legend of Zelda: Ocarina of Time 1.1.1",
       "lane": "switch2",
       "format": "",
-      "status": "Plays. HDR confirmed by the tester. Humming works with the console's microphone. One soft lock was seen in a 14-minute run (Hyrule Castle, after Impa left); after reloading it was fine. With the memory table from before 2026-12-15 the game closed a few seconds after the Weird Egg hatched at Hyrule Castle; the table now has a larger texture pool and the hatch passes (run prepare.py again).",
+      "status": "Plays. HDR, humming and the Weird Egg hatch worked on console. The updated profile makes more room for assets. Heavy areas can still run short of memory.",
       "version": "",
-      "notes": "memory table, texhalf, nowait, mic, nofit, noheaps",
+      "notes": "memory table, texhalf, lend, nowait, mic, nofit, noheaps",
       "state": "yes",
       "source": "nx2-over-civ7"
     },

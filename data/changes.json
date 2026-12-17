@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-16T22:45:56Z",
+  "updatedAt": "2026-12-17T03:38:18Z",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "type": "game",
+      "title": "Xenoblade Chronicles 2 PC lane is now unknown",
+      "diff": "Lichii lists Unplayable from 15 player reports. The median rating is Runs. Compatibility is still unconfirmed.",
+      "touches": [
+        {
+          "label": "Xenoblade Chronicles 2",
+          "href": "/games/xenoblade-chronicles-2/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-xenoblade-chronicles-2",
+          "name": "Lichii community results",
+          "tier": 2,
+          "kind": "report",
+          "url": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288",
+          "observedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "type": "physical",
+      "title": "1 physical release added",
+      "diff": "The physical index now covers 238 titles.",
+      "touches": [
+        {
+          "label": "Physical",
+          "href": "/physical/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendoeverything-keycard",
+          "tier": 1,
+          "name": "Nintendo Life key-card list",
+          "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-game-key-card-release",
+          "kind": "news",
+          "observedOn": "2026-12-17"
+        }
+      ],
+      "eventId": "physical:2026-12-17:mega-man-dual-override"
+    },
     {
       "date": "2026-12-16",
       "type": "project",
@@ -2034,8 +2079,7 @@
         {
           "slug": "xenoblade-chronicles-2",
           "pcLane": {
-            "state": "ingame",
-            "source": "lichii-xenoblade-chronicles-2"
+            "state": "unknown"
           },
           "switchLane": {
             "state": "unverified"
@@ -3048,6 +3092,9 @@
         },
         {
           "slug": "marvels-guardians-of-the-galaxy-encore-edition"
+        },
+        {
+          "slug": "mega-man-dual-override"
         },
         {
           "slug": "metal-gear-solid-master-collection-vol-2"
