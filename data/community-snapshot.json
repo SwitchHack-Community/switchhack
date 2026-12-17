@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T01:05:04Z",
-  "collectedAt": "2026-12-17T01:05:04Z",
+  "updatedAt": "2026-12-17T01:35:04Z",
+  "collectedAt": "2026-12-17T01:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T01:05:06.778Z",
+      "checkedAt": "2026-12-17T01:35:06.123Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-17T00:35:07.977Z",
       "lastOlderAt": "2026-12-16T19:41:25.101Z",
       "lastReconciledAt": "2026-12-16T19:41:25.101Z",
-      "posts": 1000
+      "posts": 998
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T01:05:07.378Z",
+      "checkedAt": "2026-12-17T01:35:07.008Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T01:05:08.287Z",
+      "checkedAt": "2026-12-17T01:35:07.851Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T00:05:12.195Z",
       "lastOlderAt": "2026-12-16T19:42:42.735Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-17T01:10:41Z",
-    "to": "2026-12-17T01:00:11Z",
-    "posts": 2086
+    "from": "2026-11-17T01:36:33Z",
+    "to": "2026-12-17T01:24:45Z",
+    "posts": 2084
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2086,
+    "posts": 2084,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymqb6h",
+      "title": "Any way to update fortune's weave without updating switch?",
+      "authorHash": "dcca564f4cd3fa20",
+      "externalUrl": null,
+      "body": "Currently have my switch 2 offline for future hacking. Is there any way to get the fortune's weave update/dlc without getting forced to update? Or do I just have to wait?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymqb6h/any_way_to_update_fortunes_weave_without_updating/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T01:24:45Z",
+      "score": 1,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ymptlc",
       "title": "Switch 1 save file on switch 2 edition games?",
@@ -85,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymoekh/i_bypassed_the_ldn_restrictions_using_guest_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:55:32Z",
-      "score": 4,
-      "comments": 4,
+      "score": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -31041,51 +31055,6 @@
       "createdAt": "2026-11-17T01:36:33Z",
       "score": 0,
       "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy7673",
-      "title": "Wiicompiled-Switch2: Update for kaiHEN support",
-      "authorHash": "b9f1aa268142f941",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy7673/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T01:16:35Z",
-      "score": 63,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy72jg",
-      "title": "Question about Supernag",
-      "authorHash": "56e62284d93cc196",
-      "externalUrl": null,
-      "body": "Edit: my question is actually referring to “blacklist update” I have a question about Supernag that maybe someone on here has an answer to? I have 23.0.1 with smile basic. I did not disable WiFi and go into airplane mode, I just turned off auto updates thinking that would be enough. Ofc I got the supernag… the question I have is this: Has the underlining exploit been patched? Meaning should I just go about updating the switch at this point? If no? What would some potential fixes to Supernag be in the future? Would it be like trying to find another hack to clear Supernag to re-enable the smile basic entry point? Or would it mean finding a whole new entry point that hasn’t been nagged yet? I know there is a lot of information about how to not get super nagged but not much info that I can find about what someone with the Supernag should do and if there is any hope for a potential fixes?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy72jg/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T01:11:41Z",
-      "score": 4,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy71rk",
-      "title": "Sphaira has been ported to Switch 2 for kaiHEN, with reduced functionality.",
-      "authorHash": "3c53ec0b5ba6e311",
-      "sourceLinks": [
-        "https://github.com/NaGaa95/sphaira"
-      ],
-      "externalUrl": "https://github.com/NaGaa95/sphaira",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy71rk/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T01:10:41Z",
-      "score": 42,
-      "comments": 33,
       "topReplies": [],
       "depth": "full"
     }
