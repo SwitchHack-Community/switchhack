@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-17T11:43:15Z",
+  "updatedAt": "2026-12-17T12:33:21Z",
   "collectedAt": "2026-12-17T11:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 989
+      "posts": 985
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 972
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 114
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-17T11:59:00Z",
+    "from": "2026-11-17T13:03:44Z",
     "to": "2026-12-17T11:04:35Z",
-    "posts": 2075
+    "posts": 2071
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2075,
+    "posts": 2071,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -31548,62 +31548,6 @@
       "createdAt": "2026-11-17T13:03:44Z",
       "score": 28,
       "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyiy4z",
-      "title": "Made a homebrew app to dump and restore my games, updates and saves",
-      "authorHash": "d23ec30311fbbd65",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyiy4z/made_a_homebrew_app_to_dump_and_restore_my_games/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T12:15:58Z",
-      "score": 247,
-      "comments": 73,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyit90",
-      "title": "I made Hyrule Tracker, a free open-source companion for the Ocarina of Time remake that reads your save and tracks your 100% run (think Zelda Notes, on PC)",
-      "authorHash": "e33209a9e2956675",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyit90/i_made_hyrule_tracker_a_free_opensource_companion/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T12:08:51Z",
-      "score": 21,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyimbe",
-      "title": "IPTV Player IN JAILBROKEN SWITCH 2",
-      "authorHash": "e01af6d1c8d758d6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyimbe/iptv_player_in_jailbroken_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T11:59:53Z",
-      "score": 60,
-      "comments": 19,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyilr2",
-      "title": "How Civ7 owners on fw older than 23.0.1 feel right now 🥲",
-      "authorHash": "16c7ec3549ae737a",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyilr2/how_civ7_owners_on_fw_older_than_2301_feel_right/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T11:59:00Z",
-      "score": 93,
-      "comments": 65,
       "topReplies": [],
       "depth": "full"
     }
