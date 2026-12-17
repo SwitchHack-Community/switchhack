@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-17T00:35:05Z",
-  "collectedAt": "2026-12-17T00:35:05Z",
+  "updatedAt": "2026-12-17T01:05:04Z",
+  "collectedAt": "2026-12-17T01:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-17T00:35:07.977Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-17T01:05:06.778Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-17T00:35:07.977Z",
       "lastOlderAt": "2026-12-16T19:41:25.101Z",
       "lastReconciledAt": "2026-12-16T19:41:25.101Z",
-      "posts": 1001
+      "posts": 1000
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T00:35:13.145Z",
+      "checkedAt": "2026-12-17T01:05:07.378Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T00:35:13.979Z",
+      "checkedAt": "2026-12-17T01:05:08.287Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T00:05:12.195Z",
       "lastOlderAt": "2026-12-16T19:42:42.735Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-17T00:55:25Z",
-    "to": "2026-12-16T23:55:32Z",
-    "posts": 2087
+    "from": "2026-11-17T01:10:41Z",
+    "to": "2026-12-17T01:00:11Z",
+    "posts": 2086
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2087,
+    "posts": 2086,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymptlc",
+      "title": "Switch 1 save file on switch 2 edition games?",
+      "authorHash": "ee1fdfdea24d63f3",
+      "externalUrl": null,
+      "body": "So I've got a modded switch 1 with Kirby Forgotten World save in it, I'm soon gonna try Civ mod on switch 2 and then getting the Kirby Switch 2 Edition of this game with the expansion. The question is, I know we can now transfer saves, but my save being the switch 1 version of it, would it still be compatible with the switch 2 'upgraded' version?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymptlc/switch_1_save_file_on_switch_2_edition_games/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T01:00:11Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ymoekh",
       "title": "I bypassed the LDN restrictions using Guest Game, enabling local multiplayer with my retail console",
@@ -71,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymoekh/i_bypassed_the_ldn_restrictions_using_guest_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:55:32Z",
-      "score": 3,
-      "comments": 1,
+      "score": 4,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -273,7 +287,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -597,8 +611,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 3,
-      "comments": 1,
+      "score": 2,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -1029,6 +1043,9 @@
       "id": "1yknlx1",
       "title": "GitHub - Belopode/bedROPldn: LDN host for bedROP exploit",
       "authorHash": "66b7554ff2851a55",
+      "sourceLinks": [
+        "https://github.com/Belopode/bedROPldn"
+      ],
       "externalUrl": "https://github.com/Belopode/bedROPldn",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yknlx1/github_belopodebedropldn_ldn_host_for_bedrop/",
@@ -1315,6 +1332,9 @@
       "id": "1yk8c8i",
       "title": "Hukoyen: What's your thoughts on this ?",
       "authorHash": "c34075229fee0e6c",
+      "sourceLinks": [
+        "https://github.com/SiteRegionTRfreeServer/HUKOYEN"
+      ],
       "externalUrl": "https://github.com/SiteRegionTRfreeServer/HUKOYEN",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yk8c8i/",
@@ -1556,6 +1576,9 @@
       "id": "1yjuc1j",
       "title": "Orre Launcher Port for Switch (Pokemon Colosseum & XD)",
       "authorHash": "6f91977add6940b3",
+      "sourceLinks": [
+        "https://github.com/Gabantax/orre-launcher-nx"
+      ],
       "externalUrl": "https://github.com/Gabantax/orre-launcher-nx",
       "body": "",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yjuc1j/orre_launcher_port_for_switch_pokemon_colosseum_xd/",
@@ -2373,6 +2396,9 @@
       "id": "1yifuwb",
       "title": "Release v1.0.6 · DevX-Cipher/7zip-plugin",
       "authorHash": "856f41b74559882c",
+      "sourceLinks": [
+        "https://github.com/DevX-Cipher/7zip-plugin"
+      ],
       "externalUrl": "https://github.com/DevX-Cipher/7zip-plugin",
       "body": "",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yifuwb/release_v106_devxcipher7zipplugin/",
@@ -2466,6 +2492,9 @@
       "id": "1yi8n16",
       "title": "Mission Control v0.16.2 released (23.6.0 support)",
       "authorHash": "74100d060665bbc7",
+      "sourceLinks": [
+        "https://github.com/ndeadly/MissionControl"
+      ],
       "externalUrl": "https://github.com/ndeadly/MissionControl",
       "body": "",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yi8n16/mission_control_v0162_released_2360_support/",
@@ -2926,6 +2955,9 @@
       "id": "1yhiwv9",
       "title": "Shinygati/Seedsow-Save-Updater: A Seedsow Save Updater for the Switch 2.",
       "authorHash": "4494369a994d9cb7",
+      "sourceLinks": [
+        "https://github.com/Shinygati/Seedsow-Save-Updater"
+      ],
       "externalUrl": "https://github.com/Shinygati/Seedsow-Save-Updater",
       "body": "I will try, similar to seedsow installer from NRO switch 2 app",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhiwv9/",
@@ -2953,6 +2985,9 @@
       "id": "1yhid92",
       "title": "Release: Pikmin 4 60 fps patch + movement fixes",
       "authorHash": "10830c8226757fc7",
+      "sourceLinks": [
+        "https://github.com/Cristonimus/pikmin4-fps-switch2"
+      ],
       "externalUrl": "https://github.com/Cristonimus/pikmin4-fps-switch2",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhid92/",
@@ -6637,6 +6672,9 @@
       "id": "1yf4iza",
       "title": "[Release] BeatBanger-NX, homebrew port/remake of beat banger for NSW",
       "authorHash": "29795db9c37c5799",
+      "sourceLinks": [
+        "https://github.com/Bizzerowasnotavailable/beatbanger-nx"
+      ],
       "externalUrl": "https://github.com/Bizzerowasnotavailable/beatbanger-nx",
       "body": "",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yf4iza/",
@@ -7201,6 +7239,9 @@
       "id": "1yeq62l",
       "title": "KaiMods",
       "authorHash": null,
+      "sourceLinks": [
+        "https://github.com/jasdhfafdsf-web/KaiMods"
+      ],
       "externalUrl": "https://github.com/jasdhfafdsf-web/KaiMods",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yeq62l/",
@@ -8849,6 +8890,9 @@
       "id": "1ydj1s5",
       "title": "Seed7 payload from switch 1",
       "authorHash": "4494369a994d9cb7",
+      "sourceLinks": [
+        "https://github.com/Herbrax/Seed7"
+      ],
       "externalUrl": "https://github.com/Herbrax/Seed7",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ydj1s5/",
@@ -9512,6 +9556,9 @@
       "id": "1ycyuw3",
       "title": "KaiJisho 1.0: an offline Japanese dictionary for Switch 2 homebrew, with handwriting, JLPT levels and Anki export",
       "authorHash": "92cc42f728611163",
+      "sourceLinks": [
+        "https://github.com/mizuiroame/kaijisho"
+      ],
       "externalUrl": "https://github.com/mizuiroame/kaijisho",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ycyuw3/",
@@ -9899,6 +9946,9 @@
       "id": "1ycrj24",
       "title": "KaiCanvas 1.0: notes and drawing for Switch 2 homebrew, with brushes, layers, pixel art and PDF export",
       "authorHash": "92cc42f728611163",
+      "sourceLinks": [
+        "https://github.com/mizuiroame/kaicanvas"
+      ],
       "externalUrl": "https://github.com/mizuiroame/kaicanvas",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ycrj24/",
@@ -10625,6 +10675,9 @@
       "id": "1yc6dcy",
       "title": "KaiPhotos 1.0: a photo viewer for Switch 2 homebrew (SD card, console captures, SMB/WebDAV/Nextcloud)",
       "authorHash": "92cc42f728611163",
+      "sourceLinks": [
+        "https://github.com/mizuiroame/kaiphotos"
+      ],
       "externalUrl": "https://github.com/mizuiroame/kaiphotos",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yc6dcy/",
@@ -11988,6 +12041,9 @@
       "id": "1yb1g2e",
       "title": "ounce-mpt: small NRO to upload files to console SD card via USB using MTP protocol",
       "authorHash": "7cee9250d98403f4",
+      "sourceLinks": [
+        "https://github.com/asuasu/ounce-mtp"
+      ],
       "externalUrl": "https://github.com/asuasu/ounce-mtp",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yb1g2e/",
@@ -12534,6 +12590,9 @@
       "id": "1yam5hf",
       "title": "S2 Loader - Play Your Own Backups (NUP, NSP and XCI)",
       "authorHash": "d23ec30311fbbd65",
+      "sourceLinks": [
+        "https://github.com/flex36ty/S2-Loader"
+      ],
       "externalUrl": "https://github.com/flex36ty/S2-Loader",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yam5hf/",
@@ -16213,6 +16272,9 @@
       "id": "1y87w62",
       "title": "KaiCards: study your Anki decks on Switch 2 homebrew (FSRS, furigana, cloze, pictures and sounds)",
       "authorHash": "92cc42f728611163",
+      "sourceLinks": [
+        "https://github.com/mizuiroame/kaicards"
+      ],
       "externalUrl": "https://github.com/mizuiroame/kaicards",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y87w62/",
@@ -16968,6 +17030,9 @@
       "id": "1y7r4jk",
       "title": "Full LayeredFS support for KaiHEN, and memory editing for game processes",
       "authorHash": "a421e3c060dd7e04",
+      "sourceLinks": [
+        "https://github.com/ouncebrew/kaihen"
+      ],
       "externalUrl": "https://github.com/ouncebrew/kaihen",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y7r4jk/",
@@ -20020,6 +20085,9 @@
       "id": "1y5sqyj",
       "title": "Are these project going somewhere or what?",
       "authorHash": "ed0feb38324413d5",
+      "sourceLinks": [
+        "https://github.com/buberlo/switch2-web-games"
+      ],
       "externalUrl": "https://github.com/buberlo/switch2-web-games",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y5sqyj/",
@@ -20566,6 +20634,9 @@
       "id": "1y5ji9s",
       "title": "cheeky-nands: my homebrew to dump an encrypted nand copy",
       "authorHash": "1e60583233cef3ba",
+      "sourceLinks": [
+        "https://github.com/s8n/cheeky-nands"
+      ],
       "externalUrl": "https://github.com/s8n/cheeky-nands",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y5ji9s/",
@@ -21560,6 +21631,9 @@
       "id": "1y4yl1o",
       "title": "KaiReader: a book and comic reader for Switch 2 homebrew (EPUB, PDF, CBZ/CBR, network folders, Calibre-Web/Kavita/Komga)",
       "authorHash": "92cc42f728611163",
+      "sourceLinks": [
+        "https://github.com/mizuiroame/kaireader"
+      ],
       "externalUrl": "https://github.com/mizuiroame/kaireader",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y4yl1o/",
@@ -22806,6 +22880,9 @@
       "id": "1y46tch",
       "title": "Bomb Flower OOT remake save editor and creator",
       "authorHash": "26e122ae9dc66de8",
+      "sourceLinks": [
+        "https://github.com/dazemc/bomb-flower"
+      ],
       "externalUrl": "https://github.com/dazemc/bomb-flower",
       "body": "",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y46tch/",
@@ -23128,6 +23205,9 @@
       "id": "1y3z9l1",
       "title": "Has anyone tried this? Does it actually work or just a virus?",
       "authorHash": "44e41427d85d5b83",
+      "sourceLinks": [
+        "https://github.com/fernando-granco/switch2-ethernet-offline"
+      ],
       "externalUrl": "https://github.com/fernando-granco/switch2-ethernet-offline",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y3z9l1/",
@@ -23688,6 +23768,9 @@
       "id": "1y3nr01",
       "title": "KaiVideo 1.15: Emby and Plex, downloads, network folders, IPTV and Stremio addons",
       "authorHash": "92cc42f728611163",
+      "sourceLinks": [
+        "https://github.com/mizuiroame/kaivideo"
+      ],
       "externalUrl": "https://github.com/mizuiroame/kaivideo",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y3nr01/",
@@ -24542,6 +24625,9 @@
       "id": "1y36j58",
       "title": "SwitchNetBridge",
       "authorHash": "2180bc013b450cf6",
+      "sourceLinks": [
+        "https://github.com/MacleodTW/SwitchNetBridge"
+      ],
       "externalUrl": "https://github.com/MacleodTW/SwitchNetBridge",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y36j58/",
@@ -27188,6 +27274,9 @@
       "id": "1y1z1km",
       "title": "OunceCord - Discord client for Switch 2",
       "authorHash": "4d24e0d036a59ba5",
+      "sourceLinks": [
+        "https://github.com/nyathea/OunceCord"
+      ],
       "externalUrl": "https://github.com/nyathea/OunceCord",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y1z1km/",
@@ -27748,6 +27837,9 @@
       "id": "1y1kozn",
       "title": "[Tool] Pokopia Editor RSH – Resident, Spawn & Habitat Editor | Windows Preview Release",
       "authorHash": "14b93fd59f4df74c",
+      "sourceLinks": [
+        "https://github.com/Nymphikarosalpha/Pokopia-Editor-RSH"
+      ],
       "externalUrl": "https://github.com/Nymphikarosalpha/Pokopia-Editor-RSH",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y1kozn/",
@@ -28756,6 +28848,9 @@
       "id": "1y0cvsf",
       "title": "KaiVideo 1.6 is out. HEVC support and Jellyfin, for Switch 2 (kaiHEN)",
       "authorHash": "222e451b083aed0d",
+      "sourceLinks": [
+        "https://github.com/mizuiroame/kaivideo"
+      ],
       "externalUrl": "https://github.com/mizuiroame/kaivideo",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y0cvsf/",
@@ -29008,6 +29103,9 @@
       "id": "1y045cu",
       "title": "Release: Punktfunk: switch2 client porting for local streaming",
       "authorHash": "1837b6c619e4e495",
+      "sourceLinks": [
+        "https://github.com/d0vere/punktfunk-client-switch2"
+      ],
       "externalUrl": "https://github.com/d0vere/punktfunk-client-switch2",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1y045cu/",
@@ -29176,6 +29274,9 @@
       "id": "1xzvwl3",
       "title": "Release: Game Vault - Backup and Restore Your Owned Games / Updates and Saves",
       "authorHash": "d23ec30311fbbd65",
+      "sourceLinks": [
+        "https://github.com/flex36ty/switch2-gamevault"
+      ],
       "externalUrl": "https://github.com/flex36ty/switch2-gamevault",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xzvwl3/",
@@ -29204,6 +29305,9 @@
       "id": "1xztepy",
       "title": "Moonlight with built in tailscane VPN",
       "authorHash": "1044555b28412943",
+      "sourceLinks": [
+        "https://github.com/davidkalil10/super-moonlight-nx2"
+      ],
       "externalUrl": "https://github.com/davidkalil10/super-moonlight-nx2",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xztepy/",
@@ -29414,6 +29518,9 @@
       "id": "1xznxbx",
       "title": "Workaround the super nag for those who want a 90dns alternative",
       "authorHash": "ba66b684bd509d20",
+      "sourceLinks": [
+        "https://github.com/bibidibabidiboou/NaviGuard"
+      ],
       "externalUrl": "https://github.com/bibidibabidiboou/NaviGuard",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xznxbx/",
@@ -30128,6 +30235,9 @@
       "id": "1xz2zms",
       "title": "Release: blacklist-tool. Regain access to blacklisted titles via Seedsow Lullaby",
       "authorHash": "3c53ec0b5ba6e311",
+      "sourceLinks": [
+        "https://github.com/s8n/blacklist-tool"
+      ],
       "externalUrl": "https://github.com/s8n/blacklist-tool",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xz2zms/",
@@ -30212,6 +30322,9 @@
       "id": "1xyywox",
       "title": "Release: Brewstore 1.0 - Homebrew Store",
       "authorHash": "ebf0acd6c864ba63",
+      "sourceLinks": [
+        "https://github.com/HerXayah/brewstore"
+      ],
       "externalUrl": "https://github.com/HerXayah/brewstore",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xyywox/",
@@ -30366,6 +30479,9 @@
       "id": "1xyugsd",
       "title": "blacklist-tool: homebrew to view and edit the game blacklist",
       "authorHash": "1e60583233cef3ba",
+      "sourceLinks": [
+        "https://github.com/s8n/blacklist-tool"
+      ],
       "externalUrl": "https://github.com/s8n/blacklist-tool",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xyugsd/",
@@ -30716,6 +30832,9 @@
       "id": "1xyhllj",
       "title": "found a new neat thing, this time for linux, standalone civswitch save implanter that launches kaihen",
       "authorHash": "5dabb959299168c3",
+      "sourceLinks": [
+        "https://github.com/Simonko-912/CivSwitchFS-kaiHEN"
+      ],
       "externalUrl": "https://github.com/Simonko-912/CivSwitchFS-kaiHEN",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xyhllj/",
@@ -30884,6 +31003,9 @@
       "id": "1xy9ubo",
       "title": "Seedsow FS now public",
       "authorHash": "e8c93147270fa7c3",
+      "sourceLinks": [
+        "https://github.com/Malev0/seedsow-fs-kaihen"
+      ],
       "externalUrl": "https://github.com/Malev0/seedsow-fs-kaihen",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xy9ubo/",
@@ -30954,6 +31076,9 @@
       "id": "1xy71rk",
       "title": "Sphaira has been ported to Switch 2 for kaiHEN, with reduced functionality.",
       "authorHash": "3c53ec0b5ba6e311",
+      "sourceLinks": [
+        "https://github.com/NaGaa95/sphaira"
+      ],
       "externalUrl": "https://github.com/NaGaa95/sphaira",
       "body": "",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1xy71rk/",
@@ -30961,34 +31086,6 @@
       "createdAt": "2026-11-17T01:10:41Z",
       "score": 42,
       "comments": 33,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy6qrf",
-      "title": "I spent €340 Nintendo Switch 2 + €60 Civ7 and I got supernag",
-      "authorHash": "efa62bcd58eab08d",
-      "externalUrl": null,
-      "body": "Don’t be stupid like I did, if you buy a switch 2 don’t go online, really simple. Otherwise you’ll be in a useless situation. I really really hope that someone is working on something to handle this. Currently on 23.0.1 and I still have hope. You can do this guys 😭😭",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy6qrf/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T00:56:50Z",
-      "score": 0,
-      "comments": 23,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy6pnm",
-      "title": "Am I screwed?, Nintendo Switch on 23.5.0",
-      "authorHash": "bd6588130cc266eb",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy6pnm/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T00:55:25Z",
-      "score": 0,
-      "comments": 9,
       "topReplies": [],
       "depth": "full"
     }
