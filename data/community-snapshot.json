@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-17T04:05:04Z",
-  "collectedAt": "2026-12-17T04:05:04Z",
+  "updatedAt": "2026-12-17T04:38:29Z",
+  "collectedAt": "2026-12-17T04:38:29Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-17T04:05:06.052Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-17T04:38:31.712Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-17T04:05:06.052Z",
       "lastOlderAt": "2026-12-17T02:05:06.010Z",
       "lastReconciledAt": "2026-12-16T19:41:25.101Z",
-      "posts": 995
+      "posts": 994
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T04:05:11.023Z",
+      "checkedAt": "2026-12-17T04:38:32.277Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -37,12 +37,12 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-17T04:05:11.848Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2026-12-17T04:38:33.173Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-17T02:05:23.540Z",
+      "lastRecentAt": "2026-12-17T04:38:33.173Z",
       "lastOlderAt": "2026-12-17T02:05:23.540Z",
       "lastReconciledAt": "2026-12-16T19:42:42.735Z",
       "posts": 114
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-17T04:08:00Z",
+    "from": "2026-11-17T04:51:25Z",
     "to": "2026-12-17T03:56:10Z",
-    "posts": 2081
+    "posts": 2080
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2081,
+    "posts": 2080,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymt73s/how_easyhard_will_it_be_to_find_exploits_on_newer/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T03:56:10Z",
-      "score": 1,
-      "comments": 3,
+      "score": 0,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -99,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymptlc/switch_1_save_file_on_switch_2_edition_games/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T01:00:11Z",
-      "score": 2,
+      "score": 3,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -768,7 +768,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl3lc2/aliens_vs_predator_2_switch_recomp/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T01:08:43Z",
-      "score": 7,
+      "score": 8,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1307,11 +1307,11 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1380,7 +1380,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yk9ifo/vitasim_nx_v100_a_port_of_the_sims_1_pc_to_the_nsw/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T00:26:19Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1657,7 +1657,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yjuc1j/orre_launcher_port_for_switch_pokemon_colosseum_xd/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-13T12:55:51Z",
-      "score": 2,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -3424,7 +3424,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yh9ni8/got_steamos_arm64_working_on_switch_oled/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T04:13:04Z",
-      "score": 6,
+      "score": 7,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -31276,20 +31276,6 @@
       "createdAt": "2026-11-17T04:51:25Z",
       "score": 7,
       "comments": 32,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyaots",
-      "title": "Chiaki with smile basic exploit",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "Any chance because all I have is smile basic demo. I need to stream ps5 to switch 2.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyaots/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T04:08:00Z",
-      "score": 5,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }
