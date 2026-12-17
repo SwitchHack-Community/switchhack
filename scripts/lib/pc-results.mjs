@@ -86,9 +86,9 @@ export function resolvePc(game, projects, sources, today = todayIso()) {
 
 // Keep the original wiki and manually reviewed rows intact. A withdrawn
 // README claim disappears on the next successful scan, including cold builds.
-export function applyPcResults(doc, projects, sources) {
+export function applyPcResults(doc, projects, sources, today = todayIso()) {
   for (const game of doc.games) {
-    const lane = resolvePc(game, projects.projects, sources);
+    const lane = resolvePc(game, projects.projects, sources, today);
     if (lane !== game.pcLane) {
       game.pcLane = lane;
       game.published = true;

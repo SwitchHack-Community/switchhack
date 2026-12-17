@@ -35,7 +35,11 @@ keys.forEach((key) => key.addEventListener("click", () => choose(key.dataset.fw)
 const fromHash = () => {
   const match = /^#fw=(.+)$/.exec(location.hash);
   if (match && choose(decodeURIComponent(match[1]))) document.getElementById("check").scrollIntoView();
-  /* A link to a folded section, such as /method/#sources, opens it. */
+  // Preserve bookmarks to the former Sources section on Method.
+  if (location.pathname === "/method/" && location.hash === "#sources") {
+    location.replace("/sources/");
+    return;
+  }
   const fold = location.hash && document.getElementById(location.hash.slice(1));
   if (fold instanceof HTMLDetailsElement) fold.open = true;
 };

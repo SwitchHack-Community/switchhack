@@ -24,6 +24,7 @@
     "refresh:art": "node scripts/refresh/all.mjs --only=art",
     "login": "node scripts/login.mjs",
     "cookies:export": "node scripts/export-cookies.mjs",
+    "discord:token": "node scripts/export-discord-token.mjs",
     "audit:sources": "node scripts/audit-sources.mjs",
     "monitor": "node scripts/external-monitor.mjs",
     "inspect:release": "node scripts/inspect-release.mjs",

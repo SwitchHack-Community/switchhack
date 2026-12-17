@@ -1,3 +1,4 @@
+import { validateBenchmark } from "./lib/scene-score.mjs";
 import { applyPcResults } from "./lib/pc-results.mjs";
 import { readFile, access } from "node:fs/promises";
 import { join } from "node:path";
@@ -12,7 +13,7 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "readiness", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse", "meter"];
+const REQUIRED = ["site", "answer", "firmware", "projects", "readiness", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse", "meter", "scene-benchmark", "scene-scores"];
 /* Private research: checked when present, absent on GitHub. Download history starts empty. */
 const OPTIONAL = ["pc-evidence", "community", "gbatemp", "discoveries", "art", "downloads"];
 const data = {};
@@ -703,6 +704,32 @@ try {
     });
   });
   (meter.up || []).forEach((item) => (item.ticks || []).forEach((id) => ids.has(id) || fail(`meter.up "${item.text}": unknown line ${id}`)));
+}
+
+try {
+  const benchmark = data["scene-benchmark"], scores = data["scene-scores"];
+  validateBenchmark(benchmark, new Date().toISOString().slice(0, 10));
+  if (scores.version !== benchmark.version || scores.asOf !== benchmark.asOf ||
+      !scores.rows.length || new Set(scores.rows.map(r => r.id)).size !== scores.rows.length)
+    fail("Scene score snapshot has a different benchmark. Recalculate with --only=scores.");
+  if (scores.bars.map(b => b.id).join(",") !== "pc,console" || !scores.history?.length || scores.history.length > 30)
+    fail("Invalid scene score history or bar IDs");
+  for (const bar of scores.bars) {
+    if (!Number.isFinite(bar.points) || bar.points < 0 || bar.points > 100 ||
+        bar.points !== scores.history[0].scores[bar.id] ||
+        Math.abs(bar.parts.reduce((n, p) => n + p.weight, 0) - 100) > 1e-9 ||
+        Math.abs(bar.parts.reduce((n, p) => n + p.points, 0) - bar.points) > 1e-9)
+      fail("Invalid scene score totals for " + bar.id);
+    for (const part of bar.parts) {
+      const unit = 100 / bar.parts.flatMap(p => p.inputs).length;
+      const earned = part.inputs.reduce((n, i) => n + i.credit * unit, 0);
+      if (!part.inputs.length || part.inputs.some(i => !Number.isFinite(i.credit) || i.credit < 0 || i.credit > 1 ||
+          (i.id !== "breadth" && ![0, 1].includes(i.credit))) || part.weight !== unit * part.inputs.length ||
+          Math.abs(earned - part.points) > 1e-9) fail("Invalid contributions for " + part.id);
+    }
+  }
+} catch (error) {
+  fail("Scene scores: " + error.message);
 }
 
 const counts = {

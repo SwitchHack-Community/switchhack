@@ -62,7 +62,7 @@ const hero = ({ answer, news, pulse, preview, projectsSorted, icons }) => {
       ${pills({ preview })}
       <h1 id="home-h1">Is the Switch&nbsp;2 hacked yet? <em>${esc(LABELS[answer.state] || answer.state)}.</em></h1>
       <p class="lead">${esc(answer.headline)}</p>
-      <p class="upd"><a href="/method/#sources">Sources <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a></p>
+      <p class="upd"><a href="/sources/">Sources <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a></p>
     </div>
     ${heroStory({ news, pulse, projectsSorted, icons })}
   </div>
@@ -76,15 +76,21 @@ const lines = (items) =>
     .map((line) => `<li${line.done ? ' class="on"' : ""}><span>${line.source ? `<a href="${esc(line.source)}">${esc(line.text)}</a>` : esc(line.text)}</span>${line.note ? `<small>${esc(line.note)}</small>` : ""}</li>`)
     .join("")}</ul>`;
 
+const scoreNumber = value => {
+  const [whole, decimal] = String(value).split(".");
+  return decimal == null ? esc(whole) : (whole === "100" ? '<span class="hundred">100</span>' : esc(whole)) +
+    '<span class="fraction">.' + esc(decimal) + '</span>';
+};
+
 const meterBar = (bar) => `<div class="mr">
-  <div class="mh"><h2>${esc(bar.title)}</h2><p class="big"><a href="/method/#bars" aria-label="${esc(bar.title)} progress, ${bar.score} out of 100">${bar.score}<small>/100</small></a></p></div>
+  <div class="mh"><h2>${esc(bar.title)}</h2><p class="big"><a href="/method/#bars" aria-label="${esc(bar.title)} progress, ${bar.score} out of 100">${scoreNumber(bar.score)}<small>/100</small></a></p></div>
   <div class="mb">
     <div class="mt" role="img" aria-label="${esc(bar.title)}: ${bar.score} out of 100"><span style="--v:${bar.score}%"><i></i></span></div>
     <div class="mc${bar.parts.length === 2 ? " two" : ""}">${bar.parts
-      .map((part) => `<div><h3>${esc(part.title)}</h3>${lines(part.lines.filter(line => line.done))}</div>`)
+      .map((part) => `<div><h3>${esc(part.title)}</h3>${lines(part.details ? part.lines : part.lines.filter(line => line.done))}</div>`)
       .join("")}</div>
     <details class="meter-details"><summary>View details</summary>
-      <div class="mc${bar.parts.length === 2 ? " two" : ""}">${bar.parts.map(part => `<div><h3>${esc(part.title)}</h3>${lines(part.lines.filter(line => !line.done && line.id !== "pc-all"))}</div>`).join("")}</div>
+      <div class="mc${bar.parts.length === 2 ? " two" : ""}">${bar.parts.map(part => `<div><h3>${esc(part.title)}</h3>${lines(part.details || part.lines.filter(line => !line.done && line.id !== "pc-all"))}</div>`).join("")}</div>
     </details>
   </div>
 </div>`;

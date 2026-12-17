@@ -107,7 +107,7 @@ export const runDiscoveries = async () => {
 
   for (const post of community.posts || []) {
     if (Date.parse(post.createdAt) < since) continue;
-    harvest(`${post.externalUrl || ""} ${post.title || ""} ${post.body || ""}`, {
+    harvest([post.externalUrl, ...(post.sourceLinks || []), post.title, post.body].join(" "), {
       title: post.title,
       url: post.url,
       where: `r/${post.subreddit || "switch2hacks"}`,

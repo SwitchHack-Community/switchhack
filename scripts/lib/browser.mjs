@@ -117,7 +117,7 @@ export const connect = (wsUrl) =>
     ws.onopen = () => resolve({ ws, send });
   });
 
-const loadCookies = () => {
+export const loadCookies = () => {
   const raw = process.env.S2_COOKIES;
   if (!raw) return [];
   try {

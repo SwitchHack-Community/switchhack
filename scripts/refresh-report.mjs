@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 const title = "[s2-review] Automated refresh status";
 const marker = "<!-- switchhack:refresh-health:v1 -->";
 const steps = new Set(
-  "projects firmware games physical emulation compat pcEvidence community gbatemp gbatempRss discords roomIcons discordMessages discoveries icons pulse pcLane art sources downloads changes".split(
+  "projects firmware games physical emulation compat pcEvidence community gbatemp gbatempRss discords roomIcons discordMessages discoveries icons pulse pcLane art sources downloads changes scores".split(
     " ",
   ),
 );

@@ -1,7 +1,10 @@
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { evaluate, fetchAllInPage, fetchJsonInPage, withTab } from "../lib/browser.mjs";
+import { setTimeout as sleep } from "node:timers/promises";
+import { evaluate } from "../lib/browser.mjs";
+import { readListing, startRedditBrowser } from "../lib/reddit-browser.mjs";
+import { readWindow, WINDOW_DAYS } from "../lib/reddit-window.mjs";
 import { GAME_ALIASES, TRACKED_TOOL_HINTS } from "../lib/aliases.mjs";
 import {
   CACHE_DIR,
@@ -12,22 +15,6 @@ import {
   readJson,
   writeJsonIfChanged,
 } from "../lib/refresh-utils.mjs";
-
-/**
- * r/switch2hacks → data/community.json
- *
- * The subreddit is the densest public source of Switch 2 compatibility reports,
- * but Reddit answers Node's fetch with a bot challenge (HTTP 403) from many
- * networks. This step therefore has three transports, tried in order:
- *
- *   1. OAuth          — needs REDDIT_CLIENT_ID + REDDIT_CLIENT_SECRET in the env.
- *   2. Public JSON    — https://www.reddit.com/r/<sub>/new.json (works on some networks).
- *   3. Capture file   — .cache/reddit/<sub>-posts.json, written from a logged-in
- *                       browser (see `npm run refresh:reddit` docs in README).
- *
- * Whatever the transport, posts accumulate in data/community.json and roll off
- * after WINDOW_DAYS, so one blocked run never blanks the community signal.
- */
 
 /**
  * Which subreddits to read, and how deeply to match each one.
@@ -41,7 +28,6 @@ const SUBREDDITS = [
   { name: "SwitchHacks", depth: "body" },
 ];
 
-const WINDOW_DAYS = 30;
 const MAX_STORED_POSTS = 4000;
 const MAX_SAMPLES = 4;
 const MAX_FEED = 60;
@@ -86,18 +72,30 @@ const normalizePost = (raw, subreddit) => {
   if (!iso) return null;
   const title = String(raw.title || "").replace(/\s+/g, " ").trim();
   if (!title) return null;
-  const permalink = raw.permalink || raw.url || "";
+  const permalink = String(raw.permalink || raw.url || "");
+  const base = pageUrl(id, subName || "switch2hacks");
+  // Short /comments/id/ URLs can return a blank shell, even while the
+  // complete discussion link supplied by this same listing works.
+  const link = permalink.startsWith("/r/") ? "https://www.reddit.com" + permalink : permalink;
+  const discussion = link.toLowerCase().startsWith(base.toLowerCase()) ? link.split(/[?#]/)[0] : base;
+  // Text extraction loses the href of a link labelled "more info".
+  // Keep only public project and forum paths, never query strings.
+  const sourceLinks = [...new Set([raw.url_overridden_by_dest, raw.externalUrl, raw.url,
+    ...(Array.isArray(raw.sourceLinks) ? raw.sourceLinks : [])]
+    .map(url => String(url || "").match(/^https:\/\/(?:www\.)?(?:(?:github|gitlab)\.com\/[\w.-]+\/[\w.-]+|gbatemp\.net\/threads\/(?:[\w-]+\.)?\d+)(?=[/?#]|$)/i)?.[0])
+    .filter(Boolean))].slice(0, 10);
   const author = raw.author ? String(raw.author).replace(/^\/?u\//i, "").trim() || null : null;
   return {
     id,
     title,
     author,
     authorHash: raw.authorHash || hashAuthor(author),
+    ...(sourceLinks.length ? { sourceLinks } : {}),
     // Keep the destination separate from the discussion permalink.
     externalUrl: String(raw.url_overridden_by_dest || raw.externalUrl || raw.url || "")
       .match(/^https:\/\/(?:www\.)?(?:github|gitlab)\.com\/[\w.-]+\/[\w.-]+/i)?.[0] || null,
     body: String(raw.body || raw.selftext || "").replace(/\s+/g, " ").trim().slice(0, 4000),
-    url: /^https?:\/\//.test(permalink) ? permalink.split("?")[0] : pageUrl(id, subName || "switch2hacks"),
+    url: discussion,
     subreddit: subName,
     createdAt: iso,
     score: Number(raw.score || 0),
@@ -106,15 +104,23 @@ const normalizePost = (raw, subreddit) => {
   };
 };
 
-const listingToPosts = (json, sub) =>
-  (json?.data?.children || []).map((child) => normalizePost(child?.data, sub)).filter(Boolean);
+const listingPage = (json, sub) => ({
+  posts: (json?.data?.children || []).map(({ data }) => {
+    const post = normalizePost(data, sub);
+    if (!post || post.subreddit.toLowerCase() !== sub.toLowerCase()) throw Error("Invalid listing row");
+    return { ...post, subreddit: sub, pinned: !!data.stickied };
+  }),
+  next: json?.data?.after,
+});
 
-const fetchOauth = async (sub) => {
+const after = cursor => cursor ? "&after=" + encodeURIComponent(cursor) : "";
+
+const fetchOauth = async (sub, previous) => {
   const id = process.env.REDDIT_CLIENT_ID;
   const secret = process.env.REDDIT_CLIENT_SECRET;
   if (!id || !secret) return null;
   const tokenResponse = await fetch("https://www.reddit.com/api/v1/access_token", {
-    method: "POST",
+    method: "POST", signal: AbortSignal.timeout(15000),
     headers: {
       authorization: `Basic ${Buffer.from(`${id}:${secret}`).toString("base64")}`,
       "content-type": "application/x-www-form-urlencoded",
@@ -125,102 +131,40 @@ const fetchOauth = async (sub) => {
   if (!tokenResponse.ok) throw new Error(`Reddit OAuth token HTTP ${tokenResponse.status}`);
   const { access_token: token } = await tokenResponse.json();
   if (!token) throw new Error("Reddit OAuth token missing");
-  const response = await fetch(`https://oauth.reddit.com/r/${sub}/new?limit=100&raw_json=1`, {
-    headers: { authorization: `Bearer ${token}`, "user-agent": USER_AGENT },
-  });
-  if (!response.ok) throw new Error(`Reddit OAuth listing HTTP ${response.status}`);
-  return listingToPosts(await response.json(), sub);
+  return readWindow({ sub, previous, readPage: async cursor => {
+    const response = await fetch(`https://oauth.reddit.com/r/${sub}/new?limit=100&raw_json=1${after(cursor)}`, {
+      headers: { authorization: `Bearer ${token}`, "user-agent": USER_AGENT }, signal: AbortSignal.timeout(15000),
+    });
+    if (!response.ok) throw new Error(`Reddit OAuth listing HTTP ${response.status}`);
+    return listingPage(await response.json(), sub);
+  } });
 };
 
-const fetchPublic = async (sub) => {
-  const { json } = await fetchJson(`https://www.reddit.com/r/${sub}/new.json?limit=100&raw_json=1`, {
-    timeoutMs: 20000,
-    retries: 0,
+const fetchPublic = (sub, previous) => readWindow({ sub, previous, readPage: async cursor => {
+  const { json, stale } = await fetchJson(`https://www.reddit.com/r/${sub}/new.json?limit=100&raw_json=1${after(cursor)}`, {
+    timeoutMs: 20000, retries: 0,
     headers: { "user-agent": USER_AGENT, accept: "application/json" },
   });
-  const posts = listingToPosts(json, sub);
-  if (!posts.length) throw new Error("Reddit listing returned no posts");
-  return posts;
-};
+  if (stale) throw Error("Stale Reddit listing");
+  return listingPage(json, sub);
+} });
 
-/**
- * No OAuth app? Drive the local Chrome (lib/browser.mjs). Reddit answers a real
- * browser session, and a signed-in profile skips the bot challenge entirely.
- */
-const fetchBrowser = async (sub) => {
-  const json = await fetchJsonInPage(
-    `https://www.reddit.com/r/${sub}/`,
-    `/r/${sub}/new.json?limit=100&raw_json=1`,
-    { launch: true, waitMs: 800, timeoutMs: 30000 }
+export async function fetchHidden(sub, previous, browser) {
+  const prior = new Map(previous.posts?.map(p => [p.id, p]));
+  return (await browser()).tab(`https://www.reddit.com/r/${sub}/new/`, send =>
+    readWindow({ sub, previous, readPage: async cursor => {
+      const { posts, next } = await readListing(send, sub, cursor);
+      return { next, posts: posts.map(raw => {
+        const post = normalizePost(raw, sub);
+        if (!post) throw Error("Invalid Reddit post");
+        const old = prior.get(post.id);
+        if (raw.score == null) post.score = old?.score ?? 0;
+        if (raw.comments == null) post.comments = old?.comments ?? 0;
+        return { ...post, pinned: raw.pinned };
+      }) };
+    } })
   );
-  const posts = listingToPosts(json, sub);
-  if (!posts.length) throw new Error("Reddit browser listing returned no posts");
-  return posts;
-};
-
-/**
- * Last resort that needs no sign-in: scroll the rendered subreddit and read the
- * post attributes off the DOM. Slower than the JSON endpoint, but it works on a
- * fresh browser profile because the page itself is not challenged.
- */
-const scrapeBrowser = async (sub) => {
-  const raw = await withTab(
-    `https://www.reddit.com/r/${sub}/new/`,
-    async (send) => {
-      await evaluate(send, "window.__S2 = window.__S2 || {};");
-      for (let round = 0; round < 10; round += 1) {
-        const count = await evaluate(
-          send,
-          `(async () => {
-            const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-            const grab = () => {
-              for (const node of document.querySelectorAll("shreddit-post")) {
-                const id = node.getAttribute("id");
-                if (!id) continue;
-                window.__S2[id] = {
-                  id,
-                  ts: node.getAttribute("created-timestamp"),
-                  title: node.getAttribute("post-title"),
-                  author: node.getAttribute("author") || node.getAttribute("data-author"),
-                  score: Number(node.getAttribute("score") || 0),
-                  comments: Number(node.getAttribute("comment-count") || 0),
-                  permalink: node.getAttribute("permalink"),
-                };
-              }
-            };
-            grab();
-            for (let i = 0; i < 3; i += 1) {
-              window.scrollTo(0, document.documentElement.scrollHeight);
-              await sleep(1200);
-              grab();
-            }
-            return Object.keys(window.__S2).length;
-          })()`,
-          { timeout: 30000 }
-        );
-        if (count >= 220) break;
-      }
-      const json = await evaluate(send, "JSON.stringify(Object.values(window.__S2 || {}))");
-      return JSON.parse(json || "[]");
-    },
-    { launch: true, waitMs: 2000, timeoutMs: 60000 }
-  );
-  return raw
-    .map((post) =>
-      normalizePost({
-        id: String(post.id || "").replace(/^t3_/, ""),
-        title: post.title,
-        author: post.author,
-        body: "",
-        permalink: post.permalink,
-        createdAt: post.ts,
-        score: post.score,
-        comments: post.comments,
-      })
-    )
-    .filter(Boolean)
-    .map((post) => ({ ...post, subreddit: sub }));
-};
+}
 
 const readCapture = async (sub) => {
   try {
@@ -232,43 +176,36 @@ const readCapture = async (sub) => {
   }
 };
 
-const loadPosts = async (sub, review, previous) => {
-  const attempts = [
-    ["oauth", fetchOauth],
-    ["public", fetchPublic],
-    ["browser", fetchBrowser],
-    ["browser-dom", scrapeBrowser],
-  ];
-  for (const [name, run] of attempts) {
+const loadPosts = async (sub, review, previous, browser) => {
+  // The Mac's dedicated session can read /new directly. Skip the blocked
+  // anonymous endpoint there, and never fall back to a foreground tab.
+  const attempts = [["oauth", fetchOauth]];
+  if (process.env.REDDIT_BACKGROUND !== "1") attempts.push(["public", fetchPublic]);
+  attempts.push(["browser-dom", fetchHidden]);
+  for (const [transport, run] of attempts) {
     try {
-      const posts = await run(sub.name);
-      if (posts && posts.length) {
-        logStep(`community: ${posts.length} fresh posts from r/${sub.name} via ${name}`);
-        return { posts, transport: name };
-      }
+      const result = await run(sub.name, previous, browser);
+      if (!result) continue;
+      const { fresh, newPosts, pages, mode } = result.checks;
+      logStep(`community: r/${sub.name} ${fresh} checked, ${newPosts} new, pages=${pages} mode=${mode} via ${transport}`);
+      return { ...result, transport };
     } catch (error) {
-      logStep(`community: r/${sub.name} ${name} unavailable (${error.message})`);
+      logStep(`community: r/${sub.name} ${transport} unavailable (${error.message})`);
     }
   }
   const captured = await readCapture(sub.name);
-  if (captured.length) {
-    logStep(`community: ${captured.length} posts from r/${sub.name} capture`);
-    return { posts: captured, transport: "capture" };
-  }
-  const stored = (previous.subreddits || []).find((item) => item.name === sub.name);
-  const lastSeen = stored?.to || previous?.coverage?.to;
-  const ageHours = lastSeen ? (Date.now() - Date.parse(lastSeen)) / 3600000 : Infinity;
-  if (!(ageHours <= 72)) {
-    review.push({
-      kind: "source", refreshFailed: true,
-      title: `r/${sub.name} unreachable`,
-      detail: `OAuth, public JSON, the browser and the capture all came back empty; the last stored window ends ${lastSeen || "never"}.`,
-      url: `https://www.reddit.com/r/${sub.name}/`,
-    });
-  } else {
-    logStep(`community: r/${sub.name} has no transport, keeping the window that ends ${lastSeen}`);
-  }
-  return { posts: [], transport: "none" };
+  review.push({
+    kind: "source", refreshFailed: true,
+    title: `r/${sub.name} unreachable`,
+    detail: "No complete live listing. Keeping the stored window and last successful collection time.",
+    url: `https://www.reddit.com/r/${sub.name}/`,
+  });
+  const state = previous.subreddits?.find(s => s.name === sub.name);
+  const { checkedAt, lastRecentAt, lastOlderAt, lastReconciledAt } = state || {};
+  return {
+    posts: captured, transport: captured.length ? "capture" : "none",
+    checkpoints: { checkedAt, lastRecentAt, lastOlderAt, lastReconciledAt },
+  };
 };
 
 const buildIndex = (games) => {
@@ -323,103 +260,67 @@ const postMatchesGame = (post, index) => {
   return index.some((game) => game.keys.some((key) => haystack.includes(` ${key} `)));
 };
 
-/**
- * Read one thread's first post and top comments from the rendered page. Slower
- * than the comment JSON, but it is not rate-limited and needs no session.
- */
-const scrapeThread = async (id, sub) => {
-  return withTab(
-    `https://www.reddit.com/r/${sub}/comments/${id}/`,
-    async (send) => {
-      await evaluate(send, "window.scrollTo(0, 1400)");
-      const json = await evaluate(
-        send,
-        `(() => {
-          const post = document.querySelector("shreddit-post");
-          const body = post?.querySelector('[slot="text-body"]')?.innerText || "";
-          const replies = [...document.querySelectorAll("shreddit-comment")]
-            .slice(0, 6)
-            .map((node) => ({
-              score: Number(node.getAttribute("score") || 0),
-              body: (node.querySelector('[slot="comment"]')?.innerText || "").slice(0, 500).replace(/\\s+/g, " "),
-            }))
-            .filter((reply) => reply.body);
-          return JSON.stringify({ body: body.replace(/\\s+/g, " ").slice(0, 2000), replies });
-        })()`,
-        { timeout: 20000 }
-      );
-      return JSON.parse(json || "{}");
-    },
-    { launch: true, waitMs: 2500, timeoutMs: 30000 }
-  );
-};
-
-/**
- * Titles alone are thin. For the threads that name a tracked game, pull the
- * selftext and the top replies from the comment JSON, so the verdict classifier
- * sees what people actually reported rather than a headline.
- */
-const enrichWithComments = async (posts, index) => {
-  const candidates = posts
-    .filter((post) => postMatchesGame(post, index) && !post.body && !(post.topReplies || []).length)
-    .slice(0, 6);
-  if (!candidates.length) return;
-  let results;
-  try {
-    results = await fetchAllInPage(
-      `https://www.reddit.com/r/${candidates[0].subreddit || "switch2hacks"}/`,
-      candidates.map((post) => `/r/${post.subreddit || "switch2hacks"}/comments/${post.id}.json?limit=30&raw_json=1`),
-      { launch: true, waitMs: 600, timeoutMs: 60000, delayMs: 1200 }
-    );
-  } catch (error) {
-    logStep(`community: comment enrichment skipped (${error.message})`);
-    return;
-  }
-  let enriched = 0;
-  results.forEach((result, position) => {
-    if (result.status !== 200) return;
-    try {
-      const payload = JSON.parse(result.body);
-      const post = candidates[position];
-      const listing = payload?.[0]?.data?.children?.[0]?.data;
-      const replies = (payload?.[1]?.data?.children || [])
-        .filter((child) => child.kind === "t1")
-        .map((child) => ({
-          score: Number(child.data.score || 0),
-          body: String(child.data.body || "").replace(/\s+/g, " ").slice(0, 500),
-        }))
-        .filter((reply) => reply.body)
-        .sort((a, b) => b.score - a.score)
-        .slice(0, 3);
-      if (listing?.selftext) post.body = String(listing.selftext).replace(/\s+/g, " ").slice(0, 2000);
-      if (replies.length) post.topReplies = replies;
-      if (post.body || replies.length) enriched += 1;
-    } catch (error) {
-      /* keep the title-only row */
+// Only changed game discussions need a detail read. Keep a small retry
+// queue in the private document so a burst is drained across runs.
+async function enrichWithComments(posts, index, loaded, previous, browser) {
+  const prior = new Map(previous.posts?.map(p => [p.id, p]));
+  const pending = new Set();
+  for (const item of loaded) {
+    if (!item.checks) continue;
+    for (const post of item.posts) {
+      const old = prior.get(post.id);
+      if (!old || old.comments !== post.comments ||
+          (old.url !== post.url && !old.topReplies?.length && Date.parse(post.createdAt) > Date.now() - 7 * 86400000))
+        pending.add(post.id);
     }
+  }
+  for (const id of previous.pendingThreads || []) pending.add(id);
+  // A new discussion always gets priority over a backlog of older ones.
+  // Retry a failed thread once, then wait for its next listing change.
+  const retry = new Set(previous.retryThreads || []);
+  const failed = [];
+  const byId = new Map(posts.map(p => [p.id, p]));
+  const queue = [...pending].filter(id => {
+    const p = byId.get(id);
+    return p && p.url !== pageUrl(id, p.subreddit)
+      && ((p.depth === "full" && p.comments > 0) || !p.body) && postMatchesGame(p, index);
   });
-  const throttled = results.filter((result) => result.status === 429).length;
-
-  // JSON is rate-limited hard. Fall back to the rendered thread for a few of them.
-  const missed = results
-    .map((result, position) => ({ result, post: candidates[position] }))
-    .filter(({ result, post }) => result.status !== 200 && !post.body && !(post.topReplies || []).length)
-    .slice(0, 8);
-  for (const { post } of missed) {
+  if (loaded.some(item => !item.checks)) {
+    return { pendingThreads: queue, retryThreads: queue.filter(id => retry.has(id)) };
+  }
+  const remaining = queue.slice(6);
+  for (const id of queue.slice(0, 6)) {
+    const post = byId.get(id);
+    await sleep(1200);
     try {
-      const scraped = await scrapeThread(post.id, post.subreddit || "switch2hacks");
-      if (scraped.body) post.body = scraped.body;
-      if (scraped.replies?.length) post.topReplies = scraped.replies.slice(0, 3);
-      if (post.body || post.topReplies) enriched += 1;
-    } catch (error) {
-      logStep(`community: thread scrape failed for ${post.id} (${error.message})`);
+      const { body, replies } = await (await browser()).tab(post.url, send =>
+        evaluate(send, `(() => {
+          const post = document.querySelector("shreddit-post");
+          if (post?.id !== ${JSON.stringify("t3_" + id)}) return null;
+          const text = node => (node?.textContent || "").trim().replace(/\\s+/g, " ");
+          const body = text(post.querySelector('[slot="text-body"]')).slice(0, 2000);
+          const replies = [...document.querySelectorAll("shreddit-comment")].slice(0, 30)
+            .map(node => ({
+              score: Number(node.getAttribute("score") || 0),
+              body: text(node.querySelector('[slot="comment"]')).slice(0, 500),
+            }))
+            .filter(reply => reply.body)
+            .sort((a, b) => b.score - a.score).slice(0, 3);
+          return { body, replies };
+        })()`));
+      if (body) post.body = body;
+      if (replies.length) post.topReplies = replies;
+    } catch {
+      if (!retry.has(id)) {
+        remaining.push(id);
+        failed.push(id);
+      }
+      logStep("community: hidden thread unavailable");
     }
   }
-
-  logStep(
-    `community: enriched ${enriched}/${candidates.length} game threads with bodies and replies${throttled ? ` (${throttled} rate-limited, will retry next run)` : ""}`
-  );
-};
+  if (queue.length) logStep(`community: ${Math.min(6, queue.length)} game threads checked, ${remaining.length} pending`);
+  return { pendingThreads: remaining, retryThreads: [...remaining.filter(id => retry.has(id)), ...failed] };
+}
 
 /* ------------------------------------------------------------------ */
 
@@ -435,7 +336,16 @@ export function freshFeed(doc, previous, now = Date.now()) {
       && doc.posts.some(post => post?.subreddit === sub.name && post.id && post.title && Date.parse(post.createdAt) <= now));
 }
 
-export const runReddit = async () => {
+export async function runReddit() {
+  let session;
+  try {
+    return await runCollection(() => session ??= startRedditBrowser());
+  } finally {
+    if (session) await session.then(browser => browser.close(), () => {});
+  }
+}
+
+async function runCollection(browser) {
   const [gamesDoc, projectsDoc, rawPrevious, snapshot] = await Promise.all([
     readJson("games"),
     readJson("projects"),
@@ -457,7 +367,7 @@ export const runReddit = async () => {
 
   const loaded = [];
   for (const sub of SUBREDDITS) {
-    const result = reuse ? { posts: [], transport: "snapshot" } : await loadPosts(sub, review, previous);
+    const result = reuse ? { posts: [], transport: "snapshot" } : await loadPosts(sub, review, previous, browser);
     loaded.push({ ...sub, ...result });
   }
   const fresh = loaded.flatMap((item) => item.posts);
@@ -471,7 +381,11 @@ export const runReddit = async () => {
       byId.set(post.id, post);
       continue;
     }
-    // The rendered-page scrape has no body; never let it overwrite an enriched row.
+    // A compact listing can omit details already collected on the thread.
+    existing.externalUrl ||= post.externalUrl;
+    if (post.sourceLinks?.length) existing.sourceLinks ||= post.sourceLinks;
+    existing.authorHash ||= post.authorHash;
+    existing.author ||= post.author;
     if (!existing.body && post.body) existing.body = post.body;
     if (!(existing.topReplies || []).length && (post.topReplies || []).length) existing.topReplies = post.topReplies;
   }
@@ -488,7 +402,7 @@ export const runReddit = async () => {
   const posts = kept.slice(0, MAX_STORED_POSTS);
 
   const index = buildIndex(gamesDoc.games || []);
-  if (!reuse) await enrichWithComments(posts, index);
+  const threadState = reuse ? {} : await enrichWithComments(posts, index, loaded, previous, browser);
   const bySlug = new Map();
   const matchedIds = new Set();
 
@@ -666,6 +580,7 @@ export const runReddit = async () => {
 
   const doc = {
     updatedAt: now,
+    ...threadState,
     collectedAt: !reuse && loaded.every(item => item.transport !== "none" && item.transport !== "capture")
       ? now : previous.collectedAt || previous.updatedAt || null,
     subreddit: SUBREDDITS[0].name,
@@ -675,7 +590,8 @@ export const runReddit = async () => {
       url: `https://www.reddit.com/r/${item.name}/`,
       depth: item.depth,
       transport: item.transport,
-      fresh: item.posts.length,
+      fresh: 0,
+      ...(item.checks || item.checkpoints),
       posts: posts.filter((post) => post.subreddit === item.name).length,
     })),
     tier: 2,
@@ -695,7 +611,7 @@ export const runReddit = async () => {
     games: gameSignals,
     tools,
     feed,
-    posts: posts.map((post) => ({
+    posts: posts.map(({ pinned, ...post }) => ({
       ...post,
       body: (post.body || "").slice(0, 1200),
       topReplies: (post.topReplies || []).slice(0, 3),

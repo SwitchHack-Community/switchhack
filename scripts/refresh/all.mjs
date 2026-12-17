@@ -28,10 +28,15 @@ import { runPcEvidence } from "./pc-evidence.mjs";
 import { runPcLane } from "./pc-lane.mjs";
 import { runArt } from "./art.mjs";
 import { runSources } from "./sources.mjs";
+import { refreshScores } from "./scene-scores.mjs";
 import { runChanges } from "./changes.mjs";
 import { runDownloads } from "./downloads.mjs";
 
+const coverage = {};
 const steps = [
+  // Resolve repositories from the latest Reddit and GBAtemp links in this run.
+  ["community", runReddit],
+  ["gbatempRss", runGbatempRss],
   ["projects", runProjects],
   ["firmware", runFirmware],
   ["games", runGames],
@@ -39,9 +44,7 @@ const steps = [
   ["emulation", runEmulation],
   ["compat", runCompat],
   ["pcEvidence", runPcEvidence],
-  ["community", runReddit],
   ["gbatemp", runGbatemp],
-  ["gbatempRss", runGbatempRss],
   ["discords", runDiscords],
   ["roomIcons", runRoomIcons],
   ["discordMessages", runDiscordMessages],
@@ -53,6 +56,7 @@ const steps = [
   ["sources", runSources],
   ["downloads", runDownloads],
   ["changes", runChanges],
+  ["scores", () => refreshScores(coverage)],
 ];
 
 /* These write private research files that are never pushed, so a CI run would throw the result away. */
@@ -95,7 +99,6 @@ const main = async () => {
   }
 
   const review = [];
-  const coverage = {};
   for (const [name, run] of steps) {
     if (only && !only.has(name)) continue;
     if (process.env.CI && LOCAL_ONLY.has(name) && !CI_COLLECTORS.has(name)) {

@@ -53,13 +53,15 @@ No npm dependencies. Node 22+ (this build was made on Node 25; the browser trans
 
 ## The home progress bars
 
-`data/meter.json` drives the two bars at the top of the home page. It is edited by hand; the refresh never touches it.
+Version 2 measures practical progress. Each platform has a checklist of player outcomes based on the December scene report. Each check has one vote. A capability needs evidence, and one check in each bar measures the breadth of working results among actual tests. The Method page shows each check and the arithmetic for both bars.
 
-- Each bar is split into equal parts, and each part is a list of lines. Every line is a step Switch 1 has already passed, so Switch 1 scores 100.
-- A part scores the share of its lines marked `done`, and a bar is the average of its parts. No game counts feed in.
-- A `done` line needs an `https` source, or `npm run validate` fails. When a line is ticked, rewrite its text to say what now works.
-- `cutoff` names the firmware that closed the hack. Its release date in `firmware.json` sets where the green part of the Method timeline ends.
-- `up` lists future milestones by the lines they would tick. The Method page works out the points from the same rule.
+There is no roster or featured-title multiplier. The collectors supply attempted Switch 2 titles, successful and unsuccessful, including results without SwitchHack pages. PC and console tests have separate denominators. Report volume is displayed separately as context. It cannot award a point or certify a result.
+
+`data/scene-benchmark.json` stores the method version and dated capability evidence. Bump the version when changing the tests or calculation, not when a game enters the workload. A new version starts a fresh comparison and retains older history. Refresh the capability sources when their review is due.
+
+Full refreshes run `scores` after the collectors. Use `node scripts/refresh/all.mjs --only=scores` to record a change after review. `data/scene-scores.json` stores the underlying game results and the last 30 score events. A degraded input holds the previous result. A change in the mix of attempted games is recorded separately from a change in a game's verdict.
+
+With `display` set to `active`, the public site shows the revised scores and serves `/api/scene-scores.json`. Setting it to `preview` restores the original public bars while keeping the revised scores in local previews. Run `node tools/replay-scene-scores.mjs` to simulate changes without modifying data. Add `--json` for per-check attribution.
 
 ## Check time and project stars
 
@@ -104,33 +106,35 @@ Reddit and GBAtemp HTML remain browser/OAuth-gated. GBAtemp's public RSS feed is
 
 ### Gated sources: Reddit and GBAtemp
 
-Both sites answer a plain Node `fetch` with a bot challenge (HTTP 403) and answer a
-real browser normally. `scripts/lib/browser.mjs` drives a local Chrome over the
-DevTools Protocol on port 9222, with a dedicated profile at `.cache/chrome`, so one
-sign-in survives restarts and `npm run refresh` keeps working with no API keys.
+**Reddit** reads r/switch2hacks and r/SwitchPirates2 for game mentions in titles,
+bodies and replies. For r/SwitchHacks it matches titles and bodies. The installed
+Mac agent uses the dedicated `.cache/chrome` profile. It requests no startup
+window and uses one hidden Chrome DevTools target for the entire run. It never
+opens a desktop tab, activates a window, sends input or scrolls. If hidden
+collection fails, the agent keeps the last published collection time and retries
+on the next scheduled run. No OAuth app is needed. Local and CI runs can also
+use optional OAuth or public JSON. A capture file in `.cache/reddit/` supplies
+historical data only.
 
-The browser starts on demand. To sign in once:
+- At :05 and :35 the agent reads each newest listing. It processes every row on
+  the first page that overlaps saved post IDs. Pinned posts don't stop catch-up.
+  It follows Reddit's own next-page links when new posts fill a page.
+- For communities active in the last day it revisits two days of votes and
+  comments every two hours, and seven days every six hours. Up to six changed
+  game threads are checked per run. A private queue retains outstanding reads.
+- On installation and once between 2 and 5 a.m. local time it reconciles up to
+  30 days of available history, including late approvals. It catches up if the
+  previous full scan was over 30 hours ago. Reddit may end a listing sooner.
+  Stored posts roll off after 30 days, with a 4,000-post storage limit.
+- The agent log at `~/Library/Logs/com.switchhack.community-feed.log` shows
+  the number checked, previously unseen IDs, pages and mode per subreddit.
+  Zero new posts is a successful check. A failed listing prevents publication.
+  Deeper reads are paced. A rate limit stops further background requests until
+  the next run.
 
-```bash
-npm run refresh:community        # launches Chrome with .cache/chrome if needed
-# sign in to reddit.com and gbatemp.net in that window, then re-run
-```
+**Discord** is read through the public invite API — no bot token: `scripts/refresh/discords.mjs` records member and online counts for Nintendo Homebrew, r/switch2hacks, SwitchPirates, ReSwitched, SwitchModders and r/NintendoSwitch2, and flags a server that grows more than 5% in a week. Stored guild IDs and icon hashes feed `scripts/refresh/room-icons.mjs`, which downloads versioned local room icons from the public Discord CDN (`https://cdn.discordapp.com/icons/<guildId>/<icon>.png?size=128`) and falls back to the CDN URL if a fetch fails. Optional opt-in announcement ingestion runs in `scripts/refresh/discord-messages.mjs`. It works with **either** a user token (`DISCORD_USER_TOKEN`, extracted locally with `npm run discord:token` from a signed-in Chrome session) **or** an official bot token (`DISCORD_BOT_TOKEN`); you do not need a bot in the servers. `data/discord-channels.json` already lists the six guilds, and the script auto-discovers their announcement/news channels (type 5). Messages stay private and short excerpts appear in `pulse.json`.
 
-**Three subreddits** (r/switch2hacks, r/SwitchPirates2, r/SwitchHacks) are read with different match depths: the scene subs use title + body + replies, the general sub uses titles only. Each tries five transports in order: OAuth (if
-`REDDIT_CLIENT_ID`/`REDDIT_CLIENT_SECRET` exist), public JSON, a signed-in browser
-JSON read, a rendered-page scrape in the browser (no sign-in), then the capture
-file `.cache/reddit/switch2hacks-posts.json`. Posts merge into `data/community.json`
-and roll off after 30 days, so a blocked run never blanks the signal. The
-rendered-page scrape is the default path today: it reads ~250 posts per run
-without any credentials. For the threads that name a tracked game, the step then
-opens each thread's comment JSON and stores the selftext plus the top three
-replies, which is what the verdict classifier reads. Those fetches are throttled
-(six per run) because Reddit rate-limits the JSON endpoints aggressively; the
-stored window accumulates the detail across runs.
-
-**Discord** is read through the public invite API — no bot token: `scripts/refresh/discords.mjs` records member and online counts for Nintendo Homebrew, r/switch2hacks, SwitchPirates, ReSwitched, SwitchModders and r/NintendoSwitch2, and flags a server that grows more than 5% in a week. Stored guild IDs and icon hashes feed `scripts/refresh/room-icons.mjs`, which downloads versioned local room icons from the public Discord CDN (`https://cdn.discordapp.com/icons/<guildId>/<icon>.png?size=128`) and falls back to the CDN URL if a fetch fails. Optional opt-in announcement ingestion runs in `scripts/refresh/discord-messages.mjs`. It is optional and requires a configured account with access to the selected channels. `data/discord-channels.json` already lists the six guilds, and the script auto-discovers their announcement/news channels (type 5). Messages stay private and short excerpts appear in `pulse.json`.
-
-**GBAtemp** is read by `scripts/refresh/gbatemp.mjs` through the same browser for
+**GBAtemp** is read by `scripts/refresh/gbatemp.mjs` through the separate desktop browser helper for
 the first two pages of the Switch 2 forum, and by `scripts/refresh/gbatemp-rss.mjs`
 from the public RSS feed in CI. The two merges keep reply counts from the browser
 and bodies/links from RSS in `data/gbatemp.json`, with review items for new
@@ -148,6 +152,7 @@ npm run refresh:gbatemp     # refresh the GBAtemp thread index (browser + RSS)
 npm run refresh:gbatemp-rss # refresh only the public GBAtemp RSS index
 npm run refresh:discords    # refresh Discord pulse + room icons
 npm run refresh:discord-messages # collect opt-in Discord announcements (user token or bot)
+npm run discord:token       # extract local Discord user token from .cache/chrome
 npm run monitor             # external freshness check (status.json age/revision)
 npm run inspect:release     # download/hash/inspect one release without running it
 npm run record:device-test  # append a first-party device/emulator test result

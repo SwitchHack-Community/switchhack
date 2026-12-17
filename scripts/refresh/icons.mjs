@@ -2,21 +2,27 @@ import { createHash } from "node:crypto";
 import { crc32, inflateSync } from "node:zlib";
 import { readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
+import { projectArt } from "./project-art.mjs";
 import { repository } from "../lib/repository.mjs";
 import { ROOT, readJson, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
 
 const MAX = 256000;
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
-const dimension = (n) => n > 0 && n <= 512;
 
 // Reject truncated downloads, malformed chunks and oversized dimensions.
 // This is a structural check, not a complete JPEG decoder.
 export function avatarType(b) {
-  if (b.length < 40 || b.length > MAX) return null;
+  return inspect(b, false, false);
+}
+
+function inspect(b, source = false, square = true) {
+  if (b.length < 40 || b.length > (source ? 1024 * 1024 : MAX)) return null;
+  const dimensions = (w, h) => w > 0 && h > 0 && Math.max(w, h) <= (source ? 1024 : 512) &&
+    (!square || (w === h && w >= 32));
   if (b.subarray(0, 8).toString("hex") === "89504e470d0a1a0a") {
     const width = b.readUInt32BE(16),
       height = b.readUInt32BE(20);
-    if (!dimension(width) || !dimension(height) || b[28] !== 0) return null;
+    if (!dimensions(width, height) || b[28] !== 0) return null;
     const channels = { 0: 1, 2: 3, 3: 1, 4: 2, 6: 4 }[b[25]];
     if (!channels || ![1, 2, 4, 8, 16].includes(b[24])) return null;
     const chunks = [];
@@ -43,7 +49,7 @@ export function avatarType(b) {
       const size = b.readUInt16BE(i + 2);
       if (size < 2 || i + size + 2 >= b.length - 2) return null;
       if ([192, 193, 194].includes(b[i + 1]))
-        sized = size >= 8 && dimension(b.readUInt16BE(i + 5)) && dimension(b.readUInt16BE(i + 7));
+        sized = size >= 8 && dimensions(b.readUInt16BE(i + 5), b.readUInt16BE(i + 7));
       if (b[i + 1] === 218) return sized && size >= 6 ? "jpg" : null;
       i += 2 + size;
     }
@@ -80,10 +86,9 @@ export async function runIcons(blocked = new Set()) {
       slug = p.slug;
     if (
       blocked.has(slug) ||
-      !user ||
+      !user || p.archived || p.repoStatus ||
       !/^[a-z0-9-]+$/.test(user) ||
-      !/^[a-z0-9-]+$/.test(slug) ||
-      projects.filter((x) => owner(x) === user).length > 1
+      !/^[a-z0-9-]+$/.test(slug)
     )
       continue;
     const old = managed[slug];
@@ -93,16 +98,31 @@ export async function runIcons(blocked = new Set()) {
     if (path && hash(await readFile(path)) !== old.sha256) continue; // hand-edited
     const tmp = join(dir, "." + slug + ".tmp");
     try {
-      const res = await fetch("https://avatars.githubusercontent.com/" + user + "?s=96", {
-        signal: AbortSignal.timeout(8000),
-        redirect: "error",
-        headers: path && old.etag ? { "If-None-Match": old.etag } : {},
-      });
-      if (path && res.status === 304) continue;
-      if (res.status !== 200) throw Error("HTTP " + res.status);
-      const bytes = await limitedBytes(res);
+      const ref = repository(p);
+      if (old?.repositoryId && (old.repositoryId !== p.repositoryIdentity?.id || old.repo !== ref.repo))
+        throw Error("Project identity changed");
+      const art = await projectArt(ref, p.repositoryIdentity, path ? old : null, inspect);
+      if (art?.unchanged) {
+        managed[slug] = { ...old, ...art.meta };
+        continue;
+      }
+      let bytes = art?.bytes, meta = art?.meta;
+      if (!art) {
+        if (old?.blob) throw Error("Repository icon no longer found");
+        // One account can maintain many distinct projects. Never use the
+        // same account avatar to represent all of them.
+        if (projects.some(x => x !== p && owner(x) === user)) continue;
+        const res = await fetch("https://avatars.githubusercontent.com/" + user + "?s=96", {
+          signal: AbortSignal.timeout(8000), redirect: "error",
+          headers: path && old.etag ? { "If-None-Match": old.etag } : {},
+        });
+        if (path && res.status === 304) continue;
+        if (res.status !== 200) throw Error("HTTP " + res.status);
+        bytes = await limitedBytes(res);
+        meta = { etag: res.headers.get("etag") };
+      }
       const ext = avatarType(bytes);
-      if (!ext) throw Error("Invalid avatar");
+      if (!ext) throw Error("Invalid project icon");
       const sha256 = hash(bytes);
       const dest = join(dir, slug + "." + ext);
       if (!path || old.sha256 !== sha256) {
@@ -110,7 +130,7 @@ export async function runIcons(blocked = new Set()) {
         await rename(tmp, dest);
         if (path && path !== dest) await rm(path);
       }
-      managed[slug] = { owner: user, sha256, etag: res.headers.get("etag") };
+      managed[slug] = { owner: user, sha256, ...meta };
     } catch (error) {
       review.push({ kind: "image", title: "Keeping existing icon for " + p.name, detail: error.message });
     } finally {

@@ -256,6 +256,10 @@ test("a fresh runner recovers pending changes in every News category once", asyn
   const { runChanges } = await mod("refresh/changes");
   await snapshotData();
   await runChanges();
+  // A different one-title batch earlier today must not suppress the next one.
+  const earlier = await load("physical");
+  earlier.titles.push({ ...earlier.titles[0], slug: "earlier-release" });
+  await save("physical", earlier);
   const firmware = await load("firmware");
   firmware.releases.push({ ...firmware.releases[0], version: "98.7.6" });
   await save("firmware", firmware);

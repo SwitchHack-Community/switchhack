@@ -179,16 +179,21 @@ const list = (items) => `<ul class="dots">${items.map((item) => `<li>${esc(item[
 
 export const projectPage = ({ changesSorted, icons }, project) => {
   const path = `/projects/${project.slug}/`;
+  const ref = repository(project);
+  const direct = project.host === "community" && ref?.host === "github" &&
+    project.repositoryIdentity?.provider === "api.github.com" && !project.repoStatus;
   const host = project.host === "gitlab" ? "GitLab" : project.host === "community" ? "Community" : project.host === "website" ? "Website" : "GitHub";
-  const repo = project.repoUrl || (project.repo ? `https://${host.toLowerCase()}.com/${project.repo}` : "/projects/");
+  const repo = direct ? "https://github.com/" + ref.repo : project.repoUrl || (project.repo ? `https://${host.toLowerCase()}.com/${project.repo}` : "/projects/");
   const cta =
     project.repoStatus === "moved"
       ? "See the project list"
+      : direct ? "Open on GitHub"
       : project.host === "community"
         ? "Open source thread"
         : project.host === "website"
           ? "Open website"
           : `Open on ${host}`;
+  const blockers = project.blockers.filter(text => !direct || text !== "Community-reported; no repo or release page captured");
   const claims = (project.claims || []).map((claim) => claim.text);
   const release = { date: project.latest.publishedOn, title: `${project.name} ${version(project)} is out`, detail: "" };
   const news = [
@@ -218,7 +223,7 @@ export const projectPage = ({ changesSorted, icons }, project) => {
         [project.watching ? "Last seen" : "Last code change", day(project.momentum.lastCommit)],
       ])}
     </section>
-    <section class="cd"><h2>Limits</h2>${list(project.blockers)}
+    <section class="cd"><h2>Limits</h2>${list(blockers)}
       ${claims.length ? `<p class="note"><strong>Unconfirmed:</strong> ${esc(claims.join(" "))}</p>` : ""}
     </section>
   </div>

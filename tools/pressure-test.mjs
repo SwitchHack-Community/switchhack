@@ -756,6 +756,11 @@ async function reports() {
     join(temp, "scripts/lib/browser.mjs"),
     'function off(){throw Error("Browser disabled for offline test")}; export {off as fetchHtml, off as ensureBrowser, off as evaluate, off as fetchAllInPage, off as fetchJsonInPage, off as withTab};',
   );
+  await writeFile(
+    join(temp, "scripts/lib/reddit-browser.mjs"),
+    'async function off(){throw Error("Browser disabled for offline test")}; export {off as startRedditBrowser, off as readListing};',
+  );
+  delete process.env.REDDIT_BACKGROUND;
   delete process.env.REDDIT_CLIENT_ID;
   delete process.env.REDDIT_CLIENT_SECRET;
   const { runReddit } = await source("refresh/reddit");

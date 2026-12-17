@@ -20,7 +20,7 @@ if launchctl print "$domain/$label" >/dev/null 2>&1; then
 fi
 install -m 600 scripts/community-feed.mjs "$dir/scripts/"
 install -m 600 scripts/refresh/reddit.mjs "$dir/scripts/refresh/"
-install -m 600 scripts/lib/aliases.mjs scripts/lib/browser.mjs scripts/lib/refresh-utils.mjs "$dir/scripts/lib/"
+install -m 600 scripts/lib/aliases.mjs scripts/lib/browser.mjs scripts/lib/reddit-browser.mjs scripts/lib/reddit-window.mjs scripts/lib/refresh-utils.mjs "$dir/scripts/lib/"
 install -m 600 data/games.json data/projects.json "$dir/data/"
 if [ ! -f "$dir/data/community-snapshot.json" ]; then
   install -m 600 data/community-snapshot.json "$dir/data/"
@@ -35,7 +35,7 @@ const log = process.env.HOME + "/Library/Logs/" + Label + ".log";
 writeFileSync(file, JSON.stringify({
   Label, ProgramArguments: [node, dir + "/scripts/community-feed.mjs"],
   EnvironmentVariables: { PATH: "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin",
-    GH_PROMPT_DISABLED: "1", USE_COMMUNITY_SNAPSHOT: "1" },
+    GH_PROMPT_DISABLED: "1", USE_COMMUNITY_SNAPSHOT: "1", REDDIT_BACKGROUND: "1" },
   StartCalendarInterval: [{Minute:5},{Minute:35}],
   StandardOutPath: log, StandardErrorPath: log,
 }), {mode: 0o600});

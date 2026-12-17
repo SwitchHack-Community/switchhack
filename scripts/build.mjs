@@ -6,9 +6,12 @@ import { STAGE_LABELS, esc, fmtDate, fmtDateTime, layout, sha } from "./lib/ui.m
 import { trendingProject } from "./refresh/pulse.mjs";
 import { applyPcResults } from "./lib/pc-results.mjs";
 import { publicAnswer } from "./lib/answer.mjs";
+import { loadScores } from "./refresh/scene-scores.mjs";
+import { scoreMeter } from "./pages/score-meter.mjs";
 import { readMeter } from "./lib/meter.mjs";
 import { gamePage, gamesPage } from "./pages/games.mjs";
 import { homePage } from "./pages/home.mjs";
+import { sourcesPage } from "./pages/sources.mjs";
 import { methodPage } from "./pages/method.mjs";
 import { headline, LABELS, shortName } from "./pages/parts.mjs";
 import { projectPage, scenePage } from "./pages/scene.mjs";
@@ -52,8 +55,12 @@ const art = new Map((artDoc.items || []).map((item) => [item.slug, item]));
 /* Daily download counts, kept by the refresh. Optional: the Scene page falls back without it. */
 const downloads = await readJson("downloads").catch(() => null);
 
-/* The home progress bars. The timeline runs to the day the data was last checked. */
-const meter = readMeter(await readJson("meter"), firmwareDoc.releases, answer.checkedAt);
+// Build from the same resolved game rows as the catalog. The comparison
+// remains available in preview until the benchmark is selected for the site.
+const { benchmark, scores } = await loadScores(coverage?.coverage, gamesDoc);
+const useScores = preview || benchmark.display === "active";
+const meter = useScores ? scoreMeter(scores) :
+  readMeter(await readJson("meter"), firmwareDoc.releases, answer.checkedAt);
 
 // Preserve historical community findings in the source records. A legacy
 // auto-rating alone must not continue to serve as a tested PC result.
@@ -94,12 +101,15 @@ const builtAt = new Date(epoch).toISOString().replace(/\.\d{3}Z$/, "Z");
    Styles and script
    ------------------------------------------------------------------------- */
 
-const css = (await readFile(join(ASSETS, "css", "site.css"), "utf8"))
+const readCss = async (file) => (await readFile(join(ASSETS, "css", file), "utf8"))
   .replace(/\/\*[\s\S]*?\*\//g, "")
   .replace(/\s+/g, " ")
   .replace(/\s*([{};,])\s*/g, "$1")
   .replace(/;}/g, "}")
   .trim();
+const css = await readCss("site.css");
+const sourcesCss = await readCss("sources.css");
+const sourcesStyle = `/assets/css/sources.${sha(sourcesCss)}.css`;
 const js = await readFile(join(ASSETS, "js", "site.js"), "utf8");
 const cssFile = `site.${sha(css)}.css`;
 const jsFile = `site.${sha(js)}.js`;
@@ -203,6 +213,13 @@ const pages = [
     body: projectPage(ctx, project),
   })),
   {
+    path: "/sources/",
+    title: "Sources | SwitchHack",
+    description: "Browse the projects, guides, compatibility data and community reports behind SwitchHack.",
+    stylesheet: sourcesStyle,
+    body: sourcesPage(ctx),
+  },
+  {
     path: "/method/",
     title: "How the answers are made | SwitchHack",
     description: "What the answers and scores mean, where they come from, and how to report a mistake.",
@@ -229,6 +246,7 @@ const statusJson = {
   headline: answer.headline,
   checkedAt: answer.checkedAt,
   refreshedAt,
+  ...(useScores ? { scores: Object.fromEntries(scores.bars.map(b => [b.id, Number(b.points.toFixed(1))])) } : {}),
   revision: process.env.GITHUB_SHA || null,
   coverage,
   url: `${site.origin}/`,
@@ -333,6 +351,7 @@ for (const entry of moved) await write(entry.from, redirectPage(entry));
 for (const page of pages) await write(page.path, layout(ctx, page));
 await write("/404.html", notFound);
 await write(`/assets/css/${cssFile}`, css);
+await write(sourcesStyle, sourcesCss);
 await write(`/assets/js/${jsFile}`, js);
 await write("/api/status.json", `${JSON.stringify(statusJson, null, 2)}\n`);
 await write("/badge.svg", badgeSvg);
@@ -367,6 +386,7 @@ for (const folder of ["fonts", "games", "hero", "projects", "rooms"]) {
 await cp(join(ASSETS, "og.png"), join(DIST, "og.png"));
 await copy(DATA_DIR, join(DIST, "data"), name => name === "data" || (PUBLIC_DATA.has(name) && !PRIVATE_DATA.has(name)));
 await write("/data/answer.json", JSON.stringify(answer, null, 2) + "\n");
+if (useScores) await write("/api/scene-scores.json", JSON.stringify(scores) + "\n");
 await write("/data/games.json", JSON.stringify(gamesDoc, null, 2) + "\n");
 await write("/data/changes.json", JSON.stringify({updatedAt: changesDoc.updatedAt, entries:changesSorted}, null, 2) + "\n");
 

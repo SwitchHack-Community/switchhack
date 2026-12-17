@@ -1,3 +1,4 @@
+import { scoreMethod } from "./score-meter.mjs";
 import { STAGE_LABELS, STAGE_NOTES, STAGE_ORDER, STAGE_SCORES, esc } from "../lib/ui.mjs";
 import { CORRECTION_URL, state } from "./parts.mjs";
 
@@ -28,23 +29,6 @@ const WORDS = [
   ["Persistence", "The hack survives a reboot."],
   ["Coldboot", "The hack starts from a console that was fully off, with no PC or donor game."],
 ];
-const TIERS = {
-  0: "The projects themselves, and Nintendo",
-  1: "Wikis, compatibility lists and news",
-  2: "Community reports",
-};
-
-/* The refresh reads a few machine addresses that are no use to a person. */
-const readable = (source) => !/\/api\/|\.rss$/.test(source.url);
-const pageUrl = (url) => url.replace(/new\.json.*$/, "");
-
-const sources = (registry) =>
-  Object.entries(TIERS)
-    .map(([tier, title]) => {
-      const items = registry.filter((source) => source.tier === Number(tier) && readable(source)).sort((a, b) => a.name.localeCompare(b.name));
-      return `<h3>${title}</h3><ul class="src">${items.map((source) => `<li><a href="${esc(pageUrl(source.url))}">${esc(source.name)}</a></li>`).join("")}</ul>`;
-    })
-    .join("");
 
 /* The home progress bars: every line, where each done line comes from, and what would move them. */
 const meterLines = (lines) =>
@@ -73,7 +57,7 @@ const meterSection = (meter) => {
   <h3>What would set them back</h3><dl class="kv mv">${down}</dl>`;
 };
 
-export const methodPage = ({ sources: doc, meter }) => `<div class="wrap page read">
+export const methodPage = ({ meter }) => `<div class="wrap page read">
   <h1>Method</h1>
   <p class="intro">Every answer here comes from a public source with a date on it. If nobody has proven something, we say unknown.</p>
   <ul class="rules">
@@ -82,11 +66,11 @@ export const methodPage = ({ sources: doc, meter }) => `<div class="wrap page re
     <li><strong>Old results fade.</strong> A result only describes the build it was tested on.</li>
     <li><strong>No files are hosted.</strong> We link to public pages and nothing else.</li>
   </ul>
-  ${fold("bars", "How the progress bars work", meterSection(meter))}
+  ${fold("bars", "How the progress bars work", meter.dynamic ? scoreMethod(meter) : meterSection(meter))}
   ${fold("answers", "What the answers mean", `<h3>On Switch 2</h3>${ladder(SWITCH_STATES.map(([key, text]) => [state(key), text]))}<h3>On PC</h3>${ladder(PC_STATES.map(([key, text]) => [state(key), text]))}<p class="note">PC results use maintainer compatibility tables and explicit README claims. Where those are missing, we use the lower of Lichii’s overall and median ratings after five reports, capped at Playable. Frame rates need at least five reports. Ten make it medium confidence and thirty make it high.</p>`)}
   ${fold("scores", "How project scores work", `<p>Standings show readiness in quarters. One quarter means in development, two mean experimental, three mean working with limits and four mean working reliably. Empty bars are unverified. Stars show repository popularity. The numeric history on project pages follows the original milestones.</p><p>A score is the furthest stage a project has shown in public. Stars, downloads and promises don’t add to it.</p>${ladder(STAGE_ORDER.filter((stage) => STAGE_SCORES[stage] > 0).map((stage) => [`${STAGE_SCORES[stage]} ${esc(STAGE_LABELS[stage])}`, STAGE_NOTES[stage]]))}`)}
   ${fold("words", "Words you’ll see", ladder(WORDS.map(([term, text]) => [esc(term), text])))}
-  ${fold("sources", "Sources", sources(doc.registry))}
+  <p id="sources"><a href="/sources/">Browse all sources</a></p>
   <section id="correction"><h2>Something wrong?</h2><p>Open an issue on GitHub with the page, what’s wrong, and a public link that shows it.</p><p><a class="btn" href="${CORRECTION_URL}">Report it on GitHub</a></p></section>
   <section id="legal"><h2>Legal</h2>
     <p>SwitchHack is fan-made and not affiliated with Nintendo. Game and console names belong to their owners and are used only to identify them.</p>

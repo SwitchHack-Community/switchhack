@@ -29,7 +29,7 @@ export const siteFooter = (site) => `<footer class="foot"><div class="wrap">
     <div class="fb">${wordmark}<p>${esc(site.disclaimer)}</p></div>
     <nav aria-label="Footer">
       ${column("Explore", site.nav.map((item) => [item.label, item.href]))}
-      ${column("About", [["Sources", "/method/#sources"], ["Report a mistake", "/method/#correction"], ["Legal", "/method/#legal"]])}
+      ${column("About", [["Sources", "/sources/"], ["Report a mistake", "/method/#correction"], ["Legal", "/method/#legal"]])}
       ${column("Follow", [["GitHub", REPO_URL], site.discord && ["Discord", site.discord], ["RSS", "/feed.xml"]])}
     </nav>
   </div></footer>`;

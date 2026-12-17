@@ -129,6 +129,7 @@ const page = (ctx, options) => {
   <link rel="alternate" type="application/rss+xml" title="${esc(site.name)} news" href="/feed.xml">
   <link rel="preload" href="/assets/fonts/inter-tight-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${css}">
+  ${options.stylesheet ? `<link rel="stylesheet" href="${esc(options.stylesheet)}">` : ""}
   <script>${themeBoot}</script>
   ${jsonLd}
 </head>

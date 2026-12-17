@@ -195,17 +195,16 @@ export const runChanges = async () => {
   const oldPhysical = byKey(previous.physical?.titles || [], "slug");
   const newPhysical = (current.physical.titles || []).filter((title) => !oldPhysical.has(title.slug));
   if (newPhysical.length) {
-    add(
-      entries,
-      seen,
-      makeEntry({
-        type: "physical",
-        title: `${newPhysical.length} physical release${newPhysical.length === 1 ? "" : "s"} added`,
-        diff: `The physical index now covers ${current.physical.titles.length} titles.`,
-        touches: [{ label: "Physical", href: "/physical/" }],
-        evidence: evidenceOf(newPhysical[0]),
-      }),
-    );
+    const entry = makeEntry({
+      type: "physical",
+      title: `${newPhysical.length} physical release${newPhysical.length === 1 ? "" : "s"} added`,
+      diff: `The physical index now covers ${current.physical.titles.length} titles.`,
+      touches: [{ label: "Physical", href: "/physical/" }],
+      evidence: evidenceOf(newPhysical[0]),
+    });
+    // Equally sized batches on the same day share a headline, not an identity.
+    entry.eventId = `physical:${entry.date}:${newPhysical.map(item => item.slug).sort().join(",")}`;
+    add(entries, seen, entry);
   }
 
   // Bans
