@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-17T21:42:20Z",
+  "updatedAt": "2026-12-17T22:14:18Z",
   "sourceTimes": {
     "community": "2026-12-17T16:05:00Z",
     "gbatemp": "2026-12-17T21:04:17Z",
-    "discords": "2026-12-17T21:42:12Z"
+    "discords": "2026-12-17T22:14:09Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-17T21:55:58Z",
+    "from": "2026-11-17T22:14:37Z",
     "to": "2026-12-17T15:48:01Z"
   },
   "stats": {
-    "posts": 2052,
+    "posts": 2051,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 336456,
-    "online": 74893
+    "online": 74871
   },
   "lead": {
     "name": "Longshot",
@@ -63,10 +63,10 @@
     {
       "key": "oot",
       "name": "OOT",
-      "mentions": 116,
-      "score": 1656,
-      "comments": 1903,
-      "firstSeen": "2026-11-17T21:55:58Z",
+      "mentions": 115,
+      "score": 1580,
+      "comments": 1895,
+      "firstSeen": "2026-11-21T03:39:40Z",
       "lastSeen": "2026-12-17T07:37:47Z",
       "sample": {
         "id": "1y5eta3",
@@ -778,8 +778,8 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 147,
-      "works": 40,
+      "mentions": 146,
+      "works": 39,
       "issues": 24,
       "asks": 99,
       "samples": [
@@ -1397,44 +1397,6 @@
       ]
     },
     {
-      "slug": "minecraft",
-      "name": "Minecraft",
-      "signal": "works",
-      "mentions": 3,
-      "works": 1,
-      "issues": 0,
-      "asks": 2,
-      "samples": [
-        {
-          "id": "1xyxhyn",
-          "title": "I'm helping create modding tools for Ocarina of Time based off KaeGae mod loader! We're working on custom maps! Here's a Minecraft map proto",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1xyxhyn/im_helping_create_modding_tools_for_ocarina_of/",
-          "createdAt": "2026-11-17T21:55:58Z",
-          "score": 76,
-          "verdict": "works",
-          "quote": "I'm helping create modding tools for Ocarina of Time based off KaeGae mod loader! We're working on custom maps! Here's a Minecraft map prototype in OoT (wip)"
-        },
-        {
-          "id": "1ykxzff",
-          "title": "Anyone else getting this error?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykxzff/anyone_else_getting_this_error/",
-          "createdAt": "2026-12-14T20:58:03Z",
-          "score": 3,
-          "verdict": "asked",
-          "quote": "[Error] FileNotFoundError: [Errno 2] No such file or directory: ‘server/bedrock_server’? Anyone else run into that? Using a Steamdeck to run the Linux script btw."
-        },
-        {
-          "id": "1yji211",
-          "title": "Any way of getting kaiHEN on my Switch 2?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yji211/any_way_of_getting_kaihen_on_my_switch_2/",
-          "createdAt": "2026-12-13T00:34:26Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "right now. Tried doing Seedsow Lullaby (demo) FS exploit for kaiHEN with my modded switch 1 (via JKSV), but I have forgot that my switch 1 was banned, and I cant get the demo because im banned. I dont have CIV VII cartridge at all, or a Min"
-        }
-      ]
-    },
-    {
       "slug": "star-fox",
       "name": "Star Fox",
       "signal": "works",
@@ -1660,6 +1622,35 @@
       ]
     },
     {
+      "slug": "minecraft",
+      "name": "Minecraft",
+      "signal": "asked",
+      "mentions": 2,
+      "works": 0,
+      "issues": 0,
+      "asks": 2,
+      "samples": [
+        {
+          "id": "1ykxzff",
+          "title": "Anyone else getting this error?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykxzff/anyone_else_getting_this_error/",
+          "createdAt": "2026-12-14T20:58:03Z",
+          "score": 3,
+          "verdict": "asked",
+          "quote": "[Error] FileNotFoundError: [Errno 2] No such file or directory: ‘server/bedrock_server’? Anyone else run into that? Using a Steamdeck to run the Linux script btw."
+        },
+        {
+          "id": "1yji211",
+          "title": "Any way of getting kaiHEN on my Switch 2?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yji211/any_way_of_getting_kaihen_on_my_switch_2/",
+          "createdAt": "2026-12-13T00:34:26Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "right now. Tried doing Seedsow Lullaby (demo) FS exploit for kaiHEN with my modded switch 1 (via JKSV), but I have forgot that my switch 1 was banned, and I cant get the demo because im banned. I dont have CIV VII cartridge at all, or a Min"
+        }
+      ]
+    },
+    {
       "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition",
       "name": "Animal Crossing: New Horizons - Nintendo Switch 2 Edition",
       "signal": "asked",
@@ -1855,19 +1846,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-17T21:42:12Z",
+    "updatedAt": "2026-12-17T22:14:09Z",
     "servers": 6,
     "members": 336456,
-    "online": 74893,
+    "online": 74871,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276590,
-        "online": 60059,
-        "change7d": 0.0003761492444463734
+        "members": 276587,
+        "online": 60134,
+        "change7d": 0.0003652987854719588
       },
       {
         "name": "r/switch2hacks",
@@ -1875,7 +1866,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19381,
-        "online": 5399,
+        "online": 5309,
         "change7d": 0.0016020671834625323
       },
       {
@@ -1884,7 +1875,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15710,
-        "online": 4819,
+        "online": 4818,
         "change7d": -0.0001909247120218927
       },
       {
@@ -1892,27 +1883,27 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13376,
-        "online": 2555,
-        "change7d": 0.001422475106685633
+        "members": 13379,
+        "online": 2558,
+        "change7d": 0.0016470764393202067
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5899,
-        "online": 1070,
-        "change7d": 0.0005088195386702849
+        "members": 5900,
+        "online": 1069,
+        "change7d": 0.0006784260515603799
       },
       {
         "name": "r/NintendoSwitch2",
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5500,
-        "online": 991,
-        "change7d": 0.0027347310847766638
+        "members": 5499,
+        "online": 983,
+        "change7d": 0.0025524156791248863
       }
     ],
     "announcements": []
