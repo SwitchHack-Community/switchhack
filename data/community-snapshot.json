@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:57:28Z",
+  "updatedAt": "2026-12-17T21:03:59Z",
   "collectedAt": "2026-12-17T16:05:00Z",
   "subreddits": [
     {
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 975
+      "posts": 972
     },
     {
       "name": "SwitchPirates2",
@@ -24,18 +24,18 @@
       "depth": "body",
       "transport": "none",
       "fresh": 0,
-      "posts": 111
+      "posts": 110
     }
   ],
   "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-17T20:33:43Z",
+    "from": "2026-11-17T21:17:25Z",
     "to": "2026-12-17T15:48:01Z",
-    "posts": 2058
+    "posts": 2054
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2058,
+    "posts": 2054,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
@@ -31308,65 +31308,6 @@
       "comments": 47,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1xyw55r",
-      "title": "What does this mean",
-      "authorHash": "73b3b67f148ec2ac",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyw55r/what_does_this_mean/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T21:01:53Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyw0cb",
-      "title": "Should I update?",
-      "authorHash": "57ed9a24ec29d612",
-      "externalUrl": null,
-      "body": "I have my console on 23.0.1. I'd like to eventually mod my switch 2, in order to use Moonlight, as well as community made emulators and ports (like a Wii Emulator, or ports of games like Forza Horizon). Thing is, I also would like to use my switch 2, for NSO emulation (like the SNES and NES NSO app), and online play (in stuff like Mario Kart). Would you recommend me to update, or just wait it out, and hope something comes out soon? Even if something does, would I be able to play online after the jailbreak came out, or would online functionality completely be removed?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyw0cb/should_i_update/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T20:56:47Z",
-      "score": 0,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyvibs",
-      "title": "Switch 2 on fw 20.1.5, never connected to internet, have Civ7. Should I hold out?",
-      "authorHash": "811e3b9aa2287f5c",
-      "externalUrl": null,
-      "body": "I'm a newbie, just bought ns2 on fw 20.1.5, never connected to internet. Have Civ7 cartridge which I understand works on this fw, but may not be able to get fs exploit, is that correct? Appreciating things are fluid atm, so presumably I should hold out for future updates right? Also, have a hacked OLED if that helps with anything. TIA. Edit: oled is on fw 23.0.1",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyvibs/switch_2_on_fw_2015_never_connected_to_internet/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T20:36:48Z",
-      "score": 0,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyvfmu",
-      "title": "[Release] Pulse of Time - full DualSense support for Ocarina of Time (Switch 2) in Lichii",
-      "authorHash": "3f6c049aae874558",
-      "sourceLinks": [
-        "https://github.com/Balemuni/pulse-of-time"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone, I made a tool that gives the OoT remake proper PS5-style DualSense support in Lichii: haptics, adaptive triggers and lightbar, all driven by what's happening in the game. **Download:** https://github.com/Balemuni/pulse-of-time **Features** - 160 haptic effects, coming from the direction they happen in - Adaptive triggers for bow, shield, sword, hookshot, swimming, climbing and Epona - Reacts to 170 of the game's action states, every ocarina song, bosses and minigames - Lightbar and player LEDs show location, time of day, hearts, bow draw and boss HP **Requirements** - Windows 10/11 - DualSense connected via USB - OoT Switch 2 v1.1.1 running in Lichii **Setup** Set the DualSense speaker to Quadraphonic in Windows sound settings (steps in the README) Start the game Run PulseOfTime.exe Free and open source (GPL-3.0). Doesn't modify the game or emulator, it only reads memory. Feedback and bug reports welcome!",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1xyvfmu/release_pulse_of_time_full_dualsense_support_for/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-17T20:33:43Z",
-      "score": 2,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
