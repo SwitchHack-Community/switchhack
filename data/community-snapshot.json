@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-16T23:54:17Z",
-  "collectedAt": "2026-12-16T22:40:04Z",
+  "updatedAt": "2026-12-17T00:13:49Z",
+  "collectedAt": "2026-12-17T00:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 1001
+      "posts": 1002
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 972
     },
@@ -22,25 +22,76 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 101
+      "posts": 114
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-17T00:02:16Z",
-    "to": "2026-12-16T21:58:26Z",
-    "posts": 2074
+    "from": "2026-11-17T00:15:50Z",
+    "to": "2026-12-16T23:55:32Z",
+    "posts": 2088
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2074,
+    "posts": 2088,
     "gamesTracked": 40,
-    "gamingWorks": 22,
+    "gamingWorks": 21,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymoekh",
+      "title": "I bypassed the LDN restrictions using Guest Game, enabling local multiplayer with my retail console",
+      "authorHash": "66ea3bae12ea1684",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymoekh/i_bypassed_the_ldn_restrictions_using_guest_game/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T23:55:32Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ymo90c",
+      "title": "Kaidump switch 2 version",
+      "authorHash": "f5c5bda9053d883d",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymo90c/kaidump_switch_2_version/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T23:48:02Z",
+      "score": 3,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ymnsn5",
+      "title": "Silksong save trapped on an offline stock Switch 2? Try to recreate it elsewhere to play the DLC",
+      "authorHash": "1451542427d7caa4",
+      "externalUrl": null,
+      "body": "TL;DR My Silksong save is stuck on an offline 23.0.1 Switch 2 (S2). Instead of going online or starting a new game, I recreated my save on a modded Switch 1 (S1) with a save editor and a 100% template, and the DLC started normally. Tested on S1; it should also be possible to recreate it for PC (untested). The result isn't a perfect copy: some flags may not match exactly, but it was enough for the DLC. Optional: achievements can also be restored (tested on S1; untested on PC). Context My Silksong save is trapped in my offline 23.0.1 S2 and I don't want to mod it yet. I also have a modded S1 and tried to send the game update from S1 to S2 over local communication, but I got an error (2211-05XX). I didn't try the match-version-unlocker tool since it doesn't have an active public release and there is an open issue about an S2 soft brick (didn't want to risk losing my digital games and save data), see the discussion here. If anyone wants to try it at their own risk, I saw a way to download it here. After this result, I gave up on playing the DLC on my offline S2, but I didn't want to start a new save file on another device (such as S1, online S2, PC). I did a little research and found s",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymnsn5/silksong_save_trapped_on_an_offline_stock_switch/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-16T23:26:17Z",
+      "score": 2,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Silksong saves use the same folder structure on Switch 1, Switch 2, PS5, and other platforms. There's literally nothing to do, just make a backup and play wherever you want. 😂"
+        },
+        {
+          "score": 1,
+          "body": "PD: I say this because I have already tried it many times on my Switch 1 and PS5 with jailbreak."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ymlu9q",
       "title": "Two questions about carrier and donor games",
@@ -51,19 +102,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:58:26Z",
       "score": 1,
-      "comments": 6,
+      "comments": 11,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Pretty sure for 23.0.1 offline update you only need a switch game that can do local version matching. I just used civ 7 and pushed the update with a modded switch 1. As for switch backup projects like nx2-flow its been really hit or miss for me using mkw as donor. I use game loader (since I cant make layeredfs to work) and 70% of games I tried load and play fine. Some crash in specific areas in game like OOT. Elden ring, Resident evil 4 remake and Mario Odyssey worked very well. Also big tip if "
         },
         {
-          "score": 1,
-          "body": "Thank you! Any guide for using civ vii to push the update? Directly Gemini? So there is no \"perfect and universal\" donor then?"
+          "score": 2,
+          "body": "I used method 2 which I found the easiest to do with my setup (modded sw1 + civ7 + sw2 on firmware 22.5.0) https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/ The only thing civ 7 is doing afaik is just so the sw2 can get the local version match option up so the modded sw1 can connect and send it. Game stays 1.0.0 and dont get nagged as long as you dont connect to normal wifi."
         },
         {
-          "score": 1,
-          "body": "i dont know that was in the beginning, projects have evolved and now donor is not that important anymore. But you still want to use a solid donor (mkw is one) I use zelda oot and it loads everything i have tried."
+          "score": 2,
+          "body": "if you plan on doing same as me make sure to do same as this dude https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/post-10966472"
         }
       ],
       "depth": "full"
@@ -77,8 +128,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yml8t2/wtf_i_got_themes_working_no_brick_riskdoesnt_show/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
-      "score": 5,
-      "comments": 2,
+      "score": 4,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -106,19 +157,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:17:21Z",
       "score": 0,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [
         {
-          "score": 4,
+          "score": 5,
           "body": "You can play ports, \"backups,\" mods, and homebrew apps, workin in themes and ultrahand (overclocking), among many other things. The catch, however, remains the risk of bricking your console."
         },
         {
           "score": 1,
-          "body": "I use it for moonlight and emulation"
+          "body": "Only all over the announcements."
         },
         {
           "score": 1,
-          "body": "https://www.reddit.com/r/switch2hacks/s/7wSpy2GrNu"
+          "body": "I use it for moonlight and emulation"
         }
       ],
       "depth": "full"
@@ -132,8 +183,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymjy2j/dude_whyd_my_bedropfs_kaihen_thing_get_removed/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T20:35:47Z",
-      "score": 4,
-      "comments": 9,
+      "score": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -187,10 +238,24 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymfijd/failing_to_flash_my_esp32s3/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T17:36:58Z",
-      "score": 1,
+      "score": 0,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ymewmm",
+      "title": "OpenLF2-NX fixed audio and some extras",
+      "authorHash": "7ade8e691767dbb1",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-16T17:12:47Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ymc9nf",
@@ -201,7 +266,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymc9nf/how_can_i_play_animal_crossing_without_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T15:25:51Z",
-      "score": 22,
+      "score": 26,
       "comments": 17,
       "topReplies": [
         {
@@ -363,7 +428,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:13:16Z",
       "score": 9,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [
         {
           "score": 2,
@@ -371,11 +436,11 @@
         },
         {
           "score": 1,
-          "body": "It’s your own dump or you found it somewhere ?"
+          "body": "Every game key card game should have back support for Switch 1. These games are greedy release for third parties."
         },
         {
           "score": 1,
-          "body": "Found it in the wild and most comments were saying it's rolling fine."
+          "body": "It’s your own dump or you found it somewhere ?"
         }
       ],
       "depth": "full"
@@ -389,7 +454,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
-      "score": 66,
+      "score": 67,
       "comments": 53,
       "topReplies": [
         {
@@ -462,6 +527,20 @@
       "depth": "full"
     },
     {
+      "id": "1ylmky2",
+      "title": "NFS Most Wanted 2012 (Android) for Switch 0.4.0: deko3d graphics, a Game Settings menu, in-game updates, achievements, save states and your own songs (and 2,000 downloads, thank you!)",
+      "authorHash": "3ef0a65f2cd7f78f",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylmky2/nfs_most_wanted_2012_android_for_switch_040/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-15T17:52:55Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ylgl7g",
       "title": "Is it safer to perform the exploit with Smilebasic or Civilization?",
       "authorHash": "8ae32b82fffe0409",
@@ -487,6 +566,20 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1ylfhxt",
+      "title": "Nintenddo Switch Music Player",
+      "authorHash": "f32fbe7aec86c207",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-15T12:47:26Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ylcpfx",
@@ -571,6 +664,34 @@
       "depth": "full"
     },
     {
+      "id": "1yl52ur",
+      "title": "[Release] Stremio NX – unofficial Stremio client for Switch, torrents play natively (no PC needed)",
+      "authorHash": "5f38121889226c18",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl52ur/release_stremio_nx_unofficial_stremio_client_for/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-15T02:23:02Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
+      "id": "1yl3lc2",
+      "title": "Aliens Vs Predator 2 Switch Recomp",
+      "authorHash": "65ea56b865330051",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl3lc2/aliens_vs_predator_2_switch_recomp/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-15T01:08:43Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yl3251",
       "title": "How to mod switch 2, for free games? Any video?",
       "authorHash": null,
@@ -583,6 +704,20 @@
       "comments": 9,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1yl2w2z",
+      "title": "Sonic and Shadow Running Shoes in Sonic Riders",
+      "authorHash": "75064ac1f33fc5f0",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl2w2z/sonic_and_shadow_running_shoes_in_sonic_riders/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-15T00:34:32Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yl2vne",
@@ -842,6 +977,20 @@
       "depth": "full"
     },
     {
+      "id": "1ykp8w1",
+      "title": "[Release] BelthasarNX v0.1 – native Switch homebrew build of BelthasarProject, the C reimplementation of a 1995 SNES RPG (bring your own cartridge dump)",
+      "authorHash": "5310febe4f19f260",
+      "externalUrl": null,
+      "body": "Hi all, BelthasarNX is a Nintendo Switch homebrew build of BelthasarProject, an open-source C reimplementation of Chrono Trigger (SNES) by TemplarServant. It runs natively as an .nro, not through an emulator. The Switch port has been merged into the original project, so it's maintained there too. My fork adds ready-made releases, an icon and a few Switch extras. What it does: - Native .nro for Atmosphère, launched from the homebrew menu - Docked and handheld, Joy-Con or Pro Controller, buttons in the SNES layout (− Select, + Start) - Right-stick click opens the options menu (mods such as widescreen, all off by default) - Safe saves: each save keeps the previous one as a .bak - Pauses properly in the HOME menu and sleep Important: the .nro contains NO game data. You make the data file (ct_assets.dat) on a PC from your own legally dumped Chrono Trigger (USA) cartridge, using the project's setup script on the same version as the release. No ROMs will be shared or linked, so please don't ask. Install: Download Belthasar.nro from the latest release On a PC, run the project's setup script with your own dump to make ct_assets.dat (steps in docs/SWITCH.md) Copy both files to sdmc:/switch/B",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykp8w1/release_belthasarnx_v01_native_switch_homebrew/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-14T15:09:45Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ykopir",
       "title": "[Release] HBmenu-PRO MAX v1.0.0 – Your HBmenu in Steroids",
       "authorHash": "792140264da08834",
@@ -1004,6 +1153,20 @@
       "depth": "full"
     },
     {
+      "id": "1ykevet",
+      "title": "Bananza to MacOS",
+      "authorHash": "1cd6f0748abb1afe",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykevet/bananza_to_macos/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-14T05:16:02Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yket2f",
       "title": "Bananza to MacOS",
       "authorHash": "1cd6f0748abb1afe",
@@ -1029,6 +1192,34 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1ykd1y5",
+      "title": "[Release] Switch Playtime Tracker",
+      "authorHash": "44c2568f13e2061b",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykd1y5/release_switch_playtime_tracker/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-14T03:34:43Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
+      "id": "1ykclxr",
+      "title": "[Release] h2nx v1.0.0: Halo 2 (original Xbox) running natively on Switch, built from your own disc",
+      "authorHash": "6b75a71fcce306b0",
+      "externalUrl": null,
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-14T03:10:35Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ykccqy",
@@ -1084,6 +1275,20 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1yk9ifo",
+      "title": "VitaSim NX v1.0.0 – a port of The Sims 1 (PC) to the NSW",
+      "authorHash": "e825c36890bc0b4e",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yk9ifo/vitasim_nx_v100_a_port_of_the_sims_1_pc_to_the_nsw/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-14T00:26:19Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yk8c8i",
@@ -1327,6 +1532,20 @@
       "depth": "full"
     },
     {
+      "id": "1yjuc1j",
+      "title": "Orre Launcher Port for Switch (Pokemon Colosseum & XD)",
+      "authorHash": "6f91977add6940b3",
+      "externalUrl": "https://github.com/Gabantax/orre-launcher-nx",
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yjuc1j/orre_launcher_port_for_switch_pokemon_colosseum_xd/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-13T12:55:51Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yjt248",
       "title": "Is Seedsow Lullaby a good exploit?",
       "authorHash": "ac03c1b47fde90ec",
@@ -1489,6 +1708,20 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1yjl7qv",
+      "title": "LineageOS 22 on Switch: Crunchyroll/Netflix stutter is caused by the CFQ I/O scheduler, one Hekate line fixes it",
+      "authorHash": "a4581e137e688386",
+      "externalUrl": null,
+      "body": "If you run LineageOS 22 (Switchroot Android) and DRM video stutters in Crunchyroll or Netflix while YouTube plays fine, this is likely the cause. The nx maintainer confirmed it's the correct fix. Setup: Switch OLED, LineageOS 22.2 (official nightly, 2026-12-06), kernel 4.9.141, Widevine L3, Hekate 6.5.5, SanDisk A1 256 GB card. Symptom: Crunchyroll stuttered in the app and in Chrome at any quality (in Chrome, ~1.5 s freeze every 5 s). Netflix looked smooth but dropped frames. Cause: Widevine does many small synchronous writes to its storage on the SD card and waits for each one. The kernel's default I/O scheduler is cfq, which can keep those small writes queued behind other I/O, so decryption, and therefore playback, stalls. deadline puts an upper bound on how long a request can wait. Test it first (temporary, lost on reboot; needs \"Rooted debugging\" in Developer options): adb root adb shell cat /sys/block/mmcblk0/queue/scheduler adb shell 'echo deadline > /sys/block/mmcblk0/queue/scheduler' The first command should show noop deadline [cfq]. Make it permanent (no root, no Magisk, no DRM changes): on the SD card, edit bootloader/hekate_ipl.ini and add this line to the [Android] sect",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yjl7qv/lineageos_22_on_switch_crunchyrollnetflix_stutter/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-13T03:30:39Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yjjdn8",
@@ -2135,11 +2368,11 @@
       "authorHash": "ac15b39c69da4bfa",
       "externalUrl": null,
       "body": "I wanted to play Silksong on my Switch on the go and on Steam at home without moving saves around by hand, so I made **SilkSync**. - Homebrew app on the Switch + a small tray app on Windows - **A** = send the Switch save to the PC, **Y** = get the PC save onto the Switch (it finds the PC on your network automatically) - Converts between the Switch and Steam save formats and verifies every file byte-for-byte - Syncs **achievements** both ways (Steam unlocks use Steam Achievement Manager's library, only what you've already earned, at your own risk) - Automatic **backups** on both sides, plus a Backups screen to restore any of them to either side. Each one shows %, exact play time, area, masks/rosaries/shell shards, and whether it's the same save as yours now or how much older/newer Needs CFW (Atmosphère) + Homebrew Menu, the game on both Switch and Steam, Windows 10/11, same network. **Download + guide:** https://github.com/notrealryan/SilkSync Unofficial, not affiliated with Team Cherry/Nintendo/Valve. Built with AI assistance (Claude) and tested on a real Switch OLED + Steam. Feedback and bug reports welcome!",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yic2tx/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yic2tx/release_silksync_twoway_hollow_knight_silksong/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T13:56:11Z",
-      "score": 32,
-      "comments": 8,
+      "score": 35,
+      "comments": 9,
       "topReplies": [
         {
           "score": 2,
@@ -2214,7 +2447,7 @@
       "authorHash": "74100d060665bbc7",
       "externalUrl": "https://github.com/ndeadly/MissionControl",
       "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yi8n16/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yi8n16/mission_control_v0162_released_2360_support/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T10:48:30Z",
       "score": 56,
@@ -2339,7 +2572,7 @@
       "authorHash": "1486d806d9204cc3",
       "externalUrl": null,
       "body": "While I never got around to trying out Nextendo, I do know it was very popular, and it served a good function for those with a modded switch. It is unfortunate for such a good tool to be shutting down. But, in light of that, I'd like to point out a slightly different alternative Ive been working on, for those that may have not seen it yet, NXRemotePlay. The idea behind is similar, with a different execution. Instead of playing the traditional multiplayer methods, this uses remote play like on a PS4, PS5, or like Parsec on windows. It's built in two parts basically. The sysmodule for hosting, and the NRO/Android/Desktop for connecting. I won't describe ALL the details here as they're available on the wiki, but there's a ton of neat features in it, including many quality of life ones. It's currently in beta 2 right now, so there's still a number of things to implement, bugs to squash, etc, but if you're looking for a way to still play together, maybe this would be a good thing to check out! Discord · Join the NX Remote Play server X / Twitter · u/ElectroTamp YouTube · NX Remote Play demo Reddit · u/electrotamp GBAtemp · Original launch thread · Beta 2 thread GitHub · Project",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yi02vy/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yi02vy/nxremoteplay_a_potential_alternative_to_nextendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T02:13:24Z",
       "score": 14,
@@ -2353,7 +2586,7 @@
       "authorHash": "499afd2357ee0abf",
       "externalUrl": null,
       "body": "Hey all! I've just released v1.0.0 of DriftDenialNX, a sysmodule and accompanying homebrew app to eliminate controller stick drift on homebrewed Nintendo Switch consoles. This works by adding a dead zone to the problematic stick, a feature the big N should've implemented themselves, years ago. It should work on all attached controllers, albeit only official Joy-Cons and the built-in Switch Lite controllers have been tested (reports on how well it works with other controllers are welcome!) Screenshot of the app: https://i.imgur.com/tVbqa4D.jpeg Project page: https://github.com/xdpirate/DriftDenialNX LLM disclosure: Claude helped make this. It has been tested extensively, and works on all consoles it's been tested on, so I consider it stable. If you hate LLM usage in software, feel free to ignore this, but please don't contribute to the discussion if you don't have anything else to say but complain about LLMs. I get it.",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhyl91/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhyl91/release_driftdenialnx_eliminate_stick_drift/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T00:57:25Z",
       "score": 56,
@@ -2456,7 +2689,7 @@
       "authorHash": "7e42004126b952fb",
       "externalUrl": null,
       "body": "After months of struggle trying to recode the entire game from scratch i found another, simpler way to do it, it now runs great even on native clocks (though expect some slowdowns here and there) it runs like a dream on max safe oc Download it here: https://github.com/MicleaChristian/GT4-revisited/releases",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrylp/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrylp/the_gran_turismo_4_port_on_nintendo_switch_is_now/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T19:57:09Z",
       "score": 70,
@@ -2470,10 +2703,10 @@
       "authorHash": "de4ed76177480d56",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T19:30:43Z",
-      "score": 197,
+      "score": 201,
       "comments": 13,
       "topReplies": [],
       "depth": "body"
@@ -2646,11 +2879,11 @@
       "authorHash": "7aa5e7614537050e",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhkg9o/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhkg9o/spelunkr_for_switch_v10_free_247_retro_cable_tv/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T14:47:33Z",
-      "score": 33,
-      "comments": 2,
+      "score": 36,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -2840,7 +3073,7 @@
       "authorHash": "49ac94f07903b0e4",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yh9ni8/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yh9ni8/got_steamos_arm64_working_on_switch_oled/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T04:13:04Z",
       "score": 6,
@@ -2924,10 +3157,10 @@
       "authorHash": "cebefed804416327",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yh5aqz/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yh5aqz/mario_tennis_fever_switch_2_running_natively_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T00:25:57Z",
-      "score": 43,
+      "score": 45,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -3096,7 +3329,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 129,
-      "comments": 179,
+      "comments": 180,
       "topReplies": [
         {
           "score": 29,
@@ -3363,7 +3596,7 @@
       "authorHash": "1a07ca04231a2c5c",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ygrqve/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ygrqve/switch_profile_pin_v100/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-09T14:47:19Z",
       "score": 10,
@@ -4451,7 +4684,7 @@
       "authorHash": "9635c97ab304d845",
       "externalUrl": null,
       "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yg3onj/",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yg3onj/psiops_the_mindgate_conspiracy_release_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-08T17:55:13Z",
       "score": 16,
@@ -30749,34 +30982,6 @@
       "createdAt": "2026-11-17T00:15:50Z",
       "score": 0,
       "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy5osx",
-      "title": "Requesting help",
-      "authorHash": "caed9b12df421396",
-      "externalUrl": null,
-      "body": "If you have a good SW2 and a copy of MHA Alls justice, let me know, I’d love to message you 😊",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy5osx/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T00:08:11Z",
-      "score": 1,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xy5jwr",
-      "title": "KaiPlayer 1.0.0-rc1: a music player for Switch 2 homebrew, now drawn by the GPU",
-      "authorHash": "222e451b083aed0d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xy5jwr/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T00:02:16Z",
-      "score": 35,
-      "comments": 6,
       "topReplies": [],
       "depth": "full"
     }
