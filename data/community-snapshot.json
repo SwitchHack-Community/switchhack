@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-17T10:35:04Z",
-  "collectedAt": "2026-12-17T10:35:04Z",
+  "updatedAt": "2026-12-17T11:05:06Z",
+  "collectedAt": "2026-12-17T11:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-17T10:35:06.631Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-17T09:05:05.571Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-17T11:05:08.215Z",
+      "newPosts": 2,
+      "lastRecentAt": "2026-12-17T11:05:08.215Z",
       "lastOlderAt": "2026-12-17T07:05:02.992Z",
       "lastReconciledAt": "2026-12-17T07:05:02.992Z",
       "posts": 990
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T10:35:07.203Z",
+      "checkedAt": "2026-12-17T11:05:13.310Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T07:06:32.005Z",
       "lastOlderAt": "2026-12-17T07:06:32.005Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T10:35:08.016Z",
+      "checkedAt": "2026-12-17T11:05:14.386Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T09:35:09.592Z",
       "lastOlderAt": "2026-12-17T07:07:51.881Z",
@@ -50,8 +50,8 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-17T10:36:16Z",
-    "to": "2026-12-17T08:28:31Z",
+    "from": "2026-11-17T11:27:20Z",
+    "to": "2026-12-17T11:04:35Z",
     "posts": 2076
   },
   "windowDays": 30,
@@ -62,6 +62,34 @@
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1yn03sx",
+      "title": "Switch 2 on 23.0.1 won’t launch any physical Switch 1 games — forced system update?",
+      "authorHash": "704671fb1e5703a9",
+      "externalUrl": null,
+      "body": "Hi everyone, I need help understanding what’s happening with my Switch 2 on firmware 23.0.1. It won’t launch any of the physical Switch 1 games I’ve tried, including Pokémon Violet and Super Smash Bros. Ultimate. They all require a **system update**, with no option to launch without updating. Digital Switch 2 games still work normally. I suspect I have the supernag because the console was connected to Wi-Fi about two weeks ago, although it has been offline since then. I thought this only affected certain games, such as Civilization VII, rather than all physical Switch 1 games. I wasn’t too worried because I was planning to use the Minecraft bedROP exploit. Amazon is delivering my Minecraft cartridge tonight, but now I’m worried it won’t launch either. Has anyone else experienced this? Am I confusing the supernag with a different update requirement? Is there anything I can check without updating the console? Any help would be appreciated!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yn03sx/switch_2_on_2301_wont_launch_any_physical_switch/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T11:04:35Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ymzr9u",
+      "title": "Can someone please explain in laymen’s terms for myself and others the differences/benefits of layered FS, direct launch etc for game launches with the means we currently have 😊",
+      "authorHash": "618a7e4eab26c57d",
+      "externalUrl": null,
+      "body": "Hey So I’ve been using BreRun, NX-flow etc and still confused about layered FS over direct load etc. I’ve lost saves etc too with BreRun which is shame I can get some games to run only on direct others, only on layered. I get switch 1 games need to be layered but why switch 2 too? I’m not entirely sure which is process achieves and the benefit to each and yes I have searched and read but still not 100% sure If anyone wants to depart there wisdom I’m sure I am not the only one that’s confused on this new state of which we run are games. Thanks and Merry Christmas!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymzr9u/can_someone_please_explain_in_laymens_terms_for/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T10:42:18Z",
+      "score": 4,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ymxr45",
       "title": "I'm using nx2-flow with LayeredFS, and games crash when the virtual keyboard opens or when I add a controller. Is there a fix for this?",
@@ -133,7 +161,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T03:56:10Z",
       "score": 0,
-      "comments": 11,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -174,7 +202,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymoekh/i_bypassed_the_ldn_restrictions_using_guest_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:55:32Z",
-      "score": 27,
+      "score": 28,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -188,7 +216,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymo90c/kaidump_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:48:02Z",
-      "score": 12,
+      "score": 13,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -206,7 +234,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymnsn5/silksong_save_trapped_on_an_offline_stock_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:26:17Z",
-      "score": 2,
+      "score": 3,
       "comments": 6,
       "topReplies": [
         {
@@ -260,7 +288,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yml8t2/wtf_i_got_themes_working_no_brick_riskdoesnt_show/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
-      "score": 15,
+      "score": 11,
       "comments": 13,
       "topReplies": [],
       "depth": "full"
@@ -289,10 +317,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:17:21Z",
       "score": 0,
-      "comments": 7,
+      "comments": 9,
       "topReplies": [
         {
-          "score": 7,
+          "score": 8,
           "body": "You can play ports, \"backups,\" mods, and homebrew apps, workin in themes and ultrahand (overclocking), among many other things. The catch, however, remains the risk of bricking your console."
         },
         {
@@ -301,7 +329,7 @@
         },
         {
           "score": 1,
-          "body": "I use it for moonlight and emulation"
+          "body": "https://switch2.cfw.guide/"
         }
       ],
       "depth": "full"
@@ -315,7 +343,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymjy2j/dude_whyd_my_bedropfs_kaihen_thing_get_removed/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T20:35:47Z",
-      "score": 24,
+      "score": 25,
       "comments": 17,
       "topReplies": [],
       "depth": "full"
@@ -370,7 +398,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymfijd/failing_to_flash_my_esp32s3/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T17:36:58Z",
-      "score": 2,
+      "score": 1,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -484,7 +512,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T05:23:49Z",
       "score": 1,
-      "comments": 14,
+      "comments": 15,
       "topReplies": [
         {
           "score": 4,
@@ -496,7 +524,7 @@
         },
         {
           "score": 2,
-          "body": "Ii did it with my switch 1 and had kaihen runing on switch 2 then i did local update exfat. if you have a modded switch 1 it can be done that way, here is the guide: https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/ just make sure you download the Attachments and set it up on your sdcard fat32 inc kaihen. once done you can now use your exfat"
+          "body": "is extant recommended over fat32?"
         }
       ],
       "depth": "full"
@@ -598,7 +626,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
       "score": 72,
-      "comments": 54,
+      "comments": 55,
       "topReplies": [
         {
           "score": 3,
@@ -801,7 +829,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl6q6b/the_orange_box_recreation/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T03:47:33Z",
-      "score": 47,
+      "score": 48,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -995,7 +1023,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykygt4/twilight_princess_dusklight_switch_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:18:01Z",
-      "score": 182,
+      "score": 184,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -31610,37 +31638,6 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-11-17T11:27:20Z",
       "score": 8,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyhllj",
-      "title": "found a new neat thing, this time for linux, standalone civswitch save implanter that launches kaihen",
-      "authorHash": "5dabb959299168c3",
-      "sourceLinks": [
-        "https://github.com/Simonko-912/CivSwitchFS-kaiHEN"
-      ],
-      "externalUrl": "https://github.com/Simonko-912/CivSwitchFS-kaiHEN",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyhllj/found_a_new_neat_thing_this_time_for_linux/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T11:01:10Z",
-      "score": 19,
-      "comments": 16,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyh6o7",
-      "title": "kaihen + Civswitch",
-      "authorHash": "a474adb2782c10d1",
-      "externalUrl": null,
-      "body": "Could i make a mobile Hotspot without internet connection to Send payload and homebrew etc?At the moment I have Civswitch already installed with waiting for payload. (Did it a while ago.) but I want Kaihen / Sphaira. Thanks for help :)",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyh6o7/kaihen_civswitch/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T10:36:16Z",
-      "score": 0,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
