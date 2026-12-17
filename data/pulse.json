@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-17T03:44:07Z",
+  "updatedAt": "2026-12-17T04:22:41Z",
   "sourceTimes": {
-    "community": "2026-12-17T03:35:05Z",
+    "community": "2026-12-17T04:05:04Z",
     "gbatemp": "2026-12-17T03:43:29Z",
-    "discords": "2026-12-17T03:43:57Z"
+    "discords": "2026-12-17T04:22:32Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-17T03:57:07Z",
-    "to": "2026-12-17T01:24:45Z"
+    "from": "2026-11-17T04:51:25Z",
+    "to": "2026-12-17T03:56:10Z"
   },
   "stats": {
-    "posts": 2081,
+    "posts": 2080,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336422,
-    "online": 70007
+    "members": 336425,
+    "online": 67329
   },
   "lead": {
     "name": "Longshot",
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 97,
-      "score": 2260,
-      "comments": 1266,
+      "score": 2268,
+      "comments": 1271,
       "firstSeen": "2026-11-17T10:28:53Z",
       "lastSeen": "2026-12-16T21:32:05Z",
       "sample": {
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 66,
-      "score": 2290,
+      "score": 2292,
       "comments": 599,
       "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-14T23:50:11Z",
@@ -174,7 +174,7 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 61,
-      "score": 12034,
+      "score": 12035,
       "comments": 3008,
       "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-14T23:07:45Z",
@@ -256,26 +256,6 @@
       "theme": true
     },
     {
-      "key": "exploit",
-      "name": "exploit",
-      "mentions": 34,
-      "score": 874,
-      "comments": 773,
-      "firstSeen": "2026-11-17T04:08:00Z",
-      "lastSeen": "2026-12-16T21:18:31Z",
-      "sample": {
-        "id": "1yhkdp5",
-        "title": "New Switch 2 exploit entry point discovered.",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-10",
-        "score": 425,
-        "comments": 109
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "mario",
       "name": "Mario",
       "mentions": 33,
@@ -299,6 +279,26 @@
         "href": "/games/mario-kart-world/"
       },
       "theme": false
+    },
+    {
+      "key": "exploit",
+      "name": "exploit",
+      "mentions": 33,
+      "score": 870,
+      "comments": 771,
+      "firstSeen": "2026-11-17T14:17:41Z",
+      "lastSeen": "2026-12-16T21:18:31Z",
+      "sample": {
+        "id": "1yhkdp5",
+        "title": "New Switch 2 exploit entry point discovered.",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-10",
+        "score": 425,
+        "comments": 109
+      },
+      "match": null,
+      "theme": true
     }
   ],
   "hot": [
@@ -1855,28 +1855,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-17T03:43:57Z",
+    "updatedAt": "2026-12-17T04:22:32Z",
     "servers": 6,
-    "members": 336422,
-    "online": 70007,
+    "members": 336425,
+    "online": 67329,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276579,
-        "online": 57222,
-        "change7d": 0.0003363642282068532
+        "members": 276582,
+        "online": 54835,
+        "change7d": 0.00034721468718126777
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19363,
-        "online": 4486,
-        "change7d": 0.0006718346253229974
+        "members": 19364,
+        "online": 4351,
+        "change7d": 0.0007235142118863049
       },
       {
         "name": "ReSwitched",
@@ -1884,7 +1884,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15716,
-        "online": 4105,
+        "online": 4065,
         "change7d": 0.0001909247120218927
       },
       {
@@ -1893,7 +1893,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13373,
-        "online": 2229,
+        "online": 2155,
         "change7d": 0.0011978737740510593
       },
       {
@@ -1901,9 +1901,9 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5899,
-        "online": 1030,
-        "change7d": 0.0005088195386702849
+        "members": 5898,
+        "online": 1015,
+        "change7d": 0.00033921302578018993
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1911,7 +1911,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5492,
-        "online": 935,
+        "online": 908,
         "change7d": 0.0012762078395624431
       }
     ],

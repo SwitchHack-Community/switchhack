@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T03:37:31Z",
-  "collectedAt": "2026-12-17T03:35:05Z",
+  "updatedAt": "2026-12-17T04:22:03Z",
+  "collectedAt": "2026-12-17T04:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 995
+      "posts": 994
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-17T03:57:07Z",
-    "to": "2026-12-17T01:24:45Z",
-    "posts": 2081
+    "from": "2026-11-17T04:51:25Z",
+    "to": "2026-12-17T03:56:10Z",
+    "posts": 2080
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2081,
+    "posts": 2080,
     "gamesTracked": 40,
-    "gamingWorks": 21,
+    "gamingWorks": 22,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymt73s",
+      "title": "How easy/hard will it be to find exploits on newer firmware?",
+      "authorHash": "4c071ff1494573e6",
+      "externalUrl": null,
+      "body": "To gain access to future Switch 2 games, we’ll need exploits on the newest firmwares. The fs exploit allowed us to do a lot despite not reaching the kernel and bootrom, how hard will it be to find something just as effective on the new firmware? Successive firmwares on the ps5 have been hacked, does that mean it can be done the same way in SW2?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymt73s/how_easyhard_will_it_be_to_find_exploits_on_newer/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T03:56:10Z",
+      "score": 1,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ymqb6h",
       "title": "Any way to update fortune's weave without updating switch?",
@@ -50,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymqb6h/any_way_to_update_fortunes_weave_without_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T01:24:45Z",
-      "score": 1,
+      "score": 0,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -64,7 +78,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymptlc/switch_1_save_file_on_switch_2_edition_games/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T01:00:11Z",
-      "score": 1,
+      "score": 2,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -78,7 +92,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymoekh/i_bypassed_the_ldn_restrictions_using_guest_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:55:32Z",
-      "score": 17,
+      "score": 19,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -92,8 +106,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymo90c/kaidump_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:48:02Z",
-      "score": 6,
-      "comments": 9,
+      "score": 8,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -111,15 +125,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:26:17Z",
       "score": 2,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "Silksong saves use the same folder structure on Switch 1, Switch 2, PS5, and other platforms. There's literally nothing to do, just make a backup and play wherever you want. 😂"
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "PD: I say this because I have already tried it many times on my Switch 1 and PS5 with jailbreak."
+        },
+        {
+          "score": 1,
+          "body": "That's not trapped, just how the way virtual game card works unfortunately. I ejected all of them when it was possible before I mod my switch 2. The key is to extract the save files."
         }
       ],
       "depth": "full"
@@ -160,8 +178,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yml8t2/wtf_i_got_themes_working_no_brick_riskdoesnt_show/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
-      "score": 7,
-      "comments": 9,
+      "score": 12,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -215,8 +233,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymjy2j/dude_whyd_my_bedropfs_kaihen_thing_get_removed/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T20:35:47Z",
-      "score": 19,
-      "comments": 14,
+      "score": 22,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -243,7 +261,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymg1jt/regarding_buying_new_games/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T17:58:15Z",
-      "score": 0,
+      "score": 1,
       "comments": 9,
       "topReplies": [
         {
@@ -284,7 +302,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 5,
+      "score": 4,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -294,20 +312,24 @@
       "title": "How can I play Animal Crossing without updating my console?",
       "authorHash": "771b6ea6f781b65a",
       "externalUrl": null,
-      "body": "Hi Reddit. Recently (on October 26th), I received a Switch 2 as a gift. After doing some research, I decided to keep it on firmware version 23.0.1 until it becomes easy to jailbreak. The issue now is that my cousin gave me *Animal Crossing*, and I’d like to play it on my Switch 2 while I wait—especially since the cartridge slot on my original Switch has started to fail. However, I keep getting a \"You need to update the software\" screen, and it won't let me play the game without downloading an update. Is there a way to transfer the update from my original console without the Switch 2 itself updating? I know it’s a bit of a silly question, but I really love *Animal Crossing* and I don’t want to wait any longer to play it! That said, I’m worried that the console might update automatically, or that I might end up with a \"super nag\".",
+      "body": "Hi Reddit. Recently (on October 26th), I received a Switch 2 as a gift. After doing some research, I decided to keep it on firmware version 23.0.1 until it becomes easy to jailbreak. The issue now is that my cousin gave me Animal Crossing, and I’d like to play it on my Switch 2 while I wait—especially since the cartridge slot on my original Switch has started to fail. However, I keep getting a \"You need to update the software\" screen, and it won't let me play the game without downloading an update. Is there a way to transfer the update from my original console without the Switch 2 itself updating? I know it’s a bit of a silly question, but I really love Animal Crossing and I don’t want to wait any longer to play it! That said, I’m worried that the console might update automatically, or that I might end up with a \"super nag\".",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymc9nf/how_can_i_play_animal_crossing_without_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T15:25:51Z",
-      "score": 28,
-      "comments": 17,
+      "score": 29,
+      "comments": 18,
       "topReplies": [
         {
-          "score": 2,
+          "score": 9,
           "body": "if you have another switch (switch 1 is fine) you can transfer the update through “match versions with local users” without updating. switch 1 is fine since it cant transfer an firmware update. but theres a homebrew called “local update tool” that will prevent your console from updating if you do it switch 2 to another switch 2"
         },
         {
-          "score": 2,
-          "body": "1. You could update and play. 2. If you are interested in jailbreak, use whichever method you prefer (civ7 or minecraft). After the jailbreak, there is a tool (blacklist-tool) that allows you to fix FunctionBlackList. "
+          "score": 9,
+          "body": "You could update and play. If you are interested in jailbreak, use whichever method you prefer (civ7 or minecraft). After the jailbreak, there is a tool (blacklist-tool) that allows you to fix FunctionBlackList."
+        },
+        {
+          "score": 4,
+          "body": "Do you have fs access? If yes, you can reset the version via hbmenu. https://github.com/MaxLiebe/VersionForge"
         }
       ],
       "depth": "full"
@@ -493,7 +515,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
-      "score": 69,
+      "score": 71,
       "comments": 53,
       "topReplies": [
         {
@@ -616,7 +638,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
       "score": 4,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -836,7 +858,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl0xpu/hw_aoc_60fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:07:45Z",
-      "score": 20,
+      "score": 21,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -891,7 +913,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykygt4/twilight_princess_dusklight_switch_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:18:01Z",
-      "score": 176,
+      "score": 178,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -1062,7 +1084,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yknlx1/github_belopodebedropldn_ldn_host_for_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T14:00:35Z",
-      "score": 31,
+      "score": 32,
       "comments": 30,
       "topReplies": [],
       "depth": "full"
@@ -3608,7 +3630,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
       "score": 8,
-      "comments": 50,
+      "comments": 51,
       "topReplies": [],
       "depth": "full"
     },
@@ -31233,34 +31255,6 @@
       "createdAt": "2026-11-17T04:51:25Z",
       "score": 7,
       "comments": 32,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyaots",
-      "title": "Chiaki with smile basic exploit",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "Any chance because all I have is smile basic demo. I need to stream ps5 to switch 2.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyaots/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T04:08:00Z",
-      "score": 5,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xyah3v",
-      "title": "New sphaira update allows dumping of switch 2 cartridge bins on switch 1",
-      "authorHash": "0cc49cc5b41b2f87",
-      "externalUrl": null,
-      "body": "Or am I not understanding it correctly?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xyah3v/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T03:57:07Z",
-      "score": 9,
-      "comments": 8,
       "topReplies": [],
       "depth": "full"
     }
