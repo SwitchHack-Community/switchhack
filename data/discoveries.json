@@ -1,13 +1,113 @@
 {
-  "updatedAt": "2026-12-17T03:38:03Z",
+  "updatedAt": "2026-12-17T03:43:59Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 121,
-    "newThisRun": 8,
-    "stored": 60
+    "seen": 122,
+    "newThisRun": 5,
+    "stored": 65
   },
   "items": [
+    {
+      "host": "github",
+      "repo": "bibidibabidiboou/NaviGuard",
+      "url": "https://github.com/bibidibabidiboou/NaviGuard",
+      "description": "Local DNS & DHCP shield for Nintendo Switch / Switch 2. A 90DNS alternative to avoid update nags and block telemetry while passing connection tests.",
+      "stars": 21,
+      "pushedAt": "2026-11-18",
+      "pushedAtIso": "2026-11-18T20:25:49Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-17T03:43:59Z",
+      "lastSeen": "2026-12-17T03:43:59Z",
+      "sample": {
+        "title": "Workaround the super nag for those who want a 90dns alternative",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1xznxbx/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "HerXayah/brewstore",
+      "url": "https://github.com/HerXayah/brewstore",
+      "description": "Homebrew Store for Nintendo Switch 2",
+      "stars": 35,
+      "pushedAt": "2026-12-15",
+      "pushedAtIso": "2026-12-15T19:27:56Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-17T03:43:59Z",
+      "lastSeen": "2026-12-17T03:43:59Z",
+      "sample": {
+        "title": "Release: Brewstore 1.0 - Homebrew Store",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1xyywox/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "Knight1/match-version-unlocker",
+      "url": "https://github.com/Knight1/match-version-unlocker",
+      "description": "Atmosphere sysmodule for the Nintendo Switch 1 (NX1) to allow \"Match Version with Local Users\" offline game updates to Switch 2 where it was blocked by bigN. Fixes error 2211-0520",
+      "stars": 64,
+      "pushedAt": "2026-12-01",
+      "pushedAtIso": "2026-12-01T16:37:18Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2026-12-17T03:43:59Z",
+      "lastSeen": "2026-12-17T03:43:59Z",
+      "sample": {
+        "title": "Silksong save trapped on an offline stock Switch 2? Try to recreate it elsewhere to play the DLC",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ymnsn5/silksong_save_trapped_on_an_offline_stock_switch/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "j-d-k/jksv",
+      "url": "https://github.com/j-d-k/jksv",
+      "description": "JK's Save Manager Switch Edition",
+      "stars": 1965,
+      "pushedAt": "2026-03-20",
+      "pushedAtIso": "2026-03-20T16:47:24Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2026-12-17T03:43:59Z",
+      "lastSeen": "2026-12-17T03:43:59Z",
+      "sample": {
+        "title": "Silksong save trapped on an offline stock Switch 2? Try to recreate it elsewhere to play the DLC",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ymnsn5/silksong_save_trapped_on_an_offline_stock_switch/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "TitanNut88/BelthasarNX",
+      "url": "https://github.com/TitanNut88/BelthasarNX",
+      "description": "BelthasarNX — Nintendo Switch homebrew port of BelthasarProject. Bring your own cartridge dump; no game data is included. Not affiliated with Square Enix or Nintendo.",
+      "stars": 2,
+      "pushedAt": "2026-12-15",
+      "pushedAtIso": "2026-12-15T10:34:00Z",
+      "archived": false,
+      "fork": true,
+      "mentions": 1,
+      "firstSeen": "2026-12-17T03:43:59Z",
+      "lastSeen": "2026-12-17T03:43:59Z",
+      "sample": {
+        "title": "[Release] BelthasarNX v0.1 – native Switch homebrew build of BelthasarProject, the C reimplementation of a 1995 SNES RPG (bring your own cartridge dump)",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykp8w1/release_belthasarnx_v01_native_switch_homebrew/",
+        "where": "r/SwitchHacks"
+      },
+      "reason": "fork"
+    },
     {
       "host": "github",
       "repo": "flex36ty/S2-Loader",
