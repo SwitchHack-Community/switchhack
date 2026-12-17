@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T05:06:29Z",
-  "collectedAt": "2026-12-17T05:06:29Z",
+  "updatedAt": "2026-12-17T05:35:03Z",
+  "collectedAt": "2026-12-17T05:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T05:06:30.580Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-17T05:35:06.033Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-17T04:05:06.052Z",
       "lastOlderAt": "2026-12-17T02:05:06.010Z",
       "lastReconciledAt": "2026-12-16T19:41:25.101Z",
-      "posts": 993
+      "posts": 994
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T05:06:31.154Z",
+      "checkedAt": "2026-12-17T05:35:06.622Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T05:06:31.977Z",
+      "checkedAt": "2026-12-17T05:35:07.442Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T04:38:33.173Z",
       "lastOlderAt": "2026-12-17T02:05:23.540Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-17T05:35:30Z",
-    "to": "2026-12-17T03:56:10Z",
-    "posts": 2079
+    "to": "2026-12-17T05:31:24Z",
+    "posts": 2080
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2079,
+    "posts": 2080,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ymuwwm",
+      "title": "¿Por qué la Switch OLED sigue siendo \"inhackeable\" sin soldar un chip? ¿Y podría la IA cambiar eso pronto? 🤔🎮",
+      "authorHash": "eafda98960a5bbe5",
+      "externalUrl": null,
+      "body": "Llevamos años viendo cómo la comunidad logra liberar casi cualquier consola solo con una memoria SD o un archivo en el navegador (como pasó con 3DS, Wii o PS4). Sin embargo, con la Nintendo Switch OLED (y la V2/Lite) la historia ha sido totalmente distinta: si no abres la consola y pagas por una microsoldadura para ponerle un chip físico (modchip), estás atado de manos ¿Ustedes qué opinan? ¿Creen que la IA logrará romper la seguridad de la Switch OLED y jubilar a los chips físicos, o Nintendo ya cerró la puerta para siempre? Si saliera un hack solo por software mañana, ¿se arriesgarían a usarla así o prefieren la estabilidad (y el gasto) del chip? ¡Los leo en los comentarios! 👇",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ymuwwm/por_qué_la_switch_oled_sigue_siendo_inhackeable/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-17T05:31:24Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ymt73s",
       "title": "How easy/hard will it be to find exploits on newer firmware?",
@@ -72,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T03:56:10Z",
       "score": 0,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymqb6h/any_way_to_update_fortunes_weave_without_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T01:24:45Z",
-      "score": 0,
+      "score": 1,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
