@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T04:38:29Z",
-  "collectedAt": "2026-12-17T04:38:29Z",
+  "updatedAt": "2026-12-17T05:06:29Z",
+  "collectedAt": "2026-12-17T05:06:29Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T04:38:31.712Z",
+      "checkedAt": "2026-12-17T05:06:30.580Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T04:05:06.052Z",
       "lastOlderAt": "2026-12-17T02:05:06.010Z",
       "lastReconciledAt": "2026-12-16T19:41:25.101Z",
-      "posts": 994
+      "posts": 993
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T04:38:32.277Z",
+      "checkedAt": "2026-12-17T05:06:31.154Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-16T19:42:22.259Z",
       "lastOlderAt": "2026-12-16T19:42:22.259Z",
@@ -37,10 +37,10 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-17T04:38:33.173Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-17T05:06:31.977Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T04:38:33.173Z",
       "lastOlderAt": "2026-12-17T02:05:23.540Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-17T04:51:25Z",
+    "from": "2026-11-17T05:35:30Z",
     "to": "2026-12-17T03:56:10Z",
-    "posts": 2080
+    "posts": 2079
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2080,
+    "posts": 2079,
     "gamesTracked": 40,
     "gamingWorks": 22,
     "gamingIssues": 2
@@ -72,7 +72,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T03:56:10Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -100,7 +100,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T01:00:11Z",
       "score": 3,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -323,8 +323,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 4,
-      "comments": 1,
+      "score": 5,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -1307,7 +1307,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -31262,20 +31262,6 @@
       "createdAt": "2026-11-17T05:35:30Z",
       "score": 12,
       "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xybhzm",
-      "title": "I didn't know I needed to update for SD cards",
-      "authorHash": "1c567781f5549ee4",
-      "externalUrl": null,
-      "body": "Am I screwed? I'm on 23.0.1 with SmileBasic 4. I haven't even tried anything yet cuz I'm just waiting for the scene to develop. But I don't have a Micro SD Express card and I forgot the system requires a god damn update to use them. Am I cooked?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xybhzm/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-17T04:51:25Z",
-      "score": 7,
-      "comments": 32,
       "topReplies": [],
       "depth": "full"
     }
