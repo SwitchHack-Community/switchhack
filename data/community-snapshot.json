@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T05:05:04Z",
-  "collectedAt": "2026-12-18T05:05:04Z",
+  "updatedAt": "2026-12-18T05:35:04Z",
+  "collectedAt": "2026-12-18T05:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T05:05:06.741Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-18T05:35:07.610Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-18T04:35:08.236Z",
       "lastOlderAt": "2026-12-17T23:35:09.498Z",
       "lastReconciledAt": "2026-12-17T07:05:02.992Z",
-      "posts": 958
+      "posts": 959
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T05:05:07.340Z",
+      "checkedAt": "2026-12-18T05:35:08.481Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T07:06:32.005Z",
       "lastOlderAt": "2026-12-17T07:06:32.005Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T05:05:08.186Z",
+      "checkedAt": "2026-12-18T05:35:09.326Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T16:05:18.122Z",
       "lastOlderAt": "2026-12-17T16:05:18.122Z",
@@ -51,17 +51,36 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-18T06:00:28Z",
-    "to": "2026-12-18T03:17:18Z",
-    "posts": 2040
+    "to": "2026-12-18T05:24:59Z",
+    "posts": 2041
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2040,
+    "posts": 2041,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ynnlmx",
+      "title": "How can i play NS2 dumps ? I have 23.0.1, SmileBasic 4 full game and Lullaby demo exploit and Micro SD Express card. Do I need Civ7 game card ? Thanks in advance !",
+      "authorHash": "df3ca63f0d48a2b6",
+      "externalUrl": null,
+      "body": "The title says it all.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynnlmx/how_can_i_play_ns2_dumps_i_have_2301_smilebasic_4/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T05:24:59Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Follow switch2.cfw.guide, when you’re setup with KaiHEN, use KaiDump, then load them through seedswap or nx2-flow Also use the search bar next time"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ynlazm",
       "title": "GitHub - CanadaBry/MCSwitchFS-kaiHEN: Semi-untethered kaiHEN loading through Minecraft. Built off MCSwitchFS (https://github.com/CanadaBry/MCSwitchFS)",
@@ -74,20 +93,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynlazm/github_canadabrymcswitchfskaihen_semiuntethered/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T03:17:18Z",
-      "score": 16,
-      "comments": 4,
+      "score": 18,
+      "comments": 6,
       "topReplies": [
         {
-          "score": 1,
-          "body": "Looking for this exploit for faster procedure? Feel free to reach out for a backup of the exploited save file."
+          "score": 3,
+          "body": "Can I use this if I have no friends in my S2?"
         },
         {
-          "score": 1,
-          "body": "Thanks a ton, bro... quick question: when it’s in a semi-untethered state, how do you go about updating Kaihen? Is there a way to do it without having to go through the whole process all over again?"
-        },
-        {
-          "score": 1,
+          "score": 2,
           "body": "Update files on your SD. Now you can use any kaihen you want by removing /kaihen/kaihen-civswitch.json from the release, create empty file of /kaihen/civswitchfs-skipcheck"
+        },
+        {
+          "score": 1,
+          "body": "Same question"
         }
       ],
       "depth": "full"
@@ -97,11 +116,11 @@
       "title": "Updating kaihen -bedropFS-kaihen",
       "authorHash": "286f20bc3d488838",
       "externalUrl": null,
-      "body": "Nx2-flow recommends updating kaihen. I read that the process is to first install the full version: SeanHeuc/kaihen 20261208.1, and then apply kaihen-nx2-fork-20261208.1.zip on top of that latest version. However, I’m not sure if this might cause any issues with the semi-unthetheredHas anyone done this already? I’m looking to improve game performance.",
+      "body": "Nx2-flow recomienda actualizar kaihen. Leí que el proceso consiste en instalar primero la versión completa: SeanHeuc/kaihen 20261208.1 y luego aplicar kaihen-nx2-fork-20261208.1.zip sobre esa versión más reciente. Sin embargo, no estoy seguro de si esto podría causar algún problema con el semi-untethered¿Alguien ya lo hizo? Quiero mejorar el rendimiento del juego. EDIT! I’ve updated it now; the fear was worse than the actual process. Starting with the original Kaihen 20261201.1: - Replace the files with those from (SeanHeuc/kaihen 20261208.1), - Replace the `bootstrap.bin` file in the `kaihen/bin` folder, - Create an empty file named (create a .txt file and remove its extension) `civswitchfs-skipcheck` in the `kaihen/` directory, - Replace the files contained in `kaihen-nx2-fork-20261208.1`. That’s all there is to it!",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynihs8/updating_kaihen_bedropfskaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:49:06Z",
-      "score": 5,
+      "score": 6,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -31199,7 +31218,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T05:05:08Z",
+    "at": "2026-12-18T05:35:13Z",
     "threads": 30,
     "observations": []
   }
