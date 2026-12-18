@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-18T15:05:00Z",
-  "collectedAt": "2026-12-18T15:05:00Z",
+  "updatedAt": "2026-12-18T15:35:00Z",
+  "collectedAt": "2026-12-18T15:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-18T15:05:04.157Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-18T13:05:05.009Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-18T15:35:04.029Z",
+      "newPosts": 1,
+      "lastRecentAt": "2026-12-18T15:35:04.029Z",
       "lastOlderAt": "2026-12-18T13:05:05.009Z",
       "lastReconciledAt": "2026-12-18T07:05:03.419Z",
-      "posts": 946
+      "posts": 947
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T15:05:04.772Z",
+      "checkedAt": "2026-12-18T15:35:09.099Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:06:30.836Z",
       "lastOlderAt": "2026-12-18T07:06:30.836Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T15:05:05.641Z",
+      "checkedAt": "2026-12-18T15:35:09.938Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:07:53.188Z",
       "lastOlderAt": "2026-12-18T07:07:53.188Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-18T16:09:04Z",
-    "to": "2026-12-18T14:32:42Z",
-    "posts": 2027
+    "to": "2026-12-18T15:07:00Z",
+    "posts": 2028
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2027,
+    "posts": 2028,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ynxpg6",
+      "title": "Game force update",
+      "authorHash": "f61322f7e99a15df",
+      "externalUrl": null,
+      "body": "Hi, Is there any hb app for delete the software update message on games ? Thank you.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynxpg6/game_force_update/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T15:07:00Z",
+      "score": 1,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ynwx0b",
       "title": "Openpak best alternative for nextendo network",
@@ -85,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynunxj/civ_autoloader_on_esp32_s3_4mb/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T12:46:00Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -100,7 +114,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:47:54Z",
       "score": 2,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -127,8 +141,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 15,
-      "comments": 11,
+      "score": 37,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -169,8 +183,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yno2kf/exploit_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:53:09Z",
-      "score": 9,
-      "comments": 8,
+      "score": 8,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -184,18 +198,18 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:24:59Z",
       "score": 0,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [
         {
-          "score": 4,
+          "score": 7,
           "body": "Follow switch2.cfw.guide, when you’re setup with KaiHEN, use KaiDump, then load them through seedswap or nx2-flow Also use the search bar next time"
         },
         {
-          "score": 1,
+          "score": 4,
           "body": "Brain damage?"
         },
         {
-          "score": 0,
+          "score": 2,
           "body": "Dying how? It still works, there are just more accessible options now."
         }
       ],
@@ -241,7 +255,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T01:15:14Z",
       "score": 0,
-      "comments": 5,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -285,12 +299,12 @@
         "https://github.com/Kupie/game-key-card-placeholder-installer"
       ],
       "externalUrl": null,
-      "body": "What's the problem? The Game Key Card cartridge doesn't include the base game. Furthermore, if you insert the card into a Switch 2 with a built-in version, it won't even show the game icon. So, does that mean the Game Key Card is useless for a hacked Switch 2? It's not all bad! There is a solution. But here's the catch: you'll need another Switch 2 with the latest firmware and online support—you'll download the game to it and transfer it to your jailbroken Switch 2. New updates are coming soon .....https://github.com/Kupie/local-update-tool/ https://github.com/Kupie/game-key-card-placeholder-installer PS. Don't update your switch 2 to latest firmware for new games just yet.",
+      "body": "What's the problem? The Game Key Card cartridge doesn't include the base game. Furthermore, if you insert the card into a Switch 2 with a built-in version, it won't even show the game icon. So, does that mean the Game Key Card is useless for a hacked Switch 2? It's not all bad! There is a solution. But here's the catch: you'll need another Switch 2 with the latest firmware and online support—you'll download the game to it and transfer it to your jailbroken Switch 2. New updates are coming soon .....https://github.com/Kupie/local-update-tool/ https://github.com/Kupie/game-key-card-placeholder-installer PS. Don't update your switch 2 to latest firmware for new games just yet. :Sorry for duplicate posts. Posts were on hold by reddit or mods.",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynhyfz/how_to_play_gamekey_card_games_on_a_jailbroken/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:21:55Z",
       "score": 13,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -303,8 +317,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
-      "score": 8,
-      "comments": 11,
+      "score": 9,
+      "comments": 13,
       "topReplies": [
         {
           "score": 6,
@@ -315,7 +329,7 @@
           "body": "Wave 1 maybe, but later DLCs and update are released when 23.0.1 became offline. Don't think these will happen. I could be wrong, i hope someone will find a way via Local version match feature on newer firmware"
         },
         {
-          "score": 2,
+          "score": 3,
           "body": "Lmao the 3 bots in the replies commenting the exact same thing."
         }
       ],
@@ -331,14 +345,14 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T21:40:15Z",
       "score": 0,
-      "comments": 23,
+      "comments": 27,
       "topReplies": [
         {
-          "score": 8,
+          "score": 6,
           "body": "so basically you are just $50 away (civ7) from jailbreaking and playing all games for free? you can wait until you can jailbreak for free or update and buy all games."
         },
         {
-          "score": 5,
+          "score": 6,
           "body": "No, he's 50 bucks away from playing all the games launched untill that update. Nothing new can be played"
         },
         {
@@ -425,7 +439,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynavwl/thanks_to_the_creator_of_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T19:10:49Z",
-      "score": 41,
+      "score": 42,
       "comments": 14,
       "topReplies": [],
       "depth": "full"
@@ -439,11 +453,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn80vy/finally_got_semiuntethered_bedrop_working_my/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T17:16:25Z",
-      "score": 6,
-      "comments": 12,
+      "score": 7,
+      "comments": 13,
       "topReplies": [
         {
-          "score": 2,
+          "score": 4,
           "body": "I think 90DNS still carries some risk since the Switch still has internet access. safest way to keep Switch connected to Wi-Fi without internet access is to create a dedicated SSID and set up a firewall rule to block WAN access."
         },
         {
@@ -480,7 +494,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn5htq/switch_2_dumps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:34:04Z",
-      "score": 33,
+      "score": 35,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -508,7 +522,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 245,
+      "score": 261,
       "comments": 60,
       "topReplies": [],
       "depth": "full"
@@ -523,7 +537,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T13:59:45Z",
       "score": 4,
-      "comments": 14,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -536,7 +550,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn3aap/fear_2_project_origin_progress_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T13:58:25Z",
-      "score": 15,
+      "score": 16,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -550,7 +564,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn0ycc/some_thoughts_on_testing_the_fs_exploit_safely/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T11:57:54Z",
-      "score": 45,
+      "score": 48,
       "comments": 21,
       "topReplies": [],
       "depth": "full"
@@ -690,7 +704,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T01:00:11Z",
       "score": 3,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -790,7 +804,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
       "score": 14,
-      "comments": 17,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -845,7 +859,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T20:35:47Z",
       "score": 29,
-      "comments": 19,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -1248,7 +1262,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 35,
+      "score": 36,
       "comments": 25,
       "topReplies": [],
       "depth": "body"
@@ -31145,7 +31159,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T15:05:06Z",
+    "at": "2026-12-18T15:35:19Z",
     "threads": 30,
     "observations": []
   }
