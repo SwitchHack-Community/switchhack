@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-18T19:05:05Z",
-  "collectedAt": "2026-12-18T19:05:05Z",
+  "updatedAt": "2026-12-18T19:35:05Z",
+  "collectedAt": "2026-12-18T19:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-18T19:05:11.635Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-18T19:35:08.718Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-18T19:05:11.635Z",
       "lastOlderAt": "2026-12-18T19:05:11.635Z",
       "lastReconciledAt": "2026-12-18T07:05:03.419Z",
-      "posts": 941
+      "posts": 940
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T19:05:26.391Z",
+      "checkedAt": "2026-12-18T19:35:09.336Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:06:30.836Z",
       "lastOlderAt": "2026-12-18T07:06:30.836Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T19:05:27.252Z",
+      "checkedAt": "2026-12-18T19:35:10.204Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:07:53.188Z",
       "lastOlderAt": "2026-12-18T07:07:53.188Z",
@@ -50,18 +50,45 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-18T19:12:09Z",
-    "to": "2026-12-18T18:19:26Z",
-    "posts": 2022
+    "from": "2026-11-18T19:58:24Z",
+    "to": "2026-12-18T19:09:57Z",
+    "posts": 2021
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2022,
+    "posts": 2021,
     "gamesTracked": 40,
-    "gamingWorks": 18,
+    "gamingWorks": 20,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1yo3n1g",
+      "title": "What do you think would be a fair price for a vulnerable NS2 with \"everything\" needed for a jailbreak?",
+      "authorHash": "198a2aefd671029d",
+      "externalUrl": null,
+      "body": "I was planning to wait until the hack becomes a bit more stable before attempting to mod my console, but due to certain circumstances, I'm forced to sell it. The console has the following: -Unpatched digital copy of SmileBASIC 4 -Seedsow demo -No Supernag -microSD Express update installed -Firmware version 23.0.1 What do you think would be a reasonable asking price for it?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo3n1g/what_do_you_think_would_be_a_fair_price_for_a/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T19:09:57Z",
+      "score": 0,
+      "comments": 5,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "The exact Same as any used s2. There is a daily Chance of a new exploit popping up, while those in existance carry a significant risk."
+        },
+        {
+          "score": 1,
+          "body": "Just buy a new one with a copy of Civ. That switch is worth no more than any other."
+        },
+        {
+          "score": 1,
+          "body": "Maybe 550-600 bucks ? At least that's what I would accept to pay if I needed one I think"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yo2frp",
       "title": "Safest way to connect Switch 2 with Pico 2 W (90DNSpico) for KaiKart downloads — and can blacklist-tool save me if it gets blacklisted?",
@@ -72,8 +99,13 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:19:26Z",
       "score": 2,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Download everything you need for KaiKart on your PC first. Since you already have 90DNSpico flashed I'm assuming you've already followed this but if not read first. With your Switch 2 connected to the pico and Kaihen running, launch OunceShell and press - button to start FTP sever. On your PC open wireless connections and join the pico's network. Now that both S2 and PC are on the same network use FileZilla or any similar ftp program to send any payloads or files to your S2."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -99,8 +131,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
-      "score": 3,
-      "comments": 6,
+      "score": 1,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -4438,7 +4470,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 132,
-      "comments": 191,
+      "comments": 192,
       "topReplies": [
         {
           "score": 32,
@@ -31070,41 +31102,10 @@
       "comments": 5,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1xzo7lc",
-      "title": "Press F to Pay Respect.",
-      "authorHash": "56ab8b67fbc78dcd",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzo7lc/press_f_to_pay_respect/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T19:22:45Z",
-      "score": 243,
-      "comments": 31,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xznxbx",
-      "title": "Workaround the super nag for those who want a 90dns alternative",
-      "authorHash": "ba66b684bd509d20",
-      "sourceLinks": [
-        "https://github.com/bibidibabidiboou/NaviGuard"
-      ],
-      "externalUrl": "https://github.com/bibidibabidiboou/NaviGuard",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xznxbx/workaround_the_super_nag_for_those_who_want_a/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T19:12:09Z",
-      "score": 23,
-      "comments": 16,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T19:05:35Z",
+    "at": "2026-12-18T19:35:17Z",
     "threads": 30,
     "observations": []
   }
