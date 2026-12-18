@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T19:13:19Z",
-  "collectedAt": "2026-12-18T19:05:05Z",
+  "updatedAt": "2026-12-18T19:43:17Z",
+  "collectedAt": "2026-12-18T19:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-18T19:22:45Z",
-    "to": "2026-12-18T18:19:26Z",
+    "from": "2026-11-18T19:58:24Z",
+    "to": "2026-12-18T19:09:57Z",
     "posts": 2021
   },
   "windowDays": 30,
@@ -42,6 +42,33 @@
   },
   "posts": [
     {
+      "id": "1yo3n1g",
+      "title": "What do you think would be a fair price for a vulnerable NS2 with \"everything\" needed for a jailbreak?",
+      "authorHash": "198a2aefd671029d",
+      "externalUrl": null,
+      "body": "I was planning to wait until the hack becomes a bit more stable before attempting to mod my console, but due to certain circumstances, I'm forced to sell it. The console has the following: -Unpatched digital copy of SmileBASIC 4 -Seedsow demo -No Supernag -microSD Express update installed -Firmware version 23.0.1 What do you think would be a reasonable asking price for it?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo3n1g/what_do_you_think_would_be_a_fair_price_for_a/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T19:09:57Z",
+      "score": 0,
+      "comments": 5,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "The exact Same as any used s2. There is a daily Chance of a new exploit popping up, while those in existance carry a significant risk."
+        },
+        {
+          "score": 1,
+          "body": "Just buy a new one with a copy of Civ. That switch is worth no more than any other."
+        },
+        {
+          "score": 1,
+          "body": "Maybe 550-600 bucks ? At least that's what I would accept to pay if I needed one I think"
+        }
+      ],
+      "depth": "full"
+    },
+    {
       "id": "1yo2frp",
       "title": "Safest way to connect Switch 2 with Pico 2 W (90DNSpico) for KaiKart downloads — and can blacklist-tool save me if it gets blacklisted?",
       "authorHash": "1c85dd6e16e21585",
@@ -51,8 +78,13 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:19:26Z",
       "score": 2,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Download everything you need for KaiKart on your PC first. Since you already have 90DNSpico flashed I'm assuming you've already followed this but if not read first. With your Switch 2 connected to the pico and Kaihen running, launch OunceShell and press - button to start FTP sever. On your PC open wireless connections and join the pico's network. Now that both S2 and PC are on the same network use FileZilla or any similar ftp program to send any payloads or files to your S2."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -78,8 +110,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
-      "score": 3,
-      "comments": 6,
+      "score": 1,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -4417,7 +4449,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 132,
-      "comments": 191,
+      "comments": 192,
       "topReplies": [
         {
           "score": 32,
@@ -31049,20 +31081,6 @@
       "comments": 5,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1xzo7lc",
-      "title": "Press F to Pay Respect.",
-      "authorHash": "56ab8b67fbc78dcd",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzo7lc/press_f_to_pay_respect/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T19:22:45Z",
-      "score": 243,
-      "comments": 31,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
