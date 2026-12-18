@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-18T17:13:13Z",
+  "updatedAt": "2026-12-18T17:43:48Z",
   "collectedAt": "2026-12-18T17:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 940
+      "posts": 937
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 973
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 108
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-18T17:17:17Z",
+    "from": "2026-11-18T18:37:01Z",
     "to": "2026-12-18T16:31:11Z",
-    "posts": 2021
+    "posts": 2018
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2021,
+    "posts": 2018,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
@@ -30993,48 +30993,6 @@
       "createdAt": "2026-11-18T18:37:01Z",
       "score": 0,
       "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzl5pw",
-      "title": "GMCA Homebrew for Jailbroken Switch 2",
-      "authorHash": "e01af6d1c8d758d6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzl5pw/gmca_homebrew_for_jailbroken_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T17:28:18Z",
-      "score": 21,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzl06t",
-      "title": "What are Ravensclawx actually contribution in exploit?",
-      "authorHash": "149ee43b6933f3b4",
-      "externalUrl": null,
-      "body": "And I mean exploit and not contribution to homebrew (making things easier to navigate, various apps.)? And as far as homebrew, did anyone try his work out? I heard proof of concepts but nothing on experience with his work.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzl06t/what_are_ravensclawx_actually_contribution_in/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T17:22:30Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzkusy",
-      "title": "Now its just waiting",
-      "authorHash": "e7a1d116e9e516f6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzkusy/now_its_just_waiting/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T17:17:17Z",
-      "score": 38,
-      "comments": 17,
       "topReplies": [],
       "depth": "full"
     }
