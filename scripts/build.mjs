@@ -109,6 +109,8 @@ const readCss = async (file) => (await readFile(join(ASSETS, "css", file), "utf8
   .replace(/;}/g, "}")
   .trim();
 const css = await readCss("site.css");
+const projectCss = await readCss("project.css");
+const projectStyle = `/assets/css/project.${sha(projectCss)}.css`;
 const gameCss = await readCss("game.css");
 const gameStyle = `/assets/css/game.${sha(gameCss)}.css`;
 const sourcesCss = await readCss("sources.css");
@@ -138,7 +140,10 @@ const lead = selected && (!selected.discovered || selected.readiness?.reviewedOn
 const favicon = await readFile(join(ROOT, "favicon.png"));
 const faviconUrl = "/favicon.png?v=" + sha(favicon);
 
+const health = await readJson("source-health");
 const ctx = {
+  readmes: pc.readmes,
+  sourceChecks: new Map([...health.sources, ...(health.projectSources || [])].map(item => [item.url, item])),
   play: playCatalog({ games: gamesSorted, original, projects: projectsSorted, pc, compat, evidence, now:epoch }),
   faviconUrl,
   site,
@@ -215,6 +220,7 @@ const pages = [
     path: `/projects/${project.slug}/`,
     title: `${project.name} — ${projectRole(project)} for Switch 2 | SwitchHack`,
     description: projectSummary(project),
+    stylesheet: projectStyle,
     body: projectPage(ctx, project),
   })),
   {
@@ -364,6 +370,7 @@ for (const page of pages) await write(page.path, layout(ctx, page));
 await write("/404.html", notFound);
 await write(`/assets/css/${cssFile}`, css);
 await write(sourcesStyle, sourcesCss);
+await write(projectStyle, projectCss);
 await write(gameStyle, gameCss);
 await write(`/assets/js/${jsFile}`, js);
 await write("/api/status.json", `${JSON.stringify(statusJson, null, 2)}\n`);

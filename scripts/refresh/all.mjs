@@ -167,6 +167,7 @@ const main = async () => {
     await writeJsonIfChanged("refresh-health", {
       startedAt: new Date(started).toISOString(),
       attemptedAt: nowIso(),
+      failedProjects: review.filter(r => r.step === "projects" && r.refreshFailed && r.slug).map(r => r.slug),
       coverage,
       communityAt: sourceTimes.community || null,
       forumAt: sourceTimes.gbatemp || null,

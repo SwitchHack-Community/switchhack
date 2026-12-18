@@ -111,7 +111,9 @@ if (freshness) {
   const stamp = freshness.dataset.builtAt;
   const built = new Date(stamp);
   const valid = Number.isFinite(built.getTime()) && built.toISOString().replace(".000Z", "Z") === stamp;
+  const check = document.querySelector("[data-project-check]");
   const updateAge = () => {
+    if (check) check.hidden = Date.now() - Date.parse(check.dataset.projectCheck) <= 2 * 3600000;
     const minutes = Math.floor((Date.now() - built.getTime()) / 60000);
     const known = valid && minutes >= 0;
     const fresh = known && minutes < 1440;

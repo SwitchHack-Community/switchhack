@@ -111,7 +111,7 @@ test("both pages link to the identical HTML section without client scripting",()
   assert.match(html,/href="\/projects\/lichii\/"/);
   assert.match(html,/id="lichii"/);
   assert.match(html,/data-pick="lichii"/);
-  assert.match(projectPage(ctx,projects[1]),/href="\/games\/example\/#lichii"/);
+  assert.doesNotMatch(projectPage(ctx,projects[1]), /game-results|Example Game/);
 });
 
 test("the forum fallback excludes posts, rejects stale input and pins the public citation host",async()=>{

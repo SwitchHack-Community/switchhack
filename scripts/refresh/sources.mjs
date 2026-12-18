@@ -41,7 +41,7 @@ export const runSources = async () => {
         headers: { accept: "text/html, application/json, text/plain, */*" },
       });
       status = response.status;
-      ok = status < 400;
+      ok = !response.stale && status >= 200 && status < 400;
       blocked = status === 403 || status === 429;
       if (!ok && !blocked) error = `HTTP ${status}`;
       if (blocked) error = `Blocked (HTTP ${status}) — browser or OAuth needed`;
@@ -76,7 +76,9 @@ export const runSources = async () => {
     }
   }
 
+  const { projects } = await readJson("projects");
   const health = {
+    projectSources: await checkProjectSources(projects, results, previous.projectSources),
     attemptedAt: nowIso(),
     checkedAt: nowIso(),
     summary: {
@@ -112,3 +114,35 @@ export const runSources = async () => {
   logStep(`sources: ${health.summary.ok}/${health.summary.total} OK, ${health.summary.blocked} blocked, ${health.summary.failed} failed`);
   return review;
 };
+
+// Check public supporting citations separately from the repository API. A
+// blocked request is inconclusive. Only a missing/gone response hides a link.
+export async function checkProjectSources(projects, registry, previous = [], request = fetch, now = Date.now()) {
+  const covered = new Set(registry.map(s => s.url));
+  const prior = new Map(previous.map(s => [s.url, s]));
+  const urls = new Set();
+  for (const p of projects) {
+    for (const e of p.evidence || []) {
+      if (covered.has(e.url) || e.kind === "repo" || !URL.canParse(e.url)) continue;
+      const url = new URL(e.url);
+      if (url.protocol !== "https:" || url.username || url.password || url.port ||
+          !["reddit.com","www.reddit.com","gbatemp.net","raw.githubusercontent.com","tom-tour.github.io",
+            "longshot.magicbean.dev","github.com","gitlab.com","git.magicbean.dev"].includes(url.hostname)) continue;
+      if (e.kind === "release" && url.pathname.endsWith("/releases")) continue;
+      urls.add(e.url);
+    }
+  }
+  const checks = [];
+  for (const url of urls) {
+    const last = prior.get(url);
+    const age = now - Date.parse(last?.checkedAt);
+    if (age >= 0 && age < 86400000) { checks.push(last); continue; }
+    let status = 0;
+    try {
+      const res = await request(url, {method:"HEAD", redirect:"manual", signal:AbortSignal.timeout(5000)});
+      status = res.status;
+    } catch { /* retry on the next daily check */ }
+    checks.push({url, status, ok:status >= 200 && status < 300, checkedAt:new Date(now).toISOString()});
+  }
+  return checks;
+}

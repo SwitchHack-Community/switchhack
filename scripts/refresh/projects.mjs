@@ -1,6 +1,6 @@
 import { refreshStars } from "./stars.mjs";
 import { repository } from "../lib/repository.mjs";
-import { addEvidence, fetchJson, logStep, nowIso, readJson, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
+import { fetchJson, logStep, nowIso, readJson, writeJsonIfChanged } from "../lib/refresh-utils.mjs";
 
 const hosts = { github: "github.com", gitlab: "gitlab.com", forgejo: "git.magicbean.dev" };
 const ttlMs = 20 * 60 * 1000;
@@ -27,6 +27,45 @@ function release(row, gitlab) {
     if (assets.some((a) => a.id != null)) result.assets = assets.map((a) => String(a.id)).sort();
   }
   return result;
+}
+
+// Only retain short, plain change lines from verified provider responses.
+function excerpt(row) {
+  const lines = String(row.body || row.description || "").slice(0, 12000).split(/\r?\n/);
+  let fallback = "";
+  for (const line of lines) {
+    const text = line.trim().replace(/^[-*+]\s+/, "").replace(/^[\w.-]+:\s+/, "")
+      .replace(/\s*\(`?[a-f0-9]{7,40}`?\)$/i, "").trim();
+    if (!/^(?:add(?:ed|s)?|fix(?:ed|es)?|improve(?:d|s)?|support(?:ed|s)?|update(?:d|s)?|resolve(?:d|s)?|remove(?:d|s)?|restore(?:d|s)?|enable(?:d|s)?)\s/i.test(text)
+        || text.length < 14 || text.length > 136 || /[<>@\[\]`*\/]|https?:|www\.|download|discord|\.exe\b/i.test(text)) continue;
+    if (/\b(can|will|the|to|and|an?|or|for|with|when|of|in)$/i.test(text)) continue;
+    const note = text[0].toUpperCase() + text.slice(1);
+    if (/\b(settings|gameplay|freez(e|es)|crash(es)?|controller|saves?|fullscreen|audio|screen|graphics|hang)\b/i.test(note)) return note;
+    fallback ||= note;
+  }
+  return fallback;
+}
+
+export function releaseFeed(rows, gitlab, now = Date.now()) {
+  const eligible = rows.filter(r => !r.draft && !r.upcoming_release && Date.parse(r.published_at || r.released_at || r.created_at) <= now)
+    .map(r => {
+      const {version, publishedOn} = release(r, gitlab);
+      return {version, publishedOn, prerelease: Boolean(r.prerelease), note: excerpt(r)};
+    }).sort((a,b) => b.publishedOn.localeCompare(a.publishedOn));
+  const recent = eligible.slice(0, 12);
+  // Daily previews must not displace the current stable download.
+  const stable = eligible.find(r => !r.prerelease);
+  if (stable && !recent.includes(stable)) recent.push(stable);
+  return recent;
+}
+
+function observe(entries, source) {
+  const previous = entries.find(e => e.url === source.url && e.tier === source.tier);
+  if (previous) {
+    previous.observedOn = source.observedOn;
+    return entries;
+  }
+  return [...entries, source];
 }
 
 // Fetch only from the known provider. A name change is a review candidate,
@@ -105,6 +144,7 @@ async function update(project, starsOnly, review) {
     (!stable.length || project.previewRelease.publishedOn >= stable[0].publishedOn);
   const releases = followPreview ? [project.previewRelease] : stable;
   const latest = releases[0];
+  project.releaseFeed = releaseFeed(rows, gitlab);
   const activity = Math.max(Date.parse(date), Date.parse(latest?.publishedOn || old?.publishedOn) || 0);
   const inactive = Date.now() - activity > 180 * 86400000;
   if (Boolean(meta.archived) !== Boolean(project.archived) || inactive !== Boolean(project.inactive)) {
@@ -117,13 +157,13 @@ async function update(project, starsOnly, review) {
   }
   project.archived = Boolean(meta.archived);
   project.inactive = inactive;
-  project.evidence = addEvidence(project.evidence, {
+  project.evidence = observe(project.evidence, {
     id: project.slug + "-repo",
     tier: 0,
     name: project.name + " repository",
     url: repoUrl,
     kind: "repo",
-    observedOn: lastCommit.slice(0, 10),
+    observedOn: nowIso().slice(0, 10),
   });
   if (!latest && old && (old.releaseId || project.evidence.some((e) => e.kind === "release"))) {
     review.push({
@@ -175,13 +215,13 @@ async function update(project, starsOnly, review) {
     project.releaseHistory = [...history].slice(-500);
     if (project.repo) project.latest = latest;
     else project.upstream = latest; // preserve original community report and date
-    project.evidence = addEvidence(project.evidence, {
+    project.evidence = observe(project.evidence, {
       id: project.slug + "-release",
       tier: 0,
       name: project.name + " releases",
       url: repoUrl + "/releases",
       kind: "release",
-      observedOn: latest.publishedOn,
+      observedOn: nowIso().slice(0, 10),
     });
     const last = events.at(-1);
     if (last && last.kind !== "release" && old && itemKey(old) !== itemKey(latest)) {
