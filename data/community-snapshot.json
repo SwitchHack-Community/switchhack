@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-18T20:13:37Z",
+  "updatedAt": "2026-12-18T21:00:55Z",
   "collectedAt": "2026-12-18T20:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 937
+      "posts": 935
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 973
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 107
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-18T20:49:30Z",
+    "from": "2026-11-18T21:23:09Z",
     "to": "2026-12-18T19:09:57Z",
-    "posts": 2017
+    "posts": 2015
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2017,
+    "posts": 2015,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
@@ -30995,34 +30995,6 @@
       "createdAt": "2026-11-18T21:23:09Z",
       "score": 52,
       "comments": 30,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzqh9a",
-      "title": "CivSwitch for 22.1.0 got 9/13 workers",
-      "authorHash": "f1f49e9effaae70a",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzqh9a/civswitch_for_2210_got_913_workers/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T20:51:19Z",
-      "score": 29,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzqflt",
-      "title": "I think I am not in a hurry? anyone?",
-      "authorHash": "4494369a994d9cb7",
-      "externalUrl": null,
-      "body": "There are many news and method posting to get FS. I am not newbie but nor developer. I don't know if I need to run or maybe I think that its not my time I have SW2 with 23.0.1 seedsnow demo and LUA editor pro inside. I have a sealed Civ7 box. I have a Erista Switch 1 and I have a raspberry pi 4B I think that the methods are weak to get the FS for a newbie and has much risk to fail or brick Am I the only one? is there more methods to come and easier to mid user? The scene is moving too fast for me or am I getting old?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzqflt/i_think_i_am_not_in_a_hurry_anyone/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T20:49:30Z",
-      "score": 0,
-      "comments": 6,
       "topReplies": [],
       "depth": "full"
     }
