@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-18T03:44:05Z",
+  "updatedAt": "2026-12-18T04:14:22Z",
   "sourceTimes": {
-    "community": "2026-12-18T03:35:04Z",
-    "gbatemp": "2026-12-17T21:04:17Z",
-    "discords": "2026-12-18T03:43:56Z"
+    "community": "2026-12-18T04:05:02Z",
+    "gbatemp": "2026-12-18T04:13:42Z",
+    "discords": "2026-12-18T04:14:12Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-18T04:00:29Z",
+    "from": "2026-11-18T04:37:16Z",
     "to": "2026-12-18T03:17:18Z"
   },
   "stats": {
-    "posts": 2043,
+    "posts": 2041,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336477,
-    "online": 68361
+    "members": 336478,
+    "online": 67128
   },
   "lead": {
     "name": "Longshot",
@@ -88,10 +88,10 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 93,
-      "score": 2021,
-      "comments": 1190,
-      "firstSeen": "2026-11-18T04:13:32Z",
+      "mentions": 92,
+      "score": 2007,
+      "comments": 1186,
+      "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-18T03:17:18Z",
       "sample": {
         "id": "1ybpuyc",
@@ -173,10 +173,10 @@
     {
       "key": "homebrew",
       "name": "homebrew",
-      "mentions": 57,
+      "mentions": 56,
       "score": 1712,
-      "comments": 474,
-      "firstSeen": "2026-11-18T04:00:29Z",
+      "comments": 471,
+      "firstSeen": "2026-11-18T08:19:02Z",
       "lastSeen": "2026-12-17T15:48:01Z",
       "sample": {
         "id": "1y0cnqv",
@@ -601,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 78,
+      "mentions": 77,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1803,6 +1803,34 @@
   ],
   "threads": [
     {
+      "title": "A new contender for hacking the switch 2! BedROP!",
+      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
+      "replies": 0,
+      "lastPostAt": "2026-12-18T02:07:06Z",
+      "relevant": true
+    },
+    {
+      "title": "Nintendo Switch 2: The Current State of Physical Releases",
+      "url": "https://gbatemp.net/threads/nintendo-switch-2-the-current-state-of-physical-releases.678010/",
+      "replies": 0,
+      "lastPostAt": "2026-12-18T00:19:42Z",
+      "relevant": false
+    },
+    {
+      "title": "Firmware updates on cartridges",
+      "url": "https://gbatemp.net/threads/firmware-updates-on-cartridges.686025/",
+      "replies": 0,
+      "lastPostAt": "2026-12-17T21:39:13Z",
+      "relevant": true
+    },
+    {
+      "title": "Mig Switch on Switch 2",
+      "url": "https://gbatemp.net/threads/mig-switch-on-switch-2.669389/",
+      "replies": 0,
+      "lastPostAt": "2026-12-17T21:09:08Z",
+      "relevant": false
+    },
+    {
       "title": "Homebrew collection -and more- for Switch 2",
       "url": "https://gbatemp.net/threads/homebrew-collection-and-more-for-switch-2.686254/",
       "replies": 0,
@@ -1815,59 +1843,31 @@
       "replies": 0,
       "lastPostAt": "2026-12-17T18:14:27Z",
       "relevant": true
-    },
-    {
-      "title": "Switch 2 jailbreak",
-      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
-      "replies": 0,
-      "lastPostAt": "2026-12-17T18:01:18Z",
-      "relevant": true
-    },
-    {
-      "title": "nx2-flow",
-      "url": "https://gbatemp.net/threads/nx2-flow.686916/",
-      "replies": 0,
-      "lastPostAt": "2026-12-17T17:25:46Z",
-      "relevant": true
-    },
-    {
-      "title": "Fire Emblem: Myriad Purples, a Thousand Crimsons Re-translation mod (Fortune's Weave)",
-      "url": "https://gbatemp.net/threads/fire-emblem-myriad-purples-a-thousand-crimsons-re-translation-mod-fortunes-weave.687332/",
-      "replies": 0,
-      "lastPostAt": "2026-12-17T14:54:10Z",
-      "relevant": false
-    },
-    {
-      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
-      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
-      "replies": 0,
-      "lastPostAt": "2026-12-17T14:52:51Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-18T03:43:56Z",
+    "updatedAt": "2026-12-18T04:14:12Z",
     "servers": 6,
-    "members": 336477,
-    "online": 68361,
+    "members": 336478,
+    "online": 67128,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276592,
-        "online": 55746,
-        "change7d": 0.00038338288376264985
+        "members": 276591,
+        "online": 54759,
+        "change7d": 0.0003797660641045116
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19385,
-        "online": 4372,
-        "change7d": 0.0018087855297157622
+        "members": 19386,
+        "online": 4324,
+        "change7d": 0.0018604651162790699
       },
       {
         "name": "ReSwitched",
@@ -1875,7 +1875,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15712,
-        "online": 4074,
+        "online": 3991,
         "change7d": -0.00006364157067396423
       },
       {
@@ -1884,7 +1884,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13383,
-        "online": 2225,
+        "online": 2158,
         "change7d": 0.0019465448828329716
       },
       {
@@ -1893,7 +1893,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5902,
-        "online": 1018,
+        "online": 992,
         "change7d": 0.0010176390773405698
       },
       {
@@ -1901,9 +1901,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5503,
-        "online": 926,
-        "change7d": 0.0032816773017319964
+        "members": 5504,
+        "online": 904,
+        "change7d": 0.003463992707383774
       }
     ],
     "announcements": []

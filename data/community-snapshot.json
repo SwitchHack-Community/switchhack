@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T03:43:23Z",
-  "collectedAt": "2026-12-18T03:35:04Z",
+  "updatedAt": "2026-12-18T04:13:42Z",
+  "collectedAt": "2026-12-18T04:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 961
+      "posts": 959
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-18T04:00:29Z",
+    "from": "2026-11-18T04:37:16Z",
     "to": "2026-12-18T03:17:18Z",
-    "posts": 2043
+    "posts": 2041
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2043,
+    "posts": 2041,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
@@ -53,8 +53,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynlazm/github_canadabrymcswitchfskaihen_semiuntethered/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T03:17:18Z",
-      "score": 3,
-      "comments": 2,
+      "score": 6,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
@@ -63,6 +63,10 @@
         {
           "score": 1,
           "body": "Thanks a ton, bro... quick question: when it’s in a semi-untethered state, how do you go about updating Kaihen? Is there a way to do it without having to go through the whole process all over again?"
+        },
+        {
+          "score": 1,
+          "body": "Update files on your SD. Now you can use any kaihen you want by removing /kaihen/kaihen-civswitch.json from the release, create empty file of /kaihen/civswitchfs-skipcheck"
         }
       ],
       "depth": "full"
@@ -76,7 +80,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynihs8/updating_kaihen_bedropfskaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:49:06Z",
-      "score": 2,
+      "score": 3,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -91,7 +95,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
       "score": 2,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
           "score": 4,
@@ -31183,34 +31187,6 @@
       "createdAt": "2026-11-18T04:37:16Z",
       "score": 3,
       "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz5qif",
-      "title": "Ran the Seedsow FS KaiHEN from my Switch 1 just to say I did it",
-      "authorHash": "b59719c8927780b9",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz5qif/ran_the_seedsow_fs_kaihen_from_my_switch_1_just/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T04:13:32Z",
-      "score": 18,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz5hj1",
-      "title": "homebrew question",
-      "authorHash": "743c8b30377f8758",
-      "externalUrl": null,
-      "body": "i have a switch 2 that’s firmware is on 23.0.1 and it has the seedow demo i have a switch 1 that’s modded but it doesn’t have the demo of the game and i tried looking to see if i could download it again from the redownloaded games but i couldn’t find it anywhere and it says that demos aren’t in the redownloaded games is there anyway for me to get the demo on my modded switch?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz5hj1/homebrew_question/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T04:00:29Z",
-      "score": 0,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }
