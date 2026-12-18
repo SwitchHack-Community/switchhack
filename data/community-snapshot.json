@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T18:13:24Z",
-  "collectedAt": "2026-12-18T18:08:12Z",
+  "updatedAt": "2026-12-18T18:43:26Z",
+  "collectedAt": "2026-12-18T18:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-18T18:37:01Z",
-    "to": "2026-12-18T18:07:06Z",
+    "from": "2026-11-18T19:04:00Z",
+    "to": "2026-12-18T18:19:26Z",
     "posts": 2023
   },
   "windowDays": 30,
@@ -42,6 +42,20 @@
   },
   "posts": [
     {
+      "id": "1yo2frp",
+      "title": "Safest way to connect Switch 2 with Pico 2 W (90DNSpico) for KaiKart downloads — and can blacklist-tool save me if it gets blacklisted?",
+      "authorHash": "1c85dd6e16e21585",
+      "externalUrl": null,
+      "body": "Hi everyone, ​I just got kaiHEN and hbmenu running on my Switch 2, and I'm trying to figure out the safest way to handle network access. I currently have a Raspberry Pi Pico 2 W flashed with 90DNSpico (I don't have a full Linux Raspberry Pi, so I can't run ns2bridge). ​Right now I'm keeping the console offline, but I want to try KaiKart (Retro Rewind), which requires an internet connection on first launch to download the game build and assets. ​If I switch my Pico 2 W to \"Join my WiFi and work as a DNS server there\", set a static IP/DHCP reservation in my router, disable IPv6 on the Switch 2, set the manual DNS to the Pico's IP, and verify that the eShop fails to connect before opening KaiKart: ​1. Is that the safest way to connect with a Pico 2 W just for the initial download, or is the risk of silent updates / SuperNAG / a blocklist still too high? ​2. If something goes wrong and my console ends up getting hit with the blacklist / SuperNAG (blocking Civilization VII v1.0.0), can tools like blacklist-tool (or VersionEdit / reset-launch-version) actually fix it and recover access—and how risky is modifying the BCAT blacklist in terms of getting banned? ​3. What essential homebrew/t",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo2frp/safest_way_to_connect_switch_2_with_pico_2_w/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T18:19:26Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yo24ue",
       "title": "Pico 2 w",
       "authorHash": "a23a096e8afabc4a",
@@ -50,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24ue/pico_2_w/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:07:06Z",
-      "score": 1,
-      "comments": 0,
+      "score": 2,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,8 +78,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
-      "score": 1,
-      "comments": 0,
+      "score": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -31070,20 +31084,6 @@
       "createdAt": "2026-11-18T19:04:00Z",
       "score": 0,
       "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzn07m",
-      "title": "Tutorial for Civswitch and KaiHen?",
-      "authorHash": "a389515daef21f00",
-      "externalUrl": null,
-      "body": "I got Civ vi in the mail today and I cant find a tutorial for getting kaihen running anywhere",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzn07m/tutorial_for_civswitch_and_kaihen/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T18:37:01Z",
-      "score": 0,
-      "comments": 7,
       "topReplies": [],
       "depth": "full"
     }
