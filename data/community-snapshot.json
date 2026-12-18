@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-18T18:08:12Z",
-  "collectedAt": "2026-12-18T18:08:12Z",
+  "updatedAt": "2026-12-18T18:35:04Z",
+  "collectedAt": "2026-12-18T18:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 27,
+      "fresh": 3,
       "mode": "latest",
-      "pages": 2,
-      "checkedAt": "2026-12-18T18:08:17.611Z",
-      "newPosts": 4,
+      "pages": 1,
+      "checkedAt": "2026-12-18T18:35:10.461Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-18T17:42:02.719Z",
       "lastOlderAt": "2026-12-18T13:05:05.009Z",
       "lastReconciledAt": "2026-12-18T07:05:03.419Z",
-      "posts": 942
+      "posts": 943
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T18:08:20.858Z",
+      "checkedAt": "2026-12-18T18:35:11.129Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:06:30.836Z",
       "lastOlderAt": "2026-12-18T07:06:30.836Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T18:08:21.913Z",
+      "checkedAt": "2026-12-18T18:35:11.966Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:07:53.188Z",
       "lastOlderAt": "2026-12-18T07:07:53.188Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-18T18:37:01Z",
-    "to": "2026-12-18T18:07:06Z",
-    "posts": 2023
+    "to": "2026-12-18T18:19:26Z",
+    "posts": 2024
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2023,
+    "posts": 2024,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1yo2frp",
+      "title": "Safest way to connect Switch 2 with Pico 2 W (90DNSpico) for KaiKart downloads — and can blacklist-tool save me if it gets blacklisted?",
+      "authorHash": "1c85dd6e16e21585",
+      "externalUrl": null,
+      "body": "Hi everyone, ​I just got kaiHEN and hbmenu running on my Switch 2, and I'm trying to figure out the safest way to handle network access. I currently have a Raspberry Pi Pico 2 W flashed with 90DNSpico (I don't have a full Linux Raspberry Pi, so I can't run ns2bridge). ​Right now I'm keeping the console offline, but I want to try KaiKart (Retro Rewind), which requires an internet connection on first launch to download the game build and assets. ​If I switch my Pico 2 W to \"Join my WiFi and work as a DNS server there\", set a static IP/DHCP reservation in my router, disable IPv6 on the Switch 2, set the manual DNS to the Pico's IP, and verify that the eShop fails to connect before opening KaiKart: ​1. Is that the safest way to connect with a Pico 2 W just for the initial download, or is the risk of silent updates / SuperNAG / a blocklist still too high? ​2. If something goes wrong and my console ends up getting hit with the blacklist / SuperNAG (blocking Civilization VII v1.0.0), can tools like blacklist-tool (or VersionEdit / reset-launch-version) actually fix it and recover access—and how risky is modifying the BCAT blacklist in terms of getting banned? ​3. What essential homebrew/t",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo2frp/safest_way_to_connect_switch_2_with_pico_2_w/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T18:19:26Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yo24ue",
       "title": "Pico 2 w",
@@ -71,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24ue/pico_2_w/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:07:06Z",
-      "score": 1,
-      "comments": 0,
+      "score": 2,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
-      "score": 1,
-      "comments": 0,
+      "score": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -31110,7 +31124,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T18:08:34Z",
+    "at": "2026-12-18T18:35:12Z",
     "threads": 30,
     "observations": []
   }
