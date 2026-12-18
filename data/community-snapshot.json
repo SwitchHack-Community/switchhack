@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-18T12:35:05Z",
-  "collectedAt": "2026-12-18T12:35:05Z",
+  "updatedAt": "2026-12-18T13:05:01Z",
+  "collectedAt": "2026-12-18T13:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-18T12:35:09.070Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-18T11:35:07.291Z",
-      "lastOlderAt": "2026-12-18T07:05:03.419Z",
+      "fresh": 152,
+      "mode": "week",
+      "pages": 7,
+      "checkedAt": "2026-12-18T13:05:05.009Z",
+      "newPosts": 1,
+      "lastRecentAt": "2026-12-18T13:05:05.009Z",
+      "lastOlderAt": "2026-12-18T13:05:05.009Z",
       "lastReconciledAt": "2026-12-18T07:05:03.419Z",
-      "posts": 955
+      "posts": 953
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T12:35:09.684Z",
+      "checkedAt": "2026-12-18T13:05:19.553Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:06:30.836Z",
       "lastOlderAt": "2026-12-18T07:06:30.836Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T12:35:10.597Z",
+      "checkedAt": "2026-12-18T13:05:20.395Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:07:53.188Z",
       "lastOlderAt": "2026-12-18T07:07:53.188Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-18T12:35:19Z",
-    "to": "2026-12-18T11:47:54Z",
-    "posts": 2036
+    "from": "2026-11-18T13:14:43Z",
+    "to": "2026-12-18T12:46:00Z",
+    "posts": 2034
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2036,
+    "posts": 2034,
     "gamesTracked": 40,
-    "gamingWorks": 20,
+    "gamingWorks": 18,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ynunxj",
+      "title": "CIV Autoloader on ESP32 S3 4Mb",
+      "authorHash": "fdaae51a930d6c59",
+      "externalUrl": null,
+      "body": "Hi everyone, I have an ESP32 S3 with 4 MB at home. Would it be possible to install a CIV autoloader? The versions I've found are for the 16 MB model. Do you think they can be adapted? Or are there equally reliable versions for the 4 MB model? Thanks to anyone who can help me.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynunxj/civ_autoloader_on_esp32_s3_4mb/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T12:46:00Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yntlza",
       "title": "I'm having this error",
@@ -72,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:47:54Z",
       "score": 1,
-      "comments": 4,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynt5er/about_the_switch_2_updates/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:19:31Z",
-      "score": 1,
-      "comments": 2,
+      "score": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -99,8 +113,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 11,
-      "comments": 8,
+      "score": 15,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -114,7 +128,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T10:46:15Z",
       "score": 0,
-      "comments": 4,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -142,7 +156,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:53:09Z",
       "score": 9,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -213,7 +227,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T01:15:14Z",
       "score": 0,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -243,8 +257,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yniczo/some_good_news/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:42:05Z",
-      "score": 12,
-      "comments": 1,
+      "score": 14,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -261,7 +275,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynhyfz/how_to_play_gamekey_card_games_on_a_jailbroken/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:21:55Z",
-      "score": 12,
+      "score": 13,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -276,10 +290,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
       "score": 8,
-      "comments": 9,
+      "comments": 11,
       "topReplies": [
         {
-          "score": 5,
+          "score": 6,
           "body": "I hope so. We got the Pokopia 3.0 update + dlc dumped but thats running on 23.5.0 which dropped a literal day before 23.6.0 came out. All i can say is to play the waiting game."
         },
         {
@@ -287,8 +301,8 @@
           "body": "Wave 1 maybe, but later DLCs and update are released when 23.0.1 became offline. Don't think these will happen. I could be wrong, i hope someone will find a way via Local version match feature on newer firmware"
         },
         {
-          "score": 1,
-          "body": "any dlc has to be on your console/cart already but updates can be version matched with local-update-tool (including ones that \"\"require\"\" 23.5.0/23.6.0)"
+          "score": 2,
+          "body": "Lmao the 3 bots in the replies commenting the exact same thing."
         }
       ],
       "depth": "full"
@@ -330,7 +344,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T21:14:47Z",
       "score": 0,
-      "comments": 15,
+      "comments": 16,
       "topReplies": [
         {
           "score": 22,
@@ -357,7 +371,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T20:41:26Z",
       "score": 2,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -453,7 +467,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:34:04Z",
       "score": 33,
-      "comments": 30,
+      "comments": 33,
       "topReplies": [],
       "depth": "full"
     },
@@ -480,7 +494,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 238,
+      "score": 245,
       "comments": 60,
       "topReplies": [],
       "depth": "full"
@@ -522,8 +536,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn0ycc/some_thoughts_on_testing_the_fs_exploit_safely/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T11:57:54Z",
-      "score": 44,
-      "comments": 20,
+      "score": 45,
+      "comments": 21,
       "topReplies": [],
       "depth": "full"
     },
@@ -551,7 +565,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T10:42:18Z",
       "score": 13,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -579,19 +593,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T07:37:47Z",
       "score": 0,
-      "comments": 9,
+      "comments": 19,
       "topReplies": [
         {
-          "score": 1,
-          "body": "How’d you manage that and why can’t you just load an older auto save? Anyhow, I’m not sure updating the game will necessarily get you out of the softlock, you’d still have to load an older save. The only way to update your game without going online would be via local version matching using another Switch 2. The problem is the latest Ocarina update might require you to be on a firmware higher than 23.0.1, in which case it would update your firmware along with the game"
+          "score": 2,
+          "body": "without kaihen you may be able to version match normally if you have a second system you can update the game from but this assumes you can still run that update on 22.5.0 (or 23.0.1 if you update to it)"
         },
         {
-          "score": 1,
-          "body": "Thats my worst case to load an older save. IF that save would be available."
+          "score": 2,
+          "body": "i feel like censoring it if its not disrepectful doesnt make as much sense but alright fair i guess im tired"
         },
         {
-          "score": 1,
-          "body": "The game has autosaves. You won't lose much. There aren't any softlocks as far as I know, though. Why do you think you're softlocked?"
+          "score": 2,
+          "body": "yet youll say that? 😭 my dude.."
         }
       ],
       "depth": "full"
@@ -662,7 +676,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T01:00:11Z",
       "score": 3,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -762,7 +776,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
       "score": 14,
-      "comments": 16,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -941,7 +955,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T11:33:27Z",
       "score": 6,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -1386,7 +1400,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yl1uy8/sierra_s2_native_gta_san_andreas_port_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T23:50:11Z",
-      "score": 49,
+      "score": 50,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -1496,7 +1510,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykygt4/twilight_princess_dusklight_switch_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:18:01Z",
-      "score": 187,
+      "score": 188,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -1510,7 +1524,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykyc24/help_confirming_the_correct_minecraft_cartridge/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:12:15Z",
-      "score": 32,
+      "score": 33,
       "comments": 38,
       "topReplies": [
         {
@@ -1605,7 +1619,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T16:53:53Z",
       "score": 75,
-      "comments": 34,
+      "comments": 35,
       "topReplies": [],
       "depth": "full"
     },
@@ -1681,7 +1695,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yklri8/ports_not_as_hacking_news/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T12:28:45Z",
-      "score": 31,
+      "score": 32,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -2165,7 +2179,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yjyap9/what_a_time_to_be_alive/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T16:03:59Z",
-      "score": 155,
+      "score": 156,
       "comments": 40,
       "topReplies": [],
       "depth": "full"
@@ -3302,8 +3316,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yi8jhl/1tb_30_games_with_100gb_available_space/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T10:41:52Z",
-      "score": 1548,
-      "comments": 212,
+      "score": 1553,
+      "comments": 213,
       "topReplies": [],
       "depth": "full"
     },
@@ -4254,20 +4268,20 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 130,
-      "comments": 188,
+      "score": 131,
+      "comments": 189,
       "topReplies": [
         {
-          "score": 31,
+          "score": 32,
           "body": "Download from here. Base64-decode.aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
         },
         {
-          "score": 17,
-          "body": "we are all looking right now hope someone finds it"
+          "score": 3,
+          "body": "Yes, I am currently playing Part 2 Dazzling Decorations."
         },
         {
-          "score": 10,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "score": 3,
+          "body": "I generally don't post links because I saw someone get bombed by mods on one subreddit. So if you have a link, you can encode it using any online base64 encoder, or you can give it to ChatGPT."
         }
       ],
       "depth": "full"
@@ -31229,52 +31243,10 @@
       "comments": 14,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1xzeoh0",
-      "title": "Got Nagged or something like that, are we close to something on latest firmware?",
-      "authorHash": "c6f624134f233e8e",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzeoh0/got_nagged_or_something_like_that_are_we_close_to/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T13:02:17Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xze8cx",
-      "title": "Need help. Civ7 cartridge possibly defective",
-      "authorHash": "984027312a867236",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xze8cx/need_help_civ7_cartridge_possibly_defective/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T12:40:05Z",
-      "score": 0,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xze56f",
-      "title": "Eden for Switch 2 for the lols",
-      "authorHash": "e0d1573790bbada4",
-      "externalUrl": null,
-      "body": "Has anyone tried running Eden/Yuzu on the switch 2 just for the lols?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xze56f/eden_for_switch_2_for_the_lols/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T12:35:19Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T12:35:11Z",
+    "at": "2026-12-18T13:05:29Z",
     "threads": 30,
     "observations": []
   }
