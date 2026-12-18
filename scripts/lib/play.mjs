@@ -213,7 +213,7 @@ export function playCatalog({ games, original, projects, pc, compat, evidence, n
     const picks = recommend(routes,evidence.signals || [],now);
     const coverage = [];
     if (!recent(evidence.feeds?.reddit,3,now) || evidence.feeds?.degraded.includes("community")) coverage.push("Reddit");
-    if (!recent(evidence.feeds?.forum,1,now) || evidence.feeds?.degraded.includes("gbatempRss")) coverage.push("GBAtemp");
+    if (!recent(evidence.feeds?.forum,1,now) || (!evidence.feeds?.forumViaCollector && evidence.feeds?.degraded.includes("gbatempRss"))) coverage.push("GBAtemp");
     if (!evidence.feeds?.discord || evidence.feeds?.degraded.includes("discordMessages")) coverage.push("Discord");
     routes.sort((a,b) => a.platform.localeCompare(b.platform) ||
       Number(picks[b.platform] === b)-Number(picks[a.platform] === a) || a.name.localeCompare(b.name));

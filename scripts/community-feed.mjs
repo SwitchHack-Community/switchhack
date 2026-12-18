@@ -1,3 +1,4 @@
+import { collectForumObservations } from "./lib/forum-observations.mjs";
 import { execFileSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
 import { readJson } from "./lib/refresh-utils.mjs";
@@ -24,6 +25,13 @@ export async function collect() {
   const started = new Date(Math.floor(Date.now() / 1000) * 1000).toISOString();
   await runReddit();
   const doc = await readJson("community-snapshot");
+  try {
+    doc.forumObservations = await collectForumObservations();
+    console.log("Checked public forum threads", doc.forumObservations.threads);
+  } catch {
+    delete doc.forumObservations;
+    console.log("No fresh forum observations this cycle");
+  }
   const content = encodeFeed(doc, started);
   execFileSync("gh", ["api", "--method", "PUT", endpoint, "--silent", "--input", "-"], {
     ...options,

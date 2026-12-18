@@ -19,8 +19,8 @@ if launchctl print "$domain/$label" >/dev/null 2>&1; then
   launchctl bootout "$domain/$label"
 fi
 install -m 600 scripts/community-feed.mjs "$dir/scripts/"
-install -m 600 scripts/refresh/reddit.mjs "$dir/scripts/refresh/"
-install -m 600 scripts/lib/aliases.mjs scripts/lib/browser.mjs scripts/lib/reddit-browser.mjs scripts/lib/reddit-window.mjs scripts/lib/refresh-utils.mjs "$dir/scripts/lib/"
+install -m 600 scripts/refresh/reddit.mjs scripts/refresh/gbatemp-rss.mjs "$dir/scripts/refresh/"
+install -m 600 scripts/lib/forum-observations.mjs scripts/lib/play-signals.mjs scripts/lib/aliases.mjs scripts/lib/browser.mjs scripts/lib/reddit-browser.mjs scripts/lib/reddit-window.mjs scripts/lib/refresh-utils.mjs "$dir/scripts/lib/"
 install -m 600 data/games.json data/projects.json "$dir/data/"
 if [ ! -f "$dir/data/community-snapshot.json" ]; then
   install -m 600 data/community-snapshot.json "$dir/data/"

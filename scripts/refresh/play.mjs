@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { acceptForum } from "../lib/forum-observations.mjs";
 import { readJson, writeJsonIfChanged, nowIso, fetchText, fetchJson, logStep } from "../lib/refresh-utils.mjs";
 import { discussionSignals, recent } from "../lib/play-signals.mjs";
 import { repository } from "../lib/repository.mjs";
@@ -132,12 +134,22 @@ export async function collectPlay(coverage = null) {
     catch (error) { review.push({kind:"source",refreshFailed:true,title:p.name+" issue check failed",detail:error.message}); }
   }
   const signals = discussionSignals(games,projects,records,now);
+  const file = process.env.COMMUNITY_FEED_FILE;
+  const fallback = file && (!forum.rssUpdatedAt || coverage.gbatempRss === "degraded")
+    ? await readFile(file, "utf8").then(raw => acceptForum(JSON.parse(raw).forumObservations,games,projects,now)).catch(() => null)
+    : null;
+  if (fallback) {
+    logStep("play: checked " + fallback.threads + " GBAtemp threads through the community collector");
+    for (const row of fallback.observations) {
+      if (!signals.some(s => s.url === row.url)) signals.push(row);
+    }
+  }
   // The public checkout contains no raw forum or Discord files. Carry only
   // derived observations through missing collectors, never raw text or IDs.
   for (const row of old.signals || []) {
     if (recent(row.day,30,now) && ((row.source==="GBAtemp" && !forum.threads) ||
         (row.source==="Discord" && !discord.messages) || (row.source==="Reddit" && !reddit.posts)))
-      signals.push(row);
+      if (!signals.some(s => s.source === row.source && s.url === row.url && s.key === row.key && s.slug === row.slug && s.build === row.build)) signals.push(row);
   }
   // Mixed comparisons can document a boot without supporting a verdict.
   const leads = [];
@@ -150,7 +162,8 @@ export async function collectPlay(coverage = null) {
     if (titles.length === 1) leads.push({slug:titles[0].slug,key:match[1].toLowerCase().replace(" ","-"),url:p.url,day:p.createdAt.slice(0,10)});
   }
   const doc = { wiki,native,samples,signals,leads, feeds:{
-    reddit:reddit.collectedAt || null, forum:forum.rssUpdatedAt || forum.updatedAt || null,
+    reddit:reddit.collectedAt || null, forum:fallback?.at || forum.rssUpdatedAt || forum.updatedAt || null,
+    forumViaCollector:Boolean(fallback),
     discord:Boolean(discord.messages), degraded:Object.keys(coverage).filter(k =>
       ["community","discordMessages","gbatempRss","pcEvidence","compat"].includes(k) && coverage[k]==="degraded")
   }};

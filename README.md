@@ -77,6 +77,8 @@ Trending counts a title once per project and post. Reddit scores get 3× weight 
 
 The normal scheduled refresh runs `play` after the project, compatibility and discussion collectors. To update its supporting evidence independently, run `npm run refresh -- --only=play`. This reads existing forum, Discord and Reddit snapshots and checks the public wiki, native PC project, selected GitHub issues and eligible Lichii report pages. It does not launch a browser. The checked-in `data/play-evidence.json` holds structured samples and derived observations for cold builds. Never put raw forum messages or channel IDs there. The build omits this file from public assets.
 
+If the hosted runner cannot read GBAtemp, the existing Mac community collector supplies game observations from public RSS. It sends the check time, thread count and structured build observations alongside its Reddit snapshot. CI rejects forum input over one hour old. Direct RSS failures remain visible in source health even when this fallback covers the recommendation check. To update an existing installation, use `ops/install-community-feed.sh`.
+
 `scripts/lib/play.mjs` builds the project and game links in both directions. `play-signals.mjs` compares eligible options by platform. The comparison has no write access to compatibility verdicts or scores. The Method page describes its rules. Use `node --test tests/play.test.mjs` for freshness, conflict and attribution scenarios.
 
 ## Live data refresh

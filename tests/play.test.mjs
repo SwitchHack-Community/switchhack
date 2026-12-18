@@ -113,3 +113,20 @@ test("both pages link to the identical HTML section without client scripting",()
   assert.match(html,/data-pick="lichii"/);
   assert.match(projectPage(ctx,projects[1]),/href="\/games\/example\/#lichii"/);
 });
+
+test("the forum fallback excludes posts, rejects stale input and pins the public citation host",async()=>{
+  const {forumObservations,acceptForum}=await import("../scripts/lib/forum-observations.mjs");
+  const xml=`<rss><channel><item><title>Example Game</title><description>${text} PRIVATE-TEXT</description>
+    <link>https://gbatemp.net/threads/example.12345/</link><pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+    </item></channel></rss>`;
+  const doc=forumObservations(xml,[game],projects,new Date(now).toISOString());
+  assert.equal(doc.threads,1);
+  assert.equal(doc.observations.length,1);
+  assert.doesNotMatch(JSON.stringify(doc),/PRIVATE-TEXT|I played/);
+  assert.deepEqual(acceptForum(doc,[game],projects,now),doc);
+  assert.equal(acceptForum(doc,[game],projects,now+3600001),null);
+  assert.equal(acceptForum(doc,[game],projects,now-1),null);
+  doc.observations[0].url="https://example.com/";
+  assert.equal(acceptForum(doc,[game],projects,now),null);
+  assert.throws(()=>forumObservations("<html/>",[game],projects));
+});
