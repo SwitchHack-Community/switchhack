@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-18T01:44:02Z",
+  "updatedAt": "2026-12-18T02:13:50Z",
   "sourceTimes": {
-    "community": "2026-12-18T01:35:05Z",
+    "community": "2026-12-18T02:05:04Z",
     "gbatemp": "2026-12-17T21:04:17Z",
-    "discords": "2026-12-18T01:43:52Z"
+    "discords": "2026-12-18T02:13:42Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-18T01:57:45Z",
+    "from": "2026-11-18T02:15:29Z",
     "to": "2026-12-18T00:49:06Z"
   },
   "stats": {
-    "posts": 2050,
+    "posts": 2046,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336467,
-    "online": 70947
+    "members": 336468,
+    "online": 70655
   },
   "lead": {
     "name": "Longshot",
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 92,
-      "score": 2015,
-      "comments": 1181,
+      "score": 2018,
+      "comments": 1182,
       "firstSeen": "2026-11-18T04:13:32Z",
       "lastSeen": "2026-12-18T00:49:06Z",
       "sample": {
@@ -193,10 +193,10 @@
     {
       "key": "civ",
       "name": "Civ",
-      "mentions": 51,
+      "mentions": 50,
       "score": 604,
-      "comments": 824,
-      "firstSeen": "2026-11-18T02:03:20Z",
+      "comments": 818,
+      "firstSeen": "2026-11-18T06:00:28Z",
       "lastSeen": "2026-12-17T20:03:07Z",
       "sample": {
         "id": "1y0qogq",
@@ -284,7 +284,7 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 31,
-      "score": 717,
+      "score": 719,
       "comments": 682,
       "firstSeen": "2026-11-18T07:44:03Z",
       "lastSeen": "2026-12-17T11:57:54Z",
@@ -601,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 81,
+      "mentions": 80,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1846,28 +1846,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-18T01:43:52Z",
+    "updatedAt": "2026-12-18T02:13:42Z",
     "servers": 6,
-    "members": 336467,
-    "online": 70947,
+    "members": 336468,
+    "online": 70655,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276588,
-        "online": 57651,
-        "change7d": 0.000368915605130097
+        "members": 276587,
+        "online": 57468,
+        "change7d": 0.0003652987854719588
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19383,
-        "online": 4671,
-        "change7d": 0.0017054263565891472
+        "members": 19385,
+        "online": 4641,
+        "change7d": 0.0018087855297157622
       },
       {
         "name": "ReSwitched",
@@ -1875,7 +1875,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15710,
-        "online": 4286,
+        "online": 4260,
         "change7d": -0.0001909247120218927
       },
       {
@@ -1884,7 +1884,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13382,
-        "online": 2349,
+        "online": 2323,
         "change7d": 0.0018716777719547802
       },
       {
@@ -1893,7 +1893,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5902,
-        "online": 1025,
+        "online": 1010,
         "change7d": 0.0010176390773405698
       },
       {
@@ -1902,7 +1902,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5502,
-        "online": 965,
+        "online": 953,
         "change7d": 0.003099361896080219
       }
     ],

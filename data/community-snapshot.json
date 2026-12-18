@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T01:43:19Z",
-  "collectedAt": "2026-12-18T01:35:05Z",
+  "updatedAt": "2026-12-18T02:13:15Z",
+  "collectedAt": "2026-12-18T02:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 968
+      "posts": 964
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-18T01:57:45Z",
+    "from": "2026-11-18T02:15:29Z",
     "to": "2026-12-18T00:49:06Z",
-    "posts": 2050
+    "posts": 2046
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2050,
+    "posts": 2046,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:49:06Z",
       "score": 2,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -186,8 +186,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynavwl/thanks_to_the_creator_of_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T19:10:49Z",
-      "score": 28,
-      "comments": 10,
+      "score": 33,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -200,20 +200,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn80vy/finally_got_semiuntethered_bedrop_working_my/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T17:16:25Z",
-      "score": 4,
-      "comments": 8,
+      "score": 5,
+      "comments": 11,
       "topReplies": [
         {
-          "score": 1,
-          "body": "This is the error I encountered most frequently during my attempts. Sometimes the process gets stuck for quite a while before displaying this message.I’m unsure whether this is related to my own setup or the current stability of the semi-untethered implementation. Has anyone else experienced similar behaviour?"
-        },
-        {
-          "score": 1,
+          "score": 2,
           "body": "The information indicates that the `bootstrap.bin` file is missing; you need to move it into the `kaihen/bin` folder. I’m not sure why it isn’t included by default."
         },
         {
+          "score": 2,
+          "body": "I also use 90dns on my phones hotspot and at home, perfectly fine. So easy to set up if people followed instructions."
+        },
+        {
           "score": 1,
-          "body": "I use 90DNS. Its been fine on my home network. Used my phone as a Hotspot once and it bypassed my DNS settings and connected to 90s servers. So keep that in mind. I have created a magisk module for my AYN Thor to block all nintendo traffic regardless of what internet its connected to, that seems super stable. If you want to be real safe. There is a pico dns you can set up for your home network that is probably really safe"
+          "body": "This is the error I encountered most frequently during my attempts. Sometimes the process gets stuck for quite a while before displaying this message.I’m unsure whether this is related to my own setup or the current stability of the semi-untethered implementation. Has anyone else experienced similar behaviour?"
         }
       ],
       "depth": "full"
@@ -242,7 +242,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:34:04Z",
       "score": 23,
-      "comments": 13,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -269,8 +269,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 169,
-      "comments": 48,
+      "score": 195,
+      "comments": 51,
       "topReplies": [],
       "depth": "full"
     },
@@ -297,7 +297,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn3aap/fear_2_project_origin_progress_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T13:58:25Z",
-      "score": 11,
+      "score": 12,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -311,7 +311,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn0ycc/some_thoughts_on_testing_the_fs_exploit_safely/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T11:57:54Z",
-      "score": 40,
+      "score": 42,
       "comments": 18,
       "topReplies": [],
       "depth": "full"
@@ -339,7 +339,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymzr9u/can_someone_please_explain_in_laymens_terms_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T10:42:18Z",
-      "score": 11,
+      "score": 12,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -550,7 +550,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yml8t2/wtf_i_got_themes_working_no_brick_riskdoesnt_show/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T21:32:05Z",
-      "score": 11,
+      "score": 14,
       "comments": 16,
       "topReplies": [],
       "depth": "full"
@@ -688,7 +688,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymc9nf/how_can_i_play_animal_crossing_without_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T15:25:51Z",
-      "score": 36,
+      "score": 37,
       "comments": 19,
       "topReplies": [
         {
@@ -31241,65 +31241,6 @@
       "createdAt": "2026-11-18T02:15:29Z",
       "score": 93,
       "comments": 21,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz38ja",
-      "title": "CIV7 at walmart",
-      "authorHash": "1707396ddb00776c",
-      "externalUrl": null,
-      "body": "Check your walmart for a CIV7 cartridge... I found two in my very rural walmart superstore grabbed one for 12$. they were not in the main nintendo section but instead nearby there is all console games clearance or discount area, i found them in the middle of some ps4 and ps5 games.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz38ja/civ7_at_walmart/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T02:09:19Z",
-      "score": 14,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz344p",
-      "title": "Any way to clear the Civ 7 supernag on 20.1.1?",
-      "authorHash": "c41f0d4087296b6c",
-      "externalUrl": null,
-      "body": "I was setting up CivSwitch and turned off airplane mode to connect to an offline local hotspot. Before I could join it, my Switch 2 automatically connected to my saved home Wi-Fi briefly. I immediately deleted that network, but Civ 7 now only shows Update or Cancel.The game worked fine offline before this. Recovery mode and a full factory reset haven’t helped. It’s the original Switch cartridge, v1.0.0.Has anyone cleared this without updating from 20.1.1? I also have a hacked Switch 1 if that helps.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz344p/any_way_to_clear_the_civ_7_supernag_on_2011/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T02:03:20Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz32ol",
-      "title": "Release: NX2 Torrent Player 0.6.0 for Switch 2 - stream torrents directly on your console (with Stremio support)",
-      "authorHash": "02eb958432d67152",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz32ol/release_nx2_torrent_player_060_for_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T02:01:29Z",
-      "score": 32,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz2zms",
-      "title": "Release: blacklist-tool. Regain access to blacklisted titles via Seedsow Lullaby",
-      "authorHash": "3c53ec0b5ba6e311",
-      "sourceLinks": [
-        "https://github.com/s8n/blacklist-tool"
-      ],
-      "externalUrl": "https://github.com/s8n/blacklist-tool",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz2zms/release_blacklisttool_regain_access_to/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T01:57:45Z",
-      "score": 54,
-      "comments": 11,
       "topReplies": [],
       "depth": "full"
     }
