@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-17T23:35:07Z",
-  "collectedAt": "2026-12-17T23:35:07Z",
+  "updatedAt": "2026-12-18T00:05:00Z",
+  "collectedAt": "2026-12-18T00:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-17T23:35:09.498Z",
-      "newPosts": 7,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-18T00:05:06.801Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-17T23:35:09.498Z",
       "lastOlderAt": "2026-12-17T23:35:09.498Z",
       "lastReconciledAt": "2026-12-17T07:05:02.992Z",
-      "posts": 970
+      "posts": 969
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T23:35:24.306Z",
+      "checkedAt": "2026-12-18T00:05:07.425Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T07:06:32.005Z",
       "lastOlderAt": "2026-12-17T07:06:32.005Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-17T23:35:25.396Z",
+      "checkedAt": "2026-12-18T00:05:08.523Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T16:05:18.122Z",
       "lastOlderAt": "2026-12-17T16:05:18.122Z",
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-18T00:03:25Z",
+    "from": "2026-11-18T00:07:04Z",
     "to": "2026-12-17T22:10:39Z",
-    "posts": 2052
+    "posts": 2051
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2052,
+    "posts": 2051,
     "gamesTracked": 40,
-    "gamingWorks": 19,
+    "gamingWorks": 21,
     "gamingIssues": 2
   },
   "posts": [
@@ -126,10 +126,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T21:14:47Z",
       "score": 0,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [
         {
-          "score": 10,
+          "score": 11,
           "body": "We got BedROP a few days ago, that is a pretty big new lol"
         },
         {
@@ -515,7 +515,7 @@
           "body": "PD: I say this because I have already tried it many times on my Switch 1 and PS5 with jailbreak."
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "Thanks for the point, but yeah I can't do a backup since I don't want to mod my Switch 2 yet :("
         }
       ],
@@ -644,16 +644,16 @@
       "comments": 11,
       "topReplies": [
         {
+          "score": 3,
+          "body": "When? Even though they’d start producing it now it will be on sale a couple months later"
+        },
+        {
           "score": 2,
           "body": "In addition to that, is there a way to properly know if any game needs additional download upon first launch or specific firmware to run?"
         },
         {
-          "score": 2,
-          "body": "For now... Nintendo may release a new cardtridge with a new required firmware to play it..."
-        },
-        {
-          "score": 2,
-          "body": "When? Even though they’d start producing it now it will be on sale a couple months later"
+          "score": 1,
+          "body": "https://www.doesitplay.org"
         }
       ],
       "depth": "full"
@@ -1017,7 +1017,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
       "score": 30,
-      "comments": 23,
+      "comments": 24,
       "topReplies": [],
       "depth": "body"
     },
@@ -2134,11 +2134,11 @@
         },
         {
           "score": 2,
-          "body": "Nx2 flow launched for me 1.9.0 nup without issues "
+          "body": "Nx2 flow launched for me 1.9.0 nup without issues"
         },
         {
           "score": 2,
-          "body": "Yes i have MKW running with 1.9.0 update using n launcher and FF7 rebirth as the donor."
+          "body": "Yes it does show 1.9.0 I also have the cartridge and when I launch from it it says 1.5.0. Now I even “installed” it on the home menu with seedswap and it shows 1.9.0 in the home menu"
         }
       ],
       "depth": "full"
@@ -2216,11 +2216,11 @@
         },
         {
           "score": 1,
-          "body": "I think mine wanted me to update so I just emulated on PC instead to save for jailbreaking in the future"
+          "body": "okk thx"
         },
         {
           "score": 1,
-          "body": "My zelda switch 2 has never been connected to the internet and it shipped with version 22.1.0. When I put my oot remake game in, it doesn't prompt me to update and I can play the game fine. I am not sure about other user's experience "
+          "body": "I think mine wanted me to update so I just emulated on PC instead to save for jailbreaking in the future"
         }
       ],
       "depth": "full"
@@ -31335,20 +31335,6 @@
       "createdAt": "2026-11-18T00:07:04Z",
       "score": 23,
       "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz0iw6",
-      "title": "Gezine seems to be gone for good",
-      "authorHash": "22a49b8ce569da39",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz0iw6/gezine_seems_to_be_gone_for_good/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T00:03:25Z",
-      "score": 112,
-      "comments": 48,
       "topReplies": [],
       "depth": "full"
     }
