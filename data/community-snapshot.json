@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-18T17:43:48Z",
-  "collectedAt": "2026-12-18T17:05:02Z",
+  "updatedAt": "2026-12-18T18:13:24Z",
+  "collectedAt": "2026-12-18T18:08:12Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 937
+      "posts": 942
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 973
     },
@@ -22,25 +22,116 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 108
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-18T18:37:01Z",
-    "to": "2026-12-18T16:31:11Z",
-    "posts": 2018
+    "to": "2026-12-18T18:07:06Z",
+    "posts": 2023
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2018,
+    "posts": 2023,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1yo24ue",
+      "title": "Pico 2 w",
+      "authorHash": "a23a096e8afabc4a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24ue/pico_2_w/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T18:07:06Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yo24pd",
+      "title": "Brought a new switch 2 whats my options",
+      "authorHash": "0f0a5dbf898a7620",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T18:06:56Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yo1yg5",
+      "title": "Any news on blocked SmileBASIC 4 on 23.0.1 ?",
+      "authorHash": "3aac159f707774d4",
+      "externalUrl": null,
+      "body": "I’m on 23.0.1 and got both Civ 7 and SmileBASIC 4 blocked because I didn’t go into airplane mode in time. I sold Civ 7 but still have SmileBASIC 4 and the Seedsow Lullaby demo, which still launches.I just saw someone on here saying they managed to get Civ 7 working again. Has anyone managed to do the same with SmileBASIC 4 ? Is it as good as Civ 7 for kaiHEN?I also have a modded OLED, but both consoles use the same Nintendo account.Really don’t wanna buy Civ 7 again lol",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo1yg5/any_news_on_blocked_smilebasic_4_on_2301/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T18:00:06Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "if you have friend on your switch 2 buy minecraft update via pc or mod. switch 1 and use bedrop ldn if you have a pc (linux only) or add the two consoles as friends manually"
+        },
+        {
+          "score": 1,
+          "body": "If you do t ever care to go on the internet again. There is an app called blacklist remover or something like that. You can delete the blacklist from your switch 2. They thinknits an auto ban though once nintendo sees that you deleted it."
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1yo1wbs",
+      "title": "Switch 2 on 23.0.1 with a broken cartridge reader: is there any point in staying on this firmware?",
+      "authorHash": "8dad835645616d19",
+      "externalUrl": null,
+      "body": "Sorry in advance, this is probably a very annoying post, but I do think I'm in a slightly unusual situation. My setup: Console: Switch 2 Firmware: 23.0.1, and it's been offline for a long time Games I have: Seedsow Lullaby, and that's it. No SmileBASIC, no Civ, nada. Cartridge reader: broken The broken reader is my main issue. I can't do any exploit that needs a physical cartridge, which seems to be... almost all of them? So my questions are: Is there anything I can do on 23.0.1 with just Seedsow Lullaby and no working cartridge slot? If not, is it worth staying on 23.0.1 in case something digital-only turns up later, or should I just update and use the console normally? Getting the broken game cartridge insert fixed is like £100 so im not interested in doing that, and i prefer digital so outside of modding id have no interest in fixing it.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo1wbs/switch_2_on_2301_with_a_broken_cartridge_reader/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T17:57:40Z",
+      "score": 2,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "If you never installed Alula's Seedsow editor save Seedsow Lullaby won't help your for now. You'll need to get the cartridge slot repaired, and buy Civ(/Minecraft if you have a CFW Switch 1). There is currently no other way. In theory, since you have Seedsow Lullaby, you can buy a cartridge game, use it to jailbreak and install the Seedsow save, and then return the game. But you'll need that cartridge slot fixed either way. Whether that's worth it is up to you. I should note that it's always pos"
+        },
+        {
+          "score": 1,
+          "body": "Why don't you change the reader yourself??"
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1yo1grc",
+      "title": "SaveTinker: Universal save editor for Switch, Switch 2, 3DS and PC",
+      "authorHash": "2113fedd54909849",
+      "sourceLinks": [
+        "https://github.com/mrissaoussama/SaveTinker"
+      ],
+      "externalUrl": "https://github.com/mrissaoussama/SaveTinker",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yo1grc/savetinker_universal_save_editor_for_switch/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T17:39:48Z",
+      "score": 5,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ynzr7f",
       "title": "Bought Sports Resort to play on my 20.1.1 firmware - prompts to update",
@@ -50,8 +141,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynzr7f/bought_sports_resort_to_play_on_my_2011_firmware/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T16:31:11Z",
-      "score": 2,
-      "comments": 4,
+      "score": 3,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,7 +156,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T16:07:10Z",
       "score": 1,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -107,7 +198,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T12:46:00Z",
       "score": 2,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -121,7 +212,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:47:54Z",
       "score": 2,
-      "comments": 8,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -148,8 +239,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 37,
-      "comments": 19,
+      "score": 62,
+      "comments": 24,
       "topReplies": [],
       "depth": "full"
     },
@@ -163,7 +254,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T10:46:15Z",
       "score": 0,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -190,7 +281,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yno2kf/exploit_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:53:09Z",
-      "score": 8,
+      "score": 9,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -205,7 +296,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:24:59Z",
       "score": 0,
-      "comments": 5,
+      "comments": 8,
       "topReplies": [
         {
           "score": 7,
@@ -292,7 +383,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yniczo/some_good_news/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:42:05Z",
-      "score": 14,
+      "score": 16,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -310,8 +401,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynhyfz/how_to_play_gamekey_card_games_on_a_jailbroken/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:21:55Z",
-      "score": 13,
-      "comments": 3,
+      "score": 15,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -352,7 +443,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T21:40:15Z",
       "score": 0,
-      "comments": 27,
+      "comments": 29,
       "topReplies": [
         {
           "score": 6,
@@ -461,7 +552,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T17:16:25Z",
       "score": 7,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [
         {
           "score": 4,
@@ -501,8 +592,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn5htq/switch_2_dumps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:34:04Z",
-      "score": 35,
-      "comments": 33,
+      "score": 36,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -529,8 +620,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 261,
-      "comments": 60,
+      "score": 272,
+      "comments": 61,
       "topReplies": [],
       "depth": "full"
     },
@@ -613,7 +704,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymxr45/im_using_nx2flow_with_layeredfs_and_games_crash/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T08:28:31Z",
-      "score": 0,
+      "score": 1,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -866,7 +957,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T20:35:47Z",
       "score": 29,
-      "comments": 20,
+      "comments": 21,
       "topReplies": [],
       "depth": "full"
     },
@@ -1269,7 +1360,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 36,
+      "score": 37,
       "comments": 25,
       "topReplies": [],
       "depth": "body"
@@ -4262,7 +4353,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
       "score": 8,
-      "comments": 52,
+      "comments": 53,
       "topReplies": [],
       "depth": "full"
     },
