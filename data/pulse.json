@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-18T07:13:57Z",
+  "updatedAt": "2026-12-18T07:44:10Z",
   "sourceTimes": {
-    "community": "2026-12-18T07:05:00Z",
+    "community": "2026-12-18T07:35:02Z",
     "gbatemp": "2026-12-18T04:13:42Z",
-    "discords": "2026-12-18T07:13:48Z"
+    "discords": "2026-12-18T07:44:00Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-18T07:17:42Z",
+    "from": "2026-11-18T07:44:03Z",
     "to": "2026-12-18T05:53:09Z"
   },
   "stats": {
-    "posts": 2044,
+    "posts": 2043,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336497,
-    "online": 53194
+    "members": 336496,
+    "online": 51517
   },
   "lead": {
     "name": "Longshot",
@@ -283,10 +283,10 @@
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 33,
-      "score": 726,
-      "comments": 690,
-      "firstSeen": "2026-11-18T07:44:03Z",
+      "mentions": 32,
+      "score": 730,
+      "comments": 686,
+      "firstSeen": "2026-11-18T16:16:16Z",
       "lastSeen": "2026-12-18T05:53:09Z",
       "sample": {
         "id": "1yhkdp5",
@@ -601,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 77,
+      "mentions": 76,
       "tracked": true,
       "match": {
         "type": "project",
@@ -778,8 +778,8 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 146,
-      "works": 39,
+      "mentions": 147,
+      "works": 40,
       "issues": 24,
       "asks": 99,
       "samples": [
@@ -1107,10 +1107,10 @@
       "slug": "seedsow-lullaby",
       "name": "Seedsow Lullaby",
       "signal": "works",
-      "mentions": 14,
+      "mentions": 13,
       "works": 3,
       "issues": 0,
-      "asks": 11,
+      "asks": 10,
       "samples": [
         {
           "id": "1yls0q7",
@@ -1154,10 +1154,10 @@
       "slug": "smilebasic-4-4-9",
       "name": "SmileBASIC 4.4.9",
       "signal": "works",
-      "mentions": 8,
+      "mentions": 7,
       "works": 3,
       "issues": 0,
-      "asks": 5,
+      "asks": 4,
       "samples": [
         {
           "id": "1y1h7kp",
@@ -1846,10 +1846,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-18T07:13:48Z",
+    "updatedAt": "2026-12-18T07:44:00Z",
     "servers": 6,
-    "members": 336497,
-    "online": 53194,
+    "members": 336496,
+    "online": 51517,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276593,
-        "online": 42597,
+        "online": 41188,
         "change7d": 0.00038699970342078805
       },
       {
@@ -1865,9 +1865,9 @@
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19391,
-        "online": 3731,
-        "change7d": 0.0021188630490956073
+        "members": 19390,
+        "online": 3638,
+        "change7d": 0.0020671834625322996
       },
       {
         "name": "ReSwitched",
@@ -1875,7 +1875,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15719,
-        "online": 3488,
+        "online": 3426,
         "change7d": 0.0003818494240437854
       },
       {
@@ -1884,7 +1884,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13385,
-        "online": 1820,
+        "online": 1739,
         "change7d": 0.002096279104589354
       },
       {
@@ -1893,7 +1893,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5905,
-        "online": 850,
+        "online": 838,
         "change7d": 0.0015264586160108548
       },
       {
@@ -1902,7 +1902,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5504,
-        "online": 708,
+        "online": 688,
         "change7d": 0.003463992707383774
       }
     ],

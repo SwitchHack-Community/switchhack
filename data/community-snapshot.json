@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T07:13:17Z",
-  "collectedAt": "2026-12-18T07:05:00Z",
+  "updatedAt": "2026-12-18T07:43:24Z",
+  "collectedAt": "2026-12-18T07:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 961
+      "posts": 960
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-18T07:17:42Z",
+    "from": "2026-11-18T07:44:03Z",
     "to": "2026-12-18T05:53:09Z",
-    "posts": 2044
+    "posts": 2043
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2044,
+    "posts": 2043,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
@@ -50,8 +50,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yno2kf/exploit_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:53:09Z",
-      "score": 2,
-      "comments": 3,
+      "score": 6,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,11 +65,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:24:59Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "Follow switch2.cfw.guide, when you’re setup with KaiHEN, use KaiDump, then load them through seedswap or nx2-flow Also use the search bar next time"
+        },
+        {
+          "score": 1,
+          "body": "Smilebasic is dying unfortunately"
         }
       ],
       "depth": "full"
@@ -4689,16 +4693,16 @@
       "comments": 34,
       "topReplies": [
         {
-          "score": 12,
-          "body": "I did my playthrough with a Epona mod so young Link can ride young Epona. You buy her a saddle and get it fitted then she works just like her adult counterpart. "
+          "score": 15,
+          "body": "I did my playthrough with a Epona mod so young Link can ride young Epona. You buy her a saddle and get it fitted then she works just like her adult counterpart."
         },
         {
-          "score": 6,
-          "body": "I want to ask for a real item wheel mod. But holy, there is finally a real one!! Havent test it for now. But how item-selection is unbearable. [https://gamebanana.com/mods/752827](https://gamebanana.com/mods/752827)"
+          "score": 10,
+          "body": "It was removed from Gamebanana 5 days ago for containing malware. Check your PC Shadowpaw-21."
         },
         {
-          "score": 5,
-          "body": "Gamebanana"
+          "score": 9,
+          "body": "I want to ask for a real item wheel mod. But holy, there is finally a real one!!Havent test it for now. But how item-selection is unbearable. https://gamebanana.com/mods/752827"
         }
       ],
       "depth": "full"
@@ -5162,11 +5166,11 @@
         },
         {
           "score": 2,
-          "body": "I played **Zelda, Star Fox, Donkey Kong Bananza, and Mario Kart World** on the **MSI Claw 8 AI+ with Intel Arc 140V graphics**. All of the games were running as recompilations, and they performed great overall. Only **Mario Kart World** occasionally shows some graphical glitches, but otherwise everything ran very well."
+          "body": "8-20hrs? It only took me 45 mins even on the older version"
         },
         {
-          "score": 1,
-          "body": "I’m running a handheld. The Msi claw A1M. It runs. Badly. And the fog is super bright and shadows are way off. I get 10-20fps running around the beginning maybe 30’if I’m lucky. But, it’s a handheld, an older one. My steam deck is miles ahead despite being a lot slower. "
+          "score": 2,
+          "body": "Yes - had to run it overnight. By old, I mean a good bit before v3.0. I kept trying new releases just to see the progress being made. After they added the side-by-side option for Intel cards, it was down to 45-70 minutes. All on a MSI Claw 8 AI+."
         }
       ],
       "depth": "full"
@@ -12909,13 +12913,26 @@
       "title": "Primoid VR is ready for your testing, its my free fork of PrimedGun, the native PC VR port of Metroid Prime by Nobbie and iChris4 (built on the PrimeDecomp decompilation)",
       "authorHash": "bd799e2d1524578c",
       "externalUrl": null,
-      "body": "",
+      "body": "What it adds: - A full first-person body (Samus from Metroid Dread, imported from your own files), driven by the headset and both controllers - A left hand that grabs scenery to hang and climb, and grabs enemies to throw them - Both hands on the cannon, and a trigger that reads how far you pull it: one shot, autofire, charge - New skills that unlock with the game's own items: dash (Boost Ball), left-hand grapple (Grapple Beam), stomp bombs (Morph Ball Bomb), a Wave Beam blast on kicks (Wave Beam), endless wall kick climbing (Space Jump Boots), a charge-ball mace (Charge Beam) - Drain enemies with your hand to fill a Metroid DNA bar, then turn into Metroid Samus: Phazon Beam, plasma swords, ragdolls - A 3D helmet with its own HUD (energy, missiles, radar, threat bar), visor cracks as your health drops, energy shields, a laser pointer and flashlight - Fixes for the Remastered models in VR: invisible models, black rooms, missing effects, load freezes No game files are included. You need your own Metroid Prime disc image (GameCube, USA; PAL is experimental). The Remastered models and the body are imported on your PC from your own Metroid Prime Remastered and Metroid Dread dumps and you",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb2nt9/primoid_vr_is_ready_for_your_testing_its_my_free/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-02T16:11:34Z",
       "score": 40,
       "comments": 22,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 9,
+          "body": "It's a shame I have but one upvote to offer for such an incredible project. Nevertheless, it is yours."
+        },
+        {
+          "score": 5,
+          "body": "slow pacing, amazing atmosphereThis game will be great in VRAmazing job man"
+        },
+        {
+          "score": 5,
+          "body": "it is the gamecube game, but with the switch (Prime Remastered) assets ported to it, including lighting, particles, room geometry and creature meshes"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -31247,29 +31264,6 @@
       "createdAt": "2026-11-18T07:44:03Z",
       "score": 0,
       "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz8zj3",
-      "title": "Is this a correct semi-tethered setup?",
-      "authorHash": "1969804723b10950",
-      "sourceLinks": [
-        "https://github.com/fernando-granco/switch2-ethernet-offline",
-        "https://gitlab.com/kurumuz/ns2jb",
-        "https://github.com/dougchansan/ns2-savekit",
-        "https://github.com/alula/switch-artemis-launcher",
-        "https://github.com/Malev0/seedsow-fs-kaihen",
-        "https://github.com/ouncebrew/kaihen",
-        "https://gitlab.com/rushinz/seedsow-semi-untethered"
-      ],
-      "externalUrl": null,
-      "body": "Hi everyone! What I'm trying to achieve Ideally, after the initial setup, I would only need to launch Seedsow and trigger the kaiHEN chain again, without going through SmileBASIC, keyboard input, PC commands. What do I have (requisites?): Nintendo Switch 2 on firmware 23.0.1 No supernag SmileBASIC 4 purchased Seedsow Lullaby demo installed MicroSD update installed Here's the chain I'm considering: 1. Establish an offline connection between Switch 2 and PC https://github.com/fernando-granco/switch2-ethernet-offline Use the local connection-test emulator to establish a wired LAN connection without exposing the console to Nintendo's servers and a supernag. 2. Run ns2jb through SmileBASIC 4 https://gitlab.com/kurumuz/ns2jb Use kurumuz's fork to obtain the initial FS access on firmware 23.0.1. 3. Install the Artemis launcher save into Seedsow https://github.com/dougchansan/ns2-savekit https://github.com/alula/switch-artemis-launcher Use the ns2jb session to back up the Seedsow save and install the Artemis launcher, giving me a reusable entry point through the demo. 4. Launch kaiHEN through Seedsow https://github.com/Malev0/seedsow-fs-kaihen https://github.com/ouncebrew/kaihen Use the Se",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz8zj3/is_this_a_correct_semitethered_setup/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T07:17:42Z",
-      "score": 11,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }
