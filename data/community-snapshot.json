@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T12:13:21Z",
-  "collectedAt": "2026-12-18T12:05:00Z",
+  "updatedAt": "2026-12-18T12:43:19Z",
+  "collectedAt": "2026-12-18T12:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 956
+      "posts": 953
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-18T12:18:16Z",
+    "from": "2026-11-18T13:02:17Z",
     "to": "2026-12-18T11:47:54Z",
-    "posts": 2037
+    "posts": 2034
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2037,
+    "posts": 2034,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:47:54Z",
       "score": 1,
-      "comments": 0,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynt5er/about_the_switch_2_updates/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:19:31Z",
-      "score": 2,
+      "score": 1,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -78,8 +78,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 8,
-      "comments": 7,
+      "score": 11,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -31220,48 +31220,6 @@
       "createdAt": "2026-11-18T13:02:17Z",
       "score": 0,
       "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xze8cx",
-      "title": "Need help. Civ7 cartridge possibly defective",
-      "authorHash": "984027312a867236",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xze8cx/need_help_civ7_cartridge_possibly_defective/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T12:40:05Z",
-      "score": 0,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xze56f",
-      "title": "Eden for Switch 2 for the lols",
-      "authorHash": "e0d1573790bbada4",
-      "externalUrl": null,
-      "body": "Has anyone tried running Eden/Yuzu on the switch 2 just for the lols?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xze56f/eden_for_switch_2_for_the_lols/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T12:35:19Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzdtm2",
-      "title": "S2WKJB may be possible",
-      "authorHash": "2122ec32346417f9",
-      "externalUrl": null,
-      "body": "I've been doing some testing with the switch webkit engine and it turns out every other browser applet has a whitelist while the Captive Portal applet does not. This means we can display a web page that could trigger an exploit if I find one. I've gotten close though.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzdtm2/s2wkjb_may_be_possible/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T12:18:16Z",
-      "score": 4,
-      "comments": 8,
       "topReplies": [],
       "depth": "full"
     }
