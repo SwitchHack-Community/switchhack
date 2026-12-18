@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-18T11:35:00Z",
-  "collectedAt": "2026-12-18T11:35:00Z",
+  "updatedAt": "2026-12-18T12:05:00Z",
+  "collectedAt": "2026-12-18T12:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-18T11:35:07.291Z",
-      "newPosts": 2,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-18T12:05:03.776Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-18T11:35:07.291Z",
       "lastOlderAt": "2026-12-18T07:05:03.419Z",
       "lastReconciledAt": "2026-12-18T07:05:03.419Z",
-      "posts": 955
+      "posts": 956
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T11:35:12.709Z",
+      "checkedAt": "2026-12-18T12:05:04.528Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:06:30.836Z",
       "lastOlderAt": "2026-12-18T07:06:30.836Z",
@@ -40,18 +40,18 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T11:35:13.564Z",
+      "checkedAt": "2026-12-18T12:05:05.380Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:07:53.188Z",
       "lastOlderAt": "2026-12-18T07:07:53.188Z",
       "lastReconciledAt": "2026-12-18T07:07:53.188Z",
-      "posts": 109
+      "posts": 108
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-18T11:35:37Z",
-    "to": "2026-12-18T11:19:31Z",
+    "from": "2026-11-18T12:18:16Z",
+    "to": "2026-12-18T11:47:54Z",
     "posts": 2037
   },
   "windowDays": 30,
@@ -63,6 +63,20 @@
   },
   "posts": [
     {
+      "id": "1yntlza",
+      "title": "I'm having this error",
+      "authorHash": "afb32426f8d9486a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yntlza/im_having_this_error/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T11:47:54Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1ynt5er",
       "title": "About the switch 2 updates",
       "authorHash": "d67f7d59b7f964b5",
@@ -71,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynt5er/about_the_switch_2_updates/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:19:31Z",
-      "score": 1,
-      "comments": 0,
+      "score": 2,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 6,
-      "comments": 4,
+      "score": 8,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -31271,24 +31285,10 @@
       "comments": 8,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1xzd1iq",
-      "title": "Working on a Ultimate Marvel Vs Capcom 3 (+CE patch) native port for the switch",
-      "authorHash": "a18c6ad0911c8817",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1xzd1iq/working_on_a_ultimate_marvel_vs_capcom_3_ce_patch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-18T11:35:37Z",
-      "score": 103,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "body"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T11:35:23Z",
+    "at": "2026-12-18T12:05:05Z",
     "threads": 30,
     "observations": []
   }
