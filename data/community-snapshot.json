@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-18T09:05:05Z",
-  "collectedAt": "2026-12-18T09:05:05Z",
+  "updatedAt": "2026-12-18T09:35:05Z",
+  "collectedAt": "2026-12-18T09:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-18T09:05:07.764Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-18T09:35:07.000Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-18T09:05:07.764Z",
       "lastOlderAt": "2026-12-18T07:05:03.419Z",
       "lastReconciledAt": "2026-12-18T07:05:03.419Z",
-      "posts": 955
+      "posts": 954
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T09:05:12.794Z",
+      "checkedAt": "2026-12-18T09:35:07.604Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:06:30.836Z",
       "lastOlderAt": "2026-12-18T07:06:30.836Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T09:05:13.654Z",
+      "checkedAt": "2026-12-18T09:35:08.703Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:07:53.188Z",
       "lastOlderAt": "2026-12-18T07:07:53.188Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-18T09:18:46Z",
-    "to": "2026-12-18T05:53:09Z",
-    "posts": 2037
+    "from": "2026-11-18T10:05:39Z",
+    "to": "2026-12-18T09:09:02Z",
+    "posts": 2036
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2037,
+    "posts": 2036,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ynr3zo",
+      "title": "Error : Create /switch/ounceshell failed : 514 at Socket. - mac2jb",
+      "authorHash": "453fccf7c889092d",
+      "externalUrl": null,
+      "body": "has anyone ever got this error before ? hi, after countlesses attemps at running kaihen through mac2jb with smilebasic4, ive only got 2 successful attemps where the fs dump worked. but when it comes to installing kaihen, ive encountered this error for the second time now. does anyone knows anything ? ive also tried to go to the mac2jb support discord \"stonedcold\" but the invite link is dead for me. thx in advance lol this is the error btw : Staging /switch/ounceshell/ounceshell.nroHEN startup failed; SmileBASIC RPC remains live in /Users/XXXXXX/Library/Application Support/mac2jb/Sessions/8B487C53-F471-4C0B-AB2A-DA9D417F4CBA/vendor/ns2jb-hosts/kurumuz/runs/switch2-Lvg2GlError: Create /switch/ounceshell failed: 514at Socket.<anonymous> (/Users/XXXXXX/Library/Application Support/mac2jb/Sessions/8B487C53-F471-4C0B-AB2A-DA9D417F4CBA/vendor/ns2jb-hosts/kurumuz/runs/switch2-Lvg2Gl/switch2/tools/endpoint.cjs:20:33)at Socket.emit (node:events:526:24)at endReadableNT (node:internal/streams/readable:1783:12)at process.processTicksAndRejections (node:internal/process/task_queues:90:21)RO frontend experiment finished.Restart the console when finished.kaiHEN diagnostics saved at /Users/XXXXXX/Li",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynr3zo/error_create_switchounceshell_failed_514_at/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T09:09:02Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yno2kf",
       "title": "Exploit bedrop",
@@ -31257,38 +31271,10 @@
       "comments": 21,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1xzb1tr",
-      "title": "Sonic Riders is now playable on Nintendo Switch 2!",
-      "authorHash": "75064ac1f33fc5f0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzb1tr/sonic_riders_is_now_playable_on_nintendo_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T09:33:41Z",
-      "score": 31,
-      "comments": 19,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzatmn",
-      "title": "MOONLIGHT + TAILSCALE IS REAL IN JAILBROKEN SWITCH 2",
-      "authorHash": "e01af6d1c8d758d6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzatmn/moonlight_tailscale_is_real_in_jailbroken_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T09:18:46Z",
-      "score": 85,
-      "comments": 20,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T09:05:16Z",
+    "at": "2026-12-18T09:35:09Z",
     "threads": 30,
     "observations": []
   }
