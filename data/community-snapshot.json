@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T11:13:24Z",
-  "collectedAt": "2026-12-18T11:05:00Z",
+  "updatedAt": "2026-12-18T11:43:18Z",
+  "collectedAt": "2026-12-18T11:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 953
+      "posts": 955
     },
     {
       "name": "SwitchPirates2",
@@ -24,23 +24,51 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 109
+      "posts": 108
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-18T11:35:37Z",
-    "to": "2026-12-18T10:46:15Z",
-    "posts": 2035
+    "from": "2026-11-18T12:18:16Z",
+    "to": "2026-12-18T11:19:31Z",
+    "posts": 2036
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2035,
+    "posts": 2036,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ynt5er",
+      "title": "About the switch 2 updates",
+      "authorHash": "d67f7d59b7f964b5",
+      "externalUrl": null,
+      "body": "About the capabilities of kaihen, it is possible to manually update games? Like the switch 2 version of some switch 1 games, cause i have switch 1 cartridges but i was never able to download the switch 2 free update to avoid being supernag, from my recent research i see you can run games from the kaihen menu, but how far are we from actually install nup or nsp files onto the console itself? I was just wondering, i know everything its experimental and recent so i dont have great expectations, but if someone know let me know.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynt5er/about_the_switch_2_updates/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T11:19:31Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ynszv8",
+      "title": "Its time to begin",
+      "authorHash": "17b23b62f5108fde",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T11:09:46Z",
+      "score": 6,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ynsm3f",
       "title": "Is there still a chance to brick your switch if you know what you're doing jailbreaking with civ on 23.0.1?",
@@ -51,7 +79,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T10:46:15Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -150,7 +178,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T01:15:14Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -180,7 +208,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yniczo/some_good_news/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:42:05Z",
-      "score": 6,
+      "score": 12,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -198,8 +226,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynhyfz/how_to_play_gamekey_card_games_on_a_jailbroken/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:21:55Z",
-      "score": 10,
-      "comments": 0,
+      "score": 12,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -212,7 +240,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
-      "score": 7,
+      "score": 8,
       "comments": 9,
       "topReplies": [
         {
@@ -240,19 +268,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T21:40:15Z",
       "score": 0,
-      "comments": 22,
+      "comments": 23,
       "topReplies": [
         {
           "score": 8,
           "body": "so basically you are just $50 away (civ7) from jailbreaking and playing all games for free? you can wait until you can jailbreak for free or update and buy all games."
         },
         {
-          "score": 4,
+          "score": 5,
           "body": "No, he's 50 bucks away from playing all the games launched untill that update. Nothing new can be played"
         },
         {
-          "score": 3,
-          "body": "If you haven’t connected to the internet since nov 11, you can do the civ exploit"
+          "score": 4,
+          "body": "Even if you have supernag and can't do Civswitch, AND you can't do BedROP, I believe Jinki's Resurrection has a full fs/kaihen exploit using the same Artemis engine exploit as Seedsow but it has a cartridge version. I would still get Civ 7 after if you can afford it and de-blacklist it because most of the homebrew development scene lives there currently If you're mostly interested in switch 2 game backups you can dump your roms now, but there is no kernel exploit and no prod keys able to be dump"
         }
       ],
       "depth": "full"
@@ -267,7 +295,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T21:14:47Z",
       "score": 0,
-      "comments": 13,
+      "comments": 15,
       "topReplies": [
         {
           "score": 22,
@@ -334,7 +362,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynavwl/thanks_to_the_creator_of_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T19:10:49Z",
-      "score": 38,
+      "score": 41,
       "comments": 14,
       "topReplies": [],
       "depth": "full"
@@ -349,8 +377,12 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T17:16:25Z",
       "score": 6,
-      "comments": 11,
+      "comments": 12,
       "topReplies": [
+        {
+          "score": 2,
+          "body": "I think 90DNS still carries some risk since the Switch still has internet access. safest way to keep Switch connected to Wi-Fi without internet access is to create a dedicated SSID and set up a firewall rule to block WAN access."
+        },
         {
           "score": 2,
           "body": "The information indicates that the `bootstrap.bin` file is missing; you need to move it into the `kaihen/bin` folder. I’m not sure why it isn’t included by default."
@@ -358,10 +390,6 @@
         {
           "score": 2,
           "body": "I also use 90dns on my phones hotspot and at home, perfectly fine. So easy to set up if people followed instructions."
-        },
-        {
-          "score": 1,
-          "body": "This is the error I encountered most frequently during my attempts. Sometimes the process gets stuck for quite a while before displaying this message.I’m unsure whether this is related to my own setup or the current stability of the semi-untethered implementation. Has anyone else experienced similar behaviour?"
         }
       ],
       "depth": "full"
@@ -389,8 +417,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn5htq/switch_2_dumps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:34:04Z",
-      "score": 29,
-      "comments": 29,
+      "score": 33,
+      "comments": 30,
       "topReplies": [],
       "depth": "full"
     },
@@ -417,8 +445,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 227,
-      "comments": 59,
+      "score": 238,
+      "comments": 60,
       "topReplies": [],
       "depth": "full"
     },
@@ -445,7 +473,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn3aap/fear_2_project_origin_progress_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T13:58:25Z",
-      "score": 14,
+      "score": 15,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -459,7 +487,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn0ycc/some_thoughts_on_testing_the_fs_exploit_safely/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T11:57:54Z",
-      "score": 43,
+      "score": 44,
       "comments": 20,
       "topReplies": [],
       "depth": "full"
@@ -487,7 +515,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymzr9u/can_someone_please_explain_in_laymens_terms_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T10:42:18Z",
-      "score": 12,
+      "score": 13,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -516,7 +544,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T07:37:47Z",
       "score": 0,
-      "comments": 8,
+      "comments": 9,
       "topReplies": [
         {
           "score": 1,
@@ -626,8 +654,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymo90c/kaidump_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T23:48:02Z",
-      "score": 15,
-      "comments": 22,
+      "score": 16,
+      "comments": 23,
       "topReplies": [],
       "depth": "full"
     },
@@ -31222,20 +31250,6 @@
       "comments": 8,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1xzd1iq",
-      "title": "Working on a Ultimate Marvel Vs Capcom 3 (+CE patch) native port for the switch",
-      "authorHash": "a18c6ad0911c8817",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1xzd1iq/working_on_a_ultimate_marvel_vs_capcom_3_ce_patch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-18T11:35:37Z",
-      "score": 103,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
