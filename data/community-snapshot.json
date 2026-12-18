@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T08:05:00Z",
-  "collectedAt": "2026-12-18T08:05:00Z",
+  "updatedAt": "2026-12-18T08:35:00Z",
+  "collectedAt": "2026-12-18T08:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T08:05:02.937Z",
+      "checkedAt": "2026-12-18T08:35:02.692Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:05:03.419Z",
       "lastOlderAt": "2026-12-18T07:05:03.419Z",
       "lastReconciledAt": "2026-12-18T07:05:03.419Z",
-      "posts": 958
+      "posts": 955
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T08:05:03.545Z",
+      "checkedAt": "2026-12-18T08:35:03.307Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:06:30.836Z",
       "lastOlderAt": "2026-12-18T07:06:30.836Z",
@@ -40,23 +40,23 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T08:05:04.386Z",
+      "checkedAt": "2026-12-18T08:35:04.440Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-18T07:07:53.188Z",
       "lastOlderAt": "2026-12-18T07:07:53.188Z",
       "lastReconciledAt": "2026-12-18T07:07:53.188Z",
-      "posts": 110
+      "posts": 109
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-18T08:18:09Z",
+    "from": "2026-11-18T09:18:46Z",
     "to": "2026-12-18T05:53:09Z",
-    "posts": 2041
+    "posts": 2037
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2041,
+    "posts": 2037,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yno2kf/exploit_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:53:09Z",
-      "score": 5,
-      "comments": 6,
+      "score": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -143,7 +143,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T01:15:14Z",
       "score": 0,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -21858,13 +21858,26 @@
       "title": "The Legend of Zelda: Ocarina of Time Remake - Switch V1 Port",
       "authorHash": "0b1f2ac0ce646772",
       "externalUrl": null,
-      "body": "",
+      "body": "Development is still a work in progress. Here's the current state of the Ocarina of Time Remake port running on the original Nintendo Switch (V1). Current progress: - The game runs for over 300 seconds without crashing. - The entire title screen runs in the background without any crashes. - Kokiri Forest successfully renders the first half of the intro sequence, but currently crashes afterward. - Initial graphics are already being rendered, including the title logo shown in the picture. - Textures have already been downscaled to a reasonable size to help with performance and memory limitations. There's still a lot of work ahead, especially when it comes to graphics rendering, stability, and overall compatibility. But seeing the game run on original Switch hardware is already a promising milestone! This is an ongoing development project, so expect bugs, glitches, and plenty of missing or broken graphics for now. Follow development updates and join the discussion on Discord: https://discord.gg/Q8X7xQwe2M",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1y5j1hq/the_legend_of_zelda_ocarina_of_time_remake_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-11-25T21:16:23Z",
       "score": 662,
       "comments": 64,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 88,
+          "body": "i’m naming my firstborn after you and i love you, this is amazing"
+        },
+        {
+          "score": 58,
+          "body": "If you somehow get this running at even 30fps while still looking decent I'll eat my green pointy hat"
+        },
+        {
+          "score": 50,
+          "body": "So, Mr. Claude Salamander?"
+        }
+      ],
       "depth": "body"
     },
     {
@@ -22802,7 +22815,20 @@
       "createdAt": "2026-11-25T04:37:29Z",
       "score": 0,
       "comments": 5,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "The Lucas blip dkb recomp, at least since 0.4.0, let's you install the dlc as long as its included in your dump."
+        },
+        {
+          "score": 1,
+          "body": "The game file I downloaded has a base folder that contains exefs and romfs folder. Then there's a separate folder called update, which contains its own exefs and romfs folder. Then theres a DLC folder with a bunch of subfolders. So, in the installer, when it asks you to select your romfs and exefs folder, do I select the one in the update folder?"
+        },
+        {
+          "score": 1,
+          "body": "If you only pointed it to romfs and exefs directories from the base game, what you ran the recomp on is the 1.0 version of the game. I think (though I have not tested it yet), that you need to manually merge those three directories into one master folder containing changes from all of those. That causes some file overrides, and I don't know if update or dlc needs to come last, but that's the only way you can get a full game directory with the update and dlc included for import."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -28859,7 +28885,20 @@
       "createdAt": "2026-11-21T05:47:56Z",
       "score": 1,
       "comments": 18,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "It is but not for repetitive post like thisThere are many posts who surely asked the same or mostly the sameand its not hard to use the search bar for typing some keywords in most cases u will definitly find something what you can work with"
+        },
+        {
+          "score": 1,
+          "body": "It is but not for repetitive post like thisThere are many posts who surely asked the same or mostly the sameand its not hard to use the search bar for typing some keywords in most cases u will definitly find something what you can work with"
+        },
+        {
+          "score": 1,
+          "body": "Yoo chill gng I found it don't gotta be so aggresive chillllll"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -31246,66 +31285,10 @@
       "comments": 20,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1xza3of",
-      "title": "should i update?",
-      "authorHash": "53aa7951459cb80a",
-      "externalUrl": null,
-      "body": "so im still on ver 23.0.1 and i want to play fortnite again as i can only play on my switch but i cant do that without connecting to the internet and im pretty sure i woukd need to update. is there like a homebrew kinds thing i could do now and have it with some fun stuff yet or is the scene still not at that stage yet?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xza3of/should_i_update/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T08:31:02Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz9xln",
-      "title": "Torchlight (2009) port now runs on Switch 2: 1080p/120 fps handheld, up to 4K60 docked (kaiHEN homebrew)",
-      "authorHash": "1cff260964b48f11",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1xz9xln/torchlight_2009_port_now_runs_on_switch_2/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-18T08:19:23Z",
-      "score": 8,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1xz9xer",
-      "title": "Torchlight (2009) port now runs on Switch 2: 1080p/120 fps handheld, up to 4K60 docked (kaiHEN homebrew)",
-      "authorHash": "1cff260964b48f11",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz9xer/torchlight_2009_port_now_runs_on_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T08:19:02Z",
-      "score": 29,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xz9wyi",
-      "title": "Switch 2– Questions about the new SeedShow Lullaby method",
-      "authorHash": "57a0eb95e1d993c4",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz9wyi/switch_2_questions_about_the_new_seedshow_lullaby/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T08:18:09Z",
-      "score": 50,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T08:05:17Z",
+    "at": "2026-12-18T08:35:11Z",
     "threads": 30,
     "observations": []
   }
