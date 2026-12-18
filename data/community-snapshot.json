@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T03:35:04Z",
-  "collectedAt": "2026-12-18T03:35:04Z",
+  "updatedAt": "2026-12-18T04:05:02Z",
+  "collectedAt": "2026-12-18T04:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T03:35:06.652Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-18T04:05:05.522Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-18T02:05:07.942Z",
       "lastOlderAt": "2026-12-17T23:35:09.498Z",
       "lastReconciledAt": "2026-12-17T07:05:02.992Z",
-      "posts": 961
+      "posts": 960
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T03:35:07.255Z",
+      "checkedAt": "2026-12-18T04:05:06.129Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T07:06:32.005Z",
       "lastOlderAt": "2026-12-17T07:06:32.005Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T03:35:08.377Z",
+      "checkedAt": "2026-12-18T04:05:06.964Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T16:05:18.122Z",
       "lastOlderAt": "2026-12-17T16:05:18.122Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-18T04:00:29Z",
+    "from": "2026-11-18T04:13:32Z",
     "to": "2026-12-18T03:17:18Z",
-    "posts": 2043
+    "posts": 2042
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2043,
+    "posts": 2042,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
@@ -74,8 +74,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynlazm/github_canadabrymcswitchfskaihen_semiuntethered/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T03:17:18Z",
-      "score": 3,
-      "comments": 2,
+      "score": 6,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
@@ -84,6 +84,10 @@
         {
           "score": 1,
           "body": "Thanks a ton, bro... quick question: when it’s in a semi-untethered state, how do you go about updating Kaihen? Is there a way to do it without having to go through the whole process all over again?"
+        },
+        {
+          "score": 1,
+          "body": "Update files on your SD. Now you can use any kaihen you want by removing /kaihen/kaihen-civswitch.json from the release, create empty file of /kaihen/civswitchfs-skipcheck"
         }
       ],
       "depth": "full"
@@ -97,7 +101,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynihs8/updating_kaihen_bedropfskaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:49:06Z",
-      "score": 2,
+      "score": 3,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -112,7 +116,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
       "score": 2,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
           "score": 4,
@@ -31220,24 +31224,10 @@
       "comments": 5,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1xz5hj1",
-      "title": "homebrew question",
-      "authorHash": "743c8b30377f8758",
-      "externalUrl": null,
-      "body": "i have a switch 2 that’s firmware is on 23.0.1 and it has the seedow demo i have a switch 1 that’s modded but it doesn’t have the demo of the game and i tried looking to see if i could download it again from the redownloaded games but i couldn’t find it anywhere and it says that demos aren’t in the redownloaded games is there anyway for me to get the demo on my modded switch?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz5hj1/homebrew_question/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T04:00:29Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T03:35:13Z",
+    "at": "2026-12-18T04:05:11Z",
     "threads": 30,
     "observations": []
   }
