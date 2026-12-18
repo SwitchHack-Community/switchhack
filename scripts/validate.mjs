@@ -13,7 +13,7 @@ const warnings = [];
 const fail = (message) => errors.push(message);
 const warn = (message) => warnings.push(message);
 
-const REQUIRED = ["site", "answer", "firmware", "projects", "readiness", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse", "meter", "scene-benchmark", "scene-scores"];
+const REQUIRED = ["play-evidence", "site", "answer", "firmware", "projects", "readiness", "games", "bans", "changes", "sources", "physical", "featured", "redirects", "compat", "news", "discords", "pulse", "meter", "scene-benchmark", "scene-scores"];
 /* Private research: checked when present, absent on GitHub. Download history starts empty. */
 const OPTIONAL = ["pc-evidence", "community", "gbatemp", "discoveries", "art", "downloads"];
 const data = {};
@@ -468,6 +468,26 @@ if (pulse.discord) {
    compat.json — maintainer compatibility list
    ------------------------------------------------------------------------- */
 
+// The derived file is tracked for clean CI builds. Never persist private
+// channel IDs, author information or free-form discussion in the signals.
+const play = data["play-evidence"];
+if (!isObject(play?.samples) || !isArray(play?.signals) || !isArray(play?.leads) ||
+    !isObject(play?.wiki) || !isObject(play?.native)) fail("Invalid play evidence snapshot");
+for (const signal of [...(play.signals || []), ...(play.leads || [])]) {
+  if (Object.keys(signal).some(k => !["slug","key","source","build","mode","issue","day","url"].includes(k)) ||
+      !isDate(signal.day) || !/^[a-z0-9-]+$/.test(signal.key) || !/^[a-z0-9-]+$/.test(signal.slug) ||
+      (signal.source === "Discord" && signal.url) ||
+      (signal.url && !/^https:\/\/(?:www\.reddit\.com|reddit\.com|github\.com|gbatemp\.net)\//.test(signal.url)))
+    fail("Unexpected private field or unsafe play signal");
+}
+for (const sample of Object.values(play.samples || {})) {
+  if (!sample.failed && (!isDateTime(sample.verifiedAt) || !Array.isArray(sample.rows) || !sample.rows.length))
+    fail("Missing play sample date or report rows");
+  for (const row of sample.rows || []) {
+    if (!isDate(row.date) || !/^[a-f0-9-]{36}$/.test(row.id) || (row.build && !/^\d+$/.test(row.build)))
+      fail("Invalid public compatibility report");
+  }
+}
 const compat = data.compat;
 if (!isDateTime(compat.updatedAt)) fail("compat.updatedAt is not a parseable timestamp");
 if (!isArray(compat.sources) || compat.sources.length === 0) fail("compat.sources must list the maintainer tables");
@@ -539,8 +559,8 @@ else {
   const seen = new Set();
   redirects.forEach((entry, index) => {
     const where = `redirects[${index}]`;
-    if (!isText(entry.from) || !entry.from.startsWith("/") || !entry.from.endsWith("/")) {
-      fail(`${where}: from must be a root-relative path ending in /`);
+    if (!isText(entry.from) || !/^\/(?:[a-z0-9-]+\/)+$|^\/[a-z0-9-]+\.html$/.test(entry.from)) {
+      fail(`${where}: from must be a directory route or legacy .html file`);
     }
     if (!isText(entry.to) || !entry.to.startsWith("/")) fail(`${where}: to must be a root-relative path`);
     if (isText(entry.from)) {

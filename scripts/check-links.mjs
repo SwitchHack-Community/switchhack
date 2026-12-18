@@ -1,6 +1,7 @@
 import { access, readFile, readdir } from "node:fs/promises";
-import { join, relative } from "node:path";
+import { join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { checkIndexing } from "./lib/indexing.mjs";
 import { fetchText, logStep } from "./lib/refresh-utils.mjs";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
@@ -41,9 +42,12 @@ const main = async () => {
   const internal = new Set();
   const external = new Set();
   const broken = [];
+  const documents = new Map();
 
   for (const file of files) {
     const html = await readFile(file, "utf8");
+    const route = "/" + relative(DIST, file).split(sep).join("/");
+    documents.set(route.replace(/\/index\.html$/, "/"), html);
     for (const match of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
       const href = match[1];
       if (!href || href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("data:")) continue;
@@ -68,6 +72,12 @@ const main = async () => {
   logStep(`links: ${internal.size} internal, ${external.size} external, ${broken.length} broken internal`);
   if (broken.length) {
     for (const item of broken.slice(0, 40)) console.error(`  ✗ ${item.href} → ${item.file}`);
+    process.exitCode = 1;
+  }
+
+  const indexing = checkIndexing(origin, documents, await readFile(join(DIST, "sitemap.xml"), "utf8"));
+  if (indexing.length) {
+    for (const issue of indexing) console.error(issue);
     process.exitCode = 1;
   }
 

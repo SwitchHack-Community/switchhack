@@ -32,6 +32,8 @@ import { refreshScores } from "./scene-scores.mjs";
 import { runChanges } from "./changes.mjs";
 import { runDownloads } from "./downloads.mjs";
 
+import { collectPlay } from "./play.mjs";
+
 const coverage = {};
 const steps = [
   // Resolve repositories from the latest Reddit and GBAtemp links in this run.
@@ -52,6 +54,7 @@ const steps = [
   ["icons", runIcons],
   ["pulse", runPulse],
   ["pcLane", runPcLane],
+  ["play", () => collectPlay(only ? null : coverage)],
   ["art", runArt],
   ["sources", runSources],
   ["downloads", runDownloads],

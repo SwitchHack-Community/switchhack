@@ -73,6 +73,12 @@ The public summary is generated from the firmware rows at build time and saved o
 
 Trending counts a title once per project and post. Reddit scores get 3× weight through 48 hours, 2× through 72 hours, 1× through a week and 0.5× through 30 days. The winner needs two posts, a positive weighted total and an eligible project link. A community snapshot older than 72 hours falls back to Latest news.
 
+## Game recommendations
+
+The normal scheduled refresh runs `play` after the project, compatibility and discussion collectors. To update its supporting evidence independently, run `npm run refresh -- --only=play`. This reads existing forum, Discord and Reddit snapshots and checks the public wiki, native PC project, selected GitHub issues and eligible Lichii report pages. It does not launch a browser. The checked-in `data/play-evidence.json` holds structured samples and derived observations for cold builds. Never put raw forum messages or channel IDs there. The build omits this file from public assets.
+
+`scripts/lib/play.mjs` builds the project and game links in both directions. `play-signals.mjs` compares eligible options by platform. The comparison has no write access to compatibility verdicts or scores. The Method page describes its rules. Use `node --test tests/play.test.mjs` for freshness, conflict and attribution scenarios.
+
 ## Live data refresh
 
 `scripts/refresh/all.mjs` implements the Tier A ingestion spine. It currently updates:

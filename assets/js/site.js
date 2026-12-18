@@ -130,3 +130,20 @@ if (freshness) {
   setInterval(updateAge, 60000);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) updateAge(); });
 }
+
+/* The project navigation still works as ordinary anchors without JS. */
+const ways = [...document.querySelectorAll(".game-detail .way a")];
+if (ways.length) {
+  const sections = ways.map(link => document.getElementById(link.hash.slice(1)));
+  const markWay = () => {
+    const selected = sections.find(el => el.matches(":target") && el.getBoundingClientRect().top >= 45 && el.getBoundingClientRect().top < innerHeight)
+      || sections.filter(el => el.getBoundingClientRect().top <= 134).at(-1) || sections[0];
+    for (const link of ways) {
+      if (link.hash.slice(1) === selected.id) link.setAttribute("aria-current","location");
+      else link.removeAttribute("aria-current");
+    }
+  };
+  addEventListener("scroll",markWay,{passive:true});
+  addEventListener("hashchange",markWay);
+  markWay();
+}

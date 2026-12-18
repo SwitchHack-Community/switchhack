@@ -2,7 +2,8 @@ import { mkdir, readFile, rm, writeFile, cp, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { STAGE_LABELS, esc, fmtDate, fmtDateTime, layout, sha } from "./lib/ui.mjs";
+import { playCatalog, projectRole, projectSummary } from "./lib/play.mjs";
+import { esc, fmtDate, fmtDateTime, layout, sha } from "./lib/ui.mjs";
 import { trendingProject } from "./refresh/pulse.mjs";
 import { applyPcResults } from "./lib/pc-results.mjs";
 import { publicAnswer } from "./lib/answer.mjs";
@@ -10,6 +11,7 @@ import { loadScores } from "./refresh/scene-scores.mjs";
 import { scoreMeter } from "./pages/score-meter.mjs";
 import { readMeter } from "./lib/meter.mjs";
 import { gamePage, gamesPage } from "./pages/games.mjs";
+import { intelPage } from "./pages/intel.mjs";
 import { homePage } from "./pages/home.mjs";
 import { sourcesPage } from "./pages/sources.mjs";
 import { methodPage } from "./pages/method.mjs";
@@ -31,7 +33,7 @@ const DIST = join(ROOT, preview ? ".preview" : "dist");
 const ASSETS = join(ROOT, "assets");
 
 /* Raw research. Never copied into the public build. */
-const PRIVATE_DATA = new Set(["pc-evidence.json", "community.json", "gbatemp.json", "gbatemp-snapshot.json", "discords.json", "discord-messages.json", "discord-channels.json", "community-snapshot.json", "pulse.json", "discoveries.json"]);
+const PRIVATE_DATA = new Set(["play-evidence.json", "pc-evidence.json", "community.json", "gbatemp.json", "gbatemp-snapshot.json", "discords.json", "discord-messages.json", "discord-channels.json", "community-snapshot.json", "pulse.json", "discoveries.json"]);
 const PUBLIC_DATA = new Set([
   "art", "bans", "compat", "downloads", "featured", "firmware", "meter",
   "news", "physical", "projects", "readiness", "redirects", "refresh", "site", "source-health", "sources",
@@ -43,10 +45,9 @@ const [site, reviewedAnswer, firmwareDoc, projectsDoc, gamesDoc, bansDoc, change
   readJson("art").catch(() => ({ items: [] })),
   readJson("pulse").catch(() => null),
 ]);
-applyPcResults(gamesDoc, projectsDoc, await readJson("pc-evidence").catch(error => {
-  if (error.code !== "ENOENT") throw error;
-  return null;
-}));
+const original = new Map(gamesDoc.games.map(g => [g.slug,g.pcLane]));
+const [pc, compat, evidence] = await Promise.all([readJson("pc-evidence"),readJson("compat"),readJson("play-evidence")]);
+applyPcResults(gamesDoc, projectsDoc, pc);
 const answer = publicAnswer(reviewedAnswer, firmwareDoc, projectsDoc);
 const coverage = await readJson("refresh-health").catch(() => null);
 const refreshedAt = await readJson("refresh").then(data => data.refreshedAt ?? null).catch(() => null);
@@ -108,6 +109,8 @@ const readCss = async (file) => (await readFile(join(ASSETS, "css", file), "utf8
   .replace(/;}/g, "}")
   .trim();
 const css = await readCss("site.css");
+const gameCss = await readCss("game.css");
+const gameStyle = `/assets/css/game.${sha(gameCss)}.css`;
 const sourcesCss = await readCss("sources.css");
 const sourcesStyle = `/assets/css/sources.${sha(sourcesCss)}.css`;
 const js = await readFile(join(ASSETS, "js", "site.js"), "utf8");
@@ -136,6 +139,7 @@ const favicon = await readFile(join(ROOT, "favicon.png"));
 const faviconUrl = "/favicon.png?v=" + sha(favicon);
 
 const ctx = {
+  play: playCatalog({ games: gamesSorted, original, projects: projectsSorted, pc, compat, evidence, now:epoch }),
   faviconUrl,
   site,
   builtAt,
@@ -186,8 +190,9 @@ const pages = [
   },
   ...gamesSorted.map((game) => ({
     path: `/games/${game.slug}/`,
-    title: `${shortName(game.name)} on Switch 2 and PC | SwitchHack`,
-    description: `${shortName(game.name)}. Hacked Switch 2: ${LABELS[game.switchLane.state]}. PC: ${LABELS[game.pcLane.state]}. Checked ${fmtDate(game.checkedAt)}.`,
+    title: `${shortName(game.name)} — Switch 2 and PC compatibility | SwitchHack`,
+    description: `Compare ways to play ${shortName(game.name)} on Switch 2 and PC, with compatibility reports, tested versions and links to sources.`,
+    stylesheet: gameStyle,
     body: gamePage(ctx, game),
     image: art.get(game.slug)?.image || featured.get(game.slug)?.image || `/assets/games/${game.slug}.svg`,
     jsonLd: {
@@ -208,8 +213,8 @@ const pages = [
   },
   ...projectsSorted.map((project) => ({
     path: `/projects/${project.slug}/`,
-    title: `${project.name} progress | SwitchHack`,
-    description: `${project.summary} ${STAGE_LABELS[project.stage]}, ${project.score} out of 100.`,
+    title: `${project.name} — ${projectRole(project)} for Switch 2 | SwitchHack`,
+    description: projectSummary(project),
     body: projectPage(ctx, project),
   })),
   {
@@ -218,6 +223,12 @@ const pages = [
     description: "Browse the projects, guides, compatibility data and community reports behind SwitchHack.",
     stylesheet: sourcesStyle,
     body: sourcesPage(ctx),
+  },
+  {
+    path: "/intel/",
+    title: "Switch 2 game cards and digital access | SwitchHack",
+    description: "How to identify Switch 2 game-key cards, check download requirements and prepare for offline play.",
+    body: intelPage(await readJson("physical")),
   },
   {
     path: "/method/",
@@ -300,9 +311,10 @@ const feedXml = `<?xml version="1.0" encoding="UTF-8"?>
 </rss>
 `;
 
+// Build time includes routine refreshes. Omit lastmod without a reliable per-page edit date.
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.map(({ path }) => `  <url><loc>${esc(`${site.origin}${path}`)}</loc><lastmod>${builtAt.slice(0, 10)}</lastmod></url>`).join("\n")}
+${pages.map(({ path }) => `  <url><loc>${esc(`${site.origin}${path}`)}</loc></url>`).join("\n")}
 </urlset>
 `;
 
@@ -327,7 +339,7 @@ const redirectPage = ({ to, label }) => `<!doctype html>
   <meta name="robots" content="noindex,follow">
   <link rel="icon" href="${faviconUrl}" type="image/png">
   <meta http-equiv="refresh" content="0; url=${esc(to)}">
-  <link rel="canonical" href="${esc(`${site.origin}${to}`)}">
+  <link rel="canonical" href="${esc(site.origin + to.split("#")[0])}">
   <title>Redirecting | ${esc(site.name)}</title>
   <style>body{font:16px/1.5 system-ui,sans-serif;background:#f7f7fb;color:#0d0e14;margin:0;display:grid;place-items:center;min-height:100vh}a{color:#2563eb}</style>
 </head>
@@ -342,7 +354,7 @@ const redirectPage = ({ to, label }) => `<!doctype html>
 const write = async (route, content) => {
   const file = join(DIST, route.endsWith("/") ? `${route}index.html` : route);
   await mkdir(join(file, ".."), { recursive: true });
-  await writeFile(file, content, "utf8");
+  await writeFile(file, typeof content === "string" && file.endsWith(".html") ? content.replace(/[ \t]+$/gm, "") : content, "utf8");
 };
 
 await rm(DIST, { recursive: true, force: true });
@@ -352,6 +364,7 @@ for (const page of pages) await write(page.path, layout(ctx, page));
 await write("/404.html", notFound);
 await write(`/assets/css/${cssFile}`, css);
 await write(sourcesStyle, sourcesCss);
+await write(gameStyle, gameCss);
 await write(`/assets/js/${jsFile}`, js);
 await write("/api/status.json", `${JSON.stringify(statusJson, null, 2)}\n`);
 await write("/badge.svg", badgeSvg);

@@ -27,7 +27,7 @@ const plain = (value) =>
     .replace(/\s+/g, " ")
     .trim();
 
-const parseWiki = (markdown) => {
+export const parseWiki = (markdown) => {
   const rows = [];
   for (const line of markdown.split("\n")) {
     if (!line.trim().startsWith("|")) continue;
@@ -52,6 +52,7 @@ const parseWiki = (markdown) => {
       gameVersion: plain(gameVersion),
       state: STATUS_MAP[statusKey],
       build: buildMatch ? buildMatch[1] : null,
+      reportedOn: dateMatch?.[1] || null,
       date: dateMatch ? dateMatch[1] : todayIso(),
       notes: plain(notesRaw),
       fps: fpsMatch ? fpsMatch[1] : null,

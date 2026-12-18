@@ -467,11 +467,16 @@ async function games() {
   const announcements = (await load("changes")).entries.filter((e) => e.date === today && /game page added$/.test(e.title));
   await build();
   // Check the emitted pages, including titles selected by compatibility sources.
+  const { origin } = await load("site");
   const pages = await Promise.all(announcements.map(async (e) => {
     const path = e.touches?.[0]?.href;
     if (!/^\/games\/[a-z0-9-]+\/$/.test(path)) return false;
     const html = await read("dist" + path + "index.html").catch(() => "");
-    return html.includes('id="pc-title"') && !html.includes('http-equiv="refresh"');
+    const metadata = html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)?.[1];
+    const game = JSON.parse(metadata || "null");
+    return game?.["@type"] === "VideoGame" && game.url === origin + path &&
+      html.includes(`<link rel="canonical" href="${origin}${path}">`) &&
+      html.includes("<h1>") && !html.includes('http-equiv="refresh"');
   }));
   const announcedPagesExist = pages.length > 0 && pages.every(Boolean);
   check("G05", "Announce only pages that actually exist", announcedPagesExist, announcements.map((e) => e.title));

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:41:22Z",
+  "updatedAt": "2026-12-17T19:58:00Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -17,7 +17,7 @@
       "repo": "https://github.com/superzeldalink/nx2-over-civ7",
       "tier": 0,
       "status": 200,
-      "rows": 7
+      "rows": 9
     },
     {
       "id": "kanso",
@@ -26,18 +26,18 @@
       "repo": "https://github.com/v0lumehi/kanso",
       "tier": 0,
       "status": 200,
-      "rows": 26
+      "rows": 28
     }
   ],
   "counts": {
-    "rows": 89,
+    "rows": 93,
     "bySource": {
       "n-launcher": 56,
-      "nx2-over-civ7": 7,
-      "kanso": 26
+      "nx2-over-civ7": 9,
+      "kanso": 28
     },
     "matched": 0,
-    "yes": 84,
+    "yes": 88,
     "partly": 0,
     "no": 5
   },
@@ -603,12 +603,12 @@
       "source": "n-launcher"
     },
     {
-      "title": "The Legend of Zelda: Ocarina of Time",
+      "title": "The Legend of Zelda: Ocarina of Time 1.1.1",
       "lane": "switch2",
       "format": "",
-      "status": "Plays. HDR confirmed by the tester. Humming works with the console's microphone. One soft lock was seen in a 14-minute run (Hyrule Castle, after Impa left); after reloading it was fine. With the memory table from before 2026-12-15 the game closed a few seconds after the Weird Egg hatched at Hyrule Castle; the table now has a larger texture pool and the hatch passes (run prepare.py again).",
+      "status": "Plays. HDR, humming and the Weird Egg hatch worked on console. The Market update leaves room for concurrent asset loads.",
       "version": "",
-      "notes": "memory table, texhalf, nowait, mic, nofit, noheaps",
+      "notes": "memory table, IPS, texhalf, lend, nowait, mic, nofit, noheaps",
       "state": "yes",
       "source": "nx2-over-civ7"
     },
@@ -663,6 +663,26 @@
       "source": "nx2-over-civ7"
     },
     {
+      "title": "Mario Kart World 1.8.0",
+      "lane": "switch2",
+      "format": "",
+      "status": "Plays. Grand Prix tested on the console.",
+      "version": "",
+      "notes": "root heap patch, eight memory tables, texhalf, lend, nofit",
+      "state": "yes",
+      "source": "nx2-over-civ7"
+    },
+    {
+      "title": "Nintendo Switch Sports Resort 1.1.0",
+      "lane": "switch2",
+      "format": "",
+      "status": "Plays. Intro with sound, menu and sports tested on the console with HDR active.",
+      "version": "",
+      "notes": "memory table, texhalf, lend, nofit, streamout",
+      "state": "yes",
+      "source": "nx2-over-civ7"
+    },
+    {
       "title": "Metroid Prime 4: Beyond",
       "lane": "switch2",
       "format": "",
@@ -677,7 +697,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -687,7 +707,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -697,7 +717,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "Vulkan title. Its videos use the Switch 2 hardware video decoder.",
       "state": "yes",
       "source": "kanso"
@@ -707,7 +727,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -717,7 +737,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -727,7 +747,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -737,7 +757,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -747,7 +767,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "30–60 fps (49 fps gameplay at 1080p).",
       "state": "yes",
       "source": "kanso"
@@ -757,7 +777,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "53–60 fps gameplay (Paris docks).",
       "state": "yes",
       "source": "kanso"
@@ -767,7 +787,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -777,7 +797,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -787,7 +807,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -797,7 +817,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -807,7 +827,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -817,7 +837,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "OpenGL/EGL title (via libouncevk-gl.so.1). 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -827,7 +847,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -837,7 +857,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -847,7 +867,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "60 fps gameplay (43–44 fps during 1080p video playback).",
       "state": "yes",
       "source": "kanso"
@@ -857,7 +877,17 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
+      "notes": "30 fps.",
+      "state": "yes",
+      "source": "kanso"
+    },
+    {
+      "title": "Xenoblade Chronicles 3",
+      "lane": "switch1",
+      "format": "",
+      "status": "Playable",
+      "version": "0.2.32",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -867,7 +897,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -877,7 +907,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -887,7 +917,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -897,7 +927,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -907,7 +937,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -917,7 +947,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -927,8 +957,18 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.27",
+      "version": "0.2.32",
       "notes": "60 fps.",
+      "state": "yes",
+      "source": "kanso"
+    },
+    {
+      "title": "Donkey Kong Bananza",
+      "lane": "switch2",
+      "format": "",
+      "status": "Playable",
+      "version": "0.2.32",
+      "notes": "",
       "state": "yes",
       "source": "kanso"
     }

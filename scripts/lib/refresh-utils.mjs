@@ -95,7 +95,7 @@ export const fetchText = async (url, options = {}) => {
     try {
       const cached = JSON.parse(await readFile(cacheFile, "utf8"));
       if (cached.url === url && cached.savedAt && Date.now() - Date.parse(cached.savedAt) < ttlMs && typeof cached.body === "string") {
-        return { text: cached.body, status: cached.status || 200, fromCache: true, url: cached.url || url };
+        return { text: cached.body, status: cached.status || 200, fromCache: true, fetchedAt: cached.savedAt, url: cached.url || url };
       }
     } catch (error) {
       /* cache miss */

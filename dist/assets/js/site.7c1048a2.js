@@ -35,7 +35,11 @@ keys.forEach((key) => key.addEventListener("click", () => choose(key.dataset.fw)
 const fromHash = () => {
   const match = /^#fw=(.+)$/.exec(location.hash);
   if (match && choose(decodeURIComponent(match[1]))) document.getElementById("check").scrollIntoView();
-  /* A link to a folded section, such as /method/#sources, opens it. */
+  // Preserve bookmarks to the former Sources section on Method.
+  if (location.pathname === "/method/" && location.hash === "#sources") {
+    location.replace("/sources/");
+    return;
+  }
   const fold = location.hash && document.getElementById(location.hash.slice(1));
   if (fold instanceof HTMLDetailsElement) fold.open = true;
 };
@@ -125,4 +129,21 @@ if (freshness) {
   updateAge();
   setInterval(updateAge, 60000);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) updateAge(); });
+}
+
+/* The project navigation still works as ordinary anchors without JS. */
+const ways = [...document.querySelectorAll(".game-detail .way a")];
+if (ways.length) {
+  const sections = ways.map(link => document.getElementById(link.hash.slice(1)));
+  const markWay = () => {
+    const selected = sections.find(el => el.matches(":target") && el.getBoundingClientRect().top >= 45 && el.getBoundingClientRect().top < innerHeight)
+      || sections.filter(el => el.getBoundingClientRect().top <= 134).at(-1) || sections[0];
+    for (const link of ways) {
+      if (link.hash.slice(1) === selected.id) link.setAttribute("aria-current","location");
+      else link.removeAttribute("aria-current");
+    }
+  };
+  addEventListener("scroll",markWay,{passive:true});
+  addEventListener("hashchange",markWay);
+  markWay();
 }

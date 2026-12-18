@@ -1,0 +1,2451 @@
+{
+  "wiki": {
+    "verifiedAt": "2026-12-18T00:17:57Z",
+    "rows": [
+      {
+        "slug": "donkey-kong-bananza",
+        "version": "—",
+        "state": "ingame",
+        "build": "212",
+        "date": "2026-11-04",
+        "notes": "Purple screen and freezes fixed in build 206 (#506). In-game fps locked at 20 (#530); crashes on AMD RX 6000 on Windows (#511)"
+      },
+      {
+        "slug": "fire-emblem-fortunes-weave",
+        "version": "—",
+        "state": "ingame",
+        "build": "206",
+        "date": "2026-11-04",
+        "notes": "Crash after defeating Lind when skipping cutscenes (#519); black ground in some battles (#336); low fps in Dagsion (#417)"
+      },
+      {
+        "slug": "hyrule-warriors-age-of-imprisonment",
+        "version": "—",
+        "state": "ingame",
+        "build": "189",
+        "date": "2026-11-03",
+        "notes": "Second mission is pitch black, the flashlight doesn't render (#482); crashes in early fights (#484, #487)"
+      },
+      {
+        "slug": "mario-kart-world",
+        "version": "1.8.0",
+        "state": "playable",
+        "build": "206",
+        "date": "2026-11-04",
+        "notes": "Runs at decent to full speed. Crashes during play on build 206, build 196 reported stable (#510); crash after finishing a cup (#442)"
+      },
+      {
+        "slug": "nintendo-switch-2-welcome-tour",
+        "version": "—",
+        "state": "nothing",
+        "build": "178",
+        "date": "2026-11-03",
+        "notes": "Crashes right after boot (#450). Only report so far: Linux, Intel integrated graphics"
+      },
+      {
+        "slug": "pokemon-pokopia",
+        "version": "2.1.0",
+        "state": "ingame",
+        "build": "188",
+        "date": "2026-11-04",
+        "notes": "Audio becomes robotic over time (#515); crash when using Cut (#214)"
+      },
+      {
+        "slug": "splatoon-raiders",
+        "version": "—",
+        "state": "ingame",
+        "build": "206",
+        "date": "2026-11-04",
+        "notes": "Upgrade Tanks menu freezes the game (#174); garbled graphics on AMD with OpenGL (#255)"
+      }
+    ]
+  },
+  "native": {
+    "verifiedAt": "2026-12-18T00:23:40Z",
+    "versions": [
+      "1.0.0",
+      "1.8.0",
+      "1.9.0"
+    ],
+    "racing": true,
+    "offline": true,
+    "amd": true
+  },
+  "samples": {
+    "the-legend-of-zelda-ocarina-of-time": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/the-legend-of-zelda-ocarina-of-time-5532594|2026-12-13T04:22:52.344Z|569|Perfect|Playable",
+      "rows": [
+        {
+          "id": "f7d6d1fb-5599-47ba-93ce-b62fe6da2f16",
+          "status": "Perfect",
+          "build": "650",
+          "date": "2026-12-13",
+          "caution": null
+        },
+        {
+          "id": "eb0c0287-1a05-4f7c-ac84-a025437b2661",
+          "status": "Playable",
+          "build": "650",
+          "date": "2026-12-12",
+          "caution": null
+        },
+        {
+          "id": "4d40342d-9060-44e0-b5ca-ca43a401f8e8",
+          "status": "Playable",
+          "build": "650",
+          "date": "2026-12-12",
+          "caution": null
+        },
+        {
+          "id": "b4c95dec-9806-4e31-9b12-9f17b40cef70",
+          "status": "Playable",
+          "build": "596",
+          "date": "2026-12-11",
+          "caution": null
+        },
+        {
+          "id": "f17b94b9-5205-4f2b-9050-abca0bc0cdb0",
+          "status": "Playable",
+          "build": "596",
+          "date": "2026-12-10",
+          "caution": null
+        },
+        {
+          "id": "cc1c59b4-3a96-4b4d-b3dd-c9d705df96b8",
+          "status": "Runs",
+          "build": "596",
+          "date": "2026-12-10",
+          "caution": "performance"
+        },
+        {
+          "id": "bd268dbb-2e15-4781-97ad-b8c39e75df5b",
+          "status": "Playable",
+          "build": "596",
+          "date": "2026-12-08",
+          "caution": null
+        },
+        {
+          "id": "4c731532-7c42-46e7-803b-ac4c12dd2c87",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-08",
+          "caution": null
+        },
+        {
+          "id": "c9167157-a8fa-4ffd-964d-0b1aa53393b0",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-06",
+          "caution": null
+        },
+        {
+          "id": "ef97dc7b-9f8d-43eb-a336-47eb6195e5d5",
+          "status": "Runs",
+          "build": null,
+          "date": "2026-12-06",
+          "caution": "stability"
+        },
+        {
+          "id": "e07ede29-c535-4ba4-a5f1-8ec9aad3fe37",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-12-04",
+          "caution": null
+        },
+        {
+          "id": "3823a682-b39c-442c-9e7c-c8046b52b667",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-04",
+          "caution": null
+        },
+        {
+          "id": "201be0ff-f26e-4f50-b13a-e2fb789c14a8",
+          "status": "Runs",
+          "build": "457",
+          "date": "2026-12-03",
+          "caution": null
+        },
+        {
+          "id": "288a479d-0ac2-4d7a-859d-832abe0bf892",
+          "status": "Runs",
+          "build": "457",
+          "date": "2026-12-02",
+          "caution": "performance"
+        },
+        {
+          "id": "a0d8752d-4d4e-4f63-9e55-8505006acce8",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-01",
+          "caution": null
+        },
+        {
+          "id": "4279974f-d867-4fe3-a79f-575b3cd5a6b4",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-30",
+          "caution": null
+        },
+        {
+          "id": "6cbbfa95-c3f2-4fe6-878b-0bc8784c53c0",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": "performance"
+        },
+        {
+          "id": "b3d5d150-3c4c-427a-a4b1-aea4f08c145f",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "38005fad-99de-4b15-a11a-7b0c01aaa545",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "dcc82053-8c81-421e-bb26-85cd558aa2b4",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-25",
+          "caution": "performance"
+        },
+        {
+          "id": "7cf8248d-a266-49d7-ae5a-b432f98437f0",
+          "status": "Playable",
+          "build": "386",
+          "date": "2026-11-25",
+          "caution": null
+        },
+        {
+          "id": "6394cb28-ce52-43d4-b321-de29acfe5625",
+          "status": "Perfect",
+          "build": "386",
+          "date": "2026-11-25",
+          "caution": null
+        },
+        {
+          "id": "fbc420ac-b745-4ce0-8e1d-ea5d8267a8b0",
+          "status": "Perfect",
+          "build": "386",
+          "date": "2026-11-24",
+          "caution": null
+        },
+        {
+          "id": "6d7e488c-bf68-49fb-a0fb-80a0f10a9d05",
+          "status": "Unplayable",
+          "build": "386",
+          "date": "2026-11-24",
+          "caution": null
+        },
+        {
+          "id": "2c0c9710-6cfa-481a-8491-660ed459ae9f",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "a11a9803-82d6-401d-9bd0-92582eac3739",
+          "status": "Loads",
+          "build": "4",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "58edde02-8e86-4b98-ab41-fba1835b3099",
+          "status": "Playable",
+          "build": "386",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "0f4597f6-e268-4c6d-bbb7-d60eb4f029df",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "4e134533-bd44-449c-a529-70c5e67ac35b",
+          "status": "Playable",
+          "build": "386",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "18777546-89c0-4af3-a955-92c83f00e984",
+          "status": "Perfect",
+          "build": "366",
+          "date": "2026-11-22",
+          "caution": null
+        }
+      ]
+    },
+    "mario-kart-world": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/mario-kart-world-5483943|2026-12-17T17:59:26.888Z|67|Playable|Playable",
+      "rows": [
+        {
+          "id": "0e7a0639-76dc-44c5-bf24-8739417f0bb3",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-12-17",
+          "caution": "performance"
+        },
+        {
+          "id": "17386c38-b85e-4b33-8def-c6b040b7968a",
+          "status": "Loads",
+          "build": null,
+          "date": "2026-12-11",
+          "caution": null
+        },
+        {
+          "id": "52f20722-2345-4dcb-a84d-b5b450990c07",
+          "status": "Runs",
+          "build": "650",
+          "date": "2026-12-11",
+          "caution": null
+        },
+        {
+          "id": "ac80844c-10d7-435b-b645-a0f64b5cf254",
+          "status": "Playable",
+          "build": "596",
+          "date": "2026-12-10",
+          "caution": "performance"
+        },
+        {
+          "id": "fb932ec0-481e-4e47-94e9-b917d1a89988",
+          "status": "Playable",
+          "build": "596",
+          "date": "2026-12-10",
+          "caution": null
+        },
+        {
+          "id": "10b393d7-6794-47c2-a6d9-5c2ce8165c1d",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-06",
+          "caution": null
+        },
+        {
+          "id": "2df0c906-e198-44c2-afab-f7aeade80b52",
+          "status": "Runs",
+          "build": "457",
+          "date": "2026-12-03",
+          "caution": "performance"
+        },
+        {
+          "id": "a9b3a591-edd9-455f-abd2-6f5f38f41adb",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-30",
+          "caution": null
+        },
+        {
+          "id": "13891315-b52b-429c-a528-e2142e028532",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-30",
+          "caution": "performance"
+        },
+        {
+          "id": "b3e15359-0ccd-49f5-8b00-1674b2bcab17",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-28",
+          "caution": null
+        },
+        {
+          "id": "71226e7f-5929-4ea9-a1a2-25238da1ca47",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-27",
+          "caution": "performance"
+        },
+        {
+          "id": "64ba3406-6a00-4808-ba76-44c8b5ee85cc",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "80a7aa9c-6dc1-46fa-a093-4e1480ccdda4",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "7b624259-9ac8-42a3-b79b-9dd8e71e923a",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "3603825d-ca57-4faa-b255-d9eea14c658a",
+          "status": "Playable",
+          "build": "386",
+          "date": "2026-11-24",
+          "caution": null
+        },
+        {
+          "id": "4f4569ce-4c11-42e2-9a1b-3608cc855ad5",
+          "status": "Playable",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "f6c0510a-80db-4395-a2c4-7f30743453f3",
+          "status": "Playable",
+          "build": "386",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "32228a28-e058-4dce-a106-bd59dd5f05a7",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "653d33d6-9edb-4ad4-8e76-2b97c3dea8aa",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "1c2a15fe-2291-4789-b5a2-8792bcabb43d",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": "performance"
+        },
+        {
+          "id": "7d230fe8-b4a7-4b94-becc-264b8a592c4d",
+          "status": "Loads",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "f62fc3f3-476a-444a-820c-67b6c81ea142",
+          "status": "Playable",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": "performance"
+        },
+        {
+          "id": "a803fb54-27f8-4fd2-a842-c8be3e9b7b6e",
+          "status": "Runs",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": "stability"
+        },
+        {
+          "id": "b76bae24-7956-4b33-b130-ef1c10c8f4a2",
+          "status": "Playable",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "0eecfd3d-e7f4-47d6-9731-a12dbd17f532",
+          "status": "Playable",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": null
+        },
+        {
+          "id": "a82a1a32-fdd4-4e1a-a395-2d01fddb7f03",
+          "status": "Playable",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": null
+        },
+        {
+          "id": "73a5aad2-96a7-4284-9639-f04b00f4dcc4",
+          "status": "Playable",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "34c017de-48c5-49b9-bac3-fe2c94a40425",
+          "status": "Runs",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": "stability"
+        },
+        {
+          "id": "5553f5d7-baa1-416c-917b-e5abb9f35957",
+          "status": "Playable",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "e8176087-e778-457d-9f6f-de1e4408d002",
+          "status": "Playable",
+          "build": "177",
+          "date": "2026-11-14",
+          "caution": "stability"
+        }
+      ]
+    },
+    "kirby-air-riders": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/kirby-air-riders-5483963|2026-12-17T04:13:02.009Z|47|Runs|Runs",
+      "rows": [
+        {
+          "id": "2114e296-51d0-4c00-92ac-e88f84391dbc",
+          "status": "Runs",
+          "build": "715",
+          "date": "2026-12-17",
+          "caution": null
+        },
+        {
+          "id": "bf70edd0-ef05-41dd-97f2-bf969d6ba67f",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-12-14",
+          "caution": null
+        },
+        {
+          "id": "c3dcaea0-24f6-4361-8c9a-bb16374f0dcc",
+          "status": "Runs",
+          "build": "650",
+          "date": "2026-12-12",
+          "caution": null
+        },
+        {
+          "id": "b6b1e528-5bf6-405c-977e-8eab3512ba99",
+          "status": "Runs",
+          "build": "650",
+          "date": "2026-12-12",
+          "caution": "performance"
+        },
+        {
+          "id": "d192d0f3-62fc-4374-bf24-fcad2d3e30c4",
+          "status": "Playable",
+          "build": "596",
+          "date": "2026-12-09",
+          "caution": null
+        },
+        {
+          "id": "a30ebd4c-2861-495f-8916-4244a4f87b70",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-07",
+          "caution": "stability"
+        },
+        {
+          "id": "9c4beab9-51fc-479e-90c4-50e2646f6aab",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-06",
+          "caution": null
+        },
+        {
+          "id": "cf3c9f9f-50f8-4cbc-bd41-c1e02acd7fcb",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-06",
+          "caution": "stability"
+        },
+        {
+          "id": "ff8b7b08-42be-4563-9d33-05e7b9bfdfaa",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-05",
+          "caution": "performance"
+        },
+        {
+          "id": "1e390e33-d7fa-4be8-9e17-750d749c36d5",
+          "status": "Runs",
+          "build": "457",
+          "date": "2026-12-03",
+          "caution": "performance"
+        },
+        {
+          "id": "83486970-2fac-40de-bcbc-622f68423a70",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-02",
+          "caution": null
+        },
+        {
+          "id": "74138adf-3121-4cd7-86b9-3ab0f0e41a76",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-02",
+          "caution": null
+        },
+        {
+          "id": "9b438b87-3965-444d-b915-24bd878bc695",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-29",
+          "caution": null
+        },
+        {
+          "id": "56b27f30-27a0-4992-8d95-199753ff77c7",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "ff9cd107-5cb0-4525-a643-1812a11852e4",
+          "status": "Loads",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "79c9e163-9737-4c70-b2b8-c19a9fe9ce22",
+          "status": "Loads",
+          "build": "410",
+          "date": "2026-11-25",
+          "caution": null
+        },
+        {
+          "id": "1bd915a5-6293-4d45-8ce3-949c6d6af4bd",
+          "status": "Runs",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "c69da365-a50f-4b8c-a251-ed2b354ff69a",
+          "status": "Runs",
+          "build": "386",
+          "date": "2026-11-22",
+          "caution": "performance"
+        },
+        {
+          "id": "b43fcc3c-124f-430f-9dd0-4a56a7042d47",
+          "status": "Runs",
+          "build": "366",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "d556a619-b26b-4df3-938f-8c371e25e0c4",
+          "status": "Runs",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "48800d7f-4afa-4249-9bf2-264f9163a566",
+          "status": "Loads",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": "stability"
+        },
+        {
+          "id": "f23b955e-b637-4a2f-9a28-8ece3efb540c",
+          "status": "Runs",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": "stability"
+        },
+        {
+          "id": "4a8d4f24-16b8-4fd1-8b1c-1a3c3d8dd089",
+          "status": "Runs",
+          "build": "341",
+          "date": "2026-11-19",
+          "caution": "stability"
+        },
+        {
+          "id": "4d5b06aa-fa94-4c10-9730-07bc8c3192f4",
+          "status": "Runs",
+          "build": "341",
+          "date": "2026-11-18",
+          "caution": null
+        },
+        {
+          "id": "d3cb3b8c-f313-4a9f-a9a4-fc8b8d4de60c",
+          "status": "Loads",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "20010f2f-2996-4527-bec8-cfaea0f30d98",
+          "status": "Loads",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "630dd876-f3e0-454a-82b8-c78c0e200449",
+          "status": "Runs",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "98f9dda1-2f5d-4df0-8805-cee6eabfdc52",
+          "status": "Runs",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "d2cba461-7241-4f70-bc45-ae1f3f21db1a",
+          "status": "Runs",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": "performance"
+        },
+        {
+          "id": "f4e7b700-6eb3-42b6-8f03-44c8e90281a6",
+          "status": "Runs",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": null
+        }
+      ]
+    },
+    "donkey-kong-bananza": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/donkey-kong-bananza-5483961|2026-12-11T19:51:39.969Z|37|Runs|Runs",
+      "rows": [
+        {
+          "id": "61c816ad-d299-4a1c-abd6-98d53e12f27a",
+          "status": "Runs",
+          "build": null,
+          "date": "2026-12-11",
+          "caution": "stability"
+        },
+        {
+          "id": "0447ce8c-4a6c-448d-942f-5a2c2e606991",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-07",
+          "caution": null
+        },
+        {
+          "id": "8be8fcb1-7f15-4fba-81de-fcf74e293539",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-30",
+          "caution": null
+        },
+        {
+          "id": "b03eb4ee-d75b-4e54-bafe-76522699f1ec",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-27",
+          "caution": null
+        },
+        {
+          "id": "62edac87-ffc7-4e89-833b-da05df1c995d",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-25",
+          "caution": "performance"
+        },
+        {
+          "id": "041ad466-3a13-4af2-be61-636c116e2684",
+          "status": "Runs",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": "performance"
+        },
+        {
+          "id": "c629ff84-da57-4693-b4e5-cf9ce278e783",
+          "status": "Unplayable",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "1398ad26-18e8-482a-8dba-ca7b8a4c39ad",
+          "status": "Runs",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "9bbf4d2c-3210-4a61-b320-4772c1745418",
+          "status": "Unplayable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": "performance"
+        },
+        {
+          "id": "8b034669-d32d-46b1-b470-a9ea045cd208",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "77184250-853a-4dce-a348-daa71f781644",
+          "status": "Runs",
+          "build": null,
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "be94ea15-bf5e-4015-a1d6-cd82a8fb423a",
+          "status": "Perfect",
+          "build": "341",
+          "date": "2026-11-20",
+          "caution": null
+        },
+        {
+          "id": "2b4881c1-70d8-4589-857c-e59c332cffa1",
+          "status": "Playable",
+          "build": "341",
+          "date": "2026-11-18",
+          "caution": "performance"
+        },
+        {
+          "id": "ec840eca-91ab-44c6-b826-1c9d90a42784",
+          "status": "Runs",
+          "build": "177",
+          "date": "2026-11-14",
+          "caution": null
+        },
+        {
+          "id": "7f9ee88c-f461-4484-bab0-f4c5248b0ff2",
+          "status": "Runs",
+          "build": "160",
+          "date": "2026-11-12",
+          "caution": null
+        },
+        {
+          "id": "13352a13-0dd5-4d37-8db2-7e71b6f06502",
+          "status": "Playable",
+          "build": "160",
+          "date": "2026-11-12",
+          "caution": null
+        },
+        {
+          "id": "f46ee02b-d562-4246-bf04-0e4c3849b99d",
+          "status": "Playable",
+          "build": "150",
+          "date": "2026-11-11",
+          "caution": null
+        },
+        {
+          "id": "10929624-6f72-4cdc-b8ed-801b61d4ad95",
+          "status": "Playable",
+          "build": "130",
+          "date": "2026-11-10",
+          "caution": null
+        },
+        {
+          "id": "d89bfc55-98d6-449e-ba2b-7b77b7082a2e",
+          "status": "Runs",
+          "build": "130",
+          "date": "2026-11-10",
+          "caution": null
+        },
+        {
+          "id": "7d147259-0eb5-4444-a117-cda1da8c9d1b",
+          "status": "Playable",
+          "build": "130",
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "36860624-653c-433b-883b-73d279aba769",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "3209f237-b254-4f7b-b1b9-7de29f75ef02",
+          "status": "Runs",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "6196859a-c183-4449-abfa-2af73eef70d7",
+          "status": "Loads",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "a68644c1-15be-4435-bda3-ce431b9e174b",
+          "status": "Runs",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": "stability"
+        },
+        {
+          "id": "791d9111-836e-4ce5-b99c-bd5c3bbb5034",
+          "status": "Runs",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": "performance"
+        },
+        {
+          "id": "f20004f3-6703-41ce-8e77-45a23ccb04bd",
+          "status": "Loads",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": "stability"
+        },
+        {
+          "id": "5e6f6f8e-f16c-467e-8bd0-ea57942569aa",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "4e88c66d-48a6-4a95-8b6e-a72095e75593",
+          "status": "Loads",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": "stability"
+        },
+        {
+          "id": "8a2265bb-ab69-4b1f-aa35-3df1f717290d",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "f872821f-7a29-4a91-97a8-6863ae89b662",
+          "status": "Unplayable",
+          "build": "95",
+          "date": "2026-11-07",
+          "caution": null
+        }
+      ]
+    },
+    "fire-emblem-fortunes-weave": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/fire-emblem-fortune-s-weave-5501959|2026-12-17T00:13:27.085Z|31|Runs|Playable",
+      "rows": [
+        {
+          "id": "a5b223f1-63a6-4d2a-ad9e-f9002ffb76f7",
+          "status": "Runs",
+          "build": null,
+          "date": "2026-12-17",
+          "caution": null
+        },
+        {
+          "id": "9a939d2f-996b-4e0d-ad67-b97ee4941bba",
+          "status": "Playable",
+          "build": "596",
+          "date": "2026-12-14",
+          "caution": "performance"
+        },
+        {
+          "id": "cf8d0cfc-ac73-411d-9deb-1e97e71f882b",
+          "status": "Playable",
+          "build": "650",
+          "date": "2026-12-12",
+          "caution": null
+        },
+        {
+          "id": "6f7d340a-7b8b-4dfd-8d7c-2f0ac398c41b",
+          "status": "Perfect",
+          "build": "453",
+          "date": "2026-12-02",
+          "caution": null
+        },
+        {
+          "id": "1b191e36-21f9-47fd-8ea5-bf80108a01b8",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-30",
+          "caution": null
+        },
+        {
+          "id": "efd314f5-1278-42d1-8ad7-114d35cdca23",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-11-30",
+          "caution": null
+        },
+        {
+          "id": "80ed7a93-7177-4ab5-be96-660cc292414c",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-29",
+          "caution": null
+        },
+        {
+          "id": "22a9b3b2-34eb-44a1-89be-50c2467c0c16",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-28",
+          "caution": null
+        },
+        {
+          "id": "575ad469-beab-40c2-9f7e-36926d6943fe",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-27",
+          "caution": "performance"
+        },
+        {
+          "id": "81307e22-5788-46fb-8bee-df3cd2dda11b",
+          "status": "Playable",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "ed498f89-a729-4af8-b0ca-d948b0e4d1fd",
+          "status": "Unplayable",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "1be3d3ec-c826-4159-b70b-17ef272ad1d5",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "ca515653-ae09-413b-a0c0-78b1e3b34706",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "8ce5da8d-1c14-4316-b6bb-4b532181dac4",
+          "status": "Playable",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "7b8da666-dc25-4d76-a870-7f39277bee0f",
+          "status": "Playable",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "06b495c6-858a-4b6b-b62b-53c0bbd532f4",
+          "status": "Playable",
+          "build": "177",
+          "date": "2026-11-16",
+          "caution": null
+        },
+        {
+          "id": "dbe8c023-644b-419d-b041-280705812d8c",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "19785a77-6c7c-4bef-b9a1-cdfaffb14d9f",
+          "status": "Playable",
+          "build": "177",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "63d0778e-22a6-469a-8f13-5a9b9b76fabf",
+          "status": "Unplayable",
+          "build": "160",
+          "date": "2026-11-12",
+          "caution": "stability"
+        },
+        {
+          "id": "aca589d2-c26d-44d1-a7fa-5e9a3eaf0c83",
+          "status": "Loads",
+          "build": "150",
+          "date": "2026-11-11",
+          "caution": "stability"
+        },
+        {
+          "id": "e2518971-8e32-4e57-bbb9-fcec69754d6a",
+          "status": "Runs",
+          "build": "150",
+          "date": "2026-11-11",
+          "caution": "performance"
+        },
+        {
+          "id": "4146cb22-1e9e-42c3-99d5-7f2faa745ffc",
+          "status": "Unplayable",
+          "build": "130",
+          "date": "2026-11-10",
+          "caution": null
+        },
+        {
+          "id": "9c2a1d80-34af-4dee-9a44-ba813997c9b7",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-11-10",
+          "caution": null
+        },
+        {
+          "id": "6e6c9879-391e-41e1-b814-a8e5028e9ad3",
+          "status": "Playable",
+          "build": "125",
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "e3a6cfc7-51ef-4a49-aa48-c2112c7c41d2",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "e654b17a-d996-43b6-8d65-89dadf82c5e3",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "dac87277-a186-41f6-a9b6-43328823d058",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": "performance"
+        },
+        {
+          "id": "31ff89c2-79ff-4211-8ed6-2616b5eed0d1",
+          "status": "Unplayable",
+          "build": "117",
+          "date": "2026-11-07",
+          "caution": "stability"
+        },
+        {
+          "id": "ef39fc7e-1ee3-4e0d-aa2b-8d9983752e8e",
+          "status": "Runs",
+          "build": "95",
+          "date": "2026-11-07",
+          "caution": "stability"
+        },
+        {
+          "id": "ecb08ced-3397-4ffe-9960-036c09bee557",
+          "status": "Playable",
+          "build": "93",
+          "date": "2026-11-07",
+          "caution": null
+        }
+      ]
+    },
+    "pokemon-pokopia": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/pokemon-pokopia-5503567|2026-12-17T12:32:54.328Z|30|Playable|Playable",
+      "rows": [
+        {
+          "id": "d755f18b-76d7-4b68-8c22-b4c3f77cc21b",
+          "status": "Playable",
+          "build": "715",
+          "date": "2026-12-17",
+          "caution": null
+        },
+        {
+          "id": "7f37ce11-cca5-41bf-b30d-01bc38303074",
+          "status": "Playable",
+          "build": "650",
+          "date": "2026-12-12",
+          "caution": null
+        },
+        {
+          "id": "69d81236-878c-4712-b398-43f4a7ffa409",
+          "status": "Perfect",
+          "build": "457",
+          "date": "2026-12-06",
+          "caution": null
+        },
+        {
+          "id": "7aa8aa2f-a706-4f27-b2f8-45233d1a4bf3",
+          "status": "Perfect",
+          "build": "457",
+          "date": "2026-12-02",
+          "caution": null
+        },
+        {
+          "id": "64a918f8-41dd-4e89-ae76-044a4326cd76",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-30",
+          "caution": "stability"
+        },
+        {
+          "id": "e13efc24-0be9-4b48-8f75-76b05676bce5",
+          "status": "Perfect",
+          "build": "117",
+          "date": "2026-11-28",
+          "caution": null
+        },
+        {
+          "id": "477edb3c-ca3a-47a2-8317-fe5fa874de9f",
+          "status": "Perfect",
+          "build": "386",
+          "date": "2026-11-24",
+          "caution": null
+        },
+        {
+          "id": "408083ca-3ed4-4069-be56-d48fd8310a75",
+          "status": "Playable",
+          "build": "386",
+          "date": "2026-11-24",
+          "caution": null
+        },
+        {
+          "id": "0ebe891a-fb38-46a2-8b8c-16d519fc2229",
+          "status": "Unplayable",
+          "build": "366",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "80464d18-a670-425f-a338-ec4a32552136",
+          "status": "Perfect",
+          "build": "366",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "20a18cba-14f2-439d-b241-9f8d840ff6ce",
+          "status": "Perfect",
+          "build": "366",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "879d1544-e96e-4557-ab92-3ee55de95230",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "df296a9b-2727-43c7-8e7e-fbc8b7a3280c",
+          "status": "Unplayable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "06abb854-c424-485e-bcac-9e12250f3bd8",
+          "status": "Perfect",
+          "build": "150",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "2740f000-a704-4b11-a50c-529441249ddf",
+          "status": "Playable",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": "stability"
+        },
+        {
+          "id": "264f81b7-db28-462e-b572-a7ad7f505ab1",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "3c65af9a-7798-479e-8ec1-324096c6096a",
+          "status": "Perfect",
+          "build": "177",
+          "date": "2026-11-14",
+          "caution": null
+        },
+        {
+          "id": "c04f0c11-d730-4a55-bffa-2bfb8a5259d7",
+          "status": "Playable",
+          "build": "177",
+          "date": "2026-11-14",
+          "caution": "stability"
+        },
+        {
+          "id": "7c241f84-e27f-430f-ac80-528a5f6e5335",
+          "status": "Unplayable",
+          "build": "160",
+          "date": "2026-11-13",
+          "caution": null
+        },
+        {
+          "id": "ac190948-85e9-41fc-9ae8-ab13b82f505a",
+          "status": "Playable",
+          "build": "130",
+          "date": "2026-11-12",
+          "caution": null
+        },
+        {
+          "id": "f1a3809c-263a-44f9-93c5-2e2f4fba032c",
+          "status": "Perfect",
+          "build": "160",
+          "date": "2026-11-12",
+          "caution": null
+        },
+        {
+          "id": "669931f3-2ce4-47de-91af-6f54a694807a",
+          "status": "Playable",
+          "build": "160",
+          "date": "2026-11-12",
+          "caution": null
+        },
+        {
+          "id": "afc9e9e5-c58a-41b2-b652-1fafaf1c4397",
+          "status": "Perfect",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "31075d91-f50b-467b-9c75-3787de4a8ca7",
+          "status": "Perfect",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "554596a0-f4c4-43b7-b97a-64160d503a44",
+          "status": "Unplayable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "871fd34b-64ac-4fd2-98eb-5382292f58ec",
+          "status": "Unplayable",
+          "build": "95",
+          "date": "2026-11-07",
+          "caution": null
+        },
+        {
+          "id": "502685ad-5a0f-4e17-8384-a7b74073e0f6",
+          "status": "Perfect",
+          "build": "95",
+          "date": "2026-11-07",
+          "caution": null
+        },
+        {
+          "id": "26db319e-1274-447a-8192-468720bb3698",
+          "status": "Perfect",
+          "build": null,
+          "date": "2026-11-07",
+          "caution": null
+        },
+        {
+          "id": "69cef2e7-6f34-4f6b-8b32-13078e80bae5",
+          "status": "Perfect",
+          "build": "93",
+          "date": "2026-11-07",
+          "caution": "performance"
+        },
+        {
+          "id": "334b4a9e-f704-4dd1-aab7-da98548c04c6",
+          "status": "Perfect",
+          "build": "88",
+          "date": "2026-11-06",
+          "caution": null
+        }
+      ]
+    },
+    "splatoon-raiders": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/splatoon-raiders-5492483|2026-12-17T12:29:11.575Z|29|Playable|Playable",
+      "rows": [
+        {
+          "id": "891d2834-afc9-4cd7-b5de-370362182c8d",
+          "status": "Playable",
+          "build": "715",
+          "date": "2026-12-17",
+          "caution": null
+        },
+        {
+          "id": "21d9b9b8-3464-47a6-9047-9dc340fc44e1",
+          "status": "Perfect",
+          "build": "596",
+          "date": "2026-12-11",
+          "caution": null
+        },
+        {
+          "id": "12d65ca2-45a7-440d-8cdc-e78e54648a92",
+          "status": "Unplayable",
+          "build": "457",
+          "date": "2026-12-03",
+          "caution": null
+        },
+        {
+          "id": "534862cd-949e-4259-af37-67679105f49b",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-29",
+          "caution": null
+        },
+        {
+          "id": "558c7678-915f-4230-b874-37e6d8559d31",
+          "status": "Perfect",
+          "build": "386",
+          "date": "2026-11-25",
+          "caution": "performance"
+        },
+        {
+          "id": "d4c4cb29-7392-42a0-9b69-e25cc582bac5",
+          "status": "Playable",
+          "build": "228",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "a7541bed-19a7-425f-aad4-e6ad1a3c5dd4",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "85e5350f-6469-4bf0-af7f-43fba5d849bd",
+          "status": "Playable",
+          "build": "341",
+          "date": "2026-11-20",
+          "caution": null
+        },
+        {
+          "id": "83cc0a42-6004-43a8-b560-76aa01b877b6",
+          "status": "Runs",
+          "build": "341",
+          "date": "2026-11-19",
+          "caution": null
+        },
+        {
+          "id": "d90df5da-c2b2-4a7a-ac85-61aba7e8532a",
+          "status": "Runs",
+          "build": "341",
+          "date": "2026-11-19",
+          "caution": "performance"
+        },
+        {
+          "id": "ddd2731d-d622-4b96-b8f2-7205d2d8ad44",
+          "status": "Playable",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": "performance"
+        },
+        {
+          "id": "7aeeb4d0-8e22-4dce-a7b7-18396b1f4430",
+          "status": "Perfect",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "99a2c892-2594-4fb1-8785-aa96c49e8780",
+          "status": "Perfect",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "a3d0669c-279b-4484-97db-244154f51473",
+          "status": "Perfect",
+          "build": "150",
+          "date": "2026-11-14",
+          "caution": null
+        },
+        {
+          "id": "56195718-3f49-459e-b7c6-459a13b12785",
+          "status": "Playable",
+          "build": "177",
+          "date": "2026-11-13",
+          "caution": null
+        },
+        {
+          "id": "94ed1661-7700-44cf-8ae9-290a3c5d98c1",
+          "status": "Perfect",
+          "build": "150",
+          "date": "2026-11-11",
+          "caution": null
+        },
+        {
+          "id": "3c68f203-1f01-468f-a53a-49f5e0af8df3",
+          "status": "Perfect",
+          "build": "130",
+          "date": "2026-11-11",
+          "caution": null
+        },
+        {
+          "id": "896dc7ce-49c8-4614-bb45-4ccb79be6756",
+          "status": "Runs",
+          "build": "130",
+          "date": "2026-11-11",
+          "caution": null
+        },
+        {
+          "id": "ee3d2de7-2b08-49ee-aec5-3a16ceb220f6",
+          "status": "Playable",
+          "build": "130",
+          "date": "2026-11-10",
+          "caution": null
+        },
+        {
+          "id": "f60ab55a-bb6c-475a-acdf-e5ed10e690cc",
+          "status": "Playable",
+          "build": "130",
+          "date": "2026-11-10",
+          "caution": null
+        },
+        {
+          "id": "56124be9-5819-43e5-84fc-e7b6574705cc",
+          "status": "Playable",
+          "build": "130",
+          "date": "2026-11-10",
+          "caution": null
+        },
+        {
+          "id": "a6e5afcd-1974-45e5-8823-9a702edb453c",
+          "status": "Perfect",
+          "build": "130",
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "4847bbde-ae09-4ac0-9a2f-28b22663ba3c",
+          "status": "Perfect",
+          "build": null,
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "93abd1f9-55c4-41d4-93b4-a2bf456358be",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "ac5ec527-5c6e-441a-b91b-f08fd929322c",
+          "status": "Runs",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "14e5f5ae-0adc-49ee-a584-9fe0ccaafe11",
+          "status": "Playable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": "performance"
+        },
+        {
+          "id": "d866c24f-aec9-4fc7-ac30-80e4cedc0cb7",
+          "status": "Playable",
+          "build": "93",
+          "date": "2026-11-07",
+          "caution": "performance"
+        },
+        {
+          "id": "3c786a6e-ca94-4c69-8211-9caa9590c465",
+          "status": "Perfect",
+          "build": "88",
+          "date": "2026-11-06",
+          "caution": null
+        },
+        {
+          "id": "37329f72-0499-4b43-8934-eb78f7e9e370",
+          "status": "Perfect",
+          "build": null,
+          "date": "2026-11-03",
+          "caution": null
+        }
+      ]
+    },
+    "hyrule-warriors-age-of-imprisonment": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/hyrule-warriors-age-of-imprisonment-5483959|2026-12-14T16:38:41.959Z|21|Runs|Runs",
+      "rows": [
+        {
+          "id": "81fc0b03-201c-4474-b501-a2ce96723c6c",
+          "status": "Runs",
+          "build": "650",
+          "date": "2026-12-14",
+          "caution": null
+        },
+        {
+          "id": "c1b38704-2780-44c6-a228-d53fb897baa7",
+          "status": "Unplayable",
+          "build": "457",
+          "date": "2026-12-06",
+          "caution": null
+        },
+        {
+          "id": "f13315aa-9fff-47a0-bded-f7cbedddf5f7",
+          "status": "Loads",
+          "build": "457",
+          "date": "2026-12-02",
+          "caution": null
+        },
+        {
+          "id": "2a3b3956-60ac-42eb-8c95-84d22c855053",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-27",
+          "caution": null
+        },
+        {
+          "id": "c62e4343-fa0a-4b71-9f4e-79f857815656",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "d1e095c6-0560-4b87-a90e-7b3d8c426697",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-20",
+          "caution": null
+        },
+        {
+          "id": "2656afd5-e4c1-4101-8e46-72f0fa9e126d",
+          "status": "Playable",
+          "build": "341",
+          "date": "2026-11-20",
+          "caution": null
+        },
+        {
+          "id": "061d032a-bb5b-4e50-a485-344a0648e6cb",
+          "status": "Runs",
+          "build": "341",
+          "date": "2026-11-20",
+          "caution": null
+        },
+        {
+          "id": "5fcdfa5a-0f03-4eec-a90a-369b0255ff14",
+          "status": "Runs",
+          "build": "341",
+          "date": "2026-11-18",
+          "caution": null
+        },
+        {
+          "id": "4a27fd69-51eb-4ad3-9420-05c21524c8bc",
+          "status": "Playable",
+          "build": "341",
+          "date": "2026-11-18",
+          "caution": null
+        },
+        {
+          "id": "14ba6303-61b4-4a42-a14b-e2d4228b3f30",
+          "status": "Loads",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": "stability"
+        },
+        {
+          "id": "326d2710-09d9-4e77-83a4-45c22ffa8bdf",
+          "status": "Runs",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "96b14169-6ba5-4f2b-af0c-de57ad4fb8f1",
+          "status": "Runs",
+          "build": "177",
+          "date": "2026-11-13",
+          "caution": null
+        },
+        {
+          "id": "f36285fb-8047-4d22-9c71-c79ae1a95518",
+          "status": "Loads",
+          "build": "160",
+          "date": "2026-11-11",
+          "caution": "performance"
+        },
+        {
+          "id": "36c7081d-9ef6-4b96-aa1e-3e87ec0f6637",
+          "status": "Unplayable",
+          "build": "150",
+          "date": "2026-11-11",
+          "caution": null
+        },
+        {
+          "id": "9664e0c9-0bcf-48eb-a99b-b24f2a688e8d",
+          "status": "Runs",
+          "build": "130",
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "17c2ee09-4aa5-4e15-8011-505c1deeafb9",
+          "status": "Runs",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "527d1cad-37f7-4f4a-a97d-013eed31697c",
+          "status": "Loads",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": "stability"
+        },
+        {
+          "id": "68cfc633-6ea0-476d-82e1-9179abd04054",
+          "status": "Runs",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "330801b0-80f0-479a-bec5-34477264d8d4",
+          "status": "Unplayable",
+          "build": "95",
+          "date": "2026-11-07",
+          "caution": "stability"
+        },
+        {
+          "id": "d8de5a6d-bdb2-4726-87b5-72436b6fcbd2",
+          "status": "Unplayable",
+          "build": "93",
+          "date": "2026-11-07",
+          "caution": null
+        }
+      ]
+    },
+    "super-mario-bros-wonder": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel-park-5409928|2026-12-12T03:39:28.106Z|19|Loads|Runs",
+      "rows": [
+        {
+          "id": "6fbb91a4-59a4-4388-bbc5-ffd2f22037da",
+          "status": "Loads",
+          "build": "650",
+          "date": "2026-12-12",
+          "caution": null
+        },
+        {
+          "id": "d375cccb-28c9-4f7d-aa60-8e5a2c7e62cf",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-28",
+          "caution": null
+        },
+        {
+          "id": "71339471-e236-48f9-8b67-f2dbd2273f5b",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-28",
+          "caution": "performance"
+        },
+        {
+          "id": "220903a5-c473-496f-a2ac-ae1b6a6e4a03",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "45c65b0e-2292-4d5e-bab8-dbe4fb56a5a7",
+          "status": "Unplayable",
+          "build": "386",
+          "date": "2026-11-24",
+          "caution": "stability"
+        },
+        {
+          "id": "29654ef5-6259-4b8b-94b1-8f9c8a79ef30",
+          "status": "Perfect",
+          "build": "386",
+          "date": "2026-11-24",
+          "caution": null
+        },
+        {
+          "id": "3c584d24-5fb9-4562-859f-3afc9c8e600b",
+          "status": "Unplayable",
+          "build": "386",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "62c8201d-8768-4a21-a44c-0da07f970ca0",
+          "status": "Unplayable",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": "stability"
+        },
+        {
+          "id": "e00db228-5740-404d-b4fa-e3461a6360fc",
+          "status": "Unplayable",
+          "build": "341",
+          "date": "2026-11-18",
+          "caution": "stability"
+        },
+        {
+          "id": "b8004628-ba83-4420-afe7-82d4b82efb24",
+          "status": "Unplayable",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": "stability"
+        },
+        {
+          "id": "58225fc9-a719-4a28-8141-4e879ad7af00",
+          "status": "Perfect",
+          "build": "316",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "b9016148-388f-4a94-a4f4-32d1a4cf8ba1",
+          "status": "Unplayable",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": "stability"
+        },
+        {
+          "id": "60e9ea64-dd31-4bb1-8f95-2d102d911757",
+          "status": "Playable",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "58b7f943-4f94-442f-b34c-df4bbe9edd32",
+          "status": "Perfect",
+          "build": "177",
+          "date": "2026-11-14",
+          "caution": null
+        },
+        {
+          "id": "954c17d4-902e-4495-8d0a-8d34d8f5bc49",
+          "status": "Loads",
+          "build": "177",
+          "date": "2026-11-14",
+          "caution": null
+        },
+        {
+          "id": "6409ef56-0eeb-43a9-9ede-0693788daddf",
+          "status": "Perfect",
+          "build": "160",
+          "date": "2026-11-12",
+          "caution": null
+        },
+        {
+          "id": "10c991ec-d01f-4911-95a7-cfe83565ebf5",
+          "status": "Loads",
+          "build": "130",
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "2fda0342-2de6-4d29-997f-8710138ca88b",
+          "status": "Perfect",
+          "build": "125",
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "6c6cd4de-6962-41fb-b01d-4c19f5fea4c6",
+          "status": "Perfect",
+          "build": "88",
+          "date": "2026-11-06",
+          "caution": null
+        }
+      ]
+    },
+    "xenoblade-chronicles-2": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288|2026-12-17T02:58:14.688Z|15|Unplayable|Runs",
+      "rows": [
+        {
+          "id": "ea72de40-0134-4742-808d-486f8427c28e",
+          "status": "Unplayable",
+          "build": "715",
+          "date": "2026-12-17",
+          "caution": null
+        },
+        {
+          "id": "38e13a84-11d4-40c4-8b32-33ec3f13d415",
+          "status": "Playable",
+          "build": "650",
+          "date": "2026-12-12",
+          "caution": null
+        },
+        {
+          "id": "b9980b06-871b-424b-b1e9-d1b2154f8edf",
+          "status": "Playable",
+          "build": "650",
+          "date": "2026-12-11",
+          "caution": null
+        },
+        {
+          "id": "758c817f-6820-4d50-b22b-76ef30b40724",
+          "status": "Playable",
+          "build": "650",
+          "date": "2026-12-11",
+          "caution": null
+        },
+        {
+          "id": "c8b00c25-ace2-450f-a6a9-04a793f077c9",
+          "status": "Runs",
+          "build": "596",
+          "date": "2026-12-09",
+          "caution": null
+        },
+        {
+          "id": "0631d063-ff06-470d-9636-9541cd173396",
+          "status": "Runs",
+          "build": "457",
+          "date": "2026-12-08",
+          "caution": null
+        },
+        {
+          "id": "6a657062-3e25-46b0-ba9e-25e95e313dfa",
+          "status": "Runs",
+          "build": "457",
+          "date": "2026-12-03",
+          "caution": null
+        },
+        {
+          "id": "129b8fca-c853-4740-9d56-2ef1a6740427",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-27",
+          "caution": null
+        },
+        {
+          "id": "5a82d254-0518-4702-8843-d7d8396f96ab",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-27",
+          "caution": null
+        },
+        {
+          "id": "2a36f6eb-a7c8-44bb-907c-ca45588c4ac7",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "217f3dc7-47f9-4f9a-8d54-ddf1554cae22",
+          "status": "Runs",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "07fa1846-05ec-4819-bcec-a0f5e72da038",
+          "status": "Runs",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "e86c3031-44ac-4f9d-b5c8-ab43f1fdf33e",
+          "status": "Unplayable",
+          "build": "341",
+          "date": "2026-11-18",
+          "caution": null
+        },
+        {
+          "id": "c0b4a48c-2964-447a-98a4-98515ddff220",
+          "status": "Unplayable",
+          "build": null,
+          "date": "2026-11-10",
+          "caution": "stability"
+        },
+        {
+          "id": "81380cbf-e3e3-4af3-841d-c13e517d8e8c",
+          "status": "Unplayable",
+          "build": "95",
+          "date": "2026-11-07",
+          "caution": null
+        }
+      ]
+    },
+    "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-5483967|2026-12-10T14:27:49.982Z|12|Unplayable|Loads",
+      "rows": [
+        {
+          "id": "97265ccc-e98d-4dce-ad6e-34e880af4e4d",
+          "status": "Unplayable",
+          "build": "596",
+          "date": "2026-12-10",
+          "caution": "stability"
+        },
+        {
+          "id": "6215def9-0790-44f7-b96e-2bc3bf698149",
+          "status": "Runs",
+          "build": "457",
+          "date": "2026-12-02",
+          "caution": "performance"
+        },
+        {
+          "id": "4b35bd89-2afb-40f6-a686-698be577f1da",
+          "status": "Playable",
+          "build": "410",
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "ad0954b7-1c37-4d50-a324-b67adadf7ef5",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-25",
+          "caution": null
+        },
+        {
+          "id": "8d589bf1-613f-43a3-9523-ecc457fc8c8b",
+          "status": "Perfect",
+          "build": "410",
+          "date": "2026-11-25",
+          "caution": null
+        },
+        {
+          "id": "79e6a0f5-4c8e-43af-9bd5-cfd93896af59",
+          "status": "Runs",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "a8b2e3e3-fbe1-4869-9e2a-b569c873b576",
+          "status": "Perfect",
+          "build": "228",
+          "date": "2026-11-17",
+          "caution": null
+        },
+        {
+          "id": "f7dbe744-7655-44d4-b6c8-5d4aae04a7ce",
+          "status": "Unplayable",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": null
+        },
+        {
+          "id": "683d2be7-5cdb-415e-9444-b1010fce3a09",
+          "status": "Unplayable",
+          "build": "228",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "29650fce-9878-49f8-98b1-9f9407dd8b7e",
+          "status": "Unplayable",
+          "build": "177",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "68bbdcdf-373d-49b5-b9f9-e1556d1d21c3",
+          "status": "Loads",
+          "build": null,
+          "date": "2026-11-15",
+          "caution": "stability"
+        },
+        {
+          "id": "d12408fe-d3d2-452f-b1c3-07d3daf709bf",
+          "status": "Unplayable",
+          "build": "160",
+          "date": "2026-11-13",
+          "caution": null
+        }
+      ]
+    },
+    "pokemon-legends-z-a": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/pokemon-legends-z-a-nintendo-switch-2-edition-5483969|2026-12-08T14:59:00.878Z|10|Runs|Runs",
+      "rows": [
+        {
+          "id": "9c462b93-3fa7-4a81-8e29-70420520e5b3",
+          "status": "Runs",
+          "build": "596",
+          "date": "2026-12-08",
+          "caution": null
+        },
+        {
+          "id": "ce4fdc60-fc84-4ff9-8743-69668bceda38",
+          "status": "Playable",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": null
+        },
+        {
+          "id": "62164bc1-76b6-49a5-a1da-083cf4d7f7d1",
+          "status": "Runs",
+          "build": "177",
+          "date": "2026-11-14",
+          "caution": null
+        },
+        {
+          "id": "01e2d121-8b67-47b8-8129-08d4b36f5ad3",
+          "status": "Loads",
+          "build": "177",
+          "date": "2026-11-13",
+          "caution": null
+        },
+        {
+          "id": "a08c1adf-ef32-48a1-881d-6df7288c9cc3",
+          "status": "Runs",
+          "build": "160",
+          "date": "2026-11-12",
+          "caution": null
+        },
+        {
+          "id": "6cf186eb-597c-475d-aa2a-14c618944486",
+          "status": "Runs",
+          "build": "130",
+          "date": "2026-11-10",
+          "caution": null
+        },
+        {
+          "id": "e1da40c4-6b6e-4e63-8fad-5ca82b6fa2b4",
+          "status": "Loads",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "0748bbf3-015b-48c0-a30f-dbb988205b43",
+          "status": "Unplayable",
+          "build": "116",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "cbc1227d-7194-4a08-b086-7e77dd8f0f70",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-11-06",
+          "caution": "performance"
+        },
+        {
+          "id": "cd78ffa0-1e71-471d-acb5-2c98a5d0a9bb",
+          "status": "Playable",
+          "build": "88",
+          "date": "2026-11-06",
+          "caution": null
+        }
+      ]
+    },
+    "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-5275887|2026-12-11T18:05:40.648Z|9|Playable|Runs",
+      "rows": [
+        {
+          "id": "916431f3-c1a4-4775-a732-1f1d99f19219",
+          "status": "Playable",
+          "build": "650",
+          "date": "2026-12-11",
+          "caution": null
+        },
+        {
+          "id": "9db3e119-9469-4424-bf35-08ddcb119240",
+          "status": "Runs",
+          "build": null,
+          "date": "2026-12-06",
+          "caution": null
+        },
+        {
+          "id": "72d574d0-1a0f-41b3-aea5-011a9c6b6a6c",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-28",
+          "caution": null
+        },
+        {
+          "id": "20a88fac-be0e-4ddd-883b-fc5273096280",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-28",
+          "caution": null
+        },
+        {
+          "id": "3c366aae-2b3b-4edf-b4e5-12af69137590",
+          "status": "Runs",
+          "build": "410",
+          "date": "2026-11-27",
+          "caution": null
+        },
+        {
+          "id": "428ddb93-02ce-4bc9-ab2c-e73715866360",
+          "status": "Loads",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "640b8a94-52af-479a-815b-bba9a3040158",
+          "status": "Runs",
+          "build": "386",
+          "date": "2026-11-23",
+          "caution": null
+        },
+        {
+          "id": "ed3ef489-fbab-4332-bc6d-3befeca36c2e",
+          "status": "Unplayable",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": null
+        },
+        {
+          "id": "edd6f305-6055-418e-8f55-186bfe764b34",
+          "status": "Unplayable",
+          "build": "228",
+          "date": "2026-11-16",
+          "caution": null
+        }
+      ]
+    },
+    "yoshi-and-the-mysterious-book": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/yoshi-and-the-mysterious-book-5510100|2026-11-26T00:09:50.357Z|9|Loads|Runs",
+      "rows": [
+        {
+          "id": "ec423d61-0af7-451d-aaa1-52c645663276",
+          "status": "Loads",
+          "build": null,
+          "date": "2026-11-26",
+          "caution": null
+        },
+        {
+          "id": "abab054f-a635-47ff-ba9e-2dc2726a9b59",
+          "status": "Perfect",
+          "build": "386",
+          "date": "2026-11-25",
+          "caution": null
+        },
+        {
+          "id": "111ec8af-b30b-47b4-9928-03bf3e818eb5",
+          "status": "Playable",
+          "build": "177",
+          "date": "2026-11-13",
+          "caution": null
+        },
+        {
+          "id": "b4b5fa74-dcf6-4d1e-a591-980b4ec58411",
+          "status": "Loads",
+          "build": null,
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "cb29ca79-b20a-4b2b-a03b-817ca9734286",
+          "status": "Unplayable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "08b7df7b-da22-46df-b60a-01d164578e7e",
+          "status": "Loads",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": "stability"
+        },
+        {
+          "id": "2f97e030-f8fc-49c5-88e5-e1abd7d90aeb",
+          "status": "Runs",
+          "build": "95",
+          "date": "2026-11-07",
+          "caution": null
+        },
+        {
+          "id": "8aa22895-9aba-4092-9978-d395030f6c94",
+          "status": "Runs",
+          "build": null,
+          "date": "2026-11-07",
+          "caution": null
+        },
+        {
+          "id": "fe1dc7a4-aa25-4dad-948c-e1042a436292",
+          "status": "Runs",
+          "build": "93",
+          "date": "2026-11-06",
+          "caution": null
+        }
+      ]
+    },
+    "mario-tennis-fever": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/mario-tennis-fever-5504602|2026-11-22T00:53:16.828Z|7|Playable|Playable",
+      "rows": [
+        {
+          "id": "a1bbf6d2-ff18-4b87-b6ed-545083f0710d",
+          "status": "Playable",
+          "build": "366",
+          "date": "2026-11-22",
+          "caution": null
+        },
+        {
+          "id": "e71c2253-5509-4461-8e13-0f9c59972464",
+          "status": "Playable",
+          "build": "177",
+          "date": "2026-11-15",
+          "caution": null
+        },
+        {
+          "id": "047b18db-c6c1-4af6-8400-dca4439cb3df",
+          "status": "Unplayable",
+          "build": "177",
+          "date": "2026-11-13",
+          "caution": null
+        },
+        {
+          "id": "6e3e3bca-d3f3-4e61-9665-a6ffd0957379",
+          "status": "Playable",
+          "build": "125",
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "8ac051f8-2755-4682-9cf3-cb8bb01059b8",
+          "status": "Unplayable",
+          "build": "117",
+          "date": "2026-11-08",
+          "caution": null
+        },
+        {
+          "id": "6b03344f-5a75-46e1-adaf-4407a8299de5",
+          "status": "Unplayable",
+          "build": "95",
+          "date": "2026-11-07",
+          "caution": null
+        },
+        {
+          "id": "e9b4adfb-e56a-48ca-b0a1-461ec19f54b8",
+          "status": "Perfect",
+          "build": null,
+          "date": "2026-11-07",
+          "caution": null
+        }
+      ]
+    },
+    "star-fox": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/star-fox-5529362|2026-12-08T02:40:28.705Z|5|Perfect|Playable",
+      "rows": [
+        {
+          "id": "896e3ff9-34fe-46e3-b352-27bdc2e3d27d",
+          "status": "Perfect",
+          "build": "341",
+          "date": "2026-12-08",
+          "caution": null
+        },
+        {
+          "id": "baf81194-0935-4062-a701-8ebdb3a42c27",
+          "status": "Unplayable",
+          "build": "410",
+          "date": "2026-11-28",
+          "caution": null
+        },
+        {
+          "id": "ab4d010a-660c-4604-a9c1-2097b85fe6ef",
+          "status": "Playable",
+          "build": "150",
+          "date": "2026-11-11",
+          "caution": null
+        },
+        {
+          "id": "1c872792-a621-4ed1-bf87-7ce18e671cd6",
+          "status": "Perfect",
+          "build": "125",
+          "date": "2026-11-09",
+          "caution": null
+        },
+        {
+          "id": "f9bda2f6-d298-4d06-9dcb-9fe112b82bcc",
+          "status": "Playable",
+          "build": "93",
+          "date": "2026-11-07",
+          "caution": null
+        }
+      ]
+    },
+    "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition": {
+      "verifiedAt": "2026-12-18T00:18:23Z",
+      "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-5482273|2026-11-24T10:56:54.623Z|5|Runs|Unplayable",
+      "rows": [
+        {
+          "id": "1cfbeabf-8a6b-4e67-8958-a770bf2d8eff",
+          "status": "Runs",
+          "build": "386",
+          "date": "2026-11-24",
+          "caution": null
+        },
+        {
+          "id": "b73f0e6c-13df-4e4c-a5e4-b48b1d11313f",
+          "status": "Runs",
+          "build": "366",
+          "date": "2026-11-21",
+          "caution": null
+        },
+        {
+          "id": "5a36819c-2556-4517-b39f-b86d3db7d258",
+          "status": "Unplayable",
+          "build": "341",
+          "date": "2026-11-20",
+          "caution": null
+        },
+        {
+          "id": "bc5fda41-ea0a-490e-bd01-de07d6250ad4",
+          "status": "Unplayable",
+          "build": "341",
+          "date": "2026-11-18",
+          "caution": null
+        },
+        {
+          "id": "33e6d2fb-723f-40c7-b769-9a45552f1ec7",
+          "status": "Unplayable",
+          "build": "341",
+          "date": "2026-11-18",
+          "caution": null
+        }
+      ]
+    }
+  },
+  "signals": [
+    {
+      "slug": "mario-kart-world",
+      "key": "lichii",
+      "source": "Reddit",
+      "build": "596",
+      "mode": "multiplayer",
+      "issue": true,
+      "day": "2026-12-09",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygmzyh/mkw_local_multiplayer_lichi/"
+    }
+  ],
+  "leads": [
+    {
+      "slug": "mario-kart-world",
+      "key": "nx2-flow",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yjpjre/could_anyone_get_mario_kart_world_running_with/",
+      "day": "2026-12-13"
+    }
+  ],
+  "feeds": {
+    "reddit": "2026-12-18T00:05:00Z",
+    "forum": "2026-12-16T01:22:39Z",
+    "discord": false,
+    "degraded": []
+  }
+}

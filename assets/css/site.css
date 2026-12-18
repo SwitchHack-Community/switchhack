@@ -637,3 +637,9 @@ a.rm:hover .rmj{background:#6d78ff}
   .pl:hover,.nw:hover,.lt:hover,a.rm:hover,.pl:hover svg,.back:hover svg{transform:none!important}
   :is(.live,.lt) i{animation:none}
 }
+
+/* Reciprocal links use the same resolved record as the game detail. */
+.game-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:30px;margin-bottom:36px}
+.game-results a{display:flex;flex-direction:column;gap:4px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;overflow-wrap:anywhere}
+.game-results a:hover strong{text-decoration:underline}
+.game-results span{color:var(--muted);font-size:14px}

@@ -11,7 +11,7 @@ on:
         type: boolean
         default: false
       only:
-        description: "Optional comma-separated steps: projects,downloads,pulse,pcLane,firmware,games,physical,emulation,compat,pcEvidence,gbatempRss,discords,roomIcons,discordMessages,discoveries,sources,changes,scores"
+        description: "Optional comma-separated steps: projects,downloads,pulse,pcLane,firmware,games,physical,emulation,compat,pcEvidence,play,gbatempRss,discords,roomIcons,discordMessages,discoveries,sources,changes,scores"
         required: false
         default: ""
 

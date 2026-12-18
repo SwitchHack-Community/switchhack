@@ -171,6 +171,7 @@ export const runCompat = async () => {
   for (const source of SOURCES) {
     let parsed = [];
     let status = 0;
+    let fetchedAt;
     try {
       const response = await fetchText(source.url, {
         cacheKey: `compat-${source.id}`,
@@ -179,6 +180,7 @@ export const runCompat = async () => {
       });
       status = response.status;
       if (status !== 200 || response.stale) throw new Error(`HTTP ${status}`);
+      fetchedAt = response.fetchedAt || now;
       parsed = source.parse(response.text, "").filter((row) => row.title && row.status);
       logStep(`compat: ${parsed.length} rows from ${source.name}`);
     } catch (error) {
@@ -210,6 +212,7 @@ export const runCompat = async () => {
       tier: 0,
       status,
       rows: rowsForSource.length,
+      verifiedAt: rowsForSource.some(r => !r.stale) ? fetchedAt : prior.sources.find(s => s.id === source.id)?.verifiedAt,
     });
   }
 
@@ -362,7 +365,7 @@ export const runCompat = async () => {
     rows,
   };
 
-  if (rows.some((row) => !row.stale)) await writeJsonIfChanged("compat", doc);
+  await writeJsonIfChanged("compat", doc);
   if (changed) {
     gamesDoc.updatedAt = now;
     await writeJsonIfChanged("games", gamesDoc);

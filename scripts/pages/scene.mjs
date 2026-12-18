@@ -1,3 +1,4 @@
+import { projectSummary } from "../lib/play.mjs";
 import { repository } from "../lib/repository.mjs";
 import { esc, fmtNumber } from "../lib/ui.mjs";
 import { STAR, CONSOLE_STAGES, PC_KINDS, PC_STAGES, avatar, back, day, facts, headline, row, sourceList, track } from "./parts.mjs";
@@ -177,7 +178,8 @@ ${communityRooms(ctx)}`;
 
 const list = (items) => `<ul class="dots">${items.map((item) => `<li>${esc(item[0].toUpperCase() + item.slice(1))}</li>`).join("")}</ul>`;
 
-export const projectPage = ({ changesSorted, icons }, project) => {
+export const projectPage = ({ changesSorted, icons, play }, project) => {
+  const results = play.byProject.get(project.slug) || [];
   const path = `/projects/${project.slug}/`;
   const ref = repository(project);
   const direct = project.host === "community" && ref?.host === "github" &&
@@ -193,32 +195,37 @@ export const projectPage = ({ changesSorted, icons }, project) => {
         : project.host === "website"
           ? "Open website"
           : `Open on ${host}`;
-  const blockers = project.blockers.filter(text => !direct || text !== "Community-reported; no repo or release page captured");
+  const blockers = project.slug === "lichii" ? ["Results vary by build, hardware and game version", "A community result does not certify the newest build"] : project.blockers.filter(text => !direct || text !== "Community-reported; no repo or release page captured");
   const claims = (project.claims || []).map((claim) => claim.text);
-  const release = { date: project.latest.publishedOn, title: `${project.name} ${version(project)} is out`, detail: "" };
+  const released = Boolean(!project.repoStatus && (project.latest.releaseId || project.latest.url || project.upstream?.releaseId));
+  const release = { date: project.latest.publishedOn, title: `${project.name} ${version(project)}`, detail: "Release" };
   const news = [
-    release,
+    ...(released ? [release] : []),
     ...changesSorted
       .filter((entry) => entry.touches?.some((touch) => touch.href === path))
       .map((entry) => ({ date: entry.date, ...headline(entry) }))
-      .filter((item) => item.title && item.date !== release.date),
+      .filter((item) => item.title && (!released || item.date !== release.date)),
   ].sort((a, b) => b.date.localeCompare(a.date));
   return `<div class="wrap page">
   ${back("/projects/", "Scene")}
   <header class="ph">
     ${avatar(project, icons)}
-    <div><h1>${esc(project.name)}</h1><p class="meta">${esc(project.summary)}</p></div>
+    <div><h1>${esc(project.name)}</h1><p class="meta">${esc(projectSummary(project))}</p></div>
     <a class="btn" href="${esc(repo)}">${cta}</a>
   </header>
+  ${results.length ? `<section class="low" id="games"><h2>Games tracked by SwitchHack</h2>
+    <ul class="game-results">${results.map(({game,route}) => `<li><a href="/games/${esc(game.slug)}/#${esc(route.key)}"><strong>${esc(game.name)}</strong>
+      <span>${esc(route.fresh || route.held ? route.label : "Last reported")} · ${esc(route.platform)}${route.builds.length === 1 ? " · "+esc(route.builds[0]) : ""} →</span></a></li>`).join("")}</ul>
+  </section>` : ""}
   <section class="panel" aria-label="Progress">
     <p class="big">${project.score}<small>/100</small></p>
     ${track([project], isPc(project) ? PC_STAGES : CONSOLE_STAGES, project.score, icons, { pins: false })}
   </section>
   <div class="two cards">
-    <section class="cd"><h2>What it does</h2>${list(project.unlocks)}
+    <section class="cd"><h2>What it does</h2>${list(project.slug === "lichii" ? ["Switch 2 emulation on PC", "Compatibility reports by build and hardware"] : project.unlocks)}
       ${facts([
         ["Latest version", version(project)],
-        [project.watching && !project.upstream ? "Reported" : "Released", day(project.latest.publishedOn)],
+        [released ? "Released" : "Reported", day(project.latest.publishedOn)],
         project.latest.downloads > 0 && ["Downloads", fmtNumber(project.latest.downloads)],
         [project.watching ? "Last seen" : "Last code change", day(project.momentum.lastCommit)],
       ])}
@@ -227,7 +234,7 @@ export const projectPage = ({ changesSorted, icons }, project) => {
       ${claims.length ? `<p class="note"><strong>Unconfirmed:</strong> ${esc(claims.join(" "))}</p>` : ""}
     </section>
   </div>
-  <section class="low" aria-labelledby="news-title"><h2 id="news-title">Updates</h2><ul class="ls">${news.map((item) => row(item.date, item.title, item.detail)).join("")}</ul></section>
+  ${news.length ? `<section class="low" aria-labelledby="news-title"><h2 id="news-title">Updates</h2><ul class="ls">${news.map((item) => row(item.date, item.title, item.detail)).join("")}</ul></section>` : ""}
   <section class="low" id="sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources</h2>${sourceList(project.evidence)}</section>
 </div>`;
 };

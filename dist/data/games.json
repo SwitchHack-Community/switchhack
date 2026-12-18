@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:41:22Z",
+  "updatedAt": "2026-12-17T19:58:00Z",
   "games": [
     {
       "slug": "mario-kart-world",
@@ -13,10 +13,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "A backup loader runs it on the 23.0.1 path.",
+        "method": "N Launcher 0.0.41",
+        "summary": "Mario Kart World is working on N Launcher 0.0.41.",
         "banRisk": "medium",
-        "notes": "No persistence; reboot clears the environment.",
+        "notes": "Community-reported working at 60 FPS (v1.9.0, Automatic memory, thanks to Phillyrider807 & ExpertPiano2503) over Final Fantasy VII Rebirth (256 MB Remote Memory / 80 MB System Resource) and The Legend of Zelda: Ocarina of Time; requires a host title with at least 192 MB Remote Memory and 64 MB System Resource (crashes on lower-resource hosts like FF7 Remake or 48–64 MB hosts).",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -95,7 +95,7 @@
         "confidence": "high",
         "reports": 42,
         "summary": "Playable on the current public build with an NVIDIA card.",
-        "notes": "Runs at decent to full speed. Crashes during play on build 206, build 196 reported stable (#510); crash after finishing a cup (#442)",
+        "notes": "Runs at decent to full speed. Crashes during play on build 206, build 196 reported stable (#510); crash after finishing a cup (#442) Eglantine maintainers report that the game runs at full speed on most systems. Lichii lists Playable from 67 player reports.",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -120,6 +120,22 @@
             "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-206",
             "kind": "release",
             "observedOn": "2026-11-04"
+          },
+          {
+            "id": "eglantine-readme",
+            "tier": 0,
+            "name": "Eglantine README",
+            "url": "https://github.com/Eglantine-Community/Eglantine/blob/nx2/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-16"
+          },
+          {
+            "id": "lichii-mario-kart-world",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/mario-kart-world-5483943",
+            "observedOn": "2026-12-17"
           }
         ]
       },
@@ -146,7 +162,8 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "donkey-kong-bananza",
@@ -228,6 +245,30 @@
             "url": "https://github.com/superzeldalink/nx2-over-civ7/releases",
             "kind": "release",
             "observedOn": "2026-12-14"
+          },
+          {
+            "id": "kanso-compat-list",
+            "tier": 0,
+            "name": "Kanso compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
+            "kind": "repo",
+            "observedOn": "2026-12-16"
+          },
+          {
+            "id": "kanso-repo",
+            "tier": 0,
+            "name": "Kanso repository",
+            "url": "https://github.com/v0lumehi/kanso",
+            "kind": "repo",
+            "observedOn": "2026-12-16"
+          },
+          {
+            "id": "kanso-releases",
+            "tier": 0,
+            "name": "Kanso releases",
+            "url": "https://github.com/v0lumehi/kanso/releases",
+            "kind": "release",
+            "observedOn": "2026-12-16"
           }
         ]
       },
@@ -242,7 +283,7 @@
         "confidence": "medium",
         "reports": 18,
         "summary": "Reaches gameplay at about 20 FPS with visual glitches.",
-        "notes": "Purple screen and freezes fixed in build 206 (#506). In-game fps locked at 20 (#530); crashes on AMD RX 6000 on Windows (#511)",
+        "notes": "Purple screen and freezes fixed in build 206 (#506). In-game fps locked at 20 (#530); crashes on AMD RX 6000 on Windows (#511) Lichii lists Runs from 37 player reports.",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -267,6 +308,14 @@
             "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-212",
             "kind": "release",
             "observedOn": "2026-11-04"
+          },
+          {
+            "id": "lichii-donkey-kong-bananza",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/donkey-kong-bananza-5483961",
+            "observedOn": "2026-12-11"
           }
         ]
       },
@@ -293,7 +342,8 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "metroid-prime-4-beyond",
@@ -307,10 +357,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Runs from a backup on the 23.0.1 path.",
+        "method": "N Launcher 0.0.32",
+        "summary": "Metroid Prime 4: Beyond is working on N Launcher 0.0.32.",
         "banRisk": "medium",
-        "notes": "No persistence.",
+        "notes": "Validated on console (010019a01e2f2000 Switch 1 binary packaged as .nup): auto-routed to LayeredFS extraction (exefs/ + romfs.bin) and boots cleanly over a 64-bit Switch 1 donor on kaiHEN 20261201.1.",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -389,7 +439,7 @@
         "confidence": "medium",
         "reports": 26,
         "summary": "Playable on the public build; AMD cards need a newer driver.",
-        "notes": "Some scan visor effects flicker.",
+        "notes": "Some scan visor effects flicker. Lichii lists Loads from 4 player reports. The median rating is Runs.",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -406,6 +456,14 @@
             "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "lichii-metroid-prime-4-beyond",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/metroid-prime-4-beyond-nintendo-switch-2-edition-5483968",
+            "observedOn": "2026-11-12"
           }
         ]
       },
@@ -432,7 +490,8 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "pokemon-legends-z-a",
@@ -480,7 +539,7 @@
         "confidence": "low",
         "reports": 9,
         "summary": "Menus only on the current public build.",
-        "notes": "Crashes at the first battle load.",
+        "notes": "Crashes at the first battle load. Lichii lists Runs from 10 player reports.",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -497,6 +556,14 @@
             "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "lichii-pokemon-legends-z-a",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/pokemon-legends-z-a-nintendo-switch-2-edition-5483969",
+            "observedOn": "2026-12-08"
           }
         ]
       },
@@ -531,7 +598,8 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "kirby-air-riders",
@@ -545,10 +613,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Runs from a backup on the 23.0.1 path.",
+        "method": "N Launcher 0.0.39",
+        "summary": "Kirby Air Riders is working on N Launcher 0.0.39.",
         "banRisk": "medium",
-        "notes": "No persistence.",
+        "notes": "Validated on console over Split Fiction (also community-reported working over Hollow Knight: Silksong – Switch 2 Edition); save creation and reload across boots fixed in 0.0.39 (GetSaveDataSize >= 256 MB data/journal for NUPs without control.nacp, fixes #12 / #19).",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -627,7 +695,7 @@
         "confidence": "high",
         "reports": 31,
         "summary": "Playable at 30–60 FPS on NVIDIA.",
-        "notes": "Some track textures pop in late.",
+        "notes": "Some track textures pop in late. Lichii lists Runs from 47 player reports.",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -644,6 +712,14 @@
             "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "lichii-kirby-air-riders",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/kirby-air-riders-5483963",
+            "observedOn": "2026-12-17"
           }
         ]
       },
@@ -670,7 +746,8 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "zelda-echoes-of-wisdom",
@@ -684,10 +761,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "kaiHEN + nx2-relink",
-        "summary": "Runs from a backup on the 23.0.1 path.",
+        "method": "N Launcher 0.0.44",
+        "summary": "The Legend of Zelda: Echoes of Wisdom is working on N Launcher 0.0.44.",
         "banRisk": "medium",
-        "notes": "No persistence.",
+        "notes": "Validated on console with kaiHEN 20261201.1 (Stand-in + SD saves: On) using Pokémon Legends: Arceus as donor host after adding NCA compression-layer decompression for RomFS (PR #34 by @chinchila). Note: re-extract if previously extracted on 0.0.43 or earlier.",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -785,7 +862,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T09:12:00Z"
+      "checkedAt": "2026-12-16T02:41:44Z"
     },
     {
       "slug": "elden-ring-tarnished-edition",
@@ -857,7 +934,7 @@
         "confidence": "medium",
         "reports": 12,
         "summary": "Reaches the open world at 20–30 FPS with heavy pop-in.",
-        "notes": "AMD results are worse than NVIDIA at the same build.",
+        "notes": "AMD results are worse than NVIDIA at the same build. Lichii lists Loads from 1 player report.",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -874,6 +951,14 @@
             "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "lichii-elden-ring-tarnished-edition",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/elden-ring-tarnished-edition-5277816",
+            "observedOn": "2026-12-05"
           }
         ]
       },
@@ -924,7 +1009,8 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "cyberpunk-2077-ultimate",
@@ -996,7 +1082,7 @@
         "confidence": "medium",
         "reports": 28,
         "summary": "Playable at 30–45 FPS with reduced settings.",
-        "notes": "Driving through the city centre is the worst case.",
+        "notes": "Driving through the city centre is the worst case. Lichii lists Unplayable from 2 player reports.",
         "evidence": [
           {
             "id": "eglantine-wiki",
@@ -1013,6 +1099,14 @@
             "url": "https://raw.githubusercontent.com/tom-tour/forkbay-compat/main/data/games.json",
             "kind": "report",
             "observedOn": "2026-12-13"
+          },
+          {
+            "id": "lichii-cyberpunk-2077-ultimate",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/cyberpunk-2077-ultimate-edition-5209422",
+            "observedOn": "2026-12-15"
           }
         ]
       },
@@ -1047,7 +1141,8 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "hogwarts-legacy",
@@ -1178,7 +1273,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "street-fighter-6",
@@ -1277,7 +1372,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "split-fiction",
@@ -1723,14 +1818,44 @@
         ]
       },
       "pcLane": {
-        "state": "unknown",
-        "pendingReview": true,
-        "best": {},
+        "state": "playable",
+        "best": {
+          "project": "Eglantine",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "Community-reported result awaiting independent confirmation.",
-        "notes": "Community reports await independent confirmation.",
-        "evidence": []
+        "summary": "Eglantine maintainers report that the game is playable.",
+        "attributed": true,
+        "notes": "Lichii lists Perfect from 569 player reports. The median rating is Playable. Longshot is a separate community-reported PC option.",
+        "evidence": [
+          {
+            "id": "eglantine-readme",
+            "tier": 0,
+            "name": "Eglantine README",
+            "url": "https://github.com/Eglantine-Community/Eglantine/blob/nx2/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-16"
+          },
+          {
+            "id": "lichii-the-legend-of-zelda-ocarina-of-time",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/the-legend-of-zelda-ocarina-of-time-5532594",
+            "observedOn": "2026-12-13"
+          },
+          {
+            "id": "longshot-project",
+            "name": "Longshot",
+            "tier": 1,
+            "kind": "repo",
+            "url": "https://longshot.magicbean.dev/",
+            "observedOn": "2026-12-18"
+          }
+        ]
       },
       "physical": {
         "format": "unknown",
@@ -1768,8 +1893,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.20",
-        "summary": "Pokémon Pokopia is playable on Kanso 0.2.20.",
+        "method": "Kanso 0.2.32",
+        "summary": "Pokémon Pokopia is playable on Kanso 0.2.32.",
         "banRisk": "unknown",
         "notes": "60 fps.",
         "evidence": [
@@ -1818,7 +1943,7 @@
         "confidence": "unknown",
         "reports": 0,
         "summary": "Pokémon Pokopia is in-game on Eglantine build 188.",
-        "notes": "Audio becomes robotic over time (#515); crash when using Cut (#214)",
+        "notes": "Audio becomes robotic over time (#515); crash when using Cut (#214) Lichii lists Playable from 30 player reports.",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1843,6 +1968,14 @@
             "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-188",
             "kind": "release",
             "observedOn": "2026-11-04"
+          },
+          {
+            "id": "lichii-pokemon-pokopia",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/pokemon-pokopia-5503567",
+            "observedOn": "2026-12-17"
           }
         ]
       },
@@ -1877,7 +2010,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-17T19:58:00Z",
+      "published": true
     },
     {
       "slug": "splatoon-raiders",
@@ -1953,18 +2087,35 @@
         ]
       },
       "pcLane": {
-        "state": "ingame",
+        "state": "playable",
         "best": {
           "project": "Eglantine",
-          "build": "206",
+          "build": "unknown",
           "gpu": "unknown",
           "fps": "unknown"
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "Splatoon Raiders is in-game on Eglantine build 206.",
-        "notes": "Upgrade Tanks menu freezes the game (#174); garbled graphics on AMD with OpenGL (#255)",
+        "summary": "Eglantine maintainers report that the game is playable.",
+        "attributed": true,
+        "notes": "Lichii lists Playable from 29 player reports. Earlier result on Eglantine build 206 was in-game. Upgrade Tanks menu freezes the game (#174); garbled graphics on AMD with OpenGL (#255)",
         "evidence": [
+          {
+            "id": "eglantine-readme",
+            "tier": 0,
+            "name": "Eglantine README",
+            "url": "https://github.com/Eglantine-Community/Eglantine/blob/nx2/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-16"
+          },
+          {
+            "id": "lichii-splatoon-raiders",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/splatoon-raiders-5492483",
+            "observedOn": "2026-12-17"
+          },
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
             "tier": 1,
@@ -2022,7 +2173,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "nintendo-switch-2-welcome-tour",
@@ -2211,25 +2363,26 @@
         ]
       },
       "pcLane": {
-        "state": "unknown",
+        "state": "loads",
         "best": {
-          "project": "unknown",
+          "project": "Lichii",
           "build": "unknown",
           "gpu": "unknown",
           "fps": "unknown"
         },
         "confidence": "unknown",
-        "reports": 0,
-        "summary": "The PC lane is not verified yet.",
-        "notes": "No public emulator result has been recorded for this title.",
+        "reports": 19,
+        "summary": "Lichii lists Loads from 19 player reports. The median rating is Runs.",
+        "attributed": true,
+        "notes": "Results vary by build and hardware. The latest report was on 2026-12-12.",
         "evidence": [
           {
-            "id": "list-of-best-selling-nintendo-switch-2-games",
-            "tier": 1,
-            "name": "List of best-selling Nintendo Switch 2 games",
-            "url": "https://en.wikipedia.org/wiki/List_of_best-selling_Nintendo_Switch_2_games",
-            "kind": "news",
-            "observedOn": "2026-12-14"
+            "id": "lichii-super-mario-bros-wonder",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/super-mario-bros-wonder-nintendo-switch-2-edition-meetup-in-bellabel-park-5409928",
+            "observedOn": "2026-12-12"
           }
         ]
       },
@@ -2264,7 +2417,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "the-legend-of-zelda-breath-of-the-wild",
@@ -2325,9 +2479,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Runs from 3 player reports. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-the-legend-of-zelda-breath-of-the-wild",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-5483964",
+            "observedOn": "2026-12-08"
+          },
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
             "tier": 1,
@@ -2336,7 +2498,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -2369,7 +2532,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "xenoblade-chronicles-2",
@@ -2406,9 +2570,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Unplayable from 15 player reports. The median rating is Runs. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-xenoblade-chronicles-2",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288",
+            "observedOn": "2026-12-17"
+          },
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
             "tier": 1,
@@ -2417,7 +2589,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -2450,7 +2623,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "minecraft",
@@ -2462,8 +2636,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.20",
-        "summary": "Minecraft is playable on Kanso 0.2.20.",
+        "method": "Kanso 0.2.32",
+        "summary": "Minecraft is playable on Kanso 0.2.32.",
         "banRisk": "unknown",
         "notes": "Vulkan title. 60 fps.",
         "evidence": [
@@ -2511,9 +2685,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Unplayable from 2 player reports. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-minecraft",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/minecraft-38365",
+            "observedOn": "2026-11-08"
+          },
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
             "tier": 1,
@@ -2522,7 +2704,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "key-card",
@@ -2563,7 +2746,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-17T19:58:00Z",
+      "published": true
     },
     {
       "slug": "super-smash-bros-ultimate",
@@ -2575,8 +2759,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.20",
-        "summary": "Super Smash Bros. Ultimate is playable on Kanso 0.2.20.",
+        "method": "Kanso 0.2.32",
+        "summary": "Super Smash Bros. Ultimate is playable on Kanso 0.2.32.",
         "banRisk": "unknown",
         "notes": "60 fps.",
         "evidence": [
@@ -2660,7 +2844,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T20:36:20Z"
+      "checkedAt": "2026-12-17T19:58:00Z"
     },
     {
       "slug": "absolum-nintendo-switch-2-edition",
@@ -2733,7 +2917,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition",
@@ -2770,9 +2954,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Playable from 1 player report. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-animal-crossing-new-horizons-nintendo-switch-2-edition",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/animal-crossing-new-horizons-nintendo-switch-2-edition-5257932",
+            "observedOn": "2026-11-18"
+          },
           {
             "id": "nintendo-life-full-game-list",
             "tier": 1,
@@ -2781,7 +2973,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -2806,7 +2999,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "chromagun-2-dye-hard",
@@ -2879,7 +3073,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "culdcept-begins-nintendo-switch-2-edition",
@@ -2952,7 +3146,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "daemon-x-machina-titanic-scion",
@@ -3025,7 +3219,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "eternal-anima",
@@ -3098,7 +3292,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "fantasy-life-i-the-girl-who-steals-time-nintendo-switch-2-edition",
@@ -3171,7 +3366,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "fire-emblem-fortunes-weave",
@@ -3257,7 +3452,7 @@
         "confidence": "unknown",
         "reports": 0,
         "summary": "Fire Emblem: Fortune's Weave is in-game on Eglantine build 206.",
-        "notes": "Crash after defeating Lind when skipping cutscenes (#519); black ground in some battles (#336); low fps in Dagsion (#417)",
+        "notes": "Crash after defeating Lind when skipping cutscenes (#519); black ground in some battles (#336); low fps in Dagsion (#417) Lichii lists Runs from 31 player reports. The median rating is Playable.",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -3282,6 +3477,14 @@
             "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-206",
             "kind": "release",
             "observedOn": "2026-11-04"
+          },
+          {
+            "id": "lichii-fire-emblem-fortunes-weave",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/fire-emblem-fortune-s-weave-5501959",
+            "observedOn": "2026-12-17"
           }
         ]
       },
@@ -3308,7 +3511,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "godzilla-destroy-all-monsters-melee-remastered",
@@ -3381,7 +3585,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "hades-ii-nintendo-switch-2-edition",
@@ -3454,7 +3658,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "harvest-moon-echoes-of-teradea-nintendo-switch-2-edition",
@@ -3527,7 +3731,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "hello-kitty-island-adventure-nintendo-switch-2-edition",
@@ -3600,7 +3804,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "hollow-knight-silksong-nintendo-switch-2-edition",
@@ -3697,7 +3901,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "hyrule-warriors-age-of-imprisonment",
@@ -3759,7 +3963,7 @@
         "confidence": "unknown",
         "reports": 0,
         "summary": "Hyrule Warriors: Age of Imprisonment is in-game on Eglantine build 189.",
-        "notes": "Second mission is pitch black, the flashlight doesn't render (#482); crashes in early fights (#484, #487)",
+        "notes": "Second mission is pitch black, the flashlight doesn't render (#482); crashes in early fights (#484, #487) Lichii lists Runs from 21 player reports.",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -3784,6 +3988,14 @@
             "url": "https://github.com/Djihads80/Eglantine/releases/tag/build-189",
             "kind": "release",
             "observedOn": "2026-11-03"
+          },
+          {
+            "id": "lichii-hyrule-warriors-age-of-imprisonment",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/hyrule-warriors-age-of-imprisonment-5483959",
+            "observedOn": "2026-12-14"
           }
         ]
       },
@@ -3810,7 +4022,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "indiana-jones-and-the-great-circle",
@@ -3847,9 +4060,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Loads from 2 player reports. The median rating is Unplayable. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-indiana-jones-and-the-great-circle",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/indiana-jones-and-the-great-circle-5441885",
+            "observedOn": "2026-11-23"
+          },
           {
             "id": "nintendo-life-full-game-list",
             "tier": 1,
@@ -3858,7 +4079,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -3883,7 +4105,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
@@ -3920,9 +4143,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Unplayable from 12 player reports. The median rating is Loads. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-5483967",
+            "observedOn": "2026-12-10"
+          },
           {
             "id": "nintendo-life-full-game-list",
             "tier": 1,
@@ -3931,7 +4162,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -3956,7 +4188,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "lies-of-p-complete-edition",
@@ -4029,7 +4262,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "mario-tennis-fever",
@@ -4081,25 +4314,26 @@
         ]
       },
       "pcLane": {
-        "state": "unknown",
+        "state": "playable",
         "best": {
-          "project": "unknown",
+          "project": "Lichii",
           "build": "unknown",
           "gpu": "unknown",
           "fps": "unknown"
         },
         "confidence": "unknown",
-        "reports": 0,
-        "summary": "The PC lane is not verified yet.",
-        "notes": "No public emulator result has been recorded for this title.",
+        "reports": 7,
+        "summary": "Lichii lists Playable from 7 player reports.",
+        "attributed": true,
+        "notes": "Results vary by build and hardware. The latest report was on 2026-11-22.",
         "evidence": [
           {
-            "id": "nintendo-life-full-game-list",
-            "tier": 1,
-            "name": "Nintendo Life full-game list",
-            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
-            "kind": "news",
-            "observedOn": "2026-12-14"
+            "id": "lichii-mario-tennis-fever",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/mario-tennis-fever-5504602",
+            "observedOn": "2026-11-22"
           }
         ]
       },
@@ -4126,7 +4360,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "marvel-cosmic-invasion",
@@ -4223,7 +4458,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "metroid-ravenous",
@@ -4296,7 +4531,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "mio-memories-in-orbit",
@@ -4369,7 +4605,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "mortal-kombat-legacy-kollection",
@@ -4442,7 +4678,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "nintendo-switch-sports-resort",
@@ -4515,7 +4751,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "outbound",
@@ -4588,7 +4824,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "r-type-dimensions-iii",
@@ -4661,7 +4897,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "ratatan",
@@ -4734,7 +4970,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "ravenswatch-nintendo-switch-2-edition",
@@ -4807,7 +5043,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "rune-factory-guardians-of-azuma-nintendo-switch-2-edition",
@@ -4880,7 +5116,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-and-shin-chan-shiro-and-the-coal-town-double-pack",
@@ -4953,7 +5189,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "shuten-order-nintendo-switch-2-edition",
@@ -5026,7 +5263,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "sonic-racing-crossworlds-nintendo-switch-2-edition",
@@ -5099,7 +5336,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "star-fox",
@@ -5151,25 +5388,26 @@
         ]
       },
       "pcLane": {
-        "state": "unknown",
+        "state": "playable",
         "best": {
-          "project": "unknown",
+          "project": "Lichii",
           "build": "unknown",
           "gpu": "unknown",
           "fps": "unknown"
         },
         "confidence": "unknown",
-        "reports": 0,
-        "summary": "The PC lane is not verified yet.",
-        "notes": "No public emulator result has been recorded for this title.",
+        "reports": 5,
+        "summary": "Lichii lists Perfect from 5 player reports. The median rating is Playable.",
+        "attributed": true,
+        "notes": "Results vary by build and hardware. The latest report was on 2026-12-08.",
         "evidence": [
           {
-            "id": "nintendo-life-full-game-list",
-            "tier": 1,
-            "name": "Nintendo Life full-game list",
-            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
-            "kind": "news",
-            "observedOn": "2026-12-14"
+            "id": "lichii-star-fox",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/star-fox-5529362",
+            "observedOn": "2026-12-08"
           }
         ]
       },
@@ -5196,7 +5434,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "stardew-valley-nintendo-switch-2-edition",
@@ -5269,7 +5508,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "steins-gate-re-boot",
@@ -5342,7 +5581,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "stellar-blade-complete-edition",
@@ -5379,9 +5618,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Runs from 1 player report. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-stellar-blade-complete-edition",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/stellar-blade-complete-edition-5443884",
+            "observedOn": "2026-12-06"
+          },
           {
             "id": "nintendo-life-full-game-list",
             "tier": 1,
@@ -5390,7 +5637,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -5415,7 +5663,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition",
@@ -5488,7 +5737,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
@@ -5561,7 +5810,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition",
@@ -5634,7 +5883,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "the-binding-of-isaac-repentance",
@@ -5707,7 +5956,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "the-disney-afternoon-collection",
@@ -5780,7 +6029,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "the-elder-scrolls-iv-oblivion-remastered",
@@ -5853,7 +6102,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
@@ -5865,8 +6114,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.20",
-        "summary": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition is playable on Kanso 0.2.20.",
+        "method": "Kanso 0.2.32",
+        "summary": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition is playable on Kanso 0.2.32.",
         "banRisk": "unknown",
         "notes": "A physical release is listed; the hack lane still needs a public source.",
         "evidence": [
@@ -5914,9 +6163,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Unplayable from 3 player reports. The median rating is Playable. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-5483965",
+            "observedOn": "2026-12-08"
+          },
           {
             "id": "nintendo-life-full-game-list",
             "tier": 1,
@@ -5925,7 +6182,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -5950,7 +6208,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-17T19:58:00Z",
+      "published": true
     },
     {
       "slug": "thief-the-dark-project-remastered-nintendo-switch-2-edition",
@@ -6023,7 +6282,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition",
@@ -6060,9 +6319,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Playable from 1 player report. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition-5512485",
+            "observedOn": "2026-11-18"
+          },
           {
             "id": "nintendo-life-full-game-list",
             "tier": 1,
@@ -6071,7 +6338,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -6096,7 +6364,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "truxton-extreme",
@@ -6169,7 +6438,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
@@ -6197,14 +6466,36 @@
         ]
       },
       "pcLane": {
-        "state": "unknown",
-        "pendingReview": true,
-        "best": {},
+        "state": "intro",
+        "best": {
+          "project": "Xc3 Ns2 Recomp",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "Community-reported result awaiting independent confirmation.",
-        "notes": "Community reports await independent confirmation.",
-        "evidence": []
+        "summary": "Xc3 Ns2 Recomp maintainers report that the game reaches the opening.",
+        "attributed": true,
+        "notes": "Lichii lists Unplayable from 1 player report.",
+        "evidence": [
+          {
+            "id": "xc3-ns2-recomp-readme",
+            "tier": 0,
+            "name": "Xc3 Ns2 Recomp README",
+            "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/blob/main/README.md",
+            "kind": "repo",
+            "observedOn": "2026-12-16"
+          },
+          {
+            "id": "lichii-xenoblade-chronicles-3-nintendo-switch-2-edition",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/xenoblade-chronicles-3-nintendo-switch-2-edition-5319975",
+            "observedOn": "2026-12-09"
+          }
+        ]
       },
       "physical": {
         "format": "complete",
@@ -6229,7 +6520,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-15T03:36:35Z",
+      "checkedAt": "2026-12-16T16:43:45Z",
       "published": true
     },
     {
@@ -6267,9 +6558,17 @@
         },
         "confidence": "unknown",
         "reports": 0,
-        "summary": "The PC lane is not verified yet.",
+        "summary": "Lichii lists Runs from 5 player reports. The median rating is Unplayable. Compatibility is still unconfirmed.",
         "notes": "No public emulator result has been recorded for this title.",
         "evidence": [
+          {
+            "id": "lichii-xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-5482273",
+            "observedOn": "2026-11-24"
+          },
           {
             "id": "nintendo-life-full-game-list",
             "tier": 1,
@@ -6278,7 +6577,8 @@
             "kind": "news",
             "observedOn": "2026-12-14"
           }
-        ]
+        ],
+        "reported": true
       },
       "physical": {
         "format": "complete",
@@ -6303,7 +6603,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
@@ -6355,25 +6656,26 @@
         ]
       },
       "pcLane": {
-        "state": "unknown",
+        "state": "ingame",
         "best": {
-          "project": "unknown",
+          "project": "Lichii",
           "build": "unknown",
           "gpu": "unknown",
           "fps": "unknown"
         },
         "confidence": "unknown",
-        "reports": 0,
-        "summary": "The PC lane is not verified yet.",
-        "notes": "No public emulator result has been recorded for this title.",
+        "reports": 9,
+        "summary": "Lichii lists Playable from 9 player reports. The median rating is Runs.",
+        "attributed": true,
+        "notes": "Results vary by build and hardware. The latest report was on 2026-12-11.",
         "evidence": [
           {
-            "id": "nintendo-life-full-game-list",
-            "tier": 1,
-            "name": "Nintendo Life full-game list",
-            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
-            "kind": "news",
-            "observedOn": "2026-12-14"
+            "id": "lichii-xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-5275887",
+            "observedOn": "2026-12-11"
           }
         ]
       },
@@ -6400,7 +6702,8 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
     },
     {
       "slug": "yooka-replaylee",
@@ -6473,7 +6776,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z"
     },
     {
       "slug": "yoshi-and-the-mysterious-book",
@@ -6525,25 +6828,26 @@
         ]
       },
       "pcLane": {
-        "state": "unknown",
+        "state": "loads",
         "best": {
-          "project": "unknown",
+          "project": "Lichii",
           "build": "unknown",
           "gpu": "unknown",
           "fps": "unknown"
         },
         "confidence": "unknown",
-        "reports": 0,
-        "summary": "The PC lane is not verified yet.",
-        "notes": "No public emulator result has been recorded for this title.",
+        "reports": 9,
+        "summary": "Lichii lists Loads from 9 player reports. The median rating is Runs.",
+        "attributed": true,
+        "notes": "Results vary by build and hardware. The latest report was on 2026-11-26.",
         "evidence": [
           {
-            "id": "nintendo-life-full-game-list",
-            "tier": 1,
-            "name": "Nintendo Life full-game list",
-            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
-            "kind": "news",
-            "observedOn": "2026-12-14"
+            "id": "lichii-yoshi-and-the-mysterious-book",
+            "name": "Lichii community results",
+            "tier": 2,
+            "kind": "report",
+            "url": "https://lichii.zortos.me/games/yoshi-and-the-mysterious-book-5510100",
+            "observedOn": "2026-11-26"
           }
         ]
       },
@@ -6570,7 +6874,82 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-14T21:38:33Z"
+      "checkedAt": "2026-12-16T16:43:45Z",
+      "published": true
+    },
+    {
+      "slug": "rollercoaster-tycoon-3-complete-edition",
+      "name": "RollerCoaster Tycoon 3: Complete Edition",
+      "published": true,
+      "aliases": [],
+      "releasedOn": "2026-12-16",
+      "publisher": "Atari",
+      "sales": null,
+      "switchLane": {
+        "state": "unverified",
+        "firmware": "unknown",
+        "method": "unknown",
+        "summary": "The Switch lane is not verified yet.",
+        "banRisk": "unknown",
+        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-16"
+          }
+        ]
+      },
+      "pcLane": {
+        "state": "unknown",
+        "best": {
+          "project": "unknown",
+          "build": "unknown",
+          "gpu": "unknown",
+          "fps": "unknown"
+        },
+        "confidence": "unknown",
+        "reports": 0,
+        "summary": "The PC lane is not verified yet.",
+        "notes": "No public emulator result has been recorded for this title.",
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-16"
+          }
+        ]
+      },
+      "physical": {
+        "format": "complete",
+        "offline": true,
+        "downloadSize": null,
+        "firstLaunchOnline": false,
+        "resale": null,
+        "evidence": [
+          {
+            "id": "nintendo-life-full-game-list",
+            "tier": 1,
+            "name": "Nintendo Life full-game list",
+            "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
+            "kind": "news",
+            "observedOn": "2026-12-16"
+          }
+        ]
+      },
+      "mods": [],
+      "recipe": {
+        "state": "none",
+        "switch": "Switch recipe not written yet.",
+        "pc": "PC recipe not written yet."
+      },
+      "checkedAt": "2026-12-16T16:43:45Z"
     }
   ]
 }

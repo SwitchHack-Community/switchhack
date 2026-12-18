@@ -141,21 +141,23 @@ export async function runPcEvidence() {
       }
     } catch (error) {
       if (prev && prev.repo === ref.repo && prev.id === project.repositoryIdentity?.id)
-        readmes[project.slug] = prev;
+        readmes[project.slug] = { ...prev, failed:true };
       review.push({ kind: "source", refreshFailed: true, title: project.name + " README unavailable", detail: error.message });
       logStep("pcEvidence: README unavailable for " + project.slug);
     }
   }
   let reports = old.reports || [];
+  let reportsFailed = false;
   try {
     reports = await lichiiResults(games);
     const unmatched = reports.filter(r => !r.slug && !old.reports?.some(x => x.url === r.url));
     for (const row of unmatched) review.push({ kind: "game", title: "Unmatched Lichii game", detail: row.title, url: row.url });
   } catch (error) {
     review.push({ kind: "source", refreshFailed: true, title: "Lichii index unavailable", detail: error.message });
+    reportsFailed = true;
     logStep("pcEvidence: keeping previous Lichii index");
   }
-  const sources = { readmes, reports };
+  const sources = { readmes, reports, reportsFailed, reportsVerifiedAt: reportsFailed ? old.reportsVerifiedAt : new Date().toISOString() };
   await writeJsonIfChanged("pc-evidence", sources);
   // Keep a page addressable even after a claim is withdrawn or ages out.
   for (const game of games) {
