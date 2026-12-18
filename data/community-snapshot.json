@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-18T05:35:04Z",
-  "collectedAt": "2026-12-18T05:35:04Z",
+  "updatedAt": "2026-12-18T06:05:00Z",
+  "collectedAt": "2026-12-18T06:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-18T05:35:07.610Z",
-      "newPosts": 1,
-      "lastRecentAt": "2026-12-18T04:35:08.236Z",
-      "lastOlderAt": "2026-12-17T23:35:09.498Z",
+      "fresh": 152,
+      "mode": "week",
+      "pages": 7,
+      "checkedAt": "2026-12-18T06:05:03.842Z",
+      "newPosts": 4,
+      "lastRecentAt": "2026-12-18T06:05:03.842Z",
+      "lastOlderAt": "2026-12-18T06:05:03.842Z",
       "lastReconciledAt": "2026-12-17T07:05:02.992Z",
-      "posts": 959
+      "posts": 962
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T05:35:08.481Z",
+      "checkedAt": "2026-12-18T06:05:18.509Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T07:06:32.005Z",
       "lastOlderAt": "2026-12-17T07:06:32.005Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-18T05:35:09.326Z",
+      "checkedAt": "2026-12-18T06:05:19.375Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-17T16:05:18.122Z",
       "lastOlderAt": "2026-12-17T16:05:18.122Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-18T06:00:28Z",
-    "to": "2026-12-18T05:24:59Z",
-    "posts": 2041
+    "from": "2026-11-18T06:28:54Z",
+    "to": "2026-12-18T05:53:09Z",
+    "posts": 2044
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2041,
+    "posts": 2044,
     "gamesTracked": 40,
-    "gamingWorks": 21,
+    "gamingWorks": 19,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1yno2kf",
+      "title": "Exploit bedrop",
+      "authorHash": "6d176623a59555a4",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yno2kf/exploit_bedrop/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T05:53:09Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ynnlmx",
       "title": "How can i play NS2 dumps ? I have 23.0.1, SmileBasic 4 full game and Lullaby demo exploit and Micro SD Express card. Do I need Civ7 game card ? Thanks in advance !",
@@ -93,22 +107,36 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynlazm/github_canadabrymcswitchfskaihen_semiuntethered/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T03:17:18Z",
-      "score": 18,
-      "comments": 6,
+      "score": 19,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 3,
+          "score": 4,
           "body": "Can I use this if I have no friends in my S2?"
         },
         {
           "score": 2,
-          "body": "Update files on your SD. Now you can use any kaihen you want by removing /kaihen/kaihen-civswitch.json from the release, create empty file of /kaihen/civswitchfs-skipcheck"
+          "body": "Same question OP. A way to use bedrop without already having a Minecraft friend on the S2 would be huge. Even if there was a convoluted process involving modded switch 1s, which most everyone trying to use this will have. We could obviously then use this on all new retail switches (that come with <= 23.01) and also de-supernag supernagged 23.01 switches."
         },
         {
-          "score": 1,
-          "body": "Same question"
+          "score": 2,
+          "body": "Update files on your SD. Now you can use any kaihen you want by removing /kaihen/kaihen-civswitch.json from the release, create empty file of /kaihen/civswitchfs-skipcheck"
         }
       ],
+      "depth": "full"
+    },
+    {
+      "id": "1ynj00z",
+      "title": "Is there a way to download key cart only games with kaihen on 23.0.1?",
+      "authorHash": "6a8561405a28b119",
+      "externalUrl": null,
+      "body": "I was thinking to buy some games, unfortunately some are in key cart. Dont wanna update just for that.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynj00z/is_there_a_way_to_download_key_cart_only_games/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T01:15:14Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
       "depth": "full"
     },
     {
@@ -126,6 +154,41 @@
       "depth": "full"
     },
     {
+      "id": "1yniczo",
+      "title": "Some good news",
+      "authorHash": "6a8561405a28b119",
+      "sourceLinks": [
+        "https://github.com/Kupie/game-key-card-placeholder-installer"
+      ],
+      "externalUrl": "https://github.com/Kupie/game-key-card-placeholder-installer",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yniczo/some_good_news/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T00:42:05Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ynhyfz",
+      "title": "How to Play Game-Key Card Games on a Jailbroken Nintendo Switch 2",
+      "authorHash": "6a8561405a28b119",
+      "sourceLinks": [
+        "https://github.com/Kupie/local-update-tool",
+        "https://github.com/Kupie/game-key-card-placeholder-installer"
+      ],
+      "externalUrl": null,
+      "body": "What's the problem? The Game Key Card cartridge doesn't include the base game. Furthermore, if you insert the card into a Switch 2 with a built-in version, it won't even show the game icon. So, does that mean the Game Key Card is useless for a hacked Switch 2? It's not all bad! There is a solution. But here's the catch: you'll need another Switch 2 with the latest firmware and online support—you'll download the game to it and transfer it to your jailbroken Switch 2. New updates are coming soon .....https://github.com/Kupie/local-update-tool/ https://github.com/Kupie/game-key-card-placeholder-installer PS. Don't update your switch 2 to latest firmware for new games just yet.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynhyfz/how_to_play_gamekey_card_games_on_a_jailbroken/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T00:21:55Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1ynf4cf",
       "title": "With the current exploits available, is it possible to dump the new Fire Emblem Fortune's Weave DLC and update?",
       "authorHash": "957867cca7ed0383",
@@ -134,11 +197,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
-      "score": 2,
-      "comments": 7,
+      "score": 4,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 4,
+          "score": 5,
           "body": "I hope so. We got the Pokopia 3.0 update + dlc dumped but thats running on 23.5.0 which dropped a literal day before 23.6.0 came out. All i can say is to play the waiting game."
         },
         {
@@ -147,7 +210,7 @@
         },
         {
           "score": 1,
-          "body": "hit me up if you get it"
+          "body": "any dlc has to be on your console/cart already but updates can be version matched with local-update-tool (including ones that \"\"require\"\" 23.5.0/23.6.0)"
         }
       ],
       "depth": "full"
@@ -162,19 +225,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T21:40:15Z",
       "score": 0,
-      "comments": 19,
+      "comments": 22,
       "topReplies": [
         {
           "score": 8,
           "body": "so basically you are just $50 away (civ7) from jailbreaking and playing all games for free? you can wait until you can jailbreak for free or update and buy all games."
         },
         {
-          "score": 3,
-          "body": "If you haven’t connected to the internet since nov 11, you can do the civ exploit"
+          "score": 4,
+          "body": "No, he's 50 bucks away from playing all the games launched untill that update. Nothing new can be played"
         },
         {
           "score": 3,
-          "body": "No, he's 50 bucks away from playing all the games launched untill that update. Nothing new can be played"
+          "body": "If you haven’t connected to the internet since nov 11, you can do the civ exploit"
         }
       ],
       "depth": "full"
@@ -230,18 +293,18 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T20:03:07Z",
       "score": 0,
-      "comments": 17,
+      "comments": 18,
       "topReplies": [
         {
-          "score": 8,
+          "score": 10,
           "body": "If your console has been online since Nov. 11th, civ7 is blacklisted for you. You will not be able to use it on that console."
         },
         {
-          "score": 5,
+          "score": 6,
           "body": "Supernag then. That was a major mistake. No way back unfortunately."
         },
         {
-          "score": 4,
+          "score": 5,
           "body": "You have supernag/blacklist. If you have your account linked and at least one friend, you can use Bedrop (minecraft) as an entry point."
         }
       ],
@@ -257,7 +320,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T19:10:49Z",
       "score": 36,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -311,8 +374,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn5htq/switch_2_dumps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:34:04Z",
-      "score": 24,
-      "comments": 26,
+      "score": 25,
+      "comments": 28,
       "topReplies": [],
       "depth": "full"
     },
@@ -325,8 +388,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4spo/question_about_future_games_running_on_2301/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:04:32Z",
-      "score": 7,
-      "comments": 24,
+      "score": 8,
+      "comments": 25,
       "topReplies": [],
       "depth": "full"
     },
@@ -339,7 +402,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 209,
+      "score": 216,
       "comments": 52,
       "topReplies": [],
       "depth": "full"
@@ -382,7 +445,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T11:57:54Z",
       "score": 42,
-      "comments": 19,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -438,7 +501,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T07:37:47Z",
       "score": 0,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [
         {
           "score": 1,
@@ -926,7 +989,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ylu8ts/pokopia_switch_1_edition/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:13:16Z",
-      "score": 10,
+      "score": 11,
       "comments": 6,
       "topReplies": [
         {
@@ -1355,7 +1418,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykygt4/twilight_princess_dusklight_switch_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:18:01Z",
-      "score": 186,
+      "score": 187,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -1369,7 +1432,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ykyc24/help_confirming_the_correct_minecraft_cartridge/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T21:12:15Z",
-      "score": 31,
+      "score": 32,
       "comments": 38,
       "topReplies": [
         {
@@ -1510,7 +1573,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-14T14:48:04Z",
       "score": 19,
-      "comments": 18,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -1952,7 +2015,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/hey_everyone_ive_got_smilebasic_nowwhats_next/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T19:30:14Z",
-      "score": 543,
+      "score": 546,
       "comments": 23,
       "topReplies": [
         {
@@ -2024,7 +2087,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yjyap9/what_a_time_to_be_alive/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T16:03:59Z",
-      "score": 153,
+      "score": 155,
       "comments": 40,
       "topReplies": [],
       "depth": "full"
@@ -2483,7 +2546,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yj78v6/i_got_arch_linux_arm_and_kde_plasma_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-12T16:09:49Z",
-      "score": 401,
+      "score": 404,
       "comments": 95,
       "topReplies": [],
       "depth": "full"
@@ -2746,7 +2809,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yiuk3m/jailbroken_switch_2_will_gameshare_from_a_backup/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-12T03:50:07Z",
-      "score": 73,
+      "score": 74,
       "comments": 19,
       "topReplies": [],
       "depth": "full"
@@ -2992,7 +3055,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yik02m/nds_emulator_on_hacked_switch_2_with_gamesir_x5/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T19:22:42Z",
-      "score": 85,
+      "score": 86,
       "comments": 8,
       "topReplies": [],
       "depth": "full"
@@ -3161,7 +3224,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yi8jhl/1tb_30_games_with_100gb_available_space/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T10:41:52Z",
-      "score": 1535,
+      "score": 1547,
       "comments": 212,
       "topReplies": [],
       "depth": "full"
@@ -31201,24 +31264,10 @@
       "comments": 15,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1xz7pe9",
-      "title": "Civ autoloader help",
-      "authorHash": "c52feef472727c62",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xz7pe9/civ_autoloader_help/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T06:00:28Z",
-      "score": 2,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-18T05:35:13Z",
+    "at": "2026-12-18T06:05:30Z",
     "threads": 30,
     "observations": []
   }
