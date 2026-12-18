@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-18T16:14:04Z",
+  "updatedAt": "2026-12-18T16:43:57Z",
   "sourceTimes": {
-    "community": "2026-12-18T16:05:05Z",
+    "community": "2026-12-18T16:35:04Z",
     "gbatemp": "2026-12-18T15:13:41Z",
-    "discords": "2026-12-18T16:13:54Z"
+    "discords": "2026-12-18T16:43:49Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-18T16:14:05Z",
-    "to": "2026-12-18T15:07:00Z"
+    "from": "2026-11-18T16:48:18Z",
+    "to": "2026-12-18T16:31:11Z"
   },
   "stats": {
-    "posts": 2027,
+    "posts": 2026,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336502,
-    "online": 60854
+    "members": 336506,
+    "online": 62032
   },
   "lead": {
     "name": "Longshot",
@@ -88,10 +88,10 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 89,
-      "score": 1967,
-      "comments": 1189,
-      "firstSeen": "2026-11-18T16:22:06Z",
+      "mentions": 88,
+      "score": 1966,
+      "comments": 1183,
+      "firstSeen": "2026-11-18T16:49:50Z",
       "lastSeen": "2026-12-18T03:17:18Z",
       "sample": {
         "id": "1ybpuyc",
@@ -283,10 +283,10 @@
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 32,
+      "mentions": 31,
       "score": 737,
-      "comments": 696,
-      "firstSeen": "2026-11-18T16:16:16Z",
+      "comments": 681,
+      "firstSeen": "2026-11-18T16:48:18Z",
       "lastSeen": "2026-12-18T05:53:09Z",
       "sample": {
         "id": "1yhkdp5",
@@ -601,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 72,
+      "mentions": 71,
       "tracked": true,
       "match": {
         "type": "project",
@@ -963,53 +963,6 @@
       ]
     },
     {
-      "slug": "civilization-vii",
-      "name": "Sid Meier's Civilization VII",
-      "signal": "works",
-      "mentions": 11,
-      "works": 5,
-      "issues": 2,
-      "asks": 5,
-      "samples": [
-        {
-          "id": "1yad58b",
-          "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
-          "createdAt": "2026-12-01T19:48:18Z",
-          "score": 23,
-          "verdict": "mixed",
-          "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
-        },
-        {
-          "id": "1y16nf6",
-          "title": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y16nf6/civswitchfskaihen_persistent_chain_repeatedly/",
-          "createdAt": "2026-11-20T15:41:10Z",
-          "score": 9,
-          "verdict": "issues",
-          "quote": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)"
-        },
-        {
-          "id": "1ykgq09",
-          "title": "Guide to Mod Switch 2",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
-          "createdAt": "2026-12-14T07:06:35Z",
-          "score": 7,
-          "verdict": "works",
-          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
-        },
-        {
-          "id": "1y9o6r5",
-          "title": "Did civ 7 and got it working but my micro SD express died on me",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
-          "createdAt": "2026-12-01T00:02:38Z",
-          "score": 2,
-          "verdict": "works",
-          "quote": "Did civ 7 and got it working but my micro SD express died on me"
-        }
-      ]
-    },
-    {
       "slug": "donkey-kong-bananza",
       "name": "Donkey Kong Bananza",
       "signal": "mixed",
@@ -1104,96 +1057,49 @@
       ]
     },
     {
-      "slug": "seedsow-lullaby",
-      "name": "Seedsow Lullaby",
+      "slug": "civilization-vii",
+      "name": "Sid Meier's Civilization VII",
       "signal": "works",
-      "mentions": 13,
-      "works": 3,
-      "issues": 0,
-      "asks": 10,
+      "mentions": 10,
+      "works": 4,
+      "issues": 2,
+      "asks": 5,
       "samples": [
         {
-          "id": "1yls0q7",
-          "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
-          "createdAt": "2026-12-15T21:34:33Z",
-          "score": 74,
-          "verdict": "works",
-          "quote": "Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously, "
-        },
-        {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
-        },
-        {
-          "id": "1y0dttm",
-          "title": "Script seedsow error Port 8080",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/script_seedsow_error_port_8080/",
-          "createdAt": "2026-11-19T16:32:36Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network)."
-        },
-        {
-          "id": "1xzj9az",
-          "title": "Question about seedsow FS exploit.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/question_about_seedsow_fs_exploit/",
-          "createdAt": "2026-11-18T16:16:16Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid"
-        }
-      ]
-    },
-    {
-      "slug": "smilebasic-4-4-9",
-      "name": "SmileBASIC 4.4.9",
-      "signal": "works",
-      "mentions": 7,
-      "works": 3,
-      "issues": 0,
-      "asks": 4,
-      "samples": [
-        {
-          "id": "1y1h7kp",
-          "title": "seedsow2kaihen: one guide from Seedsow to hbmenu for today",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y1h7kp/seedsow2kaihen_one_guide_from_seedsow_to_hbmenu/",
-          "createdAt": "2026-11-20T22:48:28Z",
+          "id": "1yad58b",
+          "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
+          "createdAt": "2026-12-01T19:48:18Z",
           "score": 23,
-          "verdict": "works",
-          "quote": "stalled, which save you have, chain uploaded, kaiHEN on SD) and it tells you which step to start at. You don't have to start from step 1 if you're already halfway. The steps: Get an exploit save into Seedsow (hacked Switch 1 + save transfer"
+          "verdict": "mixed",
+          "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
         },
         {
-          "id": "1ydrk7c",
-          "title": "SmileBASIC error BOOT FAILED 58",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydrk7c/smilebasic_error_boot_failed_58/",
-          "createdAt": "2026-12-05T20:35:33Z",
+          "id": "1y16nf6",
+          "title": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y16nf6/civswitchfskaihen_persistent_chain_repeatedly/",
+          "createdAt": "2026-11-20T15:41:10Z",
+          "score": 9,
+          "verdict": "issues",
+          "quote": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)"
+        },
+        {
+          "id": "1ykgq09",
+          "title": "Guide to Mod Switch 2",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
+          "createdAt": "2026-12-14T07:06:35Z",
+          "score": 7,
+          "verdict": "works",
+          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
+        },
+        {
+          "id": "1y9o6r5",
+          "title": "Did civ 7 and got it working but my micro SD express died on me",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
+          "createdAt": "2026-12-01T00:02:38Z",
           "score": 2,
           "verdict": "works",
-          "quote": "SmileBASIC error BOOT FAILED 58"
-        },
-        {
-          "id": "1y9mkkl",
-          "title": "Steps forward on a v23.0.1 Switch 2?",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9mkkl/steps_forward_on_a_v2301_switch_2/",
-          "createdAt": "2026-11-30T22:54:07Z",
-          "score": 1,
-          "verdict": "asked",
-          "quote": "I have my Switch 2 offline on v23.0.1. I also have the demo for both Seedsow and SmileBasic 4, what are my paths forward to play Switch 1 and Switch 2 backups? Unfortunately I don't have access to a Switch 1. But I do have a Windows PC, and"
-        },
-        {
-          "id": "1xzj9az",
-          "title": "Question about seedsow FS exploit.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/question_about_seedsow_fs_exploit/",
-          "createdAt": "2026-11-18T16:16:16Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid"
+          "quote": "Did civ 7 and got it working but my micro SD express died on me"
         }
       ]
     },
@@ -1288,6 +1194,82 @@
           "score": 1,
           "verdict": "works",
           "quote": "Since Hookshot is gone and NotRexed website is down. I'm glad I grabbed ''Blueshell''. It's a recomp of Mario Kart World from Switch 2. He didn't update much but it does run. Anyone else have it?"
+        }
+      ]
+    },
+    {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "signal": "works",
+      "mentions": 12,
+      "works": 2,
+      "issues": 0,
+      "asks": 10,
+      "samples": [
+        {
+          "id": "1yls0q7",
+          "title": "Here's how I jailbroke my ns2 with smile basic demo & seedsow",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
+          "createdAt": "2026-12-15T21:34:33Z",
+          "score": 74,
+          "verdict": "works",
+          "quote": "Hello everyone! I did it, and it works! I had to go through a lot of posts, websites, and tutorials to get this working with what I had, so I thought I'd just put everything in one place to help anyone who wants to give it a go. Obviously, "
+        },
+        {
+          "id": "1yjt248",
+          "title": "Is Seedsow Lullaby a good exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
+          "createdAt": "2026-12-13T11:39:47Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
+        },
+        {
+          "id": "1y0dttm",
+          "title": "Script seedsow error Port 8080",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/script_seedsow_error_port_8080/",
+          "createdAt": "2026-11-19T16:32:36Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network)."
+        }
+      ]
+    },
+    {
+      "slug": "smilebasic-4-4-9",
+      "name": "SmileBASIC 4.4.9",
+      "signal": "works",
+      "mentions": 6,
+      "works": 2,
+      "issues": 0,
+      "asks": 4,
+      "samples": [
+        {
+          "id": "1y1h7kp",
+          "title": "seedsow2kaihen: one guide from Seedsow to hbmenu for today",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y1h7kp/seedsow2kaihen_one_guide_from_seedsow_to_hbmenu/",
+          "createdAt": "2026-11-20T22:48:28Z",
+          "score": 23,
+          "verdict": "works",
+          "quote": "stalled, which save you have, chain uploaded, kaiHEN on SD) and it tells you which step to start at. You don't have to start from step 1 if you're already halfway. The steps: Get an exploit save into Seedsow (hacked Switch 1 + save transfer"
+        },
+        {
+          "id": "1ydrk7c",
+          "title": "SmileBASIC error BOOT FAILED 58",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydrk7c/smilebasic_error_boot_failed_58/",
+          "createdAt": "2026-12-05T20:35:33Z",
+          "score": 2,
+          "verdict": "works",
+          "quote": "SmileBASIC error BOOT FAILED 58"
+        },
+        {
+          "id": "1y9mkkl",
+          "title": "Steps forward on a v23.0.1 Switch 2?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9mkkl/steps_forward_on_a_v2301_switch_2/",
+          "createdAt": "2026-11-30T22:54:07Z",
+          "score": 1,
+          "verdict": "asked",
+          "quote": "I have my Switch 2 offline on v23.0.1. I also have the demo for both Seedsow and SmileBasic 4, what are my paths forward to play Switch 1 and Switch 2 backups? Unfortunately I don't have access to a Switch 1. But I do have a Windows PC, and"
         }
       ]
     },
@@ -1846,28 +1828,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-18T16:13:54Z",
+    "updatedAt": "2026-12-18T16:43:49Z",
     "servers": 6,
-    "members": 336502,
-    "online": 60854,
+    "members": 336506,
+    "online": 62032,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276590,
-        "online": 47852,
-        "change7d": 0.0003761492444463734
+        "members": 276589,
+        "online": 48775,
+        "change7d": 0.0003725324247882352
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19391,
-        "online": 4731,
-        "change7d": 0.0021188630490956073
+        "members": 19393,
+        "online": 4808,
+        "change7d": 0.0022222222222222222
       },
       {
         "name": "ReSwitched",
@@ -1875,7 +1857,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15719,
-        "online": 4246,
+        "online": 4331,
         "change7d": 0.0003818494240437854
       },
       {
@@ -1883,9 +1865,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13388,
-        "online": 2209,
-        "change7d": 0.0023208804372239276
+        "members": 13390,
+        "online": 2271,
+        "change7d": 0.00247061465898031
       },
       {
         "name": "SwitchModders",
@@ -1893,7 +1875,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5910,
-        "online": 952,
+        "online": 951,
         "change7d": 0.0023744911804613297
       },
       {
@@ -1901,9 +1883,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5504,
-        "online": 864,
-        "change7d": 0.003463992707383774
+        "members": 5505,
+        "online": 896,
+        "change7d": 0.0036463081130355514
       }
     ],
     "announcements": []

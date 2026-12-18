@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T16:13:17Z",
-  "collectedAt": "2026-12-18T16:05:05Z",
+  "updatedAt": "2026-12-18T16:43:19Z",
+  "collectedAt": "2026-12-18T16:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 946
+      "posts": 945
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,46 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-18T16:14:05Z",
-    "to": "2026-12-18T15:07:00Z",
-    "posts": 2027
+    "from": "2026-11-18T16:48:18Z",
+    "to": "2026-12-18T16:31:11Z",
+    "posts": 2026
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2027,
+    "posts": 2026,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1ynzr7f",
+      "title": "Bought Sports Resort to play on my 20.1.1 firmware - prompts to update",
+      "authorHash": "149bf267ca074c03",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynzr7f/bought_sports_resort_to_play_on_my_2011_firmware/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T16:31:11Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ynz5s8",
+      "title": "I have a few questions about 23.5.0",
+      "authorHash": "6f32916e4d2a2bc6",
+      "externalUrl": null,
+      "body": "So I ofc know that there isn't a fs exploit for 23.5.0 but: Are there any viable userland exploits? If there are, what can I really do with them?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ynz5s8/i_have_a_few_questions_about_2350/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-18T16:07:10Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ynxpg6",
       "title": "Game force update",
@@ -4275,7 +4303,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 131,
+      "score": 132,
       "comments": 191,
       "topReplies": [
         {
@@ -31077,48 +31105,6 @@
       "createdAt": "2026-11-18T16:48:18Z",
       "score": 0,
       "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzjery",
-      "title": "Stuck at \"entering RPC loop\" when running KaiHEN installer via CivSwitch on firmware 23.0.1",
-      "authorHash": "cf1a223ae70f9962",
-      "externalUrl": null,
-      "body": "Hello everyone, I am trying to run the KaiHEN installer on my Nintendo Switch 2 (firmware 23.0.1) using the CivSwitch exploit and a Raspberry Pi Pico 2 W. The exploit seems to execute successfully up to a certain point, but it gets stuck and hangs indefinitely at the \"entering RPC loop\" state (as shown in the attached console log). Here is what's on my screen:- ROP setup finished- CivSwitch 1.0 by Gezine- connected to PC- HELLO sent; entering RPC loop It doesn't seem to proceed any further after entering the RPC loop. I am using a FAT32-formatted microSD Express card and have set up local network communication, but the payload transmission/execution stalls here. Does anyone know what might be causing this freeze or how to properly get past the RPC loop to complete the installation? Any help or troubleshooting tips would be greatly appreciated. Thank you!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzjery/stuck_at_entering_rpc_loop_when_running_kaihen/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T16:22:06Z",
-      "score": 1,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzj9az",
-      "title": "Question about seedsow FS exploit.",
-      "authorHash": "7e58e1792f5645d8",
-      "externalUrl": null,
-      "body": "I only have a Switch2 with Seedsow demo and a laptop which has Lubuntu(Linux) and Windows11. No friends with a modded switch1. Can I make it work? Note: i didnt grab civ7 or smilebasic cuz im stupid",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj9az/question_about_seedsow_fs_exploit/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T16:16:16Z",
-      "score": 0,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzj76e",
-      "title": "Really hoping this is true",
-      "authorHash": "86d71c45e55e6ebe",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzj76e/really_hoping_this_is_true/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-18T16:14:05Z",
-      "score": 284,
-      "comments": 73,
       "topReplies": [],
       "depth": "full"
     }
