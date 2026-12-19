@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T22:43:28Z",
-  "collectedAt": "2026-12-19T22:35:06Z",
+  "updatedAt": "2026-12-19T23:13:20Z",
+  "collectedAt": "2026-12-19T23:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 912
+      "posts": 911
     },
     {
       "name": "SwitchPirates2",
@@ -24,21 +24,21 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 103
+      "posts": 102
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-19T22:46:02Z",
+    "from": "2026-11-19T23:25:29Z",
     "to": "2026-12-19T22:24:43Z",
-    "posts": 1988
+    "posts": 1986
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1988,
+    "posts": 1986,
     "gamesTracked": 40,
     "gamingWorks": 21,
-    "gamingIssues": 2
+    "gamingIssues": 1
   },
   "posts": [
     {
@@ -50,7 +50,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 2,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -30703,34 +30703,6 @@
       "createdAt": "2026-11-19T23:25:29Z",
       "score": 2,
       "comments": 21,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y0nma1",
-      "title": "Looking for community-maintained repositories compatible with the new Tico homebrew launcher store",
-      "authorHash": "45d8a94bbdb2bd7d",
-      "externalUrl": null,
-      "body": "I recently updated to the latest version of the Tico emulation launcher and noticed it now features a built-in store with dedicated tabs for ports, games, and homebrew apps. Currently, it comes pre-configured with only the official Tico repository. Since the repo system appears to use a standard JSON/manifest format for fetching homebrew packages, I am looking to expand my setup with safe, open-source, and community-maintained repositories (similar to how the Homebrew App Store handles custom repos). Does anyone know of any active, legitimate third-party repositories that use a compatible structure for Tico's new store format, or documentation on the exact JSON schema it expects so I can host my own local repo?",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y0nma1/looking_for_communitymaintained_repositories/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-19T23:04:33Z",
-      "score": 11,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y0n6t8",
-      "title": "Yoshi and the mysterious book ist crashing S2 while opening HBmenu on kaihen",
-      "authorHash": "9614d67af303c033",
-      "externalUrl": null,
-      "body": "After two system crashes i want to warn people not to use the Yoshi game to open the HBmenue on kaihen. The game has no user select screen and straight up opens and freezes the system.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0n6t8/yoshi_and_the_mysterious_book_ist_crashing_s2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T22:46:02Z",
-      "score": 4,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }
