@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-19T16:13:57Z",
+  "updatedAt": "2026-12-19T16:44:03Z",
   "sourceTimes": {
-    "community": "2026-12-19T16:05:03Z",
+    "community": "2026-12-19T16:35:01Z",
     "gbatemp": "2026-12-19T15:43:31Z",
-    "discords": "2026-12-19T16:13:49Z"
+    "discords": "2026-12-19T16:43:54Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-19T16:32:36Z",
-    "to": "2026-12-19T15:23:37Z"
+    "from": "2026-11-19T18:11:39Z",
+    "to": "2026-12-19T16:16:41Z"
   },
   "stats": {
     "posts": 1999,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336560,
-    "online": 61253
+    "members": 336562,
+    "online": 62711
   },
   "lead": {
     "name": "Longshot",
@@ -88,11 +88,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 84,
-      "score": 1842,
+      "mentions": 85,
+      "score": 1846,
       "comments": 1134,
       "firstSeen": "2026-11-19T18:55:09Z",
-      "lastSeen": "2026-12-19T13:52:47Z",
+      "lastSeen": "2026-12-19T16:13:59Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -133,10 +133,10 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 62,
+      "mentions": 61,
       "score": 2185,
       "comments": 585,
-      "firstSeen": "2026-11-19T16:32:36Z",
+      "firstSeen": "2026-11-20T00:17:17Z",
       "lastSeen": "2026-12-14T23:50:11Z",
       "sample": {
         "id": "1y5j1hq",
@@ -601,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 71,
+      "mentions": 69,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1274,44 +1274,6 @@
       ]
     },
     {
-      "slug": "seedsow-lullaby",
-      "name": "Seedsow Lullaby",
-      "signal": "works",
-      "mentions": 10,
-      "works": 1,
-      "issues": 0,
-      "asks": 9,
-      "samples": [
-        {
-          "id": "1ydy1dt",
-          "title": "Why are many games not starting?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydy1dt/why_are_many_games_not_starting/",
-          "createdAt": "2026-12-06T01:46:25Z",
-          "score": 8,
-          "verdict": "asked",
-          "quote": "I've started using both seedswap and nx2 flow, im confused about how these launchers work, why a lot of games don't even start? they just crash at launch? im playing a native sw2 game, there shouldn't be any emulation/recompilation, so why "
-        },
-        {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
-        },
-        {
-          "id": "1y0dttm",
-          "title": "Script seedsow error Port 8080",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/script_seedsow_error_port_8080/",
-          "createdAt": "2026-11-19T16:32:36Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network)."
-        }
-      ]
-    },
-    {
       "slug": "hyrule-warriors-age-of-imprisonment",
       "name": "Hyrule Warriors: Age of Imprisonment",
       "signal": "works",
@@ -1542,6 +1504,35 @@
           "score": 0,
           "verdict": "mixed",
           "quote": "So I found a a pc recomp for Yoshi and the mysterious book at https://github.com/STS78721/YATMB but the issue is it needs update 1.0.2 to work but I can only find base game if anybody has a website of some sort with this version please dm m"
+        }
+      ]
+    },
+    {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "signal": "asked",
+      "mentions": 9,
+      "works": 0,
+      "issues": 0,
+      "asks": 9,
+      "samples": [
+        {
+          "id": "1ydy1dt",
+          "title": "Why are many games not starting?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydy1dt/why_are_many_games_not_starting/",
+          "createdAt": "2026-12-06T01:46:25Z",
+          "score": 8,
+          "verdict": "asked",
+          "quote": "I've started using both seedswap and nx2 flow, im confused about how these launchers work, why a lot of games don't even start? they just crash at launch? im playing a native sw2 game, there shouldn't be any emulation/recompilation, so why "
+        },
+        {
+          "id": "1yjt248",
+          "title": "Is Seedsow Lullaby a good exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
+          "createdAt": "2026-12-13T11:39:47Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
         }
       ]
     },
@@ -1828,19 +1819,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-19T16:13:49Z",
+    "updatedAt": "2026-12-19T16:43:54Z",
     "servers": 6,
-    "members": 336560,
-    "online": 61253,
+    "members": 336562,
+    "online": 62711,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276616,
-        "online": 48326,
-        "change7d": 0.00047018655555796675
+        "members": 276618,
+        "online": 49590,
+        "change7d": 0.0004774201948742432
       },
       {
         "name": "r/switch2hacks",
@@ -1848,7 +1839,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19410,
-        "online": 4695,
+        "online": 4775,
         "change7d": 0.0031007751937984496
       },
       {
@@ -1857,7 +1848,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15716,
-        "online": 4171,
+        "online": 4250,
         "change7d": 0.0001909247120218927
       },
       {
@@ -1866,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13398,
-        "online": 2279,
+        "online": 2275,
         "change7d": 0.0030695515460058397
       },
       {
@@ -1875,7 +1866,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5907,
-        "online": 942,
+        "online": 963,
         "change7d": 0.0018656716417910447
       },
       {
@@ -1884,7 +1875,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5513,
-        "online": 840,
+        "online": 858,
         "change7d": 0.0051048313582497725
       }
     ],
