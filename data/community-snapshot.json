@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:05:02Z",
-  "collectedAt": "2026-12-19T15:05:02Z",
+  "updatedAt": "2026-12-19T15:35:01Z",
+  "collectedAt": "2026-12-19T15:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,7 +10,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-19T15:05:05.384Z",
+      "checkedAt": "2026-12-19T15:35:03.780Z",
       "newPosts": 2,
       "lastRecentAt": "2026-12-19T14:35:05.503Z",
       "lastOlderAt": "2026-12-19T14:35:05.503Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-19T15:05:05.774Z",
+      "checkedAt": "2026-12-19T15:35:04.432Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T14:36:32.532Z",
       "lastOlderAt": "2026-12-19T14:36:32.532Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-19T15:05:06.967Z",
+      "checkedAt": "2026-12-19T15:35:05.585Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T14:37:56.680Z",
       "lastOlderAt": "2026-12-19T14:37:56.680Z",
@@ -50,8 +50,8 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-19T15:30:26Z",
-    "to": "2026-12-19T14:41:49Z",
+    "from": "2026-11-19T15:43:05Z",
+    "to": "2026-12-19T15:23:37Z",
     "posts": 2004
   },
   "windowDays": 30,
@@ -63,6 +63,34 @@
   },
   "posts": [
     {
+      "id": "1yoq548",
+      "title": "It won't go any further from here.",
+      "authorHash": "cf1a223ae70f9962",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yoq548/it_wont_go_any_further_from_here/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-19T15:23:37Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yopuk0",
+      "title": "For someone who wants to play switch 2 exclusive games , is it better to own a ps5 or switch 2?",
+      "authorHash": "ca5c626555ce5a37",
+      "externalUrl": null,
+      "body": "Asking in behalf of someone else planning to only get one of these two but unsure which console to get , They already own the original switch , the games they care about are switch 2 exclusives , but ps5 could offer a more fresh experience (but they admitted don’t care about much about ps5 hit titles) I’m not informed about state of jailbreaks of either console but they said they plan to jailbreak either console , considering the games they care about are switch 2 exclusives , is it smarter to get a switch 2 and wait for future exploits or get a ps5 and hope for means of emulation I have to emphasize, they said if ps5 can’t handle switch 2 fine they wouldn’t want it , considering the state of jailbreaks(which I know nothing about to help them with) what should they do ? My own verdict is that switch 2 would be a safe purchase , but is it with the firmware updates ? Edit : and realistically speaking , do you see switch 1 handling switch 2 exclusives fine on homebrew in long term with limitations on the games without destroying the console ?I highly doubt it based on the specs cause the difference is huge but wanted to be sure of it’s long term state",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yopuk0/for_someone_who_wants_to_play_switch_2_exclusive/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-19T15:10:02Z",
+      "score": 0,
+      "comments": 8,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yop8iw",
       "title": "Sw2 has some potential",
       "authorHash": "857f5aaed1bb47a1",
@@ -71,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 9,
-      "comments": 1,
+      "score": 17,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -243,8 +271,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoj3if/i_ported_rimworld_to_nintendo_switch_colonynx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T08:37:11Z",
-      "score": 11,
-      "comments": 2,
+      "score": 12,
+      "comments": 3,
       "topReplies": [],
       "depth": "body"
     },
@@ -28810,7 +28838,20 @@
       "createdAt": "2026-11-21T19:06:38Z",
       "score": 40,
       "comments": 66,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 12,
+          "body": "It should take one second maybe in your Nvidia control panel shader cashe size is not unlimited should be unlimited"
+        },
+        {
+          "score": 11,
+          "body": "Nah, it's definitely a bug, it's been identified before and closed but looks like it was never fully fixed https://git.magicbean.dev/MagicBeanDev/Longshot/issues/1156"
+        },
+        {
+          "score": 9,
+          "body": "Try launcher 1.2.0 (fixed that NVIDIA pipeline issue)"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -30897,38 +30938,10 @@
       "comments": 10,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1y0caq1",
-      "title": "Mig Cart + Supernag?",
-      "authorHash": "0be8d7cc5aa1154d",
-      "externalUrl": null,
-      "body": "Unfortunately, my Switch has received the Supernag. I have the option of borrowing a MIG cart.Would it be possible to trigger the exploit using a MIG cart, or will the games remain blocked regardless? If so, would changing the Title ID make any difference?I know the console would get banned, but I have a second Switch for playing new games",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0caq1/mig_cart_supernag/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T15:33:44Z",
-      "score": 0,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y0c7ti",
-      "title": "I for some reason think this game could jailbreak the s2",
-      "authorHash": "ed0feb38324413d5",
-      "externalUrl": null,
-      "body": "Idk is it really possible?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0c7ti/i_for_some_reason_think_this_game_could_jailbreak/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T15:30:26Z",
-      "score": 0,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-19T15:05:21Z",
+    "at": "2026-12-19T15:35:13Z",
     "threads": 30,
     "observations": []
   }
