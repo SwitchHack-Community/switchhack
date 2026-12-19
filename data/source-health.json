@@ -205,12 +205,12 @@
       "checkedAt": "2026-12-19T03:56:38.920Z"
     }
   ],
-  "attemptedAt": "2026-12-19T13:02:50Z",
-  "checkedAt": "2026-12-19T13:02:50Z",
+  "attemptedAt": "2026-12-19T13:36:59Z",
+  "checkedAt": "2026-12-19T13:36:59Z",
   "summary": {
     "total": 29,
-    "ok": 23,
-    "blocked": 6,
+    "ok": 22,
+    "blocked": 7,
     "failed": 0
   },
   "sources": [
@@ -224,8 +224,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:43Z",
-      "lastSuccess": "2026-12-19T13:02:43Z",
+      "checkedAt": "2026-12-19T13:36:53Z",
+      "lastSuccess": "2026-12-19T13:36:53Z",
       "staleAfterHours": 2
     },
     {
@@ -238,8 +238,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:44Z",
-      "lastSuccess": "2026-12-19T13:02:44Z",
+      "checkedAt": "2026-12-19T13:36:53Z",
+      "lastSuccess": "2026-12-19T13:36:53Z",
       "staleAfterHours": 48
     },
     {
@@ -252,8 +252,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:44Z",
-      "lastSuccess": "2026-12-19T13:02:44Z",
+      "checkedAt": "2026-12-19T13:36:54Z",
+      "lastSuccess": "2026-12-19T13:36:54Z",
       "staleAfterHours": 2
     },
     {
@@ -266,8 +266,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:45Z",
-      "lastSuccess": "2026-12-19T13:02:45Z",
+      "checkedAt": "2026-12-19T13:36:54Z",
+      "lastSuccess": "2026-12-19T13:36:54Z",
       "staleAfterHours": 2
     },
     {
@@ -280,8 +280,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:46Z",
-      "lastSuccess": "2026-12-19T13:02:46Z",
+      "checkedAt": "2026-12-19T13:36:55Z",
+      "lastSuccess": "2026-12-19T13:36:55Z",
       "staleAfterHours": 48
     },
     {
@@ -294,8 +294,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:46Z",
-      "lastSuccess": "2026-12-19T13:02:46Z",
+      "checkedAt": "2026-12-19T13:36:56Z",
+      "lastSuccess": "2026-12-19T13:36:56Z",
       "staleAfterHours": 12
     },
     {
@@ -308,8 +308,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:47Z",
-      "lastSuccess": "2026-12-19T13:02:47Z",
+      "checkedAt": "2026-12-19T13:36:56Z",
+      "lastSuccess": "2026-12-19T13:36:56Z",
       "staleAfterHours": 6
     },
     {
@@ -322,7 +322,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-19T13:02:47Z",
+      "checkedAt": "2026-12-19T13:36:56Z",
       "lastSuccess": "2026-12-14T16:39:05Z",
       "staleAfterHours": 12
     },
@@ -336,7 +336,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-19T13:02:47Z",
+      "checkedAt": "2026-12-19T13:36:56Z",
       "lastSuccess": "2026-12-14T20:36:45Z",
       "staleAfterHours": 12
     },
@@ -350,8 +350,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:48Z",
-      "lastSuccess": "2026-12-19T13:02:48Z",
+      "checkedAt": "2026-12-19T13:36:57Z",
+      "lastSuccess": "2026-12-19T13:36:57Z",
       "staleAfterHours": 48
     },
     {
@@ -360,11 +360,11 @@
       "name": "GBAtemp Switch 2 forum RSS",
       "url": "https://gbatemp.net/forums/nintendo-switch-2.776/index.rss",
       "cadence": "6 h",
-      "status": 200,
-      "ok": true,
-      "blocked": false,
-      "error": "",
-      "checkedAt": "2026-12-19T13:02:48Z",
+      "status": 403,
+      "ok": false,
+      "blocked": true,
+      "error": "Blocked (HTTP 403) — browser or OAuth needed",
+      "checkedAt": "2026-12-19T13:36:57Z",
       "lastSuccess": "2026-12-19T13:02:48Z",
       "staleAfterHours": 12
     },
@@ -378,8 +378,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:49Z",
-      "lastSuccess": "2026-12-19T13:02:49Z",
+      "checkedAt": "2026-12-19T13:36:58Z",
+      "lastSuccess": "2026-12-19T13:36:58Z",
       "staleAfterHours": 48
     },
     {
@@ -392,8 +392,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:49Z",
-      "lastSuccess": "2026-12-19T13:02:49Z",
+      "checkedAt": "2026-12-19T13:36:58Z",
+      "lastSuccess": "2026-12-19T13:36:58Z",
       "staleAfterHours": 48
     },
     {
@@ -406,8 +406,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:49Z",
-      "lastSuccess": "2026-12-19T13:02:49Z",
+      "checkedAt": "2026-12-19T13:36:58Z",
+      "lastSuccess": "2026-12-19T13:36:58Z",
       "staleAfterHours": 48
     },
     {
@@ -420,8 +420,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:49Z",
-      "lastSuccess": "2026-12-19T13:02:49Z",
+      "checkedAt": "2026-12-19T13:36:58Z",
+      "lastSuccess": "2026-12-19T13:36:58Z",
       "staleAfterHours": 48
     },
     {
@@ -434,8 +434,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:49Z",
-      "lastSuccess": "2026-12-19T13:02:49Z",
+      "checkedAt": "2026-12-19T13:36:58Z",
+      "lastSuccess": "2026-12-19T13:36:58Z",
       "staleAfterHours": 48
     },
     {
@@ -448,8 +448,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:58Z",
+      "lastSuccess": "2026-12-19T13:36:58Z",
       "staleAfterHours": 2
     },
     {
@@ -462,8 +462,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:58Z",
+      "lastSuccess": "2026-12-19T13:36:58Z",
       "staleAfterHours": 2
     },
     {
@@ -476,8 +476,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
+      "lastSuccess": "2026-12-19T13:36:59Z",
       "staleAfterHours": 48
     },
     {
@@ -490,8 +490,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
+      "lastSuccess": "2026-12-19T13:36:59Z",
       "staleAfterHours": 48
     },
     {
@@ -504,7 +504,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
       "lastSuccess": null,
       "staleAfterHours": 12
     },
@@ -518,7 +518,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
       "lastSuccess": null,
       "staleAfterHours": 12
     },
@@ -532,7 +532,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
       "lastSuccess": null,
       "staleAfterHours": 12
     },
@@ -546,7 +546,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
       "lastSuccess": null,
       "staleAfterHours": 12
     },
@@ -560,8 +560,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
+      "lastSuccess": "2026-12-19T13:36:59Z",
       "staleAfterHours": 12
     },
     {
@@ -574,8 +574,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
+      "lastSuccess": "2026-12-19T13:36:59Z",
       "staleAfterHours": 12
     },
     {
@@ -588,8 +588,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
+      "lastSuccess": "2026-12-19T13:36:59Z",
       "staleAfterHours": 12
     },
     {
@@ -602,8 +602,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
+      "lastSuccess": "2026-12-19T13:36:59Z",
       "staleAfterHours": 12
     },
     {
@@ -616,8 +616,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-19T13:02:50Z",
-      "lastSuccess": "2026-12-19T13:02:50Z",
+      "checkedAt": "2026-12-19T13:36:59Z",
+      "lastSuccess": "2026-12-19T13:36:59Z",
       "staleAfterHours": 12
     }
   ]
