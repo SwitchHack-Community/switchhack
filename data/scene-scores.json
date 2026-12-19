@@ -286,10 +286,10 @@
       "attempts": [
         "https://lichii.zortos.me/games/mario-tennis-fever-5504602"
       ],
-      "pc": "playable",
+      "pc": "unknown",
       "console": "yes",
       "conflict": false,
-      "pcSource": "https://lichii.zortos.me/games/mario-tennis-fever-5504602",
+      "pcSource": null,
       "consoleSources": [
         "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md"
       ]
@@ -786,7 +786,7 @@
       "attempts": [
         "https://lichii.zortos.me/games/yoshi-and-the-mysterious-book-5510100"
       ],
-      "pc": "loads",
+      "pc": "ingame",
       "console": "yes",
       "conflict": false,
       "pcSource": "https://lichii.zortos.me/games/yoshi-and-the-mysterious-book-5510100",
@@ -854,20 +854,20 @@
   ],
   "attention": {
     "titles": 39,
-    "reports": 982,
+    "reports": 985,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
       "count": 570,
       "covered": true
     },
-    "coveredTitles": 8,
-    "coveredReports": 732
+    "coveredTitles": 7,
+    "coveredReports": 726
   },
   "bars": [
     {
       "id": "pc",
       "title": "On PC",
-      "points": 40.69767441860465,
+      "points": 40.406976744186046,
       "parts": [
         {
           "id": "setup",
@@ -920,13 +920,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.2558139534883721,
-              "demonstrated": 11,
+              "credit": 0.23255813953488372,
+              "demonstrated": 10,
               "attempted": 43,
               "eligible": true
             }
           ],
-          "points": 15.697674418604652,
+          "points": 15.406976744186046,
           "weight": 25
         },
         {
@@ -1062,6 +1062,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-19T04:30:05Z",
+      "version": 2,
+      "scores": {
+        "pc": 40.406976744186046,
+        "console": 44.75524475524476
+      },
+      "moves": [
+        {
+          "bar": "pc",
+          "part": "play",
+          "id": "breadth",
+          "name": "Mario Tennis Fever · playable → unknown",
+          "kind": "result",
+          "delta": -0.29069767441860467
+        }
+      ]
+    },
     {
       "at": "2026-12-17T21:42:28Z",
       "version": 2,

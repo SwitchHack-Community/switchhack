@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-19T01:18:00Z",
+  "updatedAt": "2026-12-19T04:30:05Z",
   "entries": [
+    {
+      "date": "2026-12-19",
+      "type": "game",
+      "title": "Mario Tennis Fever PC lane is now unknown",
+      "diff": "Lichii lists Unplayable from 8 player reports. Compatibility is still unconfirmed.",
+      "touches": [
+        {
+          "label": "Mario Tennis Fever",
+          "href": "/games/mario-tennis-fever/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-mario-tennis-fever",
+          "name": "Lichii community results",
+          "tier": 2,
+          "kind": "report",
+          "url": "https://lichii.zortos.me/games/mario-tennis-fever-5504602",
+          "observedOn": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "type": "game",
+      "title": "Yoshi and the Mysterious Book reaches gameplay on Lichii",
+      "diff": "Lichii lists Playable from 10 player reports. The median rating is Runs.",
+      "touches": [
+        {
+          "label": "Yoshi and the Mysterious Book",
+          "href": "/games/yoshi-and-the-mysterious-book/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-yoshi-and-the-mysterious-book",
+          "name": "Lichii community results",
+          "tier": 2,
+          "kind": "report",
+          "url": "https://lichii.zortos.me/games/yoshi-and-the-mysterious-book-5510100",
+          "observedOn": "2026-12-19"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "type": "project",
@@ -2411,8 +2455,7 @@
         {
           "slug": "mario-tennis-fever",
           "pcLane": {
-            "state": "playable",
-            "source": "lichii-mario-tennis-fever"
+            "state": "unknown"
           },
           "switchLane": {
             "state": "yes"
@@ -2799,7 +2842,7 @@
         {
           "slug": "yoshi-and-the-mysterious-book",
           "pcLane": {
-            "state": "loads",
+            "state": "ingame",
             "source": "lichii-yoshi-and-the-mysterious-book"
           },
           "switchLane": {
