@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-19T09:14:07Z",
+  "updatedAt": "2026-12-19T09:43:59Z",
   "sourceTimes": {
-    "community": "2026-12-19T09:05:02Z",
+    "community": "2026-12-19T09:35:02Z",
     "gbatemp": "2026-12-19T09:13:34Z",
-    "discords": "2026-12-19T09:13:59Z"
+    "discords": "2026-12-19T09:43:51Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-19T10:00:13Z",
-    "to": "2026-12-19T08:59:37Z"
+    "to": "2026-12-19T09:29:15Z"
   },
   "stats": {
-    "posts": 2004,
+    "posts": 2005,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 336535,
-    "online": 48018
+    "online": 47451
   },
   "lead": {
     "name": "Longshot",
@@ -88,11 +88,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 84,
-      "score": 1933,
-      "comments": 1149,
+      "mentions": 85,
+      "score": 1934,
+      "comments": 1150,
       "firstSeen": "2026-11-19T12:42:31Z",
-      "lastSeen": "2026-12-18T03:17:18Z",
+      "lastSeen": "2026-12-19T09:29:15Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -193,11 +193,11 @@
     {
       "key": "civ",
       "name": "Civ",
-      "mentions": 50,
-      "score": 604,
-      "comments": 835,
+      "mentions": 51,
+      "score": 605,
+      "comments": 836,
       "firstSeen": "2026-11-20T01:27:06Z",
-      "lastSeen": "2026-12-18T12:46:00Z",
+      "lastSeen": "2026-12-19T09:29:15Z",
       "sample": {
         "id": "1y0qogq",
         "title": "Switch 2 Civ 7 MigSwitch Jailbreak",
@@ -1010,6 +1010,53 @@
       ]
     },
     {
+      "slug": "civilization-vii",
+      "name": "Sid Meier's Civilization VII",
+      "signal": "works",
+      "mentions": 11,
+      "works": 4,
+      "issues": 2,
+      "asks": 6,
+      "samples": [
+        {
+          "id": "1yad58b",
+          "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
+          "createdAt": "2026-12-01T19:48:18Z",
+          "score": 23,
+          "verdict": "mixed",
+          "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
+        },
+        {
+          "id": "1y16nf6",
+          "title": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y16nf6/civswitchfskaihen_persistent_chain_repeatedly/",
+          "createdAt": "2026-11-20T15:41:10Z",
+          "score": 9,
+          "verdict": "issues",
+          "quote": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)"
+        },
+        {
+          "id": "1ykgq09",
+          "title": "Guide to Mod Switch 2",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
+          "createdAt": "2026-12-14T07:06:35Z",
+          "score": 7,
+          "verdict": "works",
+          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
+        },
+        {
+          "id": "1y9o6r5",
+          "title": "Did civ 7 and got it working but my micro SD express died on me",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
+          "createdAt": "2026-12-01T00:02:38Z",
+          "score": 2,
+          "verdict": "works",
+          "quote": "Did civ 7 and got it working but my micro SD express died on me"
+        }
+      ]
+    },
+    {
       "slug": "the-legend-of-zelda-breath-of-the-wild",
       "name": "The Legend of Zelda: Breath of the Wild",
       "signal": "works",
@@ -1053,53 +1100,6 @@
           "score": 0,
           "verdict": "works",
           "quote": "So im currently trying to run Zelda BOTW natively on my computer, but i dont have the roms. Does anyone know how I could get them? I didnt choose to do emulation because I have a potato Laptop, that doesnt even have a dedicated GP"
-        }
-      ]
-    },
-    {
-      "slug": "civilization-vii",
-      "name": "Sid Meier's Civilization VII",
-      "signal": "works",
-      "mentions": 10,
-      "works": 4,
-      "issues": 2,
-      "asks": 5,
-      "samples": [
-        {
-          "id": "1yad58b",
-          "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
-          "createdAt": "2026-12-01T19:48:18Z",
-          "score": 23,
-          "verdict": "mixed",
-          "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
-        },
-        {
-          "id": "1y16nf6",
-          "title": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y16nf6/civswitchfskaihen_persistent_chain_repeatedly/",
-          "createdAt": "2026-11-20T15:41:10Z",
-          "score": 9,
-          "verdict": "issues",
-          "quote": "[CivSwitchFS-kaiHEN] Persistent chain repeatedly fails with \"Canary did not flip\" despite 40-60% qualified windows (FW 23.0.1 / Civ7 v1.0.0)"
-        },
-        {
-          "id": "1ykgq09",
-          "title": "Guide to Mod Switch 2",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
-          "createdAt": "2026-12-14T07:06:35Z",
-          "score": 7,
-          "verdict": "works",
-          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
-        },
-        {
-          "id": "1y9o6r5",
-          "title": "Did civ 7 and got it working but my micro SD express died on me",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
-          "createdAt": "2026-12-01T00:02:38Z",
-          "score": 2,
-          "verdict": "works",
-          "quote": "Did civ 7 and got it working but my micro SD express died on me"
         }
       ]
     },
@@ -1828,28 +1828,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-19T09:13:59Z",
+    "updatedAt": "2026-12-19T09:43:51Z",
     "servers": 6,
     "members": 336535,
-    "online": 48018,
+    "online": 47451,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276603,
-        "online": 37968,
-        "change7d": 0.0004231679000021701
+        "members": 276601,
+        "online": 37393,
+        "change7d": 0.0004159342606858937
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19398,
-        "online": 3596,
-        "change7d": 0.00248062015503876
+        "members": 19399,
+        "online": 3636,
+        "change7d": 0.002532299741602067
       },
       {
         "name": "ReSwitched",
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15718,
-        "online": 3327,
+        "online": 3332,
         "change7d": 0.0003182078533698212
       },
       {
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13395,
-        "online": 1717,
+        "online": 1686,
         "change7d": 0.002844950213371266
       },
       {
@@ -1874,9 +1874,9 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5906,
-        "online": 774,
-        "change7d": 0.0016960651289009499
+        "members": 5907,
+        "online": 772,
+        "change7d": 0.0018656716417910447
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1884,7 +1884,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5515,
-        "online": 636,
+        "online": 632,
         "change7d": 0.0054694621695533276
       }
     ],
