@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:16:55Z",
+  "updatedAt": "2026-12-19T02:01:32Z",
   "collectedAt": "2026-12-18T20:05:01Z",
   "subreddits": [
     {
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 923
+      "posts": 921
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-19T01:41:37Z",
+    "from": "2026-11-19T02:38:56Z",
     "to": "2026-12-18T19:09:57Z",
-    "posts": 2003
+    "posts": 2001
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2003,
+    "posts": 2001,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
@@ -30781,46 +30781,6 @@
       "createdAt": "2026-11-19T02:38:56Z",
       "score": 0,
       "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzx41i",
-      "title": "Brotato homebrew port for Switch 2",
-      "authorHash": "7cee9250d98403f4",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzx41i/brotato_homebrew_port_for_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T01:43:03Z",
-      "score": 43,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1xzx300",
-      "title": "[request] pinned faq containing a list of questions that people keep asking",
-      "authorHash": "5dabb959299168c3",
-      "sourceLinks": [
-        "https://gbatemp.net/threads/90dns-dns-server-for-blocking-all-nintendo-servers.516234",
-        "https://gitlab.com/a/90dns",
-        "https://github.com/jackspence7/CivSwitch-SerialBridge",
-        "https://github.com/jollylamblemon/NaviGuard",
-        "https://github.com/xbcyl813/luci-app-switch2-block",
-        "https://github.com/fernando-granco/switch2-ethernet-offline",
-        "https://github.com/byizmysh/SWFence",
-        "https://github.com/Whaaooo42/nxspoof",
-        "https://github.com/s8n/blacklist-tool",
-        "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892"
-      ],
-      "externalUrl": null,
-      "body": "i keep seeing the exact same questions asked over and over and over and over (examples include \"im on firmware blah blah blah what do\" or \"i have supernag what do\" or \"can i use switch 2 edition cart\") starting skeleton, i dont expect to be the post that gets pinned someone can write this alot better but im putting my foot in the door here as a first example but i will however update this regularly with any new information or changes <self note: add guide for updating from alula original save to new alula save <self note: add guide for dumping and running games from the sd-card, i need to look more into it tho> <self note: add info about language changing> ---------------------im on firmware blah blah what do first of all BEFORE ANYTHING ELSE enable 90dns https://gbatemp.net/threads/90dns-dns-server-for-blocking-all-nintendo-servers.516234/ it is recommended you apply these settings MANUALLY rather than after a connection test (also an important thing to note is that the ethernet settings are seperate to your wifi settings please make sure to set it if you ever connect to ethernet as well) make sure to check your isp does not hijack dns requests multiple ways to test are available",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1xzx300/request_pinned_faq_containing_a_list_of_questions/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T01:41:37Z",
-      "score": 52,
-      "comments": 48,
       "topReplies": [],
       "depth": "full"
     }
