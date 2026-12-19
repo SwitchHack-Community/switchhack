@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T09:43:21Z",
-  "collectedAt": "2026-12-19T09:35:02Z",
+  "updatedAt": "2026-12-19T10:13:16Z",
+  "collectedAt": "2026-12-19T10:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 925
+      "posts": 924
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-19T10:00:13Z",
+    "from": "2026-11-19T10:17:11Z",
     "to": "2026-12-19T09:29:15Z",
-    "posts": 2005
+    "posts": 2004
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2005,
+    "posts": 2004,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
@@ -51,11 +51,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T09:29:15Z",
       "score": 1,
-      "comments": 1,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 1,
+          "score": 3,
+          "body": "For what ? Not necessary. It uses WiFi direct to communicate to local SW1. It’s like Bluetooth pairing, no communication over internet."
+        },
+        {
+          "score": 2,
           "body": "Yes, i've done it with Civ-Autoloader."
+        },
+        {
+          "score": 1,
+          "body": "How did you set up the local wireless connection? Isn't it risky to connect the Switch 2 to the internet?"
         }
       ],
       "depth": "full"
@@ -69,8 +77,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yojfey/which_switch_should_i_buy/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T08:59:37Z",
-      "score": 1,
-      "comments": 3,
+      "score": 2,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -30875,20 +30883,6 @@
       "createdAt": "2026-11-19T10:17:11Z",
       "score": 5,
       "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y05p17",
-      "title": "Is there a way to download a Switch 2 game upgrade to an offline Switch 2?",
-      "authorHash": "92c1613ab25de16b",
-      "externalUrl": null,
-      "body": "I have a 23.0.1 switch that’s been offline since 3 weeks ago (have civ, no nag) and intending for jailbreak once jailbreak matures. I have a copy of Zelda TOTK for switch 1, that i want to play on my switch 2, however i know theres a switch 2 upgrade that i need to purchase and download. Issue: i cant go online and download the upgrade on my switch 2 without risking getting nagged or my device updating. Any solution to this? I also have a modded switch 1 OLED. thank you!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y05p17/is_there_a_way_to_download_a_switch_2_game/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T10:00:13Z",
-      "score": 0,
-      "comments": 5,
       "topReplies": [],
       "depth": "full"
     }
