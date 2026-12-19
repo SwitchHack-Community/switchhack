@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-19T20:35:04Z",
-  "collectedAt": "2026-12-19T20:35:04Z",
+  "updatedAt": "2026-12-19T21:05:03Z",
+  "collectedAt": "2026-12-19T21:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-19T20:35:07.652Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-19T21:05:07.040Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-19T20:35:07.652Z",
       "lastOlderAt": "2026-12-19T20:35:07.652Z",
       "lastReconciledAt": "2026-12-19T14:35:05.503Z",
-      "posts": 920
+      "posts": 919
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-19T20:35:22.763Z",
+      "checkedAt": "2026-12-19T21:05:08.455Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T14:36:32.532Z",
       "lastOlderAt": "2026-12-19T14:36:32.532Z",
@@ -37,26 +37,26 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-19T20:35:23.953Z",
+      "fresh": 27,
+      "mode": "week",
+      "pages": 2,
+      "checkedAt": "2026-12-19T21:05:09.649Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-19T19:35:13.547Z",
-      "lastOlderAt": "2026-12-19T14:37:56.680Z",
+      "lastRecentAt": "2026-12-19T21:05:09.649Z",
+      "lastOlderAt": "2026-12-19T21:05:09.649Z",
       "lastReconciledAt": "2026-12-19T14:37:56.680Z",
       "posts": 104
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-19T20:48:37Z",
+    "from": "2026-11-19T21:30:10Z",
     "to": "2026-12-19T20:22:53Z",
-    "posts": 1997
+    "posts": 1996
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1997,
+    "posts": 1996,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 2
@@ -72,11 +72,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T20:22:53Z",
       "score": 1,
-      "comments": 1,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
           "body": "Cuando te conectaste por última vez? Si fue hace poco lo estás. Pero aun tienes la opción de usar el de Minecraft, quitarte el bloqueo cuando hagas el jailbreak, y usar civ 7, que es la opción más popula y sencilla"
+        },
+        {
+          "score": 1,
+          "body": "He said he logged in without any linked account; Bedrop requires having a friend added.😞"
+        },
+        {
+          "score": 1,
+          "body": "When did the connection take place? A user showed that the Switch attempted to connect to Nintendo 200 times in just one minute. If you connected on or after November 11th, you’ve got supernag."
         }
       ],
       "depth": "full"
@@ -2000,7 +2008,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 40,
+      "score": 41,
       "comments": 25,
       "topReplies": [],
       "depth": "body"
@@ -2110,7 +2118,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl3lc2/aliens_vs_predator_2_switch_recomp/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T01:08:43Z",
-      "score": 21,
+      "score": 22,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -2138,7 +2146,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl2w2z/sonic_and_shadow_running_shoes_in_sonic_riders/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T00:34:32Z",
-      "score": 4,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2649,11 +2657,11 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
-      "score": 23,
+      "score": 24,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -2722,7 +2730,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yk9ifo/vitasim_nx_v100_a_port_of_the_sims_1_pc_to_the_nsw/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T00:26:19Z",
-      "score": 26,
+      "score": 28,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -3580,7 +3588,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yj4iz2/port_gow_ascension/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-12T14:03:01Z",
-      "score": 42,
+      "score": 43,
       "comments": 6,
       "topReplies": [],
       "depth": "body"
@@ -4559,7 +4567,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhkg9o/spelunkr_for_switch_v10_free_247_retro_cable_tv/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T14:47:33Z",
-      "score": 37,
+      "score": 38,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -4850,7 +4858,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yh5aqz/mario_tennis_fever_switch_2_running_natively_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T00:25:57Z",
-      "score": 45,
+      "score": 46,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -4993,7 +5001,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
       "score": 8,
-      "comments": 53,
+      "comments": 54,
       "topReplies": [],
       "depth": "full"
     },
@@ -30861,27 +30869,10 @@
       "comments": 17,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y0kf55",
-      "title": "Is there any way to get the exFAT update/functionality on a switch 2 through homebrew methods?",
-      "authorHash": "ee93bb26e70fc58b",
-      "sourceLinks": [
-        "https://github.com/BlafKing/KaiDump"
-      ],
-      "externalUrl": null,
-      "body": "Hello there. I am on firmware 23.0.1, but sadly did not set my switch 2 up for exFAT support before all of the jailbreaking things went down. I believe you need to download an update from nintendo to get the support, but now I cannot connect to their servers without losing access to the jailbreak. Is there a way to get this support through other methods? I could be missing something entirely. kaiHEN does not boot for me when I use an SD card in exFAT mode, but it works in FAT32. As such, creating game backups/files that are larger than ~4GB does not seem possible to me at this point. I did see the OunceCake homebrew app, will that allow you to transfer a game cart backup through FTP straight to your computer? Wanted to try it out, but I would have to wipe my civ 7 save file and redo the whole process over again, if it still has the same 4GB limitation I would rather not go through the process. EDIT: Not 100% related to the topic title, but https://github.com/BlafKing/KaiDump provides a homebrew menu app that can dump game carts over FTP and USB, bypassing the FAT32 SD card >4GB restriction. Just throwing it out there if anyone runs in to the same issue.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0kf55/is_there_any_way_to_get_the_exfat/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T20:48:37Z",
-      "score": 3,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-19T20:35:33Z",
+    "at": "2026-12-19T21:05:14Z",
     "threads": 30,
     "observations": []
   }
