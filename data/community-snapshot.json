@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-19T10:13:16Z",
+  "updatedAt": "2026-12-19T10:56:36Z",
   "collectedAt": "2026-12-19T10:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 924
+      "posts": 921
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 973
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 107
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-19T10:17:11Z",
+    "from": "2026-11-19T12:11:09Z",
     "to": "2026-12-19T09:29:15Z",
-    "posts": 2004
+    "posts": 2001
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2004,
+    "posts": 2001,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
@@ -30843,48 +30843,6 @@
       "comments": 15,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1y06evs",
-      "title": "Should I buy one of the games that's known as of now that helped with the jailbreak?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "I know there's complications with them now, but should I still get one of them in case they can be used in the future somehow? I'm also on the firmware where it wasn't patched.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y06evs/should_i_buy_one_of_the_games_thats_known_as_of/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T10:46:00Z",
-      "score": 0,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y06co4",
-      "title": "japanese switch 2 questions, if anyone manage to hack it with civ7",
-      "authorHash": "3d9851950dc7173a",
-      "externalUrl": null,
-      "body": "i dont have a switch 2 yet but i plan to buy one while i am in japan now since is easier to get a used japanese console that might be at a lower fw . i have also secured a civ 7 for switch 1 in japanese my question is, will all the homebrew menu etc be in english instead? what are the differences if i just use the japanese switch to do the exploit but once i can get homebrew install, those homebrew technically will be in english right? is just only the UI in the main switch menu is in japanese correct? correct me if i am wrong in this case for those who manage to do it without any language changes?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y06co4/japanese_switch_2_questions_if_anyone_manage_to/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T10:42:13Z",
-      "score": 2,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y05yjs",
-      "title": "What would be required to have something as we have on Switch 1?",
-      "authorHash": "8ae32b82fffe0409",
-      "externalUrl": null,
-      "body": "I mean having a completely offline Emunand safe of getting banned and keeping the Sysnand clean to play online. Also being able to remain in that situation even if new official updates get released. Is Kernel good enough, or having bootloader access is mandatory?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y05yjs/what_would_be_required_to_have_something_as_we/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T10:17:11Z",
-      "score": 5,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
