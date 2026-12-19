@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T16:05:03Z",
-  "collectedAt": "2026-12-19T16:05:03Z",
+  "updatedAt": "2026-12-19T16:35:01Z",
+  "collectedAt": "2026-12-19T16:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-19T16:05:06.181Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-19T16:35:04.083Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-19T14:35:05.503Z",
       "lastOlderAt": "2026-12-19T14:35:05.503Z",
       "lastReconciledAt": "2026-12-19T14:35:05.503Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-19T16:05:06.840Z",
+      "checkedAt": "2026-12-19T16:35:04.734Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T14:36:32.532Z",
       "lastOlderAt": "2026-12-19T14:36:32.532Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-19T16:05:08.036Z",
+      "checkedAt": "2026-12-19T16:35:05.888Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T14:37:56.680Z",
       "lastOlderAt": "2026-12-19T14:37:56.680Z",
@@ -50,18 +50,56 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-19T16:11:03Z",
-    "to": "2026-12-19T15:23:37Z",
+    "from": "2026-11-19T16:37:02Z",
+    "to": "2026-12-19T16:16:41Z",
     "posts": 2000
   },
   "windowDays": 30,
   "summary": {
     "posts": 2000,
     "gamesTracked": 40,
-    "gamingWorks": 20,
+    "gamingWorks": 21,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1yorbh5",
+      "title": "I have a Switch 22.5.0 - What should I do and what shouldn't I do?",
+      "authorHash": "2c587c6e75b2e396",
+      "externalUrl": null,
+      "body": "Good evening, guys! I know this may be a common topic but since there has been a lot of comments, I am confused. So my apologies in advance and thank you very much for your help. :) I have Switch 2 with FW 22.5.0. I updated it about two or three months before now (I am not sure when, but it was way before all the entry points started to appear), so it's not the firmware the S2 came with. I don't have the exFAT driver update. Once everything started happening, I removed every network, disabled WiFi and put the S2 in plane mod almost without using it. So these are my questions based on the premised before: - I have read that people recommend FW23.0.1. Why is that? - Should I find a way to update? - Should I get a copy of Civ7 from Switch 1 and a Pico and do all the steps or should I wait or something because it may not be the most optimal way? (Because of the FW23.0.1) - Has something change or procedures got deprecated or something? I think that may be everything, so thank you very much and hope everyone has a nice holidays! :)",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yorbh5/i_have_a_switch_2250_what_should_i_do_and_what/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-19T16:16:41Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "23.0.1 is desirable because just about everything right now is only designed for that firmware. It's not that lower firmware is impossible to hack, just that it's requires an implementation for that specific firmware. Keep in mind that all methods have the risk of bricking your console. I would recommend waiting for a while until people make a safer version. If you can find a copy of civ7 for a decent price it would be a good idea to pick it up, but there's also a chance other more accessible en"
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1yor9dt",
+      "title": "Experience with installing KaiHEN using Civ-Autoloader",
+      "authorHash": "a3ab3c385dd638ae",
+      "sourceLinks": [
+        "https://github.com/SeanHeuc/Civ-Autoloader",
+        "https://github.com/SeanHeuc/kaihen",
+        "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892"
+      ],
+      "externalUrl": null,
+      "body": "Hey guys, just wanted to share my experience running the civ7 exploit and loading kaiHEN in a little more detailed way. Switch 2 on firmware 23.0.1 but without the exFAT driver activated Modded v1 Switch 1 running Athmosphere official Nintendo SanDisk MicroSD EXPRESS Card with 256gb Civilization 7 Cartridge (v1.0) I kept my Console completely offline (Airplanemode + deleted all Wifis) as soon as i read the first exploit reports. I formatted my SD-Card in FAT32 using Rufus, as i didn't have the exFAT driver enabled on my switch 2. I used the Civ-Autoloader by Sean-Heuc ( https://github.com/SeanHeuc/Civ-Autoloader ), Version1.7.0 beta, with his linked custom fork of kaiHEN ( https://github.com/SeanHeuc/kaihen ), Version 20261219.1. I chose the switch 1 route for installing the save-file. My plan was to run kaiHEN, use the exFAT installer by JmpCallPoo ( https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/ ) to install the driver locally and offline, to then use my sd-Card in exFAT. I put the kaiHEN files on my sd-card plus the files needed for the offline exFAT driver install from sd: nx2-exfat-installer.nro unpacked switch 1 firmware-folder, 23.0.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yor9dt/experience_with_installing_kaihen_using/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-19T16:13:59Z",
+      "score": 4,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yoq548",
       "title": "It won't go any further from here.",
@@ -71,8 +109,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yoq548/it_wont_go_any_further_from_here/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T15:23:37Z",
-      "score": 1,
-      "comments": 3,
+      "score": 0,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -271,7 +309,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoj3if/i_ported_rimworld_to_nintendo_switch_colonynx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T08:37:11Z",
-      "score": 14,
+      "score": 15,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -30851,38 +30889,10 @@
       "comments": 23,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y0dttm",
-      "title": "Script seedsow error Port 8080",
-      "authorHash": "75f406c061e742da",
-      "externalUrl": null,
-      "body": "When I try to run the script, I get an error regarding port 8080. I’ve tested it on several PCs. I have the save file. If I ping my console from the PC, there is a connection (they are on the same network).",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0dttm/script_seedsow_error_port_8080/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T16:32:36Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y0d9dz",
-      "title": "Random info that might be useful",
-      "authorHash": "7e58e1792f5645d8",
-      "externalUrl": null,
-      "body": "(I saw it on youtube, didnt try it since i dont have smilebasic or civ7) If you use 90dns or a local alternative, then you can click update -> start software on civ7 or smilebasic you can do the jailbreak. (Anyone tried it please write it down this post)",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0d9dz/random_info_that_might_be_useful/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T16:11:03Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-19T16:05:08Z",
+    "at": "2026-12-19T16:35:08Z",
     "threads": 30,
     "observations": []
   }
