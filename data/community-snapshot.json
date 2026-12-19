@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:17:07Z",
+  "updatedAt": "2026-12-19T13:01:44Z",
   "collectedAt": "2026-12-19T10:05:05Z",
   "subreddits": [
     {
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 921
+      "posts": 918
     },
     {
       "name": "SwitchPirates2",
@@ -24,18 +24,18 @@
       "depth": "body",
       "transport": "none",
       "fresh": 0,
-      "posts": 106
+      "posts": 105
     }
   ],
   "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-19T12:35:05Z",
+    "from": "2026-11-19T13:02:00Z",
     "to": "2026-12-19T09:29:15Z",
-    "posts": 2000
+    "posts": 1996
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2000,
+    "posts": 1996,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
@@ -30773,62 +30773,6 @@
       "comments": 21,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y08r67",
-      "title": "Simple SD card",
-      "authorHash": "ca5b12a2f60f749b",
-      "externalUrl": null,
-      "body": "Hi guys. I’m on firmware 23.0.1 and I don’t have an SD Express card—just a regular microSD. I wanted to ask: is it still safe to use the trick for activating the SD slot? Or will the system update to the latest firmware? Is there any other way to use a standard SD card for Kaihen?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y08r67/simple_sd_card/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T13:00:08Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y08m5b",
-      "title": "Switch 2 on 23.0.0, no nag / supernag — what would you recommend?",
-      "authorHash": "60e73ae3f9d0087c",
-      "externalUrl": null,
-      "body": "Hi! I have a Switch 2 on firmware 23.0.0, currently kept offline with no forced-update block (supernag). Right now, I only have the console—no games or demos set up for any exploits. I’d like to use kaiHEN, but I’m unsure what to do next. Should I stay on 23.0.0 and wait for further developments, pick up a physical copy of Civilization VII now, or look into updating offline to 23.0.1? What would you do in my situation? I’d like to avoid spending money on something I can’t use, but I also don’t want to miss an opportunity. Thanks!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y08m5b/switch_2_on_2300_no_nag_supernag_what_would_you/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T12:52:44Z",
-      "score": 3,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y08ez4",
-      "title": "Release: kaiHEN HB Menu mouse support",
-      "authorHash": "ebf0acd6c864ba63",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y08ez4/release_kaihen_hb_menu_mouse_support/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-19T12:42:31Z",
-      "score": 69,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y08a3z",
-      "title": "GMCA, a controller-first Plex/Jellyfin/Emby/Stremio client, now runs natively on the Switch 2 (beta)",
-      "authorHash": "6fa17751d22bafe4",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y08a3z/gmca_a_controllerfirst_plexjellyfinembystremio/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-19T12:35:05Z",
-      "score": 27,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
