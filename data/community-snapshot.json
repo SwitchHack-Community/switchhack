@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T14:43:19Z",
-  "collectedAt": "2026-12-19T14:35:02Z",
+  "updatedAt": "2026-12-19T15:13:22Z",
+  "collectedAt": "2026-12-19T15:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 923
+      "posts": 925
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,58 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-19T15:30:26Z",
-    "to": "2026-12-19T14:29:43Z",
-    "posts": 2002
+    "to": "2026-12-19T14:41:49Z",
+    "posts": 2004
   },
   "windowDays": 30,
   "summary": {
-    "posts": 2002,
+    "posts": 2004,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 2
   },
   "posts": [
+    {
+      "id": "1yop8iw",
+      "title": "Sw2 has some potential",
+      "authorHash": "857f5aaed1bb47a1",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-19T14:41:49Z",
+      "score": 9,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yop6dz",
+      "title": "ZELDA OCARINA OF TIME EN SWITCH 1?",
+      "authorHash": "49f50b3f57978da6",
+      "externalUrl": null,
+      "body": "Probé el proyecto y va bien entre 15 a 20fps sin overclock ya con overclock mejora bastante el rendimiento, salió hace 2 días así que veamos como avanza el proyecto más adelante pero es grandioso que la switch 1 lo pueda correr",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yop6dz/zelda_ocarina_of_time_en_switch_1/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-19T14:39:04Z",
+      "score": 17,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "what a time to be alive"
+        },
+        {
+          "score": 1,
+          "body": "Welches Projekt ist das? Ist es auf GitHub?"
+        },
+        {
+          "score": 1,
+          "body": "This gives me hope for Metroid Ravenous being playable on Switch 1"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yooz3z",
       "title": "Ok the BedROP thing…….. but the stupidest shit I have said….. does it support 23.5.0",
@@ -50,8 +91,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yooz3z/ok_the_bedrop_thing_but_the_stupidest_shit_i_have/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:29:43Z",
-      "score": 1,
-      "comments": 0,
+      "score": 2,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -181,7 +222,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoj3if/i_ported_rimworld_to_nintendo_switch_colonynx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T08:37:11Z",
-      "score": 7,
+      "score": 11,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -3470,16 +3511,16 @@
       "comments": 26,
       "topReplies": [
         {
-          "score": 1,
-          "body": "So it's not version 1.1? "
+          "score": 2,
+          "body": "Only way to get day 1 patch is from another switch 2 on the same firmware."
         },
         {
-          "score": 1,
-          "body": "Correct it’s version 1.0.0 https://preview.redd.it/f1ytgp8pf17i1.jpeg?width=4284&format=pjpg&auto=webp&s=0ba8920aade21ba52c3bb9b10c5dd9b160d5b9a4"
+          "score": 2,
+          "body": "There is local update tool https://github.com/AlexTech01/local-update-tool One of its use cases is Transferring (and playing) newer game updates that would normally require a firmware update This makes 23.5.0 and 23.6.0 game updates possible without issues. 24+ most likely won't work because Nintendo will change firmware keys then"
         },
         {
-          "score": 1,
-          "body": "You need to find another switch 2 on 23.0.1 that has 1.10 so you can match version. But why? 1.0.0 games is fine"
+          "score": 2,
+          "body": "bruh, just use the local update tool, it will bypass the update message when using matching version and auto downgrade the update to your firmware version. need 1 legit switch 2 on latest firmware to do that !"
         }
       ],
       "depth": "full"
@@ -8070,16 +8111,16 @@
       "comments": 26,
       "topReplies": [
         {
+          "score": 9,
+          "body": "The texture packs you’re referring to are AI slop lol. Why is there so much hostility towards dumping the switch 2 versions of these games? Every time I see these games requested people are always saying to play the S1 version when the S2 version has better textures, Zelda notes etc."
+        },
+        {
           "score": 8,
           "body": "TOTK surfaced just a couple days ago on a popular switch/switch 2 rom site and BOTW was reportedly \"following soon\"."
         },
         {
-          "score": 5,
-          "body": "i kinda wondered about this too, if savage wind can use the switch 2 edition dump if that dump has better quality graphics than the switch 1 dump"
-        },
-        {
-          "score": 3,
-          "body": "What are the advantages? There's already a high-resolution mod with high-quality textures, much better than those used on the Switch 2, better draw distance, better shadow quality, and better anti-aliasing."
+          "score": 7,
+          "body": "it's not on Rutracker. TOTK is, but not BOTW."
         }
       ],
       "depth": "full"
@@ -9020,16 +9061,16 @@
       "comments": 69,
       "topReplies": [
         {
-          "score": 6,
+          "score": 5,
           "body": "nice, is it compatible with recomp launcher?"
         },
         {
-          "score": 5,
-          "body": "Oh dam xenoblade 2 runs way better than the switch 1 recomp way less visual bugs"
+          "score": 4,
+          "body": "yey we have 2 now XCDE NS2if someone want to try another version to compare Optimization https://github.com/Duck912/xcde-ns2-recomp"
         },
         {
           "score": 4,
-          "body": "yey we have 2 now XCDE NS2 if someone want to try another version to compare Optimization [https://github.com/Duck912/xcde-ns2-recomp](https://github.com/Duck912/xcde-ns2-recomp)"
+          "body": "Oh dam xenoblade 2 runs way better than the switch 1 recomp way less visual bugs"
         }
       ],
       "depth": "full"
@@ -17219,8 +17260,8 @@
       "comments": 59,
       "topReplies": [
         {
-          "score": 10,
-          "body": "I personally use a v2, haven't had any issues. Here's also a full guide using a mig: [https://www.youtube.com/watch?v=mvWghFgfURk](https://www.youtube.com/watch?v=mvWghFgfURk)"
+          "score": 11,
+          "body": "I personally use a v2, haven't had any issues. Here's also a full guide using a mig: https://www.youtube.com/watch?v=mvWghFgfURk"
         },
         {
           "score": 5,
@@ -17228,7 +17269,7 @@
         },
         {
           "score": 3,
-          "body": "I have the same problem and I've tried many times mig used https://preview.redd.it/qn1b5znnnl4i1.jpeg?width=1280&format=pjpg&auto=webp&s=95164a31e111dbf8a612ae066e85077c1a420dc5 "
+          "body": "Ohh wait, the CivSwitch works for me. What doesn’t work is to get KaiHEN to run as the CivSwitch FS is a race exploit and I feel that the MIG doesn’t create the same conditions than the original cartridge…"
         }
       ],
       "depth": "full"

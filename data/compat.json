@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:43:41Z",
+  "updatedAt": "2026-12-19T15:13:42Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -9,7 +9,7 @@
       "tier": 0,
       "status": 200,
       "rows": 56,
-      "verifiedAt": "2026-12-19T14:43:41Z"
+      "verifiedAt": "2026-12-19T15:13:42Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -19,7 +19,7 @@
       "tier": 0,
       "status": 200,
       "rows": 9,
-      "verifiedAt": "2026-12-19T14:43:41Z"
+      "verifiedAt": "2026-12-19T15:13:42Z"
     },
     {
       "id": "kanso",
@@ -28,19 +28,19 @@
       "repo": "https://github.com/v0lumehi/kanso",
       "tier": 0,
       "status": 200,
-      "rows": 28,
-      "verifiedAt": "2026-12-19T14:43:41Z"
+      "rows": 29,
+      "verifiedAt": "2026-12-19T15:13:42Z"
     }
   ],
   "counts": {
-    "rows": 93,
+    "rows": 94,
     "bySource": {
       "n-launcher": 56,
       "nx2-over-civ7": 9,
-      "kanso": 28
+      "kanso": 29
     },
     "matched": 0,
-    "yes": 88,
+    "yes": 89,
     "partly": 0,
     "no": 5
   },
@@ -700,7 +700,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -710,7 +710,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -720,7 +720,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "Vulkan title. Its videos use the Switch 2 hardware video decoder.",
       "state": "yes",
       "source": "kanso"
@@ -730,7 +730,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -740,7 +740,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -750,7 +750,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -760,7 +760,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -770,7 +770,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "30–60 fps (49 fps gameplay at 1080p).",
       "state": "yes",
       "source": "kanso"
@@ -780,7 +780,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "53–60 fps gameplay (Paris docks).",
       "state": "yes",
       "source": "kanso"
@@ -790,7 +790,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -800,7 +800,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -810,7 +810,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -820,7 +820,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -830,7 +830,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -840,7 +840,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "OpenGL/EGL title (via libouncevk-gl.so.1). 60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -850,7 +850,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -860,7 +860,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -870,7 +870,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "60 fps gameplay (43–44 fps during 1080p video playback).",
       "state": "yes",
       "source": "kanso"
@@ -880,7 +880,7 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
       "source": "kanso"
@@ -890,8 +890,18 @@
       "lane": "switch1",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "30 fps.",
+      "state": "yes",
+      "source": "kanso"
+    },
+    {
+      "title": "Mario Kart 8 Deluxe",
+      "lane": "switch1",
+      "format": "",
+      "status": "Playable",
+      "version": "0.2.33",
+      "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
     },
@@ -900,7 +910,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -910,7 +920,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -920,7 +930,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -930,7 +940,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "",
       "state": "yes",
       "source": "kanso"
@@ -940,7 +950,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -950,7 +960,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -960,7 +970,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
       "source": "kanso"
@@ -970,7 +980,7 @@
       "lane": "switch2",
       "format": "",
       "status": "Playable",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "notes": "",
       "state": "yes",
       "source": "kanso"
