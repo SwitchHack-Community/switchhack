@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T14:13:19Z",
-  "collectedAt": "2026-12-20T14:05:02Z",
+  "updatedAt": "2026-12-20T14:43:21Z",
+  "collectedAt": "2026-12-20T14:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 893
+      "posts": 895
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,54 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-20T15:29:57Z",
-    "to": "2026-12-20T12:50:10Z",
-    "posts": 1966
+    "to": "2026-12-20T14:32:27Z",
+    "posts": 1968
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1966,
+    "posts": 1968,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypg364",
+      "title": "Successfully installed bedROP using Linux",
+      "authorHash": "18005680bb5e54f6",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg364/successfully_installed_bedrop_using_linux/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T14:32:27Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ypg1o0",
+      "title": "Thinking of bowing out and just updating",
+      "authorHash": "59f5a216ed3111b2",
+      "externalUrl": null,
+      "body": "I'm seriously considering updating my Switch 2 to the latest firmware. I'm currently on 23.0.1 and have BedROP loaded, but I still haven't decided whether to run KaiHen. My main concern is the risk of bricking the console every time I run it, since that basically means taking another risk of bricking it every time I turn the console back on. I've had a modded Switch 1 running Atmosphère for over 4 years now, and lately I've accumulated so many games that I barely end up playing anything. With my Switch 2, I feel like I'm genuinely wasting the console by just leaving it sitting there, waiting for something to happen. It's not that I'm impatient, but I can easily see myself ending up in the same situation as with my first Switch. I'm actually selling my copy of Minecraft, and if I manage to find a buyer, I'll update the console lol. Hopefully I won't regret it later!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T14:30:33Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "As always, the question is what you want to play if you update."
+        },
+        {
+          "score": 1,
+          "body": "you could just leave your switch sleeping? it depends on what you use it for, if you wanna emulate or play retro games or load backups (that you legally own btw) ask yourself if youre good with it and thats it, its all up to you want to do. Me personally im just gonna wait and see if ravenous does or does not need a newer update than 23.0.1 and then ill take a plunge at jailbreaking it"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ype2l7",
       "title": "Switch store",
@@ -50,8 +87,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ype2l7/switch_store/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T12:50:10Z",
-      "score": 1,
-      "comments": 3,
+      "score": 0,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
