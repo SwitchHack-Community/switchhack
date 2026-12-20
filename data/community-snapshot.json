@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T00:05:01Z",
-  "collectedAt": "2026-12-20T00:05:01Z",
+  "updatedAt": "2026-12-20T00:35:01Z",
+  "collectedAt": "2026-12-20T00:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,7 +10,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T00:05:04.184Z",
+      "checkedAt": "2026-12-20T00:35:04.387Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T22:35:09.502Z",
       "lastOlderAt": "2026-12-19T20:35:07.652Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T00:05:04.837Z",
+      "checkedAt": "2026-12-20T00:35:05.027Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T14:36:32.532Z",
       "lastOlderAt": "2026-12-19T14:36:32.532Z",
@@ -40,23 +40,23 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T00:05:05.799Z",
+      "checkedAt": "2026-12-20T00:35:06.172Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T23:35:11.483Z",
       "lastOlderAt": "2026-12-19T21:05:09.649Z",
       "lastReconciledAt": "2026-12-19T14:37:56.680Z",
-      "posts": 102
+      "posts": 101
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-20T00:17:17Z",
+    "from": "2026-11-20T01:27:06Z",
     "to": "2026-12-19T22:24:43Z",
-    "posts": 1985
+    "posts": 1984
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1985,
+    "posts": 1984,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 4,
-      "comments": 3,
+      "score": 7,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -30695,27 +30695,10 @@
       "comments": 127,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y0p7m9",
-      "title": "UMVC3 Switch port public test release",
-      "authorHash": "a18c6ad0911c8817",
-      "sourceLinks": [
-        "https://github.com/banid0y/umvc3-switch"
-      ],
-      "externalUrl": null,
-      "body": "This is a test release as in: I did not have anyone that I knew that could test the installer I made for the game, I did test it on my pc and it worked, so I need more people testing it to make sure it works 100%. The installer doesn't ship the game: it builds a Switch-ready copy from the one you already own. It reads your Steam installation, checks that it is the supported version, converts the parts that are PC-specific (the protected executable and the graphics shaders) into a form the Switch can use, and copies the result, along with the port itself, into two folders ready to drop on the SD card. Your original game files are only read, never changed. You can dowload the installer here: https://github.com/banid0y/umvc3-switch The repo has a detailed tutorial over the installation, it's actually quite simple, it just takes a little long to transfer everything to the switch. Ps.: I wasn't able to test all the characters (tested most of them) from the CE patch, so if you run into trouble with a specific character hit me up on this post so I can try and fix it. Ps2.: Local multiplayer works even with horizontal joycons (not the best experience ever, but can be fun).",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y0p7m9/umvc3_switch_port_public_test_release/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-20T00:17:17Z",
-      "score": 32,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "body"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T00:05:06Z",
+    "at": "2026-12-20T00:35:06Z",
     "threads": 30,
     "observations": []
   }
