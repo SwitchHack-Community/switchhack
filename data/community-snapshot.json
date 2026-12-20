@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-20T18:35:03Z",
-  "collectedAt": "2026-12-20T18:35:03Z",
+  "updatedAt": "2026-12-20T19:05:01Z",
+  "collectedAt": "2026-12-20T19:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-20T18:35:06.534Z",
-      "newPosts": 1,
+      "fresh": 27,
+      "mode": "latest",
+      "pages": 2,
+      "checkedAt": "2026-12-20T19:05:04.985Z",
+      "newPosts": 3,
       "lastRecentAt": "2026-12-20T18:35:06.534Z",
       "lastOlderAt": "2026-12-20T14:05:05.099Z",
       "lastReconciledAt": "2026-12-20T02:05:03.334Z",
-      "posts": 891
+      "posts": 893
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T18:35:13.116Z",
+      "checkedAt": "2026-12-20T19:05:08.111Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T02:06:25.524Z",
       "lastOlderAt": "2026-12-20T02:06:25.524Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T18:35:14.563Z",
+      "checkedAt": "2026-12-20T19:05:09.547Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T08:35:06.428Z",
       "lastOlderAt": "2026-12-20T08:35:06.428Z",
@@ -50,18 +50,68 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-20T18:42:28Z",
-    "to": "2026-12-20T18:10:13Z",
-    "posts": 1963
+    "from": "2026-11-20T19:06:00Z",
+    "to": "2026-12-20T18:56:16Z",
+    "posts": 1965
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1963,
+    "posts": 1965,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypm33o",
+      "title": "Transferring Exploit from SB4 to Seedsow Lullaby",
+      "authorHash": "a3c1a4eb4eed9e54",
+      "externalUrl": null,
+      "body": "Hi all! I’ve been modding systems for well over 10 years and it’s great to see some action for the Switch 2. I downloaded smilebasic when the exploit was announced and took my console offline. I’ve since used ns2jb to exploit smilebasic to gain access to the FS and use kaiHEN. BUT! It takes ages to trigger the exploit. Sometimes up to 20 times before a successful run. I saw some people on here saying that they were able to switch their entry point to the seedsow lullaby demo (which i also downloaded) after initially using SB4. I assume this is to make triggering the exploit much easier just like Civ7. Can someone explain this process to me? I’m getting sick of sitting at my computer and watching SB4 fail almost every time.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm33o/transferring_exploit_from_sb4_to_seedsow_lullaby/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T18:56:16Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "I believe a switch 2 version of jksv exists? I think you can use that to install it just like you can on switch 1."
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1ypm001",
+      "title": "BRICK_RISKS.md",
+      "authorHash": "286f20bc3d488838",
+      "externalUrl": null,
+      "body": "A collective hysteria has developed regarding the idea that the code bricks consoles. While there is a potential risk, it is very low—especially if the warnings are heeded properly. Just let the exploit do its job and observe the results. Good luck! STATE IS UNSAFE Hard reboot now, hold the power button for 15 seconds.STATE IS SAFE TO RESTART means no dirty cache entry remains. No known hazard forces the hard reboot before shutting down, but the hard reboot stays the lowest-risk exit, and the next run needs it anyway for a fresh heap.STATE IS UNKNOWN, a crash, or anything else: assume the worst and hard reboot.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T18:52:45Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yplqmr",
+      "title": "[Release] kaiDockPerf 3.3.1 — ZaarourZ’s fork of skyerday’s original project, with a graphical NRO, UltraHand overlay and optional clock control",
+      "authorHash": "2abfa41c8514bcac",
+      "sourceLinks": [
+        "https://github.com/zaarourz321/kaiDockPerf"
+      ],
+      "externalUrl": "https://github.com/zaarourz321/kaiDockPerf",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T18:41:32Z",
+      "score": 2,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ypl0en",
       "title": "I keep getting ''STATE IS SAFE TO RESTART'' instead of ''ggs! you bedrop'd your switch 2'' when doing the bedropFS kaihen hack",
@@ -75,7 +125,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:10:13Z",
       "score": 1,
-      "comments": 7,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -88,20 +138,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 32,
-      "comments": 9,
+      "score": 40,
+      "comments": 10,
       "topReplies": [
         {
-          "score": 4,
+          "score": 5,
           "body": "Be careful, I heard bad things happened to a guy who found a cartridge like that called Inscryption"
         },
         {
-          "score": 3,
+          "score": 4,
           "body": "Did you buy it from a guy named Ben?"
         },
         {
-          "score": 2,
-          "body": "Thanks, it should work on S1 if it can run the vanilla S2 OOT"
+          "score": 3,
+          "body": "For Switch 1 too? Unbelievable...!"
         }
       ],
       "depth": "full"
@@ -115,8 +165,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypglwu/jouons_à_la_3ds/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:57:16Z",
-      "score": 38,
-      "comments": 17,
+      "score": 42,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -143,11 +193,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
-      "score": 5,
-      "comments": 18,
+      "score": 4,
+      "comments": 19,
       "topReplies": [
         {
-          "score": 9,
+          "score": 11,
           "body": "Bro- you can play both of those without the update"
         },
         {
@@ -212,7 +262,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypc92v/switch_2_kaihen_port_of_switchdiscordactivity/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T10:58:17Z",
-      "score": 18,
+      "score": 19,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -226,7 +276,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 44,
+      "score": 46,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -464,7 +514,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T15:10:02Z",
       "score": 0,
-      "comments": 20,
+      "comments": 22,
       "topReplies": [],
       "depth": "full"
     },
@@ -477,7 +527,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 205,
+      "score": 206,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -533,7 +583,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T13:52:47Z",
       "score": 3,
-      "comments": 14,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -1066,7 +1116,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T15:08:36Z",
       "score": 2,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -30424,24 +30474,10 @@
       "comments": 64,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1bb73",
-      "title": "Did I waste my money? BotW Switch 2 physical cartridge on an offline console (FW 23.0.1)",
-      "authorHash": "1fd31ca336e7082f",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1bb73/did_i_waste_my_money_botw_switch_2_physical/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T18:42:28Z",
-      "score": 8,
-      "comments": 26,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T18:35:25Z",
+    "at": "2026-12-20T19:05:16Z",
     "threads": 30,
     "observations": []
   }
