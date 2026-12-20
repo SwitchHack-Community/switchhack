@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T17:05:01Z",
-  "collectedAt": "2026-12-20T17:05:01Z",
+  "updatedAt": "2026-12-20T17:35:01Z",
+  "collectedAt": "2026-12-20T17:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T17:05:04.159Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-20T17:35:04.391Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-20T16:05:06.301Z",
       "lastOlderAt": "2026-12-20T14:05:05.099Z",
       "lastReconciledAt": "2026-12-20T02:05:03.334Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T17:05:05.854Z",
+      "checkedAt": "2026-12-20T17:35:05.035Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T02:06:25.524Z",
       "lastOlderAt": "2026-12-20T02:06:25.524Z",
@@ -40,28 +40,47 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T17:05:07.534Z",
+      "checkedAt": "2026-12-20T17:35:05.937Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T08:35:06.428Z",
       "lastOlderAt": "2026-12-20T08:35:06.428Z",
       "lastReconciledAt": "2026-12-20T02:07:46.427Z",
-      "posts": 100
+      "posts": 99
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-20T17:08:23Z",
-    "to": "2026-12-20T14:57:16Z",
-    "posts": 1966
+    "from": "2026-11-20T17:38:09Z",
+    "to": "2026-12-20T17:10:18Z",
+    "posts": 1965
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1966,
+    "posts": 1965,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypjmqx",
+      "title": "Project Termina for OOT",
+      "authorHash": "e4ed6c9e78dbdafd",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T17:10:18Z",
+      "score": 13,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "For Switch 1 too? Unbelievable...!"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ypglwu",
       "title": "Jouons à la 3ds !",
@@ -71,8 +90,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypglwu/jouons_à_la_3ds/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:57:16Z",
-      "score": 15,
-      "comments": 10,
+      "score": 22,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,8 +104,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg364/successfully_installed_bedrop_using_linux/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:32:27Z",
-      "score": 7,
-      "comments": 0,
+      "score": 8,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -30436,41 +30455,10 @@
       "comments": 8,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y19dds",
-      "title": "Super Stardust Delta (PS Vita) ported to the Nintendo Switch",
-      "authorHash": "bbb001d6df306b70",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y19dds/super_stardust_delta_ps_vita_ported_to_the/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-20T17:27:28Z",
-      "score": 3,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y18vzf",
-      "title": "Does the MicroSD Card have to be dedicated for KaiHEN?",
-      "authorHash": "0140957d015175ca",
-      "sourceLinks": [
-        "https://gitlab.com/rushinz/seedsow-semi-untethered"
-      ],
-      "externalUrl": null,
-      "body": "I intended to follow this guide for setting up KaiHEN, but just have a question whether the microsd express card have to be dedicated for the kaihen installation or can I have keep my other games there that I have installed beforehand?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y18vzf/does_the_microsd_card_have_to_be_dedicated_for/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T17:08:23Z",
-      "score": 4,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T17:05:12Z",
+    "at": "2026-12-20T17:35:08Z",
     "threads": 30,
     "observations": []
   }
