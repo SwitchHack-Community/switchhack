@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-20T20:05:02Z",
-  "collectedAt": "2026-12-20T20:05:02Z",
+  "updatedAt": "2026-12-20T20:35:01Z",
+  "collectedAt": "2026-12-20T20:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-20T20:05:04.944Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-20T18:35:06.534Z",
-      "lastOlderAt": "2026-12-20T14:05:05.099Z",
+      "fresh": 152,
+      "mode": "week",
+      "pages": 7,
+      "checkedAt": "2026-12-20T20:35:04.066Z",
+      "newPosts": 1,
+      "lastRecentAt": "2026-12-20T20:35:04.066Z",
+      "lastOlderAt": "2026-12-20T20:35:04.066Z",
       "lastReconciledAt": "2026-12-20T02:05:03.334Z",
-      "posts": 890
+      "posts": 891
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T20:05:05.881Z",
+      "checkedAt": "2026-12-20T20:35:18.984Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T02:06:25.524Z",
       "lastOlderAt": "2026-12-20T02:06:25.524Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T20:05:06.813Z",
+      "checkedAt": "2026-12-20T20:35:20.125Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T08:35:06.428Z",
       "lastOlderAt": "2026-12-20T08:35:06.428Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-20T21:20:15Z",
-    "to": "2026-12-20T18:56:16Z",
-    "posts": 1962
+    "to": "2026-12-20T20:07:37Z",
+    "posts": 1963
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1962,
+    "posts": 1963,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypnrww",
+      "title": "what should i do if i have bedROP and i want to install kaihen?",
+      "authorHash": "18005680bb5e54f6",
+      "externalUrl": null,
+      "body": "those github guides are confusing me",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypnrww/what_should_i_do_if_i_have_bedrop_and_i_want_to/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T20:07:37Z",
+      "score": 0,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ypm33o",
       "title": "Transferring Exploit from SB4 to Seedsow Lullaby",
@@ -98,8 +112,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 1,
-      "comments": 0,
+      "score": 2,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -116,7 +130,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:41:32Z",
       "score": 6,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -132,8 +146,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypl0en/i_keep_getting_state_is_safe_to_restart_instead/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:10:13Z",
-      "score": 1,
-      "comments": 9,
+      "score": 0,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -146,9 +160,13 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 40,
-      "comments": 10,
+      "score": 50,
+      "comments": 12,
       "topReplies": [
+        {
+          "score": 6,
+          "body": "For Switch 1 too? Unbelievable...!"
+        },
         {
           "score": 5,
           "body": "Be careful, I heard bad things happened to a guy who found a cartridge like that called Inscryption"
@@ -156,10 +174,6 @@
         {
           "score": 4,
           "body": "Did you buy it from a guy named Ben?"
-        },
-        {
-          "score": 3,
-          "body": "For Switch 1 too? Unbelievable...!"
         }
       ],
       "depth": "full"
@@ -201,11 +215,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
-      "score": 4,
-      "comments": 19,
+      "score": 1,
+      "comments": 20,
       "topReplies": [
         {
-          "score": 11,
+          "score": 13,
           "body": "Bro- you can play both of those without the update"
         },
         {
@@ -284,7 +298,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 46,
+      "score": 48,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -330,10 +344,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T00:52:57Z",
       "score": 10,
-      "comments": 17,
+      "comments": 19,
       "topReplies": [
         {
-          "score": 7,
+          "score": 8,
           "body": "It is recommended that you stop unnecessary operations and wait for a more stable version.Because you are very close to turning the device into a brick."
         },
         {
@@ -480,7 +494,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yor9dt/experience_with_installing_kaihen_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T16:13:59Z",
-      "score": 34,
+      "score": 35,
       "comments": 19,
       "topReplies": [
         {
@@ -535,7 +549,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 206,
+      "score": 209,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -794,7 +808,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T02:04:58Z",
       "score": 40,
-      "comments": 31,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -1207,7 +1221,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 166,
+      "score": 170,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -1250,7 +1264,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:53:09Z",
       "score": 23,
-      "comments": 16,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -1369,7 +1383,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynhyfz/how_to_play_gamekey_card_games_on_a_jailbroken/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:21:55Z",
-      "score": 21,
+      "score": 22,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -1383,7 +1397,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
-      "score": 11,
+      "score": 12,
       "comments": 17,
       "topReplies": [
         {
@@ -1588,7 +1602,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 403,
+      "score": 426,
       "comments": 72,
       "topReplies": [],
       "depth": "full"
@@ -1938,7 +1952,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymh6eh/bedropfskaihen_release_yes_bedrop_can_now_be_used/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T18:43:24Z",
-      "score": 70,
+      "score": 71,
       "comments": 43,
       "topReplies": [],
       "depth": "full"
@@ -3201,7 +3215,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/hey_everyone_ive_got_smilebasic_nowwhats_next/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T19:30:14Z",
-      "score": 566,
+      "score": 570,
       "comments": 23,
       "topReplies": [
         {
@@ -30443,7 +30457,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T20:05:09Z",
+    "at": "2026-12-20T20:35:27Z",
     "threads": 30,
     "observations": []
   }
