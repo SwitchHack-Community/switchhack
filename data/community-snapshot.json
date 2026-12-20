@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T18:13:17Z",
-  "collectedAt": "2026-12-20T18:05:03Z",
+  "updatedAt": "2026-12-20T18:43:36Z",
+  "collectedAt": "2026-12-20T18:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 891
+      "posts": 890
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,35 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-20T18:27:43Z",
-    "to": "2026-12-20T17:10:18Z",
-    "posts": 1963
+    "from": "2026-11-20T19:06:00Z",
+    "to": "2026-12-20T18:10:13Z",
+    "posts": 1962
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1963,
+    "posts": 1962,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypl0en",
+      "title": "I keep getting ''STATE IS SAFE TO RESTART'' instead of ''ggs! you bedrop'd your switch 2'' when doing the bedropFS kaihen hack",
+      "authorHash": "18005680bb5e54f6",
+      "sourceLinks": [
+        "https://github.com/kayvzXD/bedropFS-kaihen"
+      ],
+      "externalUrl": null,
+      "body": "i am doing it from this site https://github.com/kayvzXD/bedropFS-kaihen if you need, ill paste the entire script the the powershell gave me. C:\\Users\\olwie\\Downloads\\bedropFS-kaihen-release>npm run send -- 192.168.0.211 > bedropfs@0.1.0 send > node tools/send.mjs 192.168.0.211 -- sending src\\core.js to 192.168.0.211:9026 (304446 bytes) -- -- whitespace compacted; ESM locals shortened; core/API names preserved -- -- bundled modules: src\\core\\runtime.mjs, src\\core\\config.mjs, src\\core\\logger.mjs, src\\core\\log-format.mjs, src\\core\\steps\\setup.mjs, src\\core\\helpers\\alias-header.mjs, src\\core\\helpers\\group-trace.mjs, src\\core\\helpers\\class-page.mjs, src\\core\\steps\\drain.mjs, src\\core\\steps\\alias.mjs, src\\core\\steps\\groom.mjs, src\\core\\steps\\discovery.mjs, src\\core\\ipc\\entry-type.mjs, src\\core\\steps\\cleanup.mjs, src\\core\\helpers\\util.mjs, src\\core\\helpers\\scan.mjs, src\\core\\helpers\\wave.mjs, src\\core\\helpers\\cache.mjs, src\\core\\helpers\\metadata-discovery.mjs, src\\core\\helpers\\alias-probe.mjs, src\\core\\helpers\\index.mjs, src\\core\\helpers\\safety-verdict.mjs, src\\core\\steps\\promotion.mjs, src\\core.js -- [17:43:43.483] Executing payload... [17:43:43.533] ========================== [17:43:43.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypl0en/i_keep_getting_state_is_safe_to_restart_instead/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T18:10:13Z",
+      "score": 1,
+      "comments": 7,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ypjmqx",
       "title": "Project Termina for OOT",
@@ -50,20 +67,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 23,
-      "comments": 5,
+      "score": 32,
+      "comments": 9,
       "topReplies": [
         {
-          "score": 2,
-          "body": "Thanks, it should work on S1 if it can run the vanilla S2 OOT"
-        },
-        {
-          "score": 2,
+          "score": 4,
           "body": "Be careful, I heard bad things happened to a guy who found a cartridge like that called Inscryption"
         },
         {
-          "score": 1,
-          "body": "For Switch 1 too? Unbelievable...!"
+          "score": 3,
+          "body": "Did you buy it from a guy named Ben?"
+        },
+        {
+          "score": 2,
+          "body": "Thanks, it should work on S1 if it can run the vanilla S2 OOT"
         }
       ],
       "depth": "full"
@@ -77,7 +94,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypglwu/jouons_à_la_3ds/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:57:16Z",
-      "score": 28,
+      "score": 38,
       "comments": 17,
       "topReplies": [],
       "depth": "full"
@@ -92,7 +109,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:32:27Z",
       "score": 8,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -105,20 +122,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
-      "score": 4,
-      "comments": 16,
+      "score": 5,
+      "comments": 18,
       "topReplies": [
         {
-          "score": 7,
+          "score": 9,
+          "body": "Bro- you can play both of those without the update"
+        },
+        {
+          "score": 9,
           "body": "This was my thought process exactly. Staying om outdated firmware isn't worth it when I can't access my digital games or play online. It's too restrictive"
         },
         {
           "score": 6,
           "body": "As always, the question is what you want to play if you update."
-        },
-        {
-          "score": 6,
-          "body": "Bro- you can play both of those without the update"
         }
       ],
       "depth": "full"
@@ -133,7 +150,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T12:50:10Z",
       "score": 0,
-      "comments": 6,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -160,7 +177,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypd48z/fear2_project_origin_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T11:53:56Z",
-      "score": 12,
+      "score": 15,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -174,7 +191,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypc92v/switch_2_kaihen_port_of_switchdiscordactivity/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T10:58:17Z",
-      "score": 15,
+      "score": 18,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -234,7 +251,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T00:52:57Z",
       "score": 10,
-      "comments": 15,
+      "comments": 17,
       "topReplies": [
         {
           "score": 7,
@@ -260,7 +277,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 27,
+      "score": 28,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -384,8 +401,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yor9dt/experience_with_installing_kaihen_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T16:13:59Z",
-      "score": 32,
-      "comments": 18,
+      "score": 34,
+      "comments": 19,
       "topReplies": [
         {
           "score": 4,
@@ -426,7 +443,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T15:10:02Z",
       "score": 0,
-      "comments": 17,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -439,8 +456,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 201,
-      "comments": 22,
+      "score": 205,
+      "comments": 23,
       "topReplies": [],
       "depth": "full"
     },
@@ -495,7 +512,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T13:52:47Z",
       "score": 3,
-      "comments": 11,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -669,7 +686,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yoh0id/cod_mw2_switch_2_recomp_forked_from_mw2nx/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T06:23:20Z",
-      "score": 10,
+      "score": 11,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -714,7 +731,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yoahii/why_isnt_seedswap_getting_the_love_it_deserves/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T00:22:33Z",
-      "score": 22,
+      "score": 21,
       "comments": 38,
       "topReplies": [
         {
@@ -911,7 +928,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
-      "score": 24,
+      "score": 25,
       "comments": 28,
       "topReplies": [],
       "depth": "full"
@@ -1111,7 +1128,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 162,
+      "score": 166,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -30384,34 +30401,6 @@
       "createdAt": "2026-11-20T19:06:00Z",
       "score": 681,
       "comments": 64,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1bb73",
-      "title": "Did I waste my money? BotW Switch 2 physical cartridge on an offline console (FW 23.0.1)",
-      "authorHash": "1fd31ca336e7082f",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1bb73/did_i_waste_my_money_botw_switch_2_physical/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T18:42:28Z",
-      "score": 8,
-      "comments": 26,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1axs2",
-      "title": "Im on 23.0.1... If I was to put a sd card in the switch, perform the sd card update, does that include the system software...? Im scared that ill never be able to use my SD card now the new update has come out...",
-      "authorHash": "0cf1020054f5347a",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1axs2/im_on_2301_if_i_was_to_put_a_sd_card_in_the/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T18:27:43Z",
-      "score": 1,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
