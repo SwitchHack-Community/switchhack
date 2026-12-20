@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T05:05:01Z",
-  "collectedAt": "2026-12-20T05:05:01Z",
+  "updatedAt": "2026-12-20T05:35:01Z",
+  "collectedAt": "2026-12-20T05:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T05:05:04.300Z",
+      "checkedAt": "2026-12-20T05:35:03.654Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T04:35:06.110Z",
       "lastOlderAt": "2026-12-20T02:05:03.334Z",
       "lastReconciledAt": "2026-12-20T02:05:03.334Z",
-      "posts": 906
+      "posts": 904
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T05:05:04.953Z",
+      "checkedAt": "2026-12-20T05:35:04.342Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T02:06:25.524Z",
       "lastOlderAt": "2026-12-20T02:06:25.524Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T05:05:05.855Z",
+      "checkedAt": "2026-12-20T05:35:05.230Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T04:35:12.793Z",
       "lastOlderAt": "2026-12-20T02:07:46.427Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-20T05:29:24Z",
+    "from": "2026-11-20T06:25:36Z",
     "to": "2026-12-20T01:36:53Z",
-    "posts": 1980
+    "posts": 1978
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1980,
+    "posts": 1978,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
@@ -494,7 +494,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoj3if/i_ported_rimworld_to_nintendo_switch_colonynx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T08:37:11Z",
-      "score": 19,
+      "score": 20,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -30625,41 +30625,10 @@
       "comments": 13,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y0vdpt",
-      "title": "[request] jksv for switch 2",
-      "authorHash": "5dabb959299168c3",
-      "sourceLinks": [
-        "https://github.com/Aster145/JKSV-NS2"
-      ],
-      "externalUrl": null,
-      "body": "porting request: jksv for switch 2 alot of save injection instructions use jksv's save layout and restore function as an instruction for save injection for those who want to test other entry points / have a backup having a port of jksv for switch 2 would be useful for that so lets say someone wants to setup seedsow's save even tho they have a different entry point on their switch 2 console (me for sure) or perhaps if someone has a not as easy to use entry point (like ns2jb) and they want to setup a save in a different entry point (like seedsow) it would be useful for a situation like that update: someone has done it apparently and it fell under my radar https://github.com/Aster145/JKSV-NS2",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0vdpt/request_jksv_for_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T05:32:27Z",
-      "score": 5,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y0vbqo",
-      "title": "KAIHEN/Smile Basic keeps failing at 2/4.",
-      "authorHash": "6ddc902fcdb2a2d4",
-      "externalUrl": null,
-      "body": "I have my laptop wired via ethernet with the switch aswell. The demo worked fine and everything 4/4, but with KaiHen keeps failing at 2/4 Run folder: C:\\Switch2\\ns2jb-kaihen\\runs\\switch2-Y65HZb Connected. Checking the application... 1/4 Checking the console 2/4 Acquiring FS memory Error: FS acquisition did not complete. Inspect C:\\Switch2\\ns2jb-kaihen\\runs\\switch2-Y65HZb\\switch2\\acquisition.log; restart the console before another launch. Details: C:\\Switch2\\ns2jb-kaihen\\runs\\switch2-Y65HZb Error: Process exited before RO frontend verified: 1 at ChildProcess.onExit (C:\\Switch2\\ns2jb-kaihen\\hen.cjs:63:39) at ChildProcess.wrapper (node:events:639:12) at ChildProcess.emit (node:events:526:24) at ChildProcess._handle.onexit (node:internal/child_process:323:12) I tried swapping the SD card! Removing it to no avail! I have tried over 30 times the past 3-4 hrs.thank you for any help!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0vbqo/kaihensmile_basic_keeps_failing_at_24/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T05:29:24Z",
-      "score": 4,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T05:05:06Z",
+    "at": "2026-12-20T05:35:05Z",
     "threads": 30,
     "observations": []
   }
