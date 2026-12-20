@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T17:13:31Z",
-  "collectedAt": "2026-12-20T17:05:01Z",
+  "updatedAt": "2026-12-20T17:43:39Z",
+  "collectedAt": "2026-12-20T17:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -24,23 +24,42 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 100
+      "posts": 99
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-20T17:27:28Z",
-    "to": "2026-12-20T14:57:16Z",
-    "posts": 1965
+    "from": "2026-11-20T17:58:45Z",
+    "to": "2026-12-20T17:10:18Z",
+    "posts": 1964
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1965,
+    "posts": 1964,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypjmqx",
+      "title": "Project Termina for OOT",
+      "authorHash": "e4ed6c9e78dbdafd",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T17:10:18Z",
+      "score": 13,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "For Switch 1 too? Unbelievable...!"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ypglwu",
       "title": "Jouons à la 3ds !",
@@ -50,8 +69,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypglwu/jouons_à_la_3ds/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:57:16Z",
-      "score": 15,
-      "comments": 10,
+      "score": 22,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,8 +83,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg364/successfully_installed_bedrop_using_linux/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:32:27Z",
-      "score": 7,
-      "comments": 0,
+      "score": 8,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -30401,34 +30420,6 @@
       "comments": 14,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y19ncz",
-      "title": "(Update)(Linux)SwitchNest (Offline Hotspot + Homebrew Manager) — v8.1.5 Update",
-      "authorHash": "792140264da08834",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y19ncz/updatelinuxswitchnest_offline_hotspot_homebrew/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T17:38:09Z",
-      "score": 22,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y19dds",
-      "title": "Super Stardust Delta (PS Vita) ported to the Nintendo Switch",
-      "authorHash": "bbb001d6df306b70",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y19dds/super_stardust_delta_ps_vita_ported_to_the/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-20T17:27:28Z",
-      "score": 3,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
