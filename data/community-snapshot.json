@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-20T22:35:01Z",
-  "collectedAt": "2026-12-20T22:35:01Z",
+  "updatedAt": "2026-12-20T23:05:00Z",
+  "collectedAt": "2026-12-20T23:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-20T22:35:04.537Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-20T23:05:03.109Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-20T22:35:04.537Z",
       "lastOlderAt": "2026-12-20T20:35:04.066Z",
       "lastReconciledAt": "2026-12-20T02:05:03.334Z",
-      "posts": 892
+      "posts": 893
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T22:35:09.687Z",
+      "checkedAt": "2026-12-20T23:05:03.751Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T02:06:25.524Z",
       "lastOlderAt": "2026-12-20T02:06:25.524Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T22:35:10.836Z",
+      "checkedAt": "2026-12-20T23:05:04.630Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T08:35:06.428Z",
       "lastOlderAt": "2026-12-20T08:35:06.428Z",
@@ -50,18 +50,46 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-20T22:48:28Z",
-    "to": "2026-12-20T22:28:13Z",
-    "posts": 1964
+    "from": "2026-11-20T23:24:15Z",
+    "to": "2026-12-20T23:03:43Z",
+    "posts": 1965
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1964,
+    "posts": 1965,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yprk00",
+      "title": "Is bedrop working 23.6.0?",
+      "authorHash": "56e62284d93cc196",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yprk00/is_bedrop_working_2360/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T23:03:43Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yprawc",
+      "title": "Successfuly installed kaiHEN using bedROP",
+      "authorHash": "18005680bb5e54f6",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yprawc/successfuly_installed_kaihen_using_bedrop/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T22:51:24Z",
+      "score": 5,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ypqu02",
       "title": "Civilization 7 wersja fizyczna na Empik.pl",
@@ -71,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypqu02/civilization_7_wersja_fizyczna_na_empikpl/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:28:13Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -557,16 +585,16 @@
       "comments": 20,
       "topReplies": [
         {
+          "score": 5,
+          "body": "Yeah, i was in the same position 😄 Thats why after i got it running, i felt like just writing it down, glad if it helps :)"
+        },
+        {
           "score": 4,
           "body": "Crazy! Great! Thanks for this detailed description. I have searched a lot for such a description where you jailbreak it with a Switch 1 but have not found such a good one :-)"
         },
         {
           "score": 4,
-          "body": "Yeah, i was in the same position 😄 Thats why after i got it running, i felt like just writing it down, glad if it helps :)"
-        },
-        {
-          "score": 3,
-          "body": "Saved for further reading. Thanks for this"
+          "body": "Thank you so much this is the most awesome thing the true GOAT. It was a real pain in the rear end updating Kaihen re-entering those 87 lines of code which took over an hour to do and not always working at the end of it all. You saved us so much time. God bless you and the devs for this miraculous gift. May we soon have kernel"
         }
       ],
       "depth": "full"
@@ -30468,27 +30496,10 @@
       "comments": 7,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1h7kp",
-      "title": "seedsow2kaihen: one guide from Seedsow to hbmenu for today",
-      "authorHash": "7a4c37e50ab50cb9",
-      "sourceLinks": [
-        "https://github.com/ignotusbucius/seedsow2kaihen"
-      ],
-      "externalUrl": null,
-      "body": "After my last post the comments were mostly the same ten questions: demo or full game, which firmware, do I need a Switch 1, do I need a PC, which SD card, what about DNS. The answers are spread over five or six repos that each cover one piece, so I put them in one place: https://github.com/ignotusbucius/seedsow2kaihen It starts with a chart. You answer a few yes/no questions (firmware, Seedsow installed, which save you have, chain uploaded, kaiHEN on SD) and it tells you which step to start at. You don't have to start from step 1 if you're already halfway. The steps: Get an exploit save into Seedsow (hacked Switch 1 + save transfer, or SmileBASIC 4 + ns2-savekit if you have no Switch 1) Lua editor only: add alula's launcher Upload the semi-untethered chain (once, from a PC) Put kaiHEN on the SD card Every boot: press A, wait for READY, hold R on a game. No PC. Hold R on a Switch 1 game, for people with no Switch 2 game A few things I didn't know before digging into it: The Switch 1 save transfer might be dead now. Nintendo's support page says both consoles need the latest system update to transfer, and 23.5.0 is out. I couldn't find a single report either way since it dropped. If",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1h7kp/seedsow2kaihen_one_guide_from_seedsow_to_hbmenu/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T22:48:28Z",
-      "score": 23,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T22:35:24Z",
+    "at": "2026-12-20T23:05:07Z",
     "threads": 30,
     "observations": []
   }
