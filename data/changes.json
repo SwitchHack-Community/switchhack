@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-20T12:44:15Z",
+  "updatedAt": "2026-12-20T13:44:29Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "type": "game",
+      "title": "Star Fox PC lane is now unknown",
+      "diff": "Lichii lists Unplayable from 6 player reports. The median rating is Playable. Compatibility is still unconfirmed.",
+      "touches": [
+        {
+          "label": "Star Fox",
+          "href": "/games/star-fox/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-star-fox",
+          "name": "Lichii community results",
+          "tier": 2,
+          "kind": "report",
+          "url": "https://lichii.zortos.me/games/star-fox-5529362",
+          "observedOn": "2026-12-20"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "type": "project",
@@ -2692,8 +2714,7 @@
         {
           "slug": "star-fox",
           "pcLane": {
-            "state": "playable",
-            "source": "lichii-star-fox"
+            "state": "unknown"
           },
           "switchLane": {
             "state": "yes"
