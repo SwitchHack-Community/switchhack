@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-20T18:44:11Z",
+  "updatedAt": "2026-12-20T19:13:52Z",
   "sourceTimes": {
-    "community": "2026-12-20T18:35:03Z",
+    "community": "2026-12-20T19:05:01Z",
     "gbatemp": "2026-12-20T18:43:36Z",
-    "discords": "2026-12-20T18:44:02Z"
+    "discords": "2026-12-20T19:13:44Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-20T19:06:00Z",
-    "to": "2026-12-20T18:10:13Z"
+    "from": "2026-11-20T19:29:34Z",
+    "to": "2026-12-20T18:56:16Z"
   },
   "stats": {
-    "posts": 1962,
+    "posts": 1964,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336659,
-    "online": 71178
+    "members": 336661,
+    "online": 73053
   },
   "lead": {
     "name": "Longshot",
@@ -64,8 +64,8 @@
       "key": "oot",
       "name": "OOT",
       "mentions": 116,
-      "score": 1615,
-      "comments": 1921,
+      "score": 1623,
+      "comments": 1922,
       "firstSeen": "2026-11-21T03:39:40Z",
       "lastSeen": "2026-12-20T17:10:18Z",
       "sample": {
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 83,
-      "score": 1742,
-      "comments": 1129,
+      "score": 1743,
+      "comments": 1134,
       "firstSeen": "2026-11-20T19:29:34Z",
       "lastSeen": "2026-12-20T18:10:13Z",
       "sample": {
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 61,
-      "score": 2183,
+      "score": 2184,
       "comments": 584,
       "firstSeen": "2026-11-21T16:20:38Z",
       "lastSeen": "2026-12-20T10:58:17Z",
@@ -281,21 +281,21 @@
       "theme": false
     },
     {
-      "key": "dump",
-      "name": "dump",
+      "key": "exploit",
+      "name": "exploit",
       "mentions": 30,
-      "score": 316,
-      "comments": 370,
-      "firstSeen": "2026-11-21T02:31:51Z",
-      "lastSeen": "2026-12-19T10:40:17Z",
+      "score": 763,
+      "comments": 680,
+      "firstSeen": "2026-11-22T10:16:34Z",
+      "lastSeen": "2026-12-20T18:56:16Z",
       "sample": {
-        "id": "1yge8wx",
-        "title": "Is anybody able to dump the Pokopia Dazzling Decorations DLC + the 3.0.0 update?",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yge8wx/is_anybody_able_to_dump_the_pokopia_dazzling/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-09",
-        "score": 92,
-        "comments": 94
+        "id": "1yhkdp5",
+        "title": "New Switch 2 exploit entry point discovered.",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-10",
+        "score": 438,
+        "comments": 112
       },
       "match": null,
       "theme": true
@@ -528,23 +528,6 @@
       "match": null
     },
     {
-      "id": "1y1bwq5",
-      "title": "Chromium NX is now available for Switch 2",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1bwq5/chromium_nx_is_now_available_for_switch_2/",
-      "where": "r/switch2hacks",
-      "date": "2026-11-20",
-      "score": 681,
-      "comments": 64,
-      "topic": "Chromium",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "chromium-nx",
-        "name": "Chromium NX",
-        "href": "/projects/chromium-nx/"
-      }
-    },
-    {
       "id": "1y95ht9",
       "title": "Ocarina Of time en GTX 1060 6gb longshot 3.2.0",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y95ht9/ocarina_of_time_en_gtx_1060_6gb_longshot_320/",
@@ -596,12 +579,29 @@
       "topic": "Decisions",
       "theme": false,
       "match": null
+    },
+    {
+      "id": "1yayf6l",
+      "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/sooo_apparently_the_mario_kart_190_version_has/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-02",
+      "score": 653,
+      "comments": 160,
+      "topic": "Mario",
+      "theme": false,
+      "match": {
+        "type": "game",
+        "slug": "mario-kart-world",
+        "name": "Mario Kart World",
+        "href": "/games/mario-kart-world/"
+      }
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 66,
+      "mentions": 67,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1819,10 +1819,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-20T18:44:02Z",
+    "updatedAt": "2026-12-20T19:13:44Z",
     "servers": 6,
-    "members": 336659,
-    "online": 71178,
+    "members": 336661,
+    "online": 73053,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1830,7 +1830,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276677,
-        "online": 56895,
+        "online": 58508,
         "change7d": 0.0006908125547043973
       },
       {
@@ -1838,27 +1838,27 @@
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19408,
-        "online": 5190,
-        "change7d": 0.0029974160206718346
+        "members": 19407,
+        "online": 5266,
+        "change7d": 0.002945736434108527
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15718,
-        "online": 4590,
-        "change7d": 0.0003182078533698212
+        "members": 15719,
+        "online": 4725,
+        "change7d": 0.0003818494240437854
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13416,
-        "online": 2484,
-        "change7d": 0.004417159541813281
+        "members": 13417,
+        "online": 2526,
+        "change7d": 0.004492026652691473
       },
       {
         "name": "SwitchModders",
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5917,
-        "online": 1047,
+        "online": 1038,
         "change7d": 0.0035617367706919944
       },
       {
@@ -1874,9 +1874,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5523,
-        "online": 972,
-        "change7d": 0.006927985414767548
+        "members": 5524,
+        "online": 990,
+        "change7d": 0.007110300820419325
       }
     ],
     "announcements": []
