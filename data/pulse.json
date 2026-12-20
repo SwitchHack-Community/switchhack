@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-20T20:13:49Z",
+  "updatedAt": "2026-12-20T20:43:52Z",
   "sourceTimes": {
-    "community": "2026-12-20T20:05:02Z",
-    "gbatemp": "2026-12-20T18:43:36Z",
-    "discords": "2026-12-20T20:13:41Z"
+    "community": "2026-12-20T20:35:01Z",
+    "gbatemp": "2026-12-20T20:43:20Z",
+    "discords": "2026-12-20T20:43:44Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-20T21:20:15Z",
-    "to": "2026-12-20T18:56:16Z"
+    "to": "2026-12-20T20:07:37Z"
   },
   "stats": {
-    "posts": 1962,
+    "posts": 1963,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336665,
-    "online": 75713
+    "members": 336668,
+    "online": 76615
   },
   "lead": {
     "name": "Longshot",
@@ -64,8 +64,8 @@
       "key": "oot",
       "name": "OOT",
       "mentions": 116,
-      "score": 1623,
-      "comments": 1922,
+      "score": 1633,
+      "comments": 1924,
       "firstSeen": "2026-11-21T03:39:40Z",
       "lastSeen": "2026-12-20T17:10:18Z",
       "sample": {
@@ -88,11 +88,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 82,
+      "mentions": 83,
       "score": 1739,
-      "comments": 1131,
+      "comments": 1138,
       "firstSeen": "2026-11-21T16:20:38Z",
-      "lastSeen": "2026-12-20T18:10:13Z",
+      "lastSeen": "2026-12-20T20:07:37Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -285,7 +285,7 @@
       "name": "exploit",
       "mentions": 30,
       "score": 763,
-      "comments": 685,
+      "comments": 687,
       "firstSeen": "2026-11-22T10:16:34Z",
       "lastSeen": "2026-12-20T18:56:16Z",
       "sample": {
@@ -639,7 +639,7 @@
     },
     {
       "name": "bedrop",
-      "mentions": 19,
+      "mentions": 20,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1776,17 +1776,24 @@
   ],
   "threads": [
     {
+      "title": "Nintendo Switch 2: The Current State of Physical Releases",
+      "url": "https://gbatemp.net/threads/nintendo-switch-2-the-current-state-of-physical-releases.678010/",
+      "replies": 0,
+      "lastPostAt": "2026-12-20T20:12:49Z",
+      "relevant": false
+    },
+    {
+      "title": "Seedsow FS-Kaihen Installer – NRO for Nintendo Switch 2",
+      "url": "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
+      "replies": 0,
+      "lastPostAt": "2026-12-20T19:33:43Z",
+      "relevant": true
+    },
+    {
       "title": "Mig Switch on Switch 2",
       "url": "https://gbatemp.net/threads/mig-switch-on-switch-2.669389/",
       "replies": 0,
       "lastPostAt": "2026-12-20T18:33:34Z",
-      "relevant": false
-    },
-    {
-      "title": "Nintendo Switch 2: The Current State of Physical Releases",
-      "url": "https://gbatemp.net/threads/nintendo-switch-2-the-current-state-of-physical-releases.678010/",
-      "replies": 0,
-      "lastPostAt": "2026-12-20T18:05:03Z",
       "relevant": false
     },
     {
@@ -1809,38 +1816,31 @@
       "replies": 0,
       "lastPostAt": "2026-12-20T14:19:28Z",
       "relevant": false
-    },
-    {
-      "title": "AIO_nx2-local-updater_1.0.1 software to support game updates",
-      "url": "https://gbatemp.net/threads/aio_nx2-local-updater_1-0-1-software-to-support-game-updates.687377/",
-      "replies": 0,
-      "lastPostAt": "2026-12-20T13:51:21Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-20T20:13:41Z",
+    "updatedAt": "2026-12-20T20:43:44Z",
     "servers": 6,
-    "members": 336665,
-    "online": 75713,
+    "members": 336668,
+    "online": 76615,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276682,
-        "online": 60879,
-        "change7d": 0.0007088966529950883
+        "members": 276683,
+        "online": 61636,
+        "change7d": 0.0007125134726532266
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19407,
-        "online": 5371,
-        "change7d": 0.002945736434108527
+        "members": 19409,
+        "online": 5373,
+        "change7d": 0.0030490956072351423
       },
       {
         "name": "ReSwitched",
@@ -1848,7 +1848,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15719,
-        "online": 4786,
+        "online": 4801,
         "change7d": 0.0003818494240437854
       },
       {
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13416,
-        "online": 2572,
+        "online": 2673,
         "change7d": 0.004417159541813281
       },
       {
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5916,
-        "online": 1078,
+        "online": 1085,
         "change7d": 0.0033921302578018998
       },
       {
@@ -1875,7 +1875,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5525,
-        "online": 1027,
+        "online": 1047,
         "change7d": 0.007292616226071103
       }
     ],

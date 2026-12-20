@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-20T16:14:01Z",
+  "updatedAt": "2026-12-20T20:43:59Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "type": "project",
+      "title": "NX2-Brerun v1.2",
+      "diff": "Latest release v1.0.1 → v1.2.",
+      "touches": [
+        {
+          "label": "NX2-Brerun",
+          "href": "/projects/brerun/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "brerun-release",
+          "tier": 0,
+          "name": "NX2-Brerun releases",
+          "url": "https://github.com/byizmysh/nx2-brerun/releases",
+          "kind": "release",
+          "observedOn": "2026-12-20"
+        }
+      ],
+      "eventId": "brerun:1"
+    },
     {
       "date": "2026-12-20",
       "type": "game",
@@ -1989,9 +2012,9 @@
       "upstream": true
     },
     "brerun": {
-      "version": "v1.0.1",
-      "publishedOn": "2026-12-13",
-      "seq": 0,
+      "version": "v1.2",
+      "publishedOn": "2026-12-20",
+      "seq": 1,
       "upstream": true
     },
     "kanso": {
