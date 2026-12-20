@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T19:13:19Z",
-  "collectedAt": "2026-12-20T19:05:01Z",
+  "updatedAt": "2026-12-20T19:43:20Z",
+  "collectedAt": "2026-12-20T19:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 892
+      "posts": 891
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-20T19:29:34Z",
+    "from": "2026-11-20T19:52:16Z",
     "to": "2026-12-20T18:56:16Z",
-    "posts": 1964
+    "posts": 1963
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1964,
+    "posts": 1963,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
@@ -51,11 +51,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:56:16Z",
       "score": 2,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "I believe a switch 2 version of jksv exists? I think you can use that to install it just like you can on switch 1."
+        },
+        {
+          "score": 1,
+          "body": "Okay thank you. Where do I get the demo save? Is it just the standard one?"
         }
       ],
       "depth": "full"
@@ -86,8 +90,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:41:32Z",
-      "score": 2,
-      "comments": 2,
+      "score": 4,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -5333,7 +5337,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 138,
+      "score": 139,
       "comments": 197,
       "topReplies": [
         {
@@ -30423,20 +30427,6 @@
       "createdAt": "2026-11-20T19:52:16Z",
       "score": 10,
       "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1ci3w",
-      "title": "Any save manager for KaiHEN with seedsow-fs-kaihen ?",
-      "authorHash": "c34075229fee0e6c",
-      "externalUrl": null,
-      "body": "So I know GameVault exists, but the repos talks a lot about CivSwitch, and some instructions are meant for CivSwitch, I tried to launch it anyway on KaiHEN with seedsow-fs-kaihen but it cannot backup my saves, it instantly abort with an error and juste the folder structure created, not the save in it, any save manager that are compatible with KaiHEN launched using seedsow ? Or maybe I'm just doing something wrong with GameVault ? Update: Thanks to a comment I received on this post I managed to get Checkpoint working and to copy my Artemis launcher save of Seedsow to my other profiles, thanks 🙏",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1ci3w/any_save_manager_for_kaihen_with_seedsowfskaihen/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T19:29:34Z",
-      "score": 4,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }
