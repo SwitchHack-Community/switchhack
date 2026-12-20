@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-20T13:44:29Z",
+  "updatedAt": "2026-12-20T15:14:07Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "type": "game",
+      "title": "Xenoblade Chronicles 2 reaches gameplay on Lichii",
+      "diff": "Lichii lists Runs from 16 player reports.",
+      "touches": [
+        {
+          "label": "Xenoblade Chronicles 2",
+          "href": "/games/xenoblade-chronicles-2/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-xenoblade-chronicles-2",
+          "name": "Lichii community results",
+          "tier": 2,
+          "kind": "report",
+          "url": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288",
+          "observedOn": "2026-12-20"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "type": "game",
@@ -2306,7 +2328,8 @@
         {
           "slug": "xenoblade-chronicles-2",
           "pcLane": {
-            "state": "unknown"
+            "state": "ingame",
+            "source": "lichii-xenoblade-chronicles-2"
           },
           "switchLane": {
             "state": "unverified"

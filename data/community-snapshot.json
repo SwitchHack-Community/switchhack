@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T14:43:21Z",
-  "collectedAt": "2026-12-20T14:35:04Z",
+  "updatedAt": "2026-12-20T15:13:26Z",
+  "collectedAt": "2026-12-20T15:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 895
+      "posts": 896
     },
     {
       "name": "SwitchPirates2",
@@ -24,23 +24,37 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 100
+      "posts": 101
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-20T15:29:57Z",
-    "to": "2026-12-20T14:32:27Z",
-    "posts": 1968
+    "to": "2026-12-20T14:57:16Z",
+    "posts": 1970
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1968,
+    "posts": 1970,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypglwu",
+      "title": "Jouons à la 3ds !",
+      "authorHash": "16703c28011bfd39",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypglwu/jouons_à_la_3ds/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T14:57:16Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ypg364",
       "title": "Successfully installed bedROP using Linux",
@@ -50,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg364/successfully_installed_bedrop_using_linux/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:32:27Z",
-      "score": 2,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -64,15 +78,19 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
-      "score": 0,
-      "comments": 2,
+      "score": 1,
+      "comments": 9,
       "topReplies": [
         {
-          "score": 1,
+          "score": 4,
+          "body": "Bro- you can play both of those without the update"
+        },
+        {
+          "score": 2,
           "body": "As always, the question is what you want to play if you update."
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "you could just leave your switch sleeping? it depends on what you use it for, if you wanna emulate or play retro games or load backups (that you legally own btw) ask yourself if youre good with it and thats it, its all up to you want to do. Me personally im just gonna wait and see if ravenous does or does not need a newer update than 23.0.1 and then ill take a plunge at jailbreaking it"
         }
       ],
@@ -969,6 +987,23 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ynxqvq",
+      "title": "[Release] SWizardNeo — open-source macOS Switch file transfer & game installer (MTP, DBIbackend, FTP, Hekate USB)",
+      "authorHash": "6c7ccd778cd052da",
+      "sourceLinks": [
+        "https://github.com/SSStingg/SWizardNeo"
+      ],
+      "externalUrl": null,
+      "body": "Hi everyone — I just released SWizardNeo, a free and open-source (MIT) macOS app for transferring files to a Nintendo Switch and installing packages from your Mac. It is completely free, with no ads, subscriptions, or paid features. One app for Mac and Switch, with four connection modes: - MTP — browse and transfer files over USB - DBIbackend — install packages over USB via DBI - FTP — transfer files over your local network - Hekate USB — mount the SD card through Hekate's USB tools Other features: - 14 languages - Built-in auto-update - Free and open source under the MIT license GitHub (source code and releases): https://github.com/SSStingg/SWizardNeo Project website: https://swizardneo.31tu.com SWizardNeo does not include any game data, keys, or copyrighted content — it is a transfer and installation tool for your own files and homebrew. Feedback, bug reports, and contributions are very welcome on GitHub. Thanks for checking it out!",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynxqvq/release_swizardneo_opensource_macos_switch_file/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-18T15:08:36Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ynxpg6",

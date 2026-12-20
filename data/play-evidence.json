@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-20T14:43:45Z",
+    "verifiedAt": "2026-12-20T15:13:46Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2026-12-20T14:44:11Z",
+    "verifiedAt": "2026-12-20T15:13:59Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -1870,9 +1870,16 @@
       ]
     },
     "xenoblade-chronicles-2": {
-      "verifiedAt": "2026-12-20T13:44:16Z",
-      "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288|2026-12-17T02:58:14.688Z|15|Unplayable|Runs",
+      "verifiedAt": "2026-12-20T15:13:59Z",
+      "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288|2026-12-20T14:45:55.374Z|16|Runs|Runs",
       "rows": [
+        {
+          "id": "c731cf09-3f7b-47b4-9091-02a7806e0859",
+          "status": "Runs",
+          "build": "715",
+          "date": "2026-12-20",
+          "caution": null
+        },
         {
           "id": "ea72de40-0134-4742-808d-486f8427c28e",
           "status": "Unplayable",
@@ -2471,12 +2478,10 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-20T14:35:04Z",
-    "forum": "2026-12-20T14:35:11.000Z",
-    "forumViaCollector": true,
+    "reddit": "2026-12-20T15:05:06Z",
+    "forum": "2026-12-20T15:13:27Z",
+    "forumViaCollector": false,
     "discord": false,
-    "degraded": [
-      "gbatempRss"
-    ]
+    "degraded": []
   }
 }
