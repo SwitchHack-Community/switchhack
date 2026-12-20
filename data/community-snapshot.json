@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T08:13:37Z",
-  "collectedAt": "2026-12-20T08:05:01Z",
+  "updatedAt": "2026-12-20T08:43:19Z",
+  "collectedAt": "2026-12-20T08:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 902
+      "posts": 900
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-20T08:13:41Z",
+    "from": "2026-11-20T10:39:25Z",
     "to": "2026-12-20T01:36:53Z",
-    "posts": 1976
+    "posts": 1974
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1976,
+    "posts": 1974,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
@@ -50,7 +50,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 21,
+      "score": 23,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -2077,7 +2077,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 41,
+      "score": 43,
       "comments": 25,
       "topReplies": [],
       "depth": "body"
@@ -2799,7 +2799,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yk9ifo/vitasim_nx_v100_a_port_of_the_sims_1_pc_to_the_nsw/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T00:26:19Z",
-      "score": 28,
+      "score": 29,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -30545,34 +30545,6 @@
       "comments": 0,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1y0xzyo",
-      "title": "Question about the potential for screensharing with switch 2",
-      "authorHash": "5843e8330ac02872",
-      "externalUrl": null,
-      "body": "So now that things are starting to heat up in the modding scene for the switch 2, I was wondering if there’s potential for the switch 2 to screen share with anything, even maybe the switch 1? My switch 2 is damaged and is unfortunately unable to connect to the TV.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0xzyo/question_about_the_potential_for_screensharing/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T08:14:14Z",
-      "score": 3,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y0xzoj",
-      "title": "Could a modded Switch 1 help prepare a Switch 2 donor for an offline 23.0.0 → 23.0.1 update?",
-      "authorHash": "60e73ae3f9d0087c",
-      "externalUrl": null,
-      "body": "Hi! My Switch 2 is on 23.0.0, kept offline with no supernag. A friend has an unmodified Switch 2 on 23.0.1, but she doesn’t have the game patch needed to try the local-update method. I’m wondering whether this setup could work: Install Mario Kart 8 Deluxe v4.0.1 on a modded Switch 1 running Atmosphère. Transfer that game patch to my friend’s Switch 2 using “Match Version with Local Users,” with match-version-unlocker if necessary. Use her Switch 2, still on 23.0.1, to transfer the patch to mine, potentially triggering the system update from 23.0.0 to 23.0.1. All three consoles would remain offline. The Switch 1 would supply only the game patch; my friend’s Switch 2 would act as the firmware donor. Has anyone tested this exact sequence? Does the Switch 1’s firmware matter? For example, could it be on 23.5.0 without forcing my friend’s Switch 2 to update beyond 23.0.1? I’ve seen a screenshot showing that MK8D v4.0.1 requires firmware 23.0.1, but I understand that this alone doesn’t prove the whole process works. Do you think this is feasible? Could either transfer cause an unwanted firmware update, data corruption, or other damage? I especially want to avoid putting my friend’s conso",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0xzoj/could_a_modded_switch_1_help_prepare_a_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T08:13:41Z",
-      "score": 2,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
