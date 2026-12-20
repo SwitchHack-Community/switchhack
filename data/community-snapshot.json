@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-20T22:05:00Z",
-  "collectedAt": "2026-12-20T22:05:00Z",
+  "updatedAt": "2026-12-20T22:35:01Z",
+  "collectedAt": "2026-12-20T22:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-20T22:05:03.207Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-20T22:35:04.537Z",
       "newPosts": 1,
-      "lastRecentAt": "2026-12-20T20:35:04.066Z",
+      "lastRecentAt": "2026-12-20T22:35:04.537Z",
       "lastOlderAt": "2026-12-20T20:35:04.066Z",
       "lastReconciledAt": "2026-12-20T02:05:03.334Z",
       "posts": 892
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T22:05:03.865Z",
+      "checkedAt": "2026-12-20T22:35:09.687Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T02:06:25.524Z",
       "lastOlderAt": "2026-12-20T02:06:25.524Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T22:05:05.008Z",
+      "checkedAt": "2026-12-20T22:35:10.836Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T08:35:06.428Z",
       "lastOlderAt": "2026-12-20T08:35:06.428Z",
@@ -50,8 +50,8 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-20T22:19:42Z",
-    "to": "2026-12-20T21:36:36Z",
+    "from": "2026-11-20T22:48:28Z",
+    "to": "2026-12-20T22:28:13Z",
     "posts": 1964
   },
   "windowDays": 30,
@@ -63,6 +63,20 @@
   },
   "posts": [
     {
+      "id": "1ypqu02",
+      "title": "Civilization 7 wersja fizyczna na Empik.pl",
+      "authorHash": "bc82c47125eb94b3",
+      "externalUrl": null,
+      "body": "Jeżeli ktoś jeszcze łapie się na Jailbreak z Civ7 a nie ma kardriża to Empik.pl rzucił na stronę wersje fizyczne Civ 7 na Switch w normalnych pieniądzach. Mam nadzieje że, nie są one jakoś specjalnie przygotowane przeciwko hakowaniu Switcha 2. Link: https://www.empik.com/gra-nintendo-switch-cywilizacja-7-sid-meier-s-civilization-vii-firaxis-games,p1580966030,multimedia-p?utm_source=app&utm_medium=share&utm_content=produkt",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypqu02/civilization_7_wersja_fizyczna_na_empikpl/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T22:28:13Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yppqd5",
       "title": "Banned switch, is there nothing to lose?",
       "authorHash": "1c34ee65e7e2c9a5",
@@ -71,20 +85,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yppqd5/banned_switch_is_there_nothing_to_lose/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T21:36:36Z",
-      "score": 1,
-      "comments": 5,
+      "score": 2,
+      "comments": 9,
       "topReplies": [
         {
-          "score": 1,
-          "body": "What did you did with mig switch card on switch 2?"
+          "score": 3,
+          "body": "Brick is the only risk"
+        },
+        {
+          "score": 2,
+          "body": "All the current methods for doing the fs exploit seemingly run the risk of softbricking every time you run the exploit. Only thing to lose is a functional console and whatever games and save data are stored inside of it."
         },
         {
           "score": 1,
-          "body": "Mainly stupidity, I bought the switch 2 at launch expecting it to be hacked and didn't really care if I was banned as I figured eventually I will be offline only anyway."
-        },
-        {
-          "score": 1,
-          "body": "No, nothing to lose. You sound like you might have a modded Switch 1. You can use that to inject the initial save file. I did."
+          "body": "Wait you have to keep enabling the exploit? Like the ps5 jailbreak? I didn't know that tbh I thought it was a one time deal that kinda sucks but I guess if you don't turn off the console its not to bad? Can you do with windows PC or do I have to buy that piccolo thing?"
         }
       ],
       "depth": "full"
@@ -127,10 +141,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:56:16Z",
       "score": 3,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Once u have kaihen running just use jksv to transfer the seedsow save to your profile (probably make a couple profiles just in case because it can corrupt) But yea i have been using seedsow untethered daily for over 3 weeks now and have no problems at all even though supposedly it holds the biggest risk of bricking out of the entry points avaliable. https://github.com/Shinygati/Seedsow-Save-Updater"
         },
         {
@@ -139,7 +153,7 @@
         },
         {
           "score": 1,
-          "body": "I believe a switch 2 version of jksv exists? I think you can use that to install it just like you can on switch 1."
+          "body": "Thanks! I got the save over and the launcher properly. When running the exploit it always freezes on attempt #3 of 10. This is separate from the smilebasic logs. Am i just getting unlucky? Or do you think I configured something wrong…"
         }
       ],
       "depth": "full"
@@ -153,8 +167,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 2,
-      "comments": 2,
+      "score": 14,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -170,7 +184,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:41:32Z",
-      "score": 6,
+      "score": 8,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -201,11 +215,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 50,
-      "comments": 12,
+      "score": 59,
+      "comments": 14,
       "topReplies": [
         {
-          "score": 6,
+          "score": 7,
           "body": "For Switch 1 too? Unbelievable...!"
         },
         {
@@ -214,7 +228,7 @@
         },
         {
           "score": 4,
-          "body": "Did you buy it from a guy named Ben?"
+          "body": "Thanks, it should work on S1 if it can run the vanilla S2 OOT"
         }
       ],
       "depth": "full"
@@ -242,8 +256,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg364/successfully_installed_bedrop_using_linux/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:32:27Z",
-      "score": 8,
-      "comments": 3,
+      "score": 9,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -256,11 +270,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
-      "score": 1,
-      "comments": 20,
+      "score": 5,
+      "comments": 25,
       "topReplies": [
         {
-          "score": 13,
+          "score": 14,
           "body": "Bro- you can play both of those without the update"
         },
         {
@@ -268,7 +282,7 @@
           "body": "This was my thought process exactly. Staying om outdated firmware isn't worth it when I can't access my digital games or play online. It's too restrictive"
         },
         {
-          "score": 6,
+          "score": 7,
           "body": "As always, the question is what you want to play if you update."
         }
       ],
@@ -325,7 +339,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypc92v/switch_2_kaihen_port_of_switchdiscordactivity/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T10:58:17Z",
-      "score": 19,
+      "score": 20,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -339,7 +353,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 48,
+      "score": 50,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -380,12 +394,12 @@
       "title": "Help with bedropFS + kaiHEN, reaches \"=== HEN IS RUNNING ===\", but closing Minecraft triggers a software crash and holding R twice does not open hbmenu",
       "authorHash": "989b31e84f476087",
       "externalUrl": null,
-      "body": "Im using minecraft S1 v26.62, clean SD with kaiHEN 20261201.1 (`bootstrap.bin` in `/kaihen/bin/`, `hbmenu.nro` in root), manual `bedropFS-kaihen` via `send.mjs`. The chain completes fine: - `bedropFS`: `ggs! you bedrop'd your switch 2` (USER STORAGE ACCESS VERIFIED) - `kaiHEN`: `=== HEN IS RUNNING ===` / `Executed successfully` The problem happens right after: When I close Minecraft normally (HOME -> X), it crashes with: `There was a problem, and the software needed to close.` Back at home menu, holding `R` while launching a game twice does **not** open `hbmenu` (just launches the game normally). Repeated 3 times from a clean state, same result every time.I would appreciate any advice or help",
+      "body": "Update: I’ve apparently fixed the issue. The process had indeed completed successfully all this time. What I hadn't done was try launching a game while holding down the R button more than 12 times. For some reason, after it finally worked on the 12th attempt, it started working normally on the first try every time. ------------------------------------------------------------------------------------------------------- Im using minecraft S1 v26.62, clean SD with kaiHEN 20261201.1 (`bootstrap.bin` in `/kaihen/bin/`, `hbmenu.nro` in root), manual `bedropFS-kaihen` via `send.mjs`. The chain completes fine: - `bedropFS`: `ggs! you bedrop'd your switch 2` (USER STORAGE ACCESS VERIFIED) - `kaiHEN`: `=== HEN IS RUNNING ===` / `Executed successfully` The problem happens right after: When I close Minecraft normally (HOME -> X), it crashes with:`There was a problem, and the software needed to close.` Back at home menu, holding `R` while launching a game twice does **not** open `hbmenu` (just launches the game normally). Repeated 3 times from a clean state, same result every time.I would appreciate any advice or help",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T00:52:57Z",
       "score": 10,
-      "comments": 19,
+      "comments": 21,
       "topReplies": [
         {
           "score": 8,
@@ -411,7 +425,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 28,
+      "score": 29,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -508,11 +522,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T16:16:41Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "23.0.1 is desirable because just about everything right now is only designed for that firmware. It's not that lower firmware is impossible to hack, just that it's requires an implementation for that specific firmware. Keep in mind that all methods have the risk of bricking your console. I would recommend waiting for a while until people make a safer version. If you can find a copy of civ7 for a decent price it would be a good idea to pick it up, but there's also a chance other more accessible en"
+        },
+        {
+          "score": 1,
+          "body": "I'm also on 22.5.0, bought Civ7, and ...I have spersnag, this might happen to you as well"
         },
         {
           "score": -1,
@@ -536,7 +554,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T16:13:59Z",
       "score": 35,
-      "comments": 19,
+      "comments": 20,
       "topReplies": [
         {
           "score": 4,
@@ -590,7 +608,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 209,
+      "score": 212,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -663,7 +681,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T13:25:02Z",
       "score": 45,
-      "comments": 26,
+      "comments": 27,
       "topReplies": [],
       "depth": "full"
     },
@@ -849,7 +867,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T02:04:58Z",
       "score": 40,
-      "comments": 34,
+      "comments": 35,
       "topReplies": [],
       "depth": "full"
     },
@@ -2048,7 +2066,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 13,
+      "score": 14,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -30467,24 +30485,10 @@
       "comments": 14,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1gk8e",
-      "title": "FW 22.1.0",
-      "authorHash": "30c4b47b7ae66bf9",
-      "externalUrl": null,
-      "body": "couple questions: been offline (airplane mode) since i got it, is there a way to use the 512GB microSD express card without going online to update? I think the answer is def no I have Civ7 but i can't seem to find any tutorial for fw 22.1.0. everything is for fw 23.0.1. Is there tutorial for 22.1.0?? Thanks",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1gk8e/fw_2210/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T22:19:42Z",
-      "score": 5,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T22:05:07Z",
+    "at": "2026-12-20T22:35:24Z",
     "threads": 30,
     "observations": []
   }
