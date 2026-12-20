@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-20T15:43:57Z",
+  "updatedAt": "2026-12-20T16:13:52Z",
   "sourceTimes": {
-    "community": "2026-12-20T15:35:01Z",
+    "community": "2026-12-20T16:05:03Z",
     "gbatemp": "2026-12-20T15:13:27Z",
-    "discords": "2026-12-20T15:43:48Z"
+    "discords": "2026-12-20T16:13:43Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-20T16:02:52Z",
+    "from": "2026-11-20T17:08:23Z",
     "to": "2026-12-20T14:57:16Z"
   },
   "stats": {
-    "posts": 1968,
+    "posts": 1966,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336645,
-    "online": 60348
+    "members": 336650,
+    "online": 62518
   },
   "lead": {
     "name": "Longshot",
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 83,
-      "score": 1735,
-      "comments": 1111,
+      "score": 1740,
+      "comments": 1122,
       "firstSeen": "2026-11-20T17:08:23Z",
       "lastSeen": "2026-12-20T10:58:17Z",
       "sample": {
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 61,
-      "score": 2178,
+      "score": 2180,
       "comments": 584,
       "firstSeen": "2026-11-21T16:20:38Z",
       "lastSeen": "2026-12-20T10:58:17Z",
@@ -175,7 +175,7 @@
       "name": "Civ",
       "mentions": 50,
       "score": 454,
-      "comments": 725,
+      "comments": 727,
       "firstSeen": "2026-11-21T14:30:46Z",
       "lastSeen": "2026-12-19T09:29:15Z",
       "sample": {
@@ -196,26 +196,6 @@
       "theme": false
     },
     {
-      "key": "homebrew",
-      "name": "homebrew",
-      "mentions": 44,
-      "score": 1145,
-      "comments": 373,
-      "firstSeen": "2026-11-20T16:02:52Z",
-      "lastSeen": "2026-12-17T15:48:01Z",
-      "sample": {
-        "id": "1yhrbzv",
-        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
-        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
-        "where": "r/SwitchHacks",
-        "date": "2026-12-10",
-        "score": 207,
-        "comments": 13
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "native",
       "name": "Native",
       "mentions": 43,
@@ -231,6 +211,26 @@
         "date": "2026-11-29",
         "score": 669,
         "comments": 214
+      },
+      "match": null,
+      "theme": true
+    },
+    {
+      "key": "homebrew",
+      "name": "homebrew",
+      "mentions": 43,
+      "score": 1133,
+      "comments": 373,
+      "firstSeen": "2026-11-20T17:38:09Z",
+      "lastSeen": "2026-12-17T15:48:01Z",
+      "sample": {
+        "id": "1yhrbzv",
+        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
+        "where": "r/SwitchHacks",
+        "date": "2026-12-10",
+        "score": 207,
+        "comments": 13
       },
       "match": null,
       "theme": true
@@ -1819,28 +1819,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-20T15:43:48Z",
+    "updatedAt": "2026-12-20T16:13:43Z",
     "servers": 6,
-    "members": 336645,
-    "online": 60348,
+    "members": 336650,
+    "online": 62518,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276669,
-        "online": 47550,
-        "change7d": 0.0006618779974392917
+        "members": 276673,
+        "online": 49453,
+        "change7d": 0.0006763452760718445
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19408,
-        "online": 4633,
-        "change7d": 0.0029974160206718346
+        "members": 19409,
+        "online": 4712,
+        "change7d": 0.0030490956072351423
       },
       {
         "name": "ReSwitched",
@@ -1848,7 +1848,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15719,
-        "online": 4150,
+        "online": 4231,
         "change7d": 0.0003818494240437854
       },
       {
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13413,
-        "online": 2214,
+        "online": 2278,
         "change7d": 0.004192558209178708
       },
       {
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5914,
-        "online": 961,
+        "online": 976,
         "change7d": 0.0030529172320217096
       },
       {
@@ -1875,7 +1875,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5522,
-        "online": 840,
+        "online": 868,
         "change7d": 0.00674567000911577
       }
     ],

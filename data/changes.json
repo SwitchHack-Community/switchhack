@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-20T15:44:07Z",
+  "updatedAt": "2026-12-20T16:14:01Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "type": "game",
+      "title": "Kirby and the Forgotten Land - Nintendo Switch 2 Edition + Star-Crossed World reaches gameplay on Lichii",
+      "diff": "Lichii lists Playable from 13 player reports. The median rating is Runs.",
+      "touches": [
+        {
+          "label": "Kirby and the Forgotten Land - Nintendo Switch 2 Edition + Star-Crossed World",
+          "href": "/games/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
+          "name": "Lichii community results",
+          "tier": 2,
+          "kind": "report",
+          "url": "https://lichii.zortos.me/games/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-5483967",
+          "observedOn": "2026-12-20"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "type": "project",
@@ -2568,7 +2590,8 @@
         {
           "slug": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world",
           "pcLane": {
-            "state": "unknown"
+            "state": "ingame",
+            "source": "lichii-kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world"
           },
           "switchLane": {
             "state": "unverified"
