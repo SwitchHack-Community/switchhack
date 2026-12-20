@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T04:13:20Z",
-  "collectedAt": "2026-12-20T04:05:00Z",
+  "updatedAt": "2026-12-20T04:43:31Z",
+  "collectedAt": "2026-12-20T04:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -68,7 +68,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:32:52Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -95,12 +95,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T00:52:57Z",
-      "score": 1,
-      "comments": 2,
+      "score": 6,
+      "comments": 4,
       "topReplies": [
         {
-          "score": 4,
+          "score": 5,
           "body": "It is recommended that you stop unnecessary operations and wait for a more stable version.Because you are very close to turning the device into a brick."
+        },
+        {
+          "score": 1,
+          "body": "Yeah once I realized how juvenile the current state of the fs exploit with this entrypoint is, I decided it is best to give it a week or two."
         },
         {
           "score": 1,
@@ -118,8 +122,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 9,
-      "comments": 6,
+      "score": 13,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -159,7 +163,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yovy97/shitpost/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T19:42:31Z",
-      "score": 2,
+      "score": 1,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -173,7 +177,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yovn5l/erreur_nx2flow/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T19:28:38Z",
-      "score": 1,
+      "score": 2,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -242,8 +246,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yor9dt/experience_with_installing_kaihen_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T16:13:59Z",
-      "score": 26,
-      "comments": 13,
+      "score": 27,
+      "comments": 16,
       "topReplies": [
         {
           "score": 4,
@@ -297,7 +301,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 135,
+      "score": 147,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -369,8 +373,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yonnvi/release_kaidockperf_fork_unlocked_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T13:25:02Z",
-      "score": 42,
-      "comments": 25,
+      "score": 43,
+      "comments": 26,
       "topReplies": [],
       "depth": "full"
     },
@@ -469,7 +473,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoj3if/i_ported_rimworld_to_nintendo_switch_colonynx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T08:37:11Z",
-      "score": 20,
+      "score": 19,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -555,8 +559,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yocfnm/introducing_nlauncher_a_fork_of_n_launcher/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T02:04:58Z",
-      "score": 35,
-      "comments": 25,
+      "score": 36,
+      "comments": 26,
       "topReplies": [],
       "depth": "full"
     },
@@ -573,15 +577,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T00:22:33Z",
       "score": 23,
-      "comments": 33,
+      "comments": 35,
       "topReplies": [
         {
-          "score": 6,
-          "body": "When installed on home. If you reboot, does the game still work ? Or we have to launch civ7 , henken again etc?"
+          "score": 7,
+          "body": "I consider nx2-flow writing saves to SD a feature for brick prevention lol. I also only use MKW as donor even for Switch 1 and NS2 games, and games installed on the system (e.g updated Pokopia) because being physical means I can uninstall and reinstall from cart if something goes wrong. Even using a normal SD card, games run fine aside from the initial unpacking to LayerFS being 30 MB/s and the initial loading in Pokopia takes around 20 seconds longer compared to internal storage."
         },
         {
           "score": 6,
-          "body": "I consider nx2-flow writing saves to SD a feature for brick prevention lol. I also only use MKW as donor even for Switch 1 and NS2 games, and games installed on the system (e.g updated Pokopia) because being physical means I can uninstall and reinstall from cart if something goes wrong. Even using a normal SD card, games run fine aside from the initial unpacking to LayerFS being 30 MB/s and the initial loading in Pokopia takes around 20 seconds longer compared to internal storage."
+          "body": "When installed on home. If you reboot, does the game still work ? Or we have to launch civ7 , henken again etc?"
         },
         {
           "score": 5,
@@ -683,7 +687,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T20:14:22Z",
       "score": 3,
-      "comments": 27,
+      "comments": 28,
       "topReplies": [
         {
           "score": 3,
@@ -695,7 +699,7 @@
         },
         {
           "score": 2,
-          "body": "Why haven't you tried it, if I may ask? Can you at least read the revision number for us, please?"
+          "body": "You must have gotten cached from N going online. I have the 004 version and it never prompted an update for mine running 20.1.5"
         }
       ],
       "depth": "full"
@@ -770,7 +774,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
       "score": 23,
-      "comments": 27,
+      "comments": 28,
       "topReplies": [],
       "depth": "full"
     },
@@ -952,7 +956,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 148,
+      "score": 151,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -1114,7 +1118,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynhyfz/how_to_play_gamekey_card_games_on_a_jailbroken/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:21:55Z",
-      "score": 18,
+      "score": 19,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
