@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-20T00:43:58Z",
+  "updatedAt": "2026-12-20T01:13:56Z",
   "sourceTimes": {
-    "community": "2026-12-20T00:35:01Z",
+    "community": "2026-12-20T01:05:03Z",
     "gbatemp": "2026-12-19T23:43:31Z",
-    "discords": "2026-12-20T00:43:49Z"
+    "discords": "2026-12-20T01:13:48Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-20T01:27:06Z",
-    "to": "2026-12-19T22:24:43Z"
+    "to": "2026-12-20T00:52:57Z"
   },
   "stats": {
-    "posts": 1984,
+    "posts": 1985,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336609,
-    "online": 72023
+    "members": 336612,
+    "online": 71247
   },
   "lead": {
     "name": "Longshot",
@@ -88,11 +88,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 83,
-      "score": 1862,
-      "comments": 1150,
+      "mentions": 84,
+      "score": 1867,
+      "comments": 1154,
       "firstSeen": "2026-11-20T05:29:24Z",
-      "lastSeen": "2026-12-19T16:13:59Z",
+      "lastSeen": "2026-12-20T00:52:57Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -114,7 +114,7 @@
       "key": "recomp",
       "name": "recomp",
       "mentions": 73,
-      "score": 4182,
+      "score": 4183,
       "comments": 1939,
       "firstSeen": "2026-11-20T01:36:13Z",
       "lastSeen": "2026-12-19T06:23:20Z",
@@ -174,7 +174,7 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 51,
-      "score": 606,
+      "score": 607,
       "comments": 850,
       "firstSeen": "2026-11-20T01:27:06Z",
       "lastSeen": "2026-12-19T09:29:15Z",
@@ -639,7 +639,7 @@
     },
     {
       "name": "bedrop",
-      "mentions": 14,
+      "mentions": 15,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1046,13 +1046,13 @@
           "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
         },
         {
-          "id": "1y9o6r5",
-          "title": "Did civ 7 and got it working but my micro SD express died on me",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
-          "createdAt": "2026-12-01T00:02:38Z",
+          "id": "1yojvla",
+          "title": "Can I install kaiHEN using Civ VII with only a modded Switch 1 and a PC, completely offline?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yojvla/can_i_install_kaihen_using_civ_vii_with_only_a/",
+          "createdAt": "2026-12-19T09:29:15Z",
           "score": 2,
-          "verdict": "works",
-          "quote": "Did civ 7 and got it working but my micro SD express died on me"
+          "verdict": "asked",
+          "quote": "Hi everyone, I'm planning to set up kaiHEN on my Switch 2 using Civilization VII. Here's my current setup: Switch 2 running firmware 23.0.1 Physical Switch 1 cartridge of Civ VII (v1.0.0), which launches without any issues Modded Switch OLE"
         }
       ]
     },
@@ -1819,28 +1819,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-20T00:43:49Z",
+    "updatedAt": "2026-12-20T01:13:48Z",
     "servers": 6,
-    "members": 336609,
-    "online": 72023,
+    "members": 336612,
+    "online": 71247,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276641,
-        "online": 58398,
-        "change7d": 0.000560607047011422
+        "members": 276644,
+        "online": 57859,
+        "change7d": 0.0005714575059858365
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19410,
-        "online": 4849,
-        "change7d": 0.0031007751937984496
+        "members": 19409,
+        "online": 4763,
+        "change7d": 0.0030490956072351423
       },
       {
         "name": "ReSwitched",
@@ -1848,7 +1848,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15719,
-        "online": 4424,
+        "online": 4338,
         "change7d": 0.0003818494240437854
       },
       {
@@ -1856,9 +1856,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13410,
-        "online": 2408,
-        "change7d": 0.003967956876544134
+        "members": 13411,
+        "online": 2383,
+        "change7d": 0.004042823987422325
       },
       {
         "name": "SwitchModders",
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5912,
-        "online": 1022,
+        "online": 982,
         "change7d": 0.0027137042062415195
       },
       {
