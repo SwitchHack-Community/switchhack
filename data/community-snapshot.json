@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-20T00:35:01Z",
-  "collectedAt": "2026-12-20T00:35:01Z",
+  "updatedAt": "2026-12-20T01:05:03Z",
+  "collectedAt": "2026-12-20T01:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-20T00:35:04.387Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-19T22:35:09.502Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-20T01:05:10.362Z",
+      "newPosts": 1,
+      "lastRecentAt": "2026-12-20T01:05:10.362Z",
       "lastOlderAt": "2026-12-19T20:35:07.652Z",
       "lastReconciledAt": "2026-12-19T14:35:05.503Z",
-      "posts": 910
+      "posts": 911
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T00:35:05.027Z",
+      "checkedAt": "2026-12-20T01:05:15.513Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T14:36:32.532Z",
       "lastOlderAt": "2026-12-19T14:36:32.532Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T00:35:06.172Z",
+      "checkedAt": "2026-12-20T01:05:16.655Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-19T23:35:11.483Z",
       "lastOlderAt": "2026-12-19T21:05:09.649Z",
@@ -51,17 +51,36 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-20T01:27:06Z",
-    "to": "2026-12-19T22:24:43Z",
-    "posts": 1984
+    "to": "2026-12-20T00:52:57Z",
+    "posts": 1985
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1984,
+    "posts": 1985,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yp2cd0",
+      "title": "Help with bedropFS + kaiHEN, reaches \"=== HEN IS RUNNING ===\", but closing Minecraft triggers a software crash and holding R twice does not open hbmenu",
+      "authorHash": "989b31e84f476087",
+      "externalUrl": null,
+      "body": "Im using minecraft S1 v26.62, clean SD with kaiHEN 20261201.1 (`bootstrap.bin` in `/kaihen/bin/`, `hbmenu.nro` in root), manual `bedropFS-kaihen` via `send.mjs`. The chain completes fine: - `bedropFS`: `ggs! you bedrop'd your switch 2` (USER STORAGE ACCESS VERIFIED) - `kaiHEN`: `=== HEN IS RUNNING ===` / `Executed successfully` The problem happens right after: When I close Minecraft normally (HOME -> X), it crashes with: `There was a problem, and the software needed to close.` Back at home menu, holding `R` while launching a game twice does **not** open `hbmenu` (just launches the game normally). Repeated 3 times from a clean state, same result every time.I would appreciate any advice or help",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T00:52:57Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "It is recommended that you stop unnecessary operations and wait for a more stable version.Because you are very close to turning the device into a brick."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yozepf",
       "title": "FULL GUIDE How to Install LINUX (KDE PLASMA) on SWITCH 2 | YT The System Decoded",
@@ -71,7 +90,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 7,
+      "score": 8,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -168,11 +187,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T16:16:41Z",
       "score": 0,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
           "body": "23.0.1 is desirable because just about everything right now is only designed for that firmware. It's not that lower firmware is impossible to hack, just that it's requires an implementation for that specific firmware. Keep in mind that all methods have the risk of bricking your console. I would recommend waiting for a while until people make a safer version. If you can find a copy of civ7 for a decent price it would be a good idea to pick it up, but there's also a chance other more accessible en"
+        },
+        {
+          "score": -1,
+          "body": "Below 23.0.1 = wait for webkit At 23.0.1 = tinkering if you know what you're doing. Otherwise wait for the scene to mature Above 23.0.1 = sell, wait longer, or go wild Both first and second scenarios can take a while, especially first."
         }
       ],
       "depth": "full"
@@ -191,20 +214,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yor9dt/experience_with_installing_kaihen_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T16:13:59Z",
-      "score": 21,
-      "comments": 11,
+      "score": 24,
+      "comments": 13,
       "topReplies": [
         {
           "score": 4,
-          "body": "Yeah it is pretty scary to think about. Ive had to restart like 10 times last night and run it again. Due to testing homebrew apps. Which froze when pressing home, but i think that was just layered stuff. But it's been good to me. Now i believe i have everything i need. Also you dont need to format exfat anymore. Someone relases a plugin. So you can copy larger files. Take my words as grain of salt FOLLOW GUIDES, DO RESEARCH. Beforr doing anything. Im happy with mine so for."
+          "body": "Crazy! Great! Thanks for this detailed description. I have searched a lot for such a description where you jailbreak it with a Switch 1 but have not found such a good one :-)"
+        },
+        {
+          "score": 4,
+          "body": "Yeah, i was in the same position 😄 Thats why after i got it running, i felt like just writing it down, glad if it helps :)"
         },
         {
           "score": 3,
           "body": "Saved for further reading. Thanks for this"
-        },
-        {
-          "score": 3,
-          "body": "Yeah, i was in the same position 😄 Thats why after i got it running, i felt like just writing it down, glad if it helps :)"
         }
       ],
       "depth": "full"
@@ -219,7 +242,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T15:23:37Z",
       "score": 0,
-      "comments": 9,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -233,7 +256,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T15:10:02Z",
       "score": 0,
-      "comments": 13,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -246,8 +269,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 113,
-      "comments": 13,
+      "score": 125,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -260,7 +283,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop6dz/zelda_ocarina_of_time_en_switch_1/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:39:04Z",
-      "score": 42,
+      "score": 43,
       "comments": 19,
       "topReplies": [
         {
@@ -302,7 +325,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T13:52:47Z",
       "score": 3,
-      "comments": 8,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -318,8 +341,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yonnvi/release_kaidockperf_fork_unlocked_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T13:25:02Z",
-      "score": 39,
-      "comments": 23,
+      "score": 42,
+      "comments": 25,
       "topReplies": [],
       "depth": "full"
     },
@@ -332,7 +355,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yol1fc/nx2flow_is_there_any_reason_to_use_layeredfs_if/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T10:47:43Z",
-      "score": 6,
+      "score": 7,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -374,7 +397,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yojvla/can_i_install_kaihen_using_civ_vii_with_only_a/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T09:29:15Z",
-      "score": 1,
+      "score": 2,
       "comments": 13,
       "topReplies": [
         {
@@ -418,7 +441,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoj3if/i_ported_rimworld_to_nintendo_switch_colonynx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T08:37:11Z",
-      "score": 17,
+      "score": 18,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -432,16 +455,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yoidow/whats_stopping_me_for_adding_a_friend_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T07:49:58Z",
-      "score": 7,
-      "comments": 17,
+      "score": 6,
+      "comments": 18,
       "topReplies": [
         {
-          "score": 6,
-          "body": "I’m certain you can’t use any online features without updating; it won’t even let you access the eShop or your virtual game cartridges. Having an existing friend wouldn’t be a requirement if everyone were able to connect to version 23.0.1 and add friends."
+          "score": 8,
+          "body": "This has already been discussed, and it’s quite obvious. To add friends, you must be on the latest available firmware (23.6.0). You cannot add friends without being up to date. However, if you update to the latest firmware, you lose the ability to use KaiHEN. The friend must already be on your friends list. Mc isn't on the blacklist yet, but as I said, you can't add friends without updating."
         },
         {
-          "score": 5,
-          "body": "This has already been discussed, and it’s quite obvious. To add friends, you must be on the latest available firmware (23.6.0). You cannot add friends without being up to date. However, if you update to the latest firmware, you lose the ability to use KaiHEN. The friend must already be on your friends list. Mc isn't on the blacklist yet, but as I said, you can't add friends without updating."
+          "score": 7,
+          "body": "I’m certain you can’t use any online features without updating; it won’t even let you access the eShop or your virtual game cartridges. Having an existing friend wouldn’t be a requirement if everyone were able to connect to version 23.0.1 and add friends."
         },
         {
           "score": 4,
@@ -476,7 +499,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yoh0id/cod_mw2_switch_2_recomp_forked_from_mw2nx/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T06:23:20Z",
-      "score": 10,
+      "score": 11,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -504,8 +527,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yocfnm/introducing_nlauncher_a_fork_of_n_launcher/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T02:04:58Z",
-      "score": 36,
-      "comments": 23,
+      "score": 35,
+      "comments": 25,
       "topReplies": [],
       "depth": "full"
     },
@@ -521,20 +544,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yoahii/why_isnt_seedswap_getting_the_love_it_deserves/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T00:22:33Z",
-      "score": 22,
-      "comments": 32,
+      "score": 23,
+      "comments": 33,
       "topReplies": [
-        {
-          "score": 7,
-          "body": "I consider nx2-flow writing saves to SD a feature for brick prevention lol. I also only use MKW as donor even for Switch 1 and NS2 games, and games installed on the system (e.g updated Pokopia) because being physical means I can uninstall and reinstall from cart if something goes wrong. Even using a normal SD card, games run fine aside from the initial unpacking to LayerFS being 30 MB/s and the initial loading in Pokopia takes around 20 seconds longer compared to internal storage."
-        },
         {
           "score": 6,
           "body": "When installed on home. If you reboot, does the game still work ? Or we have to launch civ7 , henken again etc?"
         },
         {
+          "score": 6,
+          "body": "I consider nx2-flow writing saves to SD a feature for brick prevention lol. I also only use MKW as donor even for Switch 1 and NS2 games, and games installed on the system (e.g updated Pokopia) because being physical means I can uninstall and reinstall from cart if something goes wrong. Even using a normal SD card, games run fine aside from the initial unpacking to LayerFS being 30 MB/s and the initial loading in Pokopia takes around 20 seconds longer compared to internal storage."
+        },
+        {
           "score": 5,
-          "body": "Any write to NAND can cause it, and Seedswap readme warns about the risk. The project is going to mature and become safer in the coming days. If I have any issues I’ll try it out but until then I’d rather not when the console has no recovery method."
+          "body": "I don't use Seed Swap because it feels like it carries more risk than other methods. When everything is more stable, I'd love to have my backups launch from Home, but for now I'm trying to keep my risks to a minimum."
         }
       ],
       "depth": "full"
@@ -562,7 +585,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo8n3s/fear_2_project_origin_ns2_progress_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T22:55:14Z",
-      "score": 24,
+      "score": 25,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -718,7 +741,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
-      "score": 21,
+      "score": 23,
       "comments": 27,
       "topReplies": [],
       "depth": "full"
@@ -901,7 +924,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 143,
+      "score": 146,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -943,7 +966,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yno2kf/exploit_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T05:53:09Z",
-      "score": 21,
+      "score": 22,
       "comments": 16,
       "topReplies": [],
       "depth": "full"
@@ -1045,7 +1068,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yniczo/some_good_news/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:42:05Z",
-      "score": 18,
+      "score": 20,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -1064,7 +1087,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:21:55Z",
       "score": 18,
-      "comments": 22,
+      "comments": 23,
       "topReplies": [],
       "depth": "full"
     },
@@ -30698,7 +30721,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T00:35:06Z",
+    "at": "2026-12-20T01:05:28Z",
     "threads": 30,
     "observations": []
   }
