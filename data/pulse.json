@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-20T22:43:59Z",
+  "updatedAt": "2026-12-20T23:13:55Z",
   "sourceTimes": {
-    "community": "2026-12-20T22:35:01Z",
+    "community": "2026-12-20T23:05:00Z",
     "gbatemp": "2026-12-20T21:13:42Z",
-    "discords": "2026-12-20T22:43:50Z"
+    "discords": "2026-12-20T23:13:47Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-20T22:48:28Z",
-    "to": "2026-12-20T22:28:13Z"
+    "from": "2026-11-20T23:24:15Z",
+    "to": "2026-12-20T23:03:43Z"
   },
   "stats": {
-    "posts": 1964,
+    "posts": 1965,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336676,
-    "online": 76627
+    "members": 336682,
+    "online": 75874
   },
   "lead": {
     "name": "Longshot",
@@ -88,11 +88,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 83,
-      "score": 1740,
-      "comments": 1141,
+      "mentions": 84,
+      "score": 1745,
+      "comments": 1144,
       "firstSeen": "2026-11-21T16:20:38Z",
-      "lastSeen": "2026-12-20T20:07:37Z",
+      "lastSeen": "2026-12-20T22:51:24Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -601,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 66,
+      "mentions": 65,
       "tracked": true,
       "match": {
         "type": "project",
@@ -639,7 +639,7 @@
     },
     {
       "name": "bedrop",
-      "mentions": 20,
+      "mentions": 22,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1198,44 +1198,6 @@
       ]
     },
     {
-      "slug": "smilebasic-4-4-9",
-      "name": "SmileBASIC 4.4.9",
-      "signal": "works",
-      "mentions": 6,
-      "works": 2,
-      "issues": 0,
-      "asks": 4,
-      "samples": [
-        {
-          "id": "1y1h7kp",
-          "title": "seedsow2kaihen: one guide from Seedsow to hbmenu for today",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y1h7kp/seedsow2kaihen_one_guide_from_seedsow_to_hbmenu/",
-          "createdAt": "2026-11-20T22:48:28Z",
-          "score": 23,
-          "verdict": "works",
-          "quote": "stalled, which save you have, chain uploaded, kaiHEN on SD) and it tells you which step to start at. You don't have to start from step 1 if you're already halfway. The steps: Get an exploit save into Seedsow (hacked Switch 1 + save transfer"
-        },
-        {
-          "id": "1ydrk7c",
-          "title": "SmileBASIC error BOOT FAILED 58",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydrk7c/smilebasic_error_boot_failed_58/",
-          "createdAt": "2026-12-05T20:35:33Z",
-          "score": 2,
-          "verdict": "works",
-          "quote": "SmileBASIC error BOOT FAILED 58"
-        },
-        {
-          "id": "1yo1yg5",
-          "title": "Any news on blocked SmileBASIC 4 on 23.0.1 ?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yo1yg5/any_news_on_blocked_smilebasic_4_on_2301/",
-          "createdAt": "2026-12-18T18:00:06Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "I’m on 23.0.1 and got both Civ 7 and SmileBASIC 4 blocked because I didn’t go into airplane mode in time. I sold Civ 7 but still have SmileBASIC 4 and the Seedsow Lullaby demo, which still launches.I just saw someone on here saying they man"
-        }
-      ]
-    },
-    {
       "slug": "xenoblade-chronicles-2",
       "name": "Xenoblade Chronicles 2",
       "signal": "works",
@@ -1308,6 +1270,35 @@
           "score": 0,
           "verdict": "works",
           "quote": "I get a bunch of mixed messages about both. Please, give me some clarity. How well do the 3 Hyrule Warriors game run for example? Please, be clear and honest. Same question for all of the Xenoblade games. How well does OOT Remake run? How w"
+        }
+      ]
+    },
+    {
+      "slug": "smilebasic-4-4-9",
+      "name": "SmileBASIC 4.4.9",
+      "signal": "works",
+      "mentions": 5,
+      "works": 1,
+      "issues": 0,
+      "asks": 4,
+      "samples": [
+        {
+          "id": "1ydrk7c",
+          "title": "SmileBASIC error BOOT FAILED 58",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydrk7c/smilebasic_error_boot_failed_58/",
+          "createdAt": "2026-12-05T20:35:33Z",
+          "score": 2,
+          "verdict": "works",
+          "quote": "SmileBASIC error BOOT FAILED 58"
+        },
+        {
+          "id": "1yo1yg5",
+          "title": "Any news on blocked SmileBASIC 4 on 23.0.1 ?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yo1yg5/any_news_on_blocked_smilebasic_4_on_2301/",
+          "createdAt": "2026-12-18T18:00:06Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "I’m on 23.0.1 and got both Civ 7 and SmileBASIC 4 blocked because I didn’t go into airplane mode in time. I sold Civ 7 but still have SmileBASIC 4 and the Seedsow Lullaby demo, which still launches.I just saw someone on here saying they man"
         }
       ]
     },
@@ -1511,10 +1502,10 @@
       "slug": "seedsow-lullaby",
       "name": "Seedsow Lullaby",
       "signal": "asked",
-      "mentions": 9,
+      "mentions": 8,
       "works": 0,
       "issues": 0,
-      "asks": 9,
+      "asks": 8,
       "samples": [
         {
           "id": "1ydy1dt",
@@ -1819,28 +1810,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-20T22:43:50Z",
+    "updatedAt": "2026-12-20T23:13:47Z",
     "servers": 6,
-    "members": 336676,
-    "online": 76627,
+    "members": 336682,
+    "online": 75874,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276688,
-        "online": 61954,
-        "change7d": 0.0007305975709439176
+        "members": 276690,
+        "online": 61401,
+        "change7d": 0.000737831210260194
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19409,
-        "online": 5305,
-        "change7d": 0.0030490956072351423
+        "members": 19410,
+        "online": 5234,
+        "change7d": 0.0031007751937984496
       },
       {
         "name": "ReSwitched",
@@ -1848,7 +1839,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15717,
-        "online": 4743,
+        "online": 4661,
         "change7d": 0.0002545662826958569
       },
       {
@@ -1856,9 +1847,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13419,
-        "online": 2579,
-        "change7d": 0.004641760874447855
+        "members": 13420,
+        "online": 2524,
+        "change7d": 0.004716627985326047
       },
       {
         "name": "SwitchModders",
@@ -1866,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5914,
-        "online": 1072,
+        "online": 1066,
         "change7d": 0.0030529172320217096
       },
       {
@@ -1874,9 +1865,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5529,
-        "online": 974,
-        "change7d": 0.008021877848678213
+        "members": 5531,
+        "online": 988,
+        "change7d": 0.008386508659981768
       }
     ],
     "announcements": []
