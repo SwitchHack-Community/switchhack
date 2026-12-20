@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-20T15:14:07Z",
+  "updatedAt": "2026-12-20T15:44:07Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "type": "project",
+      "title": "Lichii build-731",
+      "diff": "Latest release build-715 → build-731.",
+      "touches": [
+        {
+          "label": "Lichii",
+          "href": "/projects/lichii/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-release",
+          "tier": 0,
+          "name": "Lichii releases",
+          "url": "https://github.com/zortos293/Lichii/releases",
+          "kind": "release",
+          "observedOn": "2026-12-20"
+        }
+      ],
+      "eventId": "lichii:5"
+    },
     {
       "date": "2026-12-20",
       "type": "game",
@@ -1836,9 +1859,9 @@
       "upstream": false
     },
     "lichii": {
-      "version": "build-715",
-      "publishedOn": "2026-12-16",
-      "seq": 4,
+      "version": "build-731",
+      "publishedOn": "2026-12-20",
+      "seq": 5,
       "upstream": false
     },
     "orchid": {
