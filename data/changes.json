@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-19T15:14:04Z",
+  "updatedAt": "2026-12-20T10:43:57Z",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "type": "project",
+      "title": "Xc3 Ns2 Recomp 0.0.4",
+      "diff": "Latest release 0.0.3 → 0.0.4.",
+      "touches": [
+        {
+          "label": "Xc3 Ns2 Recomp",
+          "href": "/projects/xc3-ns2-recomp/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "xc3-ns2-recomp-release",
+          "tier": 0,
+          "name": "Xc3 Ns2 Recomp 0.0.3",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3",
+          "kind": "release",
+          "observedOn": "2026-12-12"
+        }
+      ],
+      "eventId": "xc3-ns2-recomp:1"
+    },
     {
       "date": "2026-12-19",
       "type": "project",
@@ -1782,9 +1805,9 @@
       "upstream": false
     },
     "xc3-ns2-recomp": {
-      "version": "0.0.3",
-      "publishedOn": "2026-12-12",
-      "seq": 0,
+      "version": "0.0.4",
+      "publishedOn": "2026-12-20",
+      "seq": 1,
       "upstream": false
     },
     "reset-launch-version": {
