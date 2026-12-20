@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T19:35:01Z",
-  "collectedAt": "2026-12-20T19:35:01Z",
+  "updatedAt": "2026-12-20T20:05:02Z",
+  "collectedAt": "2026-12-20T20:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T19:35:04.167Z",
+      "checkedAt": "2026-12-20T20:05:04.944Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T18:35:06.534Z",
       "lastOlderAt": "2026-12-20T14:05:05.099Z",
       "lastReconciledAt": "2026-12-20T02:05:03.334Z",
-      "posts": 891
+      "posts": 890
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T19:35:04.872Z",
+      "checkedAt": "2026-12-20T20:05:05.881Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T02:06:25.524Z",
       "lastOlderAt": "2026-12-20T02:06:25.524Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-20T19:35:06.569Z",
+      "checkedAt": "2026-12-20T20:05:06.813Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T08:35:06.428Z",
       "lastOlderAt": "2026-12-20T08:35:06.428Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-20T19:52:16Z",
+    "from": "2026-11-20T21:20:15Z",
     "to": "2026-12-20T18:56:16Z",
-    "posts": 1963
+    "posts": 1962
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1963,
+    "posts": 1962,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
@@ -72,15 +72,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:56:16Z",
       "score": 2,
-      "comments": 2,
+      "comments": 6,
       "topReplies": [
         {
-          "score": 1,
-          "body": "I believe a switch 2 version of jksv exists? I think you can use that to install it just like you can on switch 1."
+          "score": 2,
+          "body": "Once u have kaihen running just use jksv to transfer the seedsow save to your profile (probably make a couple profiles just in case because it can corrupt) But yea i have been using seedsow untethered daily for over 3 weeks now and have no problems at all even though supposedly it holds the biggest risk of bricking out of the entry points avaliable. https://github.com/Shinygati/Seedsow-Save-Updater"
+        },
+        {
+          "score": 2,
+          "body": "When you have Artemis launcher installed and open the game it will immediately load Artemis launcher. I'm not familiar with the best method for actually loading kaihen through seedsow though. I do know that the current methods are considered to be risky, but there is work being done on a safer version. It will probably take a while though."
         },
         {
           "score": 1,
-          "body": "Okay thank you. Where do I get the demo save? Is it just the standard one?"
+          "body": "I believe a switch 2 version of jksv exists? I think you can use that to install it just like you can on switch 1."
         }
       ],
       "depth": "full"
@@ -94,7 +98,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 0,
+      "score": 1,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -111,7 +115,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:41:32Z",
-      "score": 4,
+      "score": 6,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -30436,24 +30440,10 @@
       "comments": 11,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1d220",
-      "title": "Making My First Homebrew",
-      "authorHash": "acb5671f555376a8",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1d220/making_my_first_homebrew/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T19:52:16Z",
-      "score": 10,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-20T19:35:08Z",
+    "at": "2026-12-20T20:05:09Z",
     "threads": 30,
     "observations": []
   }
