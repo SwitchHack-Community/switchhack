@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T01:13:21Z",
-  "collectedAt": "2026-12-20T01:05:03Z",
+  "updatedAt": "2026-12-20T01:43:17Z",
+  "collectedAt": "2026-12-20T01:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 911
+      "posts": 910
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,49 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-20T01:27:06Z",
-    "to": "2026-12-20T00:52:57Z",
-    "posts": 1985
+    "from": "2026-11-20T02:32:21Z",
+    "to": "2026-12-20T01:32:52Z",
+    "posts": 1984
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1985,
+    "posts": 1984,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yp32mg",
+      "title": "BedROP Installation on 23.0.1",
+      "authorHash": "5c9641fe547d1ee0",
+      "sourceLinks": [
+        "https://github.com/Belopode/bedROPldn"
+      ],
+      "externalUrl": null,
+      "body": "I tried installing BedROP on my Switch 2 on version 23.0.1, my friend came to my home with his cfw switch 1 and we discovered that for some reason he removed all his friends on the switch because he thought it could help evading nintendo services when he jailbroked it. The thing is, I found this repo https://github.com/Belopode/bedROPldn and tried it on a Linux laptop, but couldn't create the server in the last step because my chipset is Intel on that laptop. My main PC is Windows and has a MediaTek wifi chipset 8851BE, which according to claude is compatible in linux thanks to a community patch. Is it possible to reach this with Windows? It's because I don't find any usable USB here at home and had the question in my head, is possible with C to reach the same access level as you would have in Linux? To replicate this repo's behaviour but windows compatible.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yp32mg/bedrop_installation_on_2301/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T01:32:52Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yp2xrq",
+      "title": "Noob here: I managed to make a small app that lets me use S2 Pro Controller with my iPad",
+      "authorHash": "90cd6af811259585",
+      "externalUrl": null,
+      "body": "So this is obviously nothing substantial to this Community, but as a newbie with 0 coding skills I thought this may be convenient to some of you. Anyways, it always bothered me that the new Pro Controller couldn’t connect to my iPad like the OG Pro Controller did. I’m leaning more and more towards cloud gaming these days, so the iPad just makes sense for me. Anyways, I couldn’t find any solutions online. I then asked ChatGPT to write some code in Swift (iPad) that can talk to my Controller - that took about 3 minutes. I was so excited, even rumble worked! And wireless too, which doesn’t even work on PC right now (I couldn’t find anything) . Next I linked a GitHub account to GPT and asked it to use moonshine’s open source code to merge the streaming with the controller functionality. Took a bit of tweaking, but within 1-2 hours I was able to vibe code and sideload an app on my tablet, as a solution to my problem. It now streams the game and can connect multiple controllers. Honestly works like a charm! Anyways, I just wanted to share this since I haven’t seen it anywhere and felt good getting it to work. I can dm the project link if anyone is interested :)",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yp2xrq/noob_here_i_managed_to_make_a_small_app_that_lets/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-20T01:25:20Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yp2cd0",
       "title": "Help with bedropFS + kaiHEN, reaches \"=== HEN IS RUNNING ===\", but closing Minecraft triggers a software crash and holding R twice does not open hbmenu",
@@ -50,12 +81,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T00:52:57Z",
-      "score": 1,
-      "comments": 1,
+      "score": 0,
+      "comments": 2,
       "topReplies": [
         {
-          "score": 1,
+          "score": 4,
           "body": "It is recommended that you stop unnecessary operations and wait for a more stable version.Because you are very close to turning the device into a brick."
+        },
+        {
+          "score": 1,
+          "body": "Listen to This Brother , and stop It's not A Safe jailbreak."
         }
       ],
       "depth": "full"
@@ -30650,51 +30685,6 @@
       "createdAt": "2026-11-20T02:32:21Z",
       "score": 62,
       "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y0qv4o",
-      "title": "instructions for compiling the gta v recomp if you happen to have the source repo",
-      "authorHash": "5dabb959299168c3",
-      "sourceLinks": [
-        "https://github.com/itsPLK/gtav-recomp-nx2"
-      ],
-      "externalUrl": null,
-      "body": "for starters the source repo is gone https://github.com/itsPLK/gtav-recomp-nx2 after a takedown DO NOT SHARE IT HERE (pretty sure if its taken down its against the rules to do so) but if you happen to have the master branch cloned already you can still compile the recomp to run first you need to comment out \"fetch_source(work, args.commit, args.repo)\" you can do this in your favorite text editor if you dont it will attempt to fetch the master branch and fail next you start the compilation via command line (i believe if you use the gui it will try to fetch the latest branch if someone reports otherwise let me know for the gui it would be \"python3 gtav-nx2.py gui\" as a command (not a url dont click it) python3 gtav-nx2.py build --disc1 \"<disc 1 iso or disc 1 hard drive path>\" --disc2 \"<disc 2 iso or disc 2 hard drive path>\" --tu \"<gtas title update 27 as tu00000009_00000000>\" then once youre finished compiling it you can install it with ftp here is an example command python3 gtav-nx2.py install --ftp 192.168.1.254:1337 once you get to the part where you need shaders (after following the instructions with the grey screen, do that part python3 gtav-nx2.py shaders --ftp 192.168.1.254:13",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0qv4o/instructions_for_compiling_the_gta_v_recomp_if/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T01:36:13Z",
-      "score": 10,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y0qt9p",
-      "title": "How long does this take",
-      "authorHash": "c01e39c6e716de9b",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0qt9p/how_long_does_this_take/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T01:33:39Z",
-      "score": 9,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y0qogq",
-      "title": "Switch 2 Civ 7 MigSwitch Jailbreak",
-      "authorHash": "1e47a11ff21f299f",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y0qogq/switch_2_civ_7_migswitch_jailbreak/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-20T01:27:06Z",
-      "score": 151,
-      "comments": 127,
       "topReplies": [],
       "depth": "full"
     }
