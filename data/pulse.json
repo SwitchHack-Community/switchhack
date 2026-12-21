@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-21T23:14:05Z",
+  "updatedAt": "2026-12-21T23:44:18Z",
   "sourceTimes": {
-    "community": "2026-12-21T23:05:03Z",
-    "gbatemp": "2026-12-21T20:43:31Z",
-    "discords": "2026-12-21T23:13:56Z"
+    "community": "2026-12-21T23:35:03Z",
+    "gbatemp": "2026-12-21T23:43:39Z",
+    "discords": "2026-12-21T23:44:09Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T23:15:34Z",
+    "from": "2026-11-21T23:56:49Z",
     "to": "2026-12-21T23:01:03Z"
   },
   "stats": {
-    "posts": 1913,
+    "posts": 1909,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336762,
-    "online": 75172
+    "members": 336760,
+    "online": 74344
   },
   "lead": {
     "name": "Longshot",
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 85,
-      "score": 1690,
-      "comments": 1157,
+      "score": 1691,
+      "comments": 1159,
       "firstSeen": "2026-11-22T08:06:42Z",
       "lastSeen": "2026-12-21T17:27:07Z",
       "sample": {
@@ -114,7 +114,7 @@
       "key": "recomp",
       "name": "recomp",
       "mentions": 69,
-      "score": 3344,
+      "score": 3347,
       "comments": 1595,
       "firstSeen": "2026-11-22T03:08:25Z",
       "lastSeen": "2026-12-21T14:50:04Z",
@@ -135,7 +135,7 @@
       "name": "port",
       "mentions": 61,
       "score": 2216,
-      "comments": 584,
+      "comments": 585,
       "firstSeen": "2026-11-22T03:08:25Z",
       "lastSeen": "2026-12-21T17:38:02Z",
       "sample": {
@@ -174,8 +174,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 50,
-      "score": 472,
-      "comments": 718,
+      "score": 478,
+      "comments": 720,
       "firstSeen": "2026-11-22T08:28:45Z",
       "lastSeen": "2026-12-21T05:07:54Z",
       "sample": {
@@ -199,7 +199,7 @@
       "key": "native",
       "name": "native",
       "mentions": 45,
-      "score": 2543,
+      "score": 2546,
       "comments": 788,
       "firstSeen": "2026-11-22T03:42:52Z",
       "lastSeen": "2026-12-21T14:50:04Z",
@@ -285,7 +285,7 @@
       "name": "exploit",
       "mentions": 31,
       "score": 774,
-      "comments": 716,
+      "comments": 720,
       "firstSeen": "2026-11-22T10:16:34Z",
       "lastSeen": "2026-12-21T20:37:03Z",
       "sample": {
@@ -1071,6 +1071,15 @@
       "asks": 8,
       "samples": [
         {
+          "id": "1ypyk5q",
+          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
+          "createdAt": "2026-12-21T05:07:54Z",
+          "score": 26,
+          "verdict": "asked",
+          "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
+        },
+        {
           "id": "1yad58b",
           "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
@@ -1078,15 +1087,6 @@
           "score": 23,
           "verdict": "mixed",
           "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
-        },
-        {
-          "id": "1ypyk5q",
-          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
-          "createdAt": "2026-12-21T05:07:54Z",
-          "score": 20,
-          "verdict": "asked",
-          "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
         },
         {
           "id": "1ykgq09",
@@ -1105,53 +1105,6 @@
           "score": 4,
           "verdict": "asked",
           "quote": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to"
-        }
-      ]
-    },
-    {
-      "slug": "fire-emblem-fortunes-weave",
-      "name": "Fire Emblem: Fortune's Weave",
-      "signal": "works",
-      "mentions": 4,
-      "works": 3,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1y6nm06",
-          "title": "[Release] Dark Emblem v1.0 — Native Windows PC Recompiler for Fire Emblem: Fortune's Weave",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nm06/release_dark_emblem_v10_native_windows_pc/",
-          "createdAt": "2026-11-27T07:51:57Z",
-          "score": 22,
-          "verdict": "works",
-          "quote": "Dark Emblem v1.0 is out now — a native Windows x86-64 static recompilation runtime, Vulkan 1.3 shader compiler, and desktop launcher for Fire Emblem: Fortune's Weave (v1.2.0 / 131072). Instead of running through an emulator or JIT, Dark Emb"
-        },
-        {
-          "id": "1y2alnu",
-          "title": "Fire Emblem: Fortune's Weave runs smoothly on Lichii",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2alnu/fire_emblem_fortunes_weave_runs_smoothly_on_lichii/",
-          "createdAt": "2026-11-21T23:29:00Z",
-          "score": 15,
-          "verdict": "works",
-          "quote": "Just a reference post to say that I'm having a lot of fun playing Fire Emblem: Fortune's Weave on Lichii nx2 build 366 (20/11/2026). Consistently get 60fps, though there are frame drops at times, infrequently Granted I am using an RTX 4090 "
-        },
-        {
-          "id": "1ye3nrm",
-          "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3nrm/does_anyone_know_where_to_get_the_111v_update_for/",
-          "createdAt": "2026-12-06T06:56:25Z",
-          "score": 2,
-          "verdict": "asked",
-          "quote": "only have version 1.0.0 and need it to help with downloading mods and making the game run better"
-        },
-        {
-          "id": "1y5y5b5",
-          "title": "Fire Emblem Fortune's Weave on GTX 1650",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5y5b5/fire_emblem_fortunes_weave_on_gtx_1650/",
-          "createdAt": "2026-11-26T10:38:00Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "Hi, iam running a GTX 1650 4gb with 16gb ram laptop, can you share your experience with the game on similar devices, and what is better and more stable during gameplay the emulated or compiled version?"
         }
       ]
     },
@@ -1199,6 +1152,44 @@
           "score": 1,
           "verdict": "works",
           "quote": "Since Hookshot is gone and NotRexed website is down. I'm glad I grabbed ''Blueshell''. It's a recomp of Mario Kart World from Switch 2. He didn't update much but it does run. Anyone else have it?"
+        }
+      ]
+    },
+    {
+      "slug": "fire-emblem-fortunes-weave",
+      "name": "Fire Emblem: Fortune's Weave",
+      "signal": "works",
+      "mentions": 3,
+      "works": 2,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1y6nm06",
+          "title": "[Release] Dark Emblem v1.0 — Native Windows PC Recompiler for Fire Emblem: Fortune's Weave",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nm06/release_dark_emblem_v10_native_windows_pc/",
+          "createdAt": "2026-11-27T07:51:57Z",
+          "score": 22,
+          "verdict": "works",
+          "quote": "Dark Emblem v1.0 is out now — a native Windows x86-64 static recompilation runtime, Vulkan 1.3 shader compiler, and desktop launcher for Fire Emblem: Fortune's Weave (v1.2.0 / 131072). Instead of running through an emulator or JIT, Dark Emb"
+        },
+        {
+          "id": "1ye3nrm",
+          "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3nrm/does_anyone_know_where_to_get_the_111v_update_for/",
+          "createdAt": "2026-12-06T06:56:25Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "only have version 1.0.0 and need it to help with downloading mods and making the game run better"
+        },
+        {
+          "id": "1y5y5b5",
+          "title": "Fire Emblem Fortune's Weave on GTX 1650",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5y5b5/fire_emblem_fortunes_weave_on_gtx_1650/",
+          "createdAt": "2026-11-26T10:38:00Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "Hi, iam running a GTX 1650 4gb with 16gb ram laptop, can you share your experience with the game on similar devices, and what is better and more stable during gameplay the emulated or compiled version?"
         }
       ]
     },
@@ -1254,7 +1245,7 @@
           "title": "Seedsow hack",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yqek6z/seedsow_hack/",
           "createdAt": "2026-12-21T18:47:37Z",
-          "score": 2,
+          "score": 1,
           "verdict": "works",
           "quote": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, bet"
         },
@@ -1752,11 +1743,32 @@
   ],
   "threads": [
     {
+      "title": "kaiHEN works but hbmenu never launches — second R just boots the game normally",
+      "url": "https://gbatemp.net/threads/kaihen-works-but-hbmenu-never-launches-second-r-just-boots-the-game-normally.687788/",
+      "replies": 0,
+      "lastPostAt": "2026-12-21T22:02:04Z",
+      "relevant": true
+    },
+    {
+      "title": "Mig Switch on Switch 2",
+      "url": "https://gbatemp.net/threads/mig-switch-on-switch-2.669389/",
+      "replies": 0,
+      "lastPostAt": "2026-12-21T21:54:18Z",
+      "relevant": false
+    },
+    {
       "title": "Civ-Autoloader 1.7.0 beta",
       "url": "https://gbatemp.net/threads/civ-autoloader-1-7-0-beta.687793/",
       "replies": 0,
-      "lastPostAt": "2026-12-21T20:23:22Z",
+      "lastPostAt": "2026-12-21T21:49:30Z",
       "relevant": false
+    },
+    {
+      "title": "CivSwitchFS-kaiHEN-Safe-Edition",
+      "url": "https://gbatemp.net/threads/civswitchfs-kaihen-safe-edition.687194/",
+      "replies": 0,
+      "lastPostAt": "2026-12-21T20:45:20Z",
+      "relevant": true
     },
     {
       "title": "Switch 2 jailbreak",
@@ -1771,52 +1783,31 @@
       "replies": 0,
       "lastPostAt": "2026-12-21T19:51:34Z",
       "relevant": false
-    },
-    {
-      "title": "Fire Emblem Fortune's Weave Save Editor",
-      "url": "https://gbatemp.net/threads/fire-emblem-fortunes-weave-save-editor.686225/",
-      "replies": 0,
-      "lastPostAt": "2026-12-21T19:48:05Z",
-      "relevant": false
-    },
-    {
-      "title": "Mig Switch on Switch 2",
-      "url": "https://gbatemp.net/threads/mig-switch-on-switch-2.669389/",
-      "replies": 0,
-      "lastPostAt": "2026-12-21T19:46:10Z",
-      "relevant": false
-    },
-    {
-      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
-      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
-      "replies": 0,
-      "lastPostAt": "2026-12-21T17:16:36Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T23:13:56Z",
+    "updatedAt": "2026-12-21T23:44:09Z",
     "servers": 6,
-    "members": 336762,
-    "online": 75172,
+    "members": 336760,
+    "online": 74344,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276758,
-        "online": 60781,
-        "change7d": 0.0009729139314764783
+        "members": 276761,
+        "online": 60088,
+        "change7d": 0.0009837642727197103
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19410,
-        "online": 5132,
-        "change7d": 0.0032044655778375028
+        "members": 19407,
+        "online": 5073,
+        "change7d": 0.0030494107918131075
       },
       {
         "name": "ReSwitched",
@@ -1824,7 +1815,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15717,
-        "online": 4737,
+        "online": 4674,
         "change7d": 0.0002545662826958569
       },
       {
@@ -1832,18 +1823,18 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13431,
-        "online": 2517,
-        "change7d": 0.00554016620498615
+        "members": 13430,
+        "online": 2506,
+        "change7d": 0.005465299094107958
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5912,
+        "members": 5911,
         "online": 1051,
-        "change7d": 0.0027137042062415195
+        "change7d": 0.002544097693351425
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1851,7 +1842,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5534,
-        "online": 954,
+        "online": 952,
         "change7d": 0.008933454876937101
       }
     ],
