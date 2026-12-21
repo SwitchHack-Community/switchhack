@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T14:43:20Z",
-  "collectedAt": "2026-12-21T14:35:05Z",
+  "updatedAt": "2026-12-21T15:13:19Z",
+  "collectedAt": "2026-12-21T15:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 886
+      "posts": 888
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 949
+      "posts": 948
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,72 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T15:01:00Z",
-    "to": "2026-12-21T13:41:59Z",
-    "posts": 1949
+    "from": "2026-11-21T15:25:56Z",
+    "to": "2026-12-21T14:50:04Z",
+    "posts": 1950
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1949,
+    "posts": 1950,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yq8os1",
+      "title": "Blur (Xbox 360 recomp) fork for native Switch 2 and Switch 1, 4-player split screen",
+      "authorHash": "11e642da3cf21334",
+      "sourceLinks": [
+        "https://github.com/brendongl/blur-nx"
+      ],
+      "externalUrl": null,
+      "body": "https://github.com/brendongl/blur-nx Source only, bring your own copy of the game. Fork of ChanseyIsTheBest/blur-nx. Made with AI assistance (Claude); all source is in the repo.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8os1/blur_xbox_360_recomp_fork_for_native_switch_2_and/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T14:50:04Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yq8n3v",
+      "title": "xbox",
+      "authorHash": "18005680bb5e54f6",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T14:48:02Z",
+      "score": 8,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yq8gux",
+      "title": "How do I know if I have Supernag?",
+      "authorHash": "b5369729946a3e07",
+      "externalUrl": null,
+      "body": "I bought Civ7 and an ESP32 from Amazon, but I’m not sure if I have the \"supernag\" My console has been in airplane mode since October; I only downloaded the Sedsow demo and the SmileBASIC demo, and I haven’t turned the console on since then. I turned it on this morning—it’s still in airplane mode—and I was able to use SmileBASIC without any prompts to update. My copy of Civ7 is arriving in about 15 days; the shipment is delayed due to the holidays, and I’m just wondering about this.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8gux/how_do_i_know_if_i_have_supernag/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T14:40:38Z",
+      "score": 1,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "if you can open smilebasic you re not supernagged. btw ,if i understand correctly, can i ask you why did you bought a copy of civ7 if you already had smilebasic?"
+        },
+        {
+          "score": 1,
+          "body": "I feel like if you're not nagged on SM, you won't be on C7 either. I guess only way to know for sure is to wait and test when it arrives."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yq7544",
       "title": "Dusklight NX2: unofficial native Switch 2 port of Dusklight (Twilight Princess PC port), for kaiHEN",
@@ -53,7 +107,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq7544/dusklight_nx2_unofficial_native_switch_2_port_of/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T13:41:59Z",
-      "score": 9,
+      "score": 11,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -202,7 +256,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:07:54Z",
       "score": 10,
-      "comments": 11,
+      "comments": 12,
       "topReplies": [
         {
           "score": 11,
@@ -489,7 +543,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 24,
+      "score": 25,
       "comments": 26,
       "topReplies": [],
       "depth": "full"
@@ -30399,37 +30453,6 @@
       "createdAt": "2026-11-21T15:25:56Z",
       "score": 6,
       "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1zab3",
-      "title": "Help please...",
-      "authorHash": "c63078e2b14b943c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1zab3/help_please/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T15:12:03Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1z1km",
-      "title": "OunceCord - Discord client for Switch 2",
-      "authorHash": "4d24e0d036a59ba5",
-      "sourceLinks": [
-        "https://github.com/nyathea/OunceCord"
-      ],
-      "externalUrl": "https://github.com/nyathea/OunceCord",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1z1km/ouncecord_discord_client_for_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T15:01:00Z",
-      "score": 20,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }
