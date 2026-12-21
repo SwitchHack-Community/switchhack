@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T04:35:03Z",
-  "collectedAt": "2026-12-21T04:35:03Z",
+  "updatedAt": "2026-12-21T05:05:06Z",
+  "collectedAt": "2026-12-21T05:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T04:35:06.674Z",
+      "checkedAt": "2026-12-21T05:05:09.392Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T04:05:09.024Z",
       "lastOlderAt": "2026-12-21T02:05:07.363Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 887
+      "posts": 886
     },
     {
       "name": "SwitchPirates2",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T04:35:07.305Z",
+      "checkedAt": "2026-12-21T05:05:09.779Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
       "lastReconciledAt": "2026-12-21T02:06:29.910Z",
-      "posts": 968
+      "posts": 967
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-21T04:35:08.208Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-21T05:05:10.716Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T04:35:08.208Z",
       "lastOlderAt": "2026-12-21T02:07:52.053Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T04:35:46Z",
+    "from": "2026-11-21T05:06:04Z",
     "to": "2026-12-21T04:01:06Z",
-    "posts": 1967
+    "posts": 1965
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1967,
+    "posts": 1965,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -72,7 +72,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T04:01:06Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T02:04:18Z",
       "score": 0,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -100,7 +100,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T01:54:41Z",
       "score": 1,
-      "comments": 4,
+      "comments": 6,
       "topReplies": [
         {
           "score": 1,
@@ -3375,7 +3375,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -30664,38 +30664,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1onq3",
-      "title": "How to use android phone to autotype bootstrap in smilebasic",
-      "authorHash": "734356d4788f6ee7",
-      "externalUrl": null,
-      "body": "I have already rooted my android phone but i dont understand how to use it to auto typing the bootstrap.bas on my smilebasic. I have visited RemiPelloux's github and i cant understand anything inside it 😅. Can anyone help mw with the step by step guide ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1onq3/how_to_use_android_phone_to_autotype_bootstrap_in/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T05:03:27Z",
-      "score": 3,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1o5ie",
-      "title": "best oot remake emu for asus rog ally z1",
-      "authorHash": "cacd0886cf89738e",
-      "externalUrl": null,
-      "body": "is there an emulator for the asus rog ally for the oot remake that runs well?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1o5ie/best_oot_remake_emu_for_asus_rog_ally_z1/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T04:35:46Z",
-      "score": 4,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T04:35:20Z",
+    "at": "2026-12-21T05:05:13Z",
     "threads": 30,
     "observations": []
   }
