@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T09:43:33Z",
-  "collectedAt": "2026-12-21T09:35:01Z",
+  "updatedAt": "2026-12-21T10:13:17Z",
+  "collectedAt": "2026-12-21T10:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 888
+      "posts": 889
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 959
+      "posts": 958
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T09:57:01Z",
-    "to": "2026-12-21T09:10:07Z",
+    "from": "2026-11-21T10:22:27Z",
+    "to": "2026-12-21T09:52:39Z",
     "posts": 1961
   },
   "windowDays": 30,
@@ -42,6 +42,37 @@
   },
   "posts": [
     {
+      "id": "1yq34t2",
+      "title": "can CivSwitchFS-kaiHEN be altered to have switch 1 titles launch the hbmenu?",
+      "authorHash": "c9a6ee9d2c336232",
+      "sourceLinks": [
+        "https://github.com/ignotusbucius/kaihen-switch1-titles"
+      ],
+      "externalUrl": null,
+      "body": "Sorry all, new here and trying to figure this out. I have successfully installed CivSwitchFS-kaiHEN and able to run it aka hen enabled. Unfortunately it turns out Super Mario Party Jamboree (Switch 2) does not work when trying to launch the hbmenu (with r button and on the second launch). I only found one report of this but the report also included another switch 2 game working fine from the same person. I have seen https://github.com/ignotusbucius/kaihen-switch1-titles though I am not sure if it works with the exploit I am using. Does anyone have any ideas before I go out and buy mario kart world or oot. It seems like those work.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq34t2/can_civswitchfskaihen_be_altered_to_have_switch_1/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T09:52:39Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yq2yiv",
+      "title": "Does sleep mode work properly when running backups ?",
+      "authorHash": "d8cc20e5391fa103",
+      "externalUrl": null,
+      "body": "Basically the title. My understanding is that running either sw1 or sw2 backups requires donor titles to perform some shenanigans and this got me wondering if entering a sleep mode won't make the game crash or require a reboot.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq2yiv/does_sleep_mode_work_properly_when_running_backups/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T09:41:37Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yq2hbw",
       "title": "BedROP - being friends with modded Switch 1",
       "authorHash": "ced36fe1df108946",
@@ -51,7 +82,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T09:10:07Z",
       "score": 1,
-      "comments": 4,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -5871,19 +5902,19 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 141,
-      "comments": 201,
+      "comments": 202,
       "topReplies": [
         {
           "score": 35,
           "body": "Download from here. Base64-decode.aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
         },
         {
-          "score": 17,
-          "body": "we are all looking right now hope someone finds it"
+          "score": 4,
+          "body": "I generally don't post links because I saw someone get bombed by mods on one subreddit. So if you have a link, you can encode it using any online base64 encoder, or you can give it to ChatGPT."
         },
         {
-          "score": 10,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "score": 3,
+          "body": "Yes, I am currently playing Part 2 Dazzling Decorations."
         }
       ],
       "depth": "full"
@@ -30547,34 +30578,6 @@
       "createdAt": "2026-11-21T10:22:27Z",
       "score": 3,
       "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1tmqy",
-      "title": "How did the Switch 2 get software hacked before the Switch 1? Or does the Switch 2 still need a modchip to be hacked?",
-      "authorHash": "284957117af81ae9",
-      "externalUrl": null,
-      "body": "I just found a cheap switch lite and wondering whether to sell it now or wait till a software hack!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1tmqy/how_did_the_switch_2_get_software_hacked_before/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T10:08:52Z",
-      "score": 0,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1tfmc",
-      "title": "nxnative - how to contribute - afraid of Nintendo (long...)",
-      "authorHash": "c217a9f8e5f30b7e",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1tfmc/nxnative_how_to_contribute_afraid_of_nintendo_long/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T09:57:01Z",
-      "score": 1,
-      "comments": 1,
       "topReplies": [],
       "depth": "full"
     }
