@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T00:43:16Z",
-  "collectedAt": "2026-12-21T00:35:00Z",
+  "updatedAt": "2026-12-21T01:13:30Z",
+  "collectedAt": "2026-12-21T01:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 888
+      "posts": 889
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,31 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-21T01:33:03Z",
-    "to": "2026-12-21T00:13:58Z",
-    "posts": 1960
+    "to": "2026-12-21T00:55:55Z",
+    "posts": 1961
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1960,
+    "posts": 1961,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yptuu4",
+      "title": "Soon amiibo plugin",
+      "authorHash": "a058c5c2df569e2f",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T00:55:55Z",
+      "score": 8,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ypt1by",
       "title": "Local internet setup",
@@ -69,7 +83,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yprk00/is_bedrop_working_2360/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T23:03:43Z",
-      "score": 3,
+      "score": 4,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -83,8 +97,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yprawc/successfuly_installed_kaihen_using_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:51:24Z",
-      "score": 12,
-      "comments": 7,
+      "score": 13,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -112,19 +126,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T21:36:36Z",
       "score": 2,
-      "comments": 9,
+      "comments": 12,
       "topReplies": [
+        {
+          "score": 4,
+          "body": "All the current methods for doing the fs exploit seemingly run the risk of softbricking every time you run the exploit. Only thing to lose is a functional console and whatever games and save data are stored inside of it."
+        },
         {
           "score": 3,
           "body": "Brick is the only risk"
         },
         {
           "score": 2,
-          "body": "All the current methods for doing the fs exploit seemingly run the risk of softbricking every time you run the exploit. Only thing to lose is a functional console and whatever games and save data are stored inside of it."
-        },
-        {
-          "score": 1,
-          "body": "Wait you have to keep enabling the exploit? Like the ps5 jailbreak? I didn't know that tbh I thought it was a one time deal that kinda sucks but I guess if you don't turn off the console its not to bad? Can you do with windows PC or do I have to buy that piccolo thing?"
+          "body": "U have to keep enabling the exploit. Welcome to the club :)"
         }
       ],
       "depth": "full"
@@ -139,7 +153,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T20:40:58Z",
       "score": 0,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -193,8 +207,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 14,
-      "comments": 15,
+      "score": 18,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -210,8 +224,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:41:32Z",
-      "score": 8,
-      "comments": 5,
+      "score": 11,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -241,20 +255,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 59,
-      "comments": 14,
+      "score": 68,
+      "comments": 15,
       "topReplies": [
         {
-          "score": 7,
+          "score": 8,
           "body": "For Switch 1 too? Unbelievable...!"
         },
         {
           "score": 5,
-          "body": "Be careful, I heard bad things happened to a guy who found a cartridge like that called Inscryption"
+          "body": "Glad to hear, still in early WIP I just started working on it, I have implemented full deku and fierce diety transformations and abilities (usable in OOT too)"
         },
         {
-          "score": 4,
-          "body": "Thanks, it should work on S1 if it can run the vanilla S2 OOT"
+          "score": 5,
+          "body": "Be careful, I heard bad things happened to a guy who found a cartridge like that called Inscryption"
         }
       ],
       "depth": "full"
@@ -283,7 +297,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:32:27Z",
       "score": 9,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -297,10 +311,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
       "score": 5,
-      "comments": 25,
+      "comments": 26,
       "topReplies": [
         {
-          "score": 14,
+          "score": 15,
           "body": "Bro- you can play both of those without the update"
         },
         {
@@ -379,7 +393,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 50,
+      "score": 51,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -410,8 +424,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp2xrq/noob_here_i_managed_to_make_a_small_app_that_lets/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:25:20Z",
-      "score": 6,
-      "comments": 2,
+      "score": 7,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -451,8 +465,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 29,
-      "comments": 12,
+      "score": 28,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -634,7 +648,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 212,
+      "score": 216,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -5461,7 +5475,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 139,
+      "score": 140,
       "comments": 197,
       "topReplies": [
         {
