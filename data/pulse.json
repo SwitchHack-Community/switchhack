@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-21T17:14:15Z",
+  "updatedAt": "2026-12-21T17:44:06Z",
   "sourceTimes": {
-    "community": "2026-12-21T17:05:03Z",
+    "community": "2026-12-21T17:35:04Z",
     "gbatemp": "2026-12-21T16:43:41Z",
-    "discords": "2026-12-21T17:14:05Z"
+    "discords": "2026-12-21T17:43:56Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T17:14:07Z",
-    "to": "2026-12-21T16:42:05Z"
+    "from": "2026-11-21T17:57:44Z",
+    "to": "2026-12-21T17:27:07Z"
   },
   "stats": {
-    "posts": 1946,
+    "posts": 1943,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336753,
-    "online": 63941
+    "members": 336752,
+    "online": 65843
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 233,
-    "score": 25464,
-    "weightedScore": 12732,
+    "mentions": 232,
+    "score": 25436,
+    "weightedScore": 12718,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 233,
-      "score": 25464,
-      "comments": 7388,
-      "firstSeen": "2026-11-21T17:16:20Z",
+      "mentions": 232,
+      "score": 25436,
+      "comments": 7382,
+      "firstSeen": "2026-11-21T18:08:43Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -88,11 +88,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 87,
-      "score": 1781,
-      "comments": 1171,
+      "mentions": 88,
+      "score": 1783,
+      "comments": 1174,
       "firstSeen": "2026-11-21T18:26:14Z",
-      "lastSeen": "2026-12-21T16:42:05Z",
+      "lastSeen": "2026-12-21T17:27:07Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -113,10 +113,10 @@
     {
       "key": "recomp",
       "name": "recomp",
-      "mentions": 72,
-      "score": 4126,
-      "comments": 1929,
-      "firstSeen": "2026-11-21T17:20:00Z",
+      "mentions": 71,
+      "score": 3346,
+      "comments": 1625,
+      "firstSeen": "2026-11-21T18:19:22Z",
       "lastSeen": "2026-12-21T14:50:04Z",
       "sample": {
         "id": "1ye72cq",
@@ -492,18 +492,6 @@
       "match": null
     },
     {
-      "id": "1y229ox",
-      "title": "Rekarina is the first recomp I tried that is actually smoothly playable!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y229ox/rekarina_is_the_first_recomp_i_tried_that_is/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-11-21",
-      "score": 780,
-      "comments": 304,
-      "topic": "recomp",
-      "theme": true,
-      "match": null
-    },
-    {
       "id": "1ycyrjk",
       "title": "time to play gta 6",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ycyrjk/time_to_play_gta_6/",
@@ -596,12 +584,29 @@
         "name": "Mario Kart World",
         "href": "/games/mario-kart-world/"
       }
+    },
+    {
+      "id": "1yephy5",
+      "title": "Longshot 4.0, with RAYTRAYCING",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yephy5/longshot_40_with_raytraycing/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-07",
+      "score": 614,
+      "comments": 84,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 63,
+      "mentions": 62,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1810,37 +1815,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T17:14:05Z",
+    "updatedAt": "2026-12-21T17:43:56Z",
     "servers": 6,
-    "members": 336753,
-    "online": 63941,
+    "members": 336752,
+    "online": 65843,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276746,
-        "online": 50572,
-        "change7d": 0.0009403731111159335
+        "members": 276744,
+        "online": 52243,
+        "change7d": 0.0009331394717996571
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19412,
-        "online": 4834,
-        "change7d": 0.0032041343669250645
+        "members": 19413,
+        "online": 4954,
+        "change7d": 0.0032558139534883722
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15719,
-        "online": 4378,
-        "change7d": 0.0003818494240437854
+        "members": 15720,
+        "online": 4445,
+        "change7d": 0.0004454909947177496
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1848,7 +1853,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13429,
-        "online": 2274,
+        "online": 2308,
         "change7d": 0.005390431983229767
       },
       {
@@ -1857,7 +1862,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 978,
+        "online": 990,
         "change7d": 0.0028833107191316145
       },
       {
@@ -1865,9 +1870,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5534,
-        "online": 905,
-        "change7d": 0.008933454876937101
+        "members": 5533,
+        "online": 903,
+        "change7d": 0.008751139471285323
       }
     ],
     "announcements": []

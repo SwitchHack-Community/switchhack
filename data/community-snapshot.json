@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T17:13:21Z",
-  "collectedAt": "2026-12-21T17:05:03Z",
+  "updatedAt": "2026-12-21T17:43:26Z",
+  "collectedAt": "2026-12-21T17:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 890
+      "posts": 889
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 944
+      "posts": 942
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T17:14:07Z",
-    "to": "2026-12-21T16:42:05Z",
-    "posts": 1946
+    "from": "2026-11-21T17:57:44Z",
+    "to": "2026-12-21T17:27:07Z",
+    "posts": 1943
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1946,
+    "posts": 1943,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yqcjo1",
+      "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
+      "authorHash": "f399d5d974883823",
+      "externalUrl": null,
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T17:27:07Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yqbew8",
       "title": "Help with KaiHen - State is safe to restart.",
@@ -51,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T16:42:05Z",
       "score": 2,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,16 +78,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqb64e/waiting_for_switch_2_offline/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T16:32:05Z",
-      "score": 1,
-      "comments": 2,
+      "score": 2,
+      "comments": 3,
       "topReplies": [
+        {
+          "score": 2,
+          "body": "Or it could be the last exploit known to mankind before we get hit by an asteroid"
+        },
         {
           "score": 1,
           "body": "No one knows. It could be tomorrow or it could be in a year"
         },
         {
           "score": 1,
-          "body": "Or it could be the last exploit known to mankind before we get hit by an asteroid"
+          "body": "updates for games released on 23.0.1 and before can be ported to 23.0.1 afaik, but if you have games you have purchased and want to play just update."
         }
       ],
       "depth": "full"
@@ -366,7 +384,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T03:22:41Z",
       "score": 3,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -30354,62 +30372,6 @@
       "createdAt": "2026-11-21T17:57:44Z",
       "score": 6,
       "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y22bzr",
-      "title": "Question about supernag",
-      "authorHash": "8a40158e2d398f23",
-      "externalUrl": null,
-      "body": "Recently bought a game that is a GKC and was wondering if I have a chance to download the game. I am on 23.0.1 I have Seedsow, Civ7, and Smilebasic4. Haven't done the NS2JB yet but was wondering if I do the Jailbreak and add Seedsow Save and Jailbreak could I remove the blacklist for Civ7 and Smilebasic4 if I reconnect? Or do I need a 2nd switch transfer the game safely?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y22bzr/question_about_supernag/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T17:22:43Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y229ox",
-      "title": "Rekarina is the first recomp I tried that is actually smoothly playable!",
-      "authorHash": "dc80c9cbc5638901",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y229ox/rekarina_is_the_first_recomp_i_tried_that_is/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T17:20:00Z",
-      "score": 780,
-      "comments": 304,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y226ke",
-      "title": "Longshot streaming on the OPPO Pad Mini OLED + Gamesir x5 Lite 10/10",
-      "authorHash": "9fff249cecac0f78",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y226ke/longshot_streaming_on_the_oppo_pad_mini_oled/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T17:16:20Z",
-      "score": 28,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y224q4",
-      "title": "Accessing switch 2 bootloader",
-      "authorHash": "0cc49cc5b41b2f87",
-      "externalUrl": null,
-      "body": "This might be a stupid question, but would it be possible to hardware mod the switch 2 to access the bootloader like the switch 1?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y224q4/accessing_switch_2_bootloader/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T17:14:07Z",
-      "score": 1,
-      "comments": 11,
       "topReplies": [],
       "depth": "full"
     }
