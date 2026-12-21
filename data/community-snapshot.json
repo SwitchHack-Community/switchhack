@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T10:43:22Z",
-  "collectedAt": "2026-12-21T10:35:01Z",
+  "updatedAt": "2026-12-21T11:13:18Z",
+  "collectedAt": "2026-12-21T11:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 888
+      "posts": 889
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 958
+      "posts": 957
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T10:53:17Z",
-    "to": "2026-12-21T09:52:39Z",
+    "from": "2026-11-21T11:29:57Z",
+    "to": "2026-12-21T10:38:05Z",
     "posts": 1960
   },
   "windowDays": 30,
@@ -41,6 +41,20 @@
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yq3uc9",
+      "title": "Best way to block internet without blocking local network.",
+      "authorHash": "51e87e21d2c5becf",
+      "externalUrl": null,
+      "body": "I keep seeing the same question pop up: \"How do I stay offline while still having access to my local network?\" The answers are always different, overly complicated, or unreliable. Set up a separate VLAN? Use a custom DNS? Install some homebrew? Use a Raspberry Pi? Meh, let's be honest, people are overcomplicating things for no reason with solutions that aren't even reliable. Let's go back to the basics of networking. Drumroll please... Just put 000.000.000.000 in the gateway field in your Wi-Fi settings. Simple as that.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq3uc9/best_way_to_block_internet_without_blocking_local/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T10:38:05Z",
+      "score": 2,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yq34t2",
       "title": "can CivSwitchFS-kaiHEN be altered to have switch 1 titles launch the hbmenu?",
@@ -647,8 +661,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypch13/warband_nx_mount_blade_warband_running_natively/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-20T11:12:20Z",
-      "score": 5,
-      "comments": 0,
+      "score": 7,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -860,7 +874,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yosh7h/halflife_2_port_built_from_the_source_engine_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T17:08:28Z",
-      "score": 6,
+      "score": 8,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -1044,8 +1058,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T13:30:07Z",
-      "score": 63,
-      "comments": 11,
+      "score": 93,
+      "comments": 17,
       "topReplies": [],
       "depth": "body"
     },
@@ -1075,7 +1089,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoms8n/runx_network_an_experimental_alternative_online/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:37:37Z",
-      "score": 6,
+      "score": 7,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1089,7 +1103,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yomkl0/stw_on_switch_vis_amazon_luna_streaming/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:24:42Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1230,7 +1244,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoi7g7/pepperland_nx_110_drums_vocals_dlc_theater_mode/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T07:38:37Z",
-      "score": 4,
+      "score": 7,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1575,7 +1589,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yo1kep/savetinker_universal_save_editor_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T17:44:01Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1693,8 +1707,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynuu0x/windows_11_runs_on_the_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T12:55:04Z",
-      "score": 23,
-      "comments": 3,
+      "score": 33,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -1791,7 +1805,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynobnq/a_free_iptv_app_for_nintendo_switch_with_over_17k/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T06:08:01Z",
-      "score": 7,
+      "score": 11,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -6029,7 +6043,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T16:55:28Z",
       "score": 0,
-      "comments": 10,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -30567,20 +30581,6 @@
       "createdAt": "2026-11-21T11:29:57Z",
       "score": 0,
       "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1ubu9",
-      "title": "need update file for nx2apple Zelda OoT remake",
-      "authorHash": "c151fec99ab1f5c3",
-      "externalUrl": null,
-      "body": "trying to build legend of Zelda ocarina of time remake switch 2 on my Mac using nx2apple but there's one problem I have the rom but I don't have the update file required to build the game need it kindly help",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1ubu9/need_update_file_for_nx2apple_zelda_oot_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T10:53:17Z",
-      "score": 2,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }
