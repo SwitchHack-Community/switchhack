@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T05:05:06Z",
-  "collectedAt": "2026-12-21T05:05:06Z",
+  "updatedAt": "2026-12-21T05:35:04Z",
+  "collectedAt": "2026-12-21T05:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T05:05:09.392Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-21T05:35:07.040Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-21T04:05:09.024Z",
       "lastOlderAt": "2026-12-21T02:05:07.363Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 886
+      "posts": 885
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T05:05:09.779Z",
+      "checkedAt": "2026-12-21T05:35:07.681Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
       "lastReconciledAt": "2026-12-21T02:06:29.910Z",
-      "posts": 967
+      "posts": 966
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T05:05:10.716Z",
+      "checkedAt": "2026-12-21T05:35:08.827Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T04:35:08.208Z",
       "lastOlderAt": "2026-12-21T02:07:52.053Z",
@@ -50,18 +50,45 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T05:06:04Z",
-    "to": "2026-12-21T04:01:06Z",
-    "posts": 1965
+    "from": "2026-11-21T05:47:56Z",
+    "to": "2026-12-21T05:07:54Z",
+    "posts": 1963
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1965,
+    "posts": 1963,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypyk5q",
+      "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
+      "authorHash": "4f132d74c1aab38d",
+      "externalUrl": null,
+      "body": "I have a Switch 2 on firmware 23.0.1, completely safe and offline. It has never connected to the internet, and I've never used an Express microSD card or installed any SD card update. My setup: Switch 2 on firmware 23.0.1Civilization VII physical cartridgeMacBook Air M1Windows 11 LaptopLenovo Legion GO 1 Handheld (it's also windows 11)Samsung EVO Plus 1TB microSD card (non-Express)No modded Switch 1 or Pico device Is it still possible to jailbreak my Switch 2 with this setup? If yes, what exactly do I need, and what are the steps? any guide ? I'm honestly so lost. There doesn't seem to be a clear, beginner-friendly guide explaining the entire process. Any help would be greatly appreciated!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T05:07:54Z",
+      "score": 2,
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "You can boot a live linux image and then use auto civ loader or linux ldn https://github.com/SeanHeuc/civ-autoloader https://github.com/s8n/CivSwitchFS-kaiHEN (branch slop)"
+        },
+        {
+          "score": 2,
+          "body": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be 100% offline from the internet, protected from N servers."
+        },
+        {
+          "score": 1,
+          "body": "I highly recommend a 90dns network"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ypxcm5",
       "title": "is it over?",
@@ -72,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T04:01:06Z",
       "score": 0,
-      "comments": 6,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -30619,55 +30646,10 @@
         }
       ],
       "depth": "full"
-    },
-    {
-      "id": "1y1oz6b",
-      "title": "Best way to play OOTR on Base Xbox Rog Ally",
-      "authorHash": "a17fbf472ac43d28",
-      "externalUrl": null,
-      "body": "Hi there, I’m a new dad that just wants to play the new Ocarina of Time on my handheld while my baby sleeps. Not super adept in the world of emulation. What’s the most basic and surefire way to play this on the Xbox Ally? If I could get close to 30fps that would be a huge plus!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1oz6b/best_way_to_play_ootr_on_base_xbox_rog_ally/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T05:21:11Z",
-      "score": 3,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1ore3",
-      "title": "Micro SD Express",
-      "authorHash": "c56396dcbe6cc20b",
-      "externalUrl": null,
-      "body": "Will there be an option to get the sd driver? Im on 23.0.1 with no nag but i just read that for sd support a one time internet connection is required",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1ore3/micro_sd_express/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T05:09:17Z",
-      "score": 3,
-      "comments": 23,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1opdp",
-      "title": "z4tools v1.8",
-      "authorHash": "10692f0129970575",
-      "sourceLinks": [
-        "https://github.com/z4d3l/z4tools"
-      ],
-      "externalUrl": null,
-      "body": "this took long to make [release] z4tools v1.8.0 — a management and development toolkit for gpubrewlauncher! after a lot of development, debugging, and testing, i'm excited to announce that z4tools v1.8.0 is officially released! z4tools is a terminal-based toolkit designed to make working with gpubrewlauncher easier. it brings launcher management, customization, development utilities, diagnostics, and experimental features together in one place. this release is a major upgrade, introducing 8 major feature systems, improved multi-instance support, and separate editions for android/termux and debian/ubuntu. ✨ what's new in v1.8.0? - plugin system — support for extending z4tools through plugins. - multiple launcher profiles — register and manage separate gpubrewlauncher installations. - launcher health monitor — inspect launcher health and identify potential problems. - instance comparison — compare different launcher installations. - update manager — version checking, staging, and backup-related utilities. automatic replacement remains restricted. - compatibility lab — inspect gpubrew apps, dependencies, and shader files. - z4 dev studio — developer tools for project creation, build p",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1opdp/z4tools_v18/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T05:06:04Z",
-      "score": 4,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T05:05:13Z",
+    "at": "2026-12-21T05:35:11Z",
     "threads": 30,
     "observations": []
   }
