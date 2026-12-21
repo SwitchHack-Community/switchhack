@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-21T10:13:53Z",
+  "updatedAt": "2026-12-21T10:43:59Z",
   "sourceTimes": {
-    "community": "2026-12-21T10:05:01Z",
+    "community": "2026-12-21T10:35:01Z",
     "gbatemp": "2026-12-21T09:43:33Z",
-    "discords": "2026-12-21T10:13:45Z"
+    "discords": "2026-12-21T10:43:51Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T10:22:27Z",
+    "from": "2026-11-21T10:53:17Z",
     "to": "2026-12-21T09:52:39Z"
   },
   "stats": {
-    "posts": 1961,
+    "posts": 1960,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336733,
-    "online": 46779
+    "members": 336736,
+    "online": 46798
   },
   "lead": {
     "name": "Longshot",
@@ -64,7 +64,7 @@
       "key": "oot",
       "name": "OOT",
       "mentions": 112,
-      "score": 1650,
+      "score": 1652,
       "comments": 1837,
       "firstSeen": "2026-11-21T10:53:17Z",
       "lastSeen": "2026-12-20T17:10:18Z",
@@ -90,7 +90,7 @@
       "name": "kaihen",
       "mentions": 86,
       "score": 1771,
-      "comments": 1164,
+      "comments": 1165,
       "firstSeen": "2026-11-21T16:20:38Z",
       "lastSeen": "2026-12-21T03:22:41Z",
       "sample": {
@@ -174,8 +174,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 51,
-      "score": 457,
-      "comments": 732,
+      "score": 459,
+      "comments": 733,
       "firstSeen": "2026-11-21T14:30:46Z",
       "lastSeen": "2026-12-21T05:07:54Z",
       "sample": {
@@ -1037,6 +1037,15 @@
           "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
         },
         {
+          "id": "1ypyk5q",
+          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
+          "createdAt": "2026-12-21T05:07:54Z",
+          "score": 5,
+          "verdict": "asked",
+          "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
+        },
+        {
           "id": "1ypt1by",
           "title": "Local internet setup",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ypt1by/local_internet_setup/",
@@ -1044,15 +1053,6 @@
           "score": 4,
           "verdict": "asked",
           "quote": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to"
-        },
-        {
-          "id": "1ypyk5q",
-          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
-          "createdAt": "2026-12-21T05:07:54Z",
-          "score": 3,
-          "verdict": "asked",
-          "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
         }
       ]
     },
@@ -1810,28 +1810,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T10:13:45Z",
+    "updatedAt": "2026-12-21T10:43:51Z",
     "servers": 6,
-    "members": 336733,
-    "online": 46779,
+    "members": 336736,
+    "online": 46798,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276728,
-        "online": 36710,
-        "change7d": 0.0008752703572694458
+        "members": 276731,
+        "online": 36612,
+        "change7d": 0.0008861208162438605
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19412,
-        "online": 3619,
-        "change7d": 0.0032041343669250645
+        "members": 19411,
+        "online": 3661,
+        "change7d": 0.0031524547803617573
       },
       {
         "name": "ReSwitched",
@@ -1839,7 +1839,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15719,
-        "online": 3413,
+        "online": 3467,
         "change7d": 0.0003818494240437854
       },
       {
@@ -1848,7 +1848,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13425,
-        "online": 1655,
+        "online": 1671,
         "change7d": 0.005090963539717002
       },
       {
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5915,
-        "online": 778,
+        "online": 774,
         "change7d": 0.0032225237449118047
       },
       {
@@ -1865,9 +1865,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5534,
-        "online": 604,
-        "change7d": 0.008933454876937101
+        "members": 5535,
+        "online": 613,
+        "change7d": 0.009115770282588878
       }
     ],
     "announcements": []
