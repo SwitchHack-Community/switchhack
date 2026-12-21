@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-21T02:44:07Z",
+  "updatedAt": "2026-12-21T03:14:14Z",
   "sourceTimes": {
-    "community": "2026-12-21T02:35:01Z",
-    "gbatemp": "2026-12-21T02:43:35Z",
-    "discords": "2026-12-21T02:44:00Z"
+    "community": "2026-12-21T03:05:01Z",
+    "gbatemp": "2026-12-21T03:13:34Z",
+    "discords": "2026-12-21T03:14:04Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T02:48:34Z",
+    "from": "2026-11-21T03:39:40Z",
     "to": "2026-12-21T02:04:18Z"
   },
   "stats": {
-    "posts": 1959,
+    "posts": 1971,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336701,
-    "online": 70771
+    "members": 336707,
+    "online": 70214
   },
   "lead": {
     "name": "Longshot",
@@ -133,8 +133,8 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 61,
-      "score": 2194,
+      "mentions": 62,
+      "score": 2196,
       "comments": 583,
       "firstSeen": "2026-11-21T16:20:38Z",
       "lastSeen": "2026-12-20T10:58:17Z",
@@ -153,10 +153,10 @@
     {
       "key": "fps",
       "name": "FPS",
-      "mentions": 58,
-      "score": 11949,
-      "comments": 3004,
-      "firstSeen": "2026-11-21T02:48:34Z",
+      "mentions": 57,
+      "score": 11904,
+      "comments": 2995,
+      "firstSeen": "2026-11-21T22:12:18Z",
       "lastSeen": "2026-12-14T23:07:45Z",
       "sample": {
         "id": "1ye3xic",
@@ -1767,6 +1767,13 @@
   ],
   "threads": [
     {
+      "title": "kaiHEN works but hbmenu never launches — second R just boots the game normally",
+      "url": "https://gbatemp.net/threads/kaihen-works-but-hbmenu-never-launches-second-r-just-boots-the-game-normally.687788/",
+      "replies": 0,
+      "lastPostAt": "2026-12-21T02:56:30Z",
+      "relevant": true
+    },
+    {
       "title": "CivSwitchFS-kaiHEN-Safe-Edition",
       "url": "https://gbatemp.net/threads/civswitchfs-kaihen-safe-edition.687194/",
       "replies": 0,
@@ -1800,29 +1807,22 @@
       "replies": 0,
       "lastPostAt": "2026-12-20T22:44:24Z",
       "relevant": false
-    },
-    {
-      "title": "Xenoblade 1 DE - Retranslation Mod (Switch 2 Edition)",
-      "url": "https://gbatemp.net/threads/xenoblade-1-de-retranslation-mod-switch-2-edition.686713/",
-      "replies": 0,
-      "lastPostAt": "2026-12-20T22:36:39Z",
-      "relevant": false
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T02:44:00Z",
+    "updatedAt": "2026-12-21T03:14:04Z",
     "servers": 6,
-    "members": 336701,
-    "online": 70771,
+    "members": 336707,
+    "online": 70214,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276706,
-        "online": 57759,
-        "change7d": 0.0007957003247904053
+        "members": 276711,
+        "online": 57388,
+        "change7d": 0.0008137844230810963
       },
       {
         "name": "r/switch2hacks",
@@ -1830,7 +1830,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19407,
-        "online": 4567,
+        "online": 4458,
         "change7d": 0.002945736434108527
       },
       {
@@ -1839,7 +1839,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15716,
-        "online": 4160,
+        "online": 4141,
         "change7d": 0.0001909247120218927
       },
       {
@@ -1847,9 +1847,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13424,
-        "online": 2275,
-        "change7d": 0.005016096428838811
+        "members": 13425,
+        "online": 2229,
+        "change7d": 0.005090963539717002
       },
       {
         "name": "SwitchModders",
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5914,
-        "online": 1042,
+        "online": 1039,
         "change7d": 0.0030529172320217096
       },
       {
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5534,
-        "online": 968,
+        "online": 959,
         "change7d": 0.008933454876937101
       }
     ],
