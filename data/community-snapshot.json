@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-21T23:05:03Z",
-  "collectedAt": "2026-12-21T23:05:03Z",
+  "updatedAt": "2026-12-21T23:35:03Z",
+  "collectedAt": "2026-12-21T23:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-21T23:05:06.604Z",
-      "newPosts": 1,
-      "lastRecentAt": "2026-12-21T21:05:08.533Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-21T23:35:05.832Z",
+      "newPosts": 0,
+      "lastRecentAt": "2026-12-21T23:35:05.832Z",
       "lastOlderAt": "2026-12-21T21:05:08.533Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 886
+      "posts": 885
     },
     {
       "name": "SwitchPirates2",
@@ -25,24 +25,24 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T23:05:07.296Z",
+      "checkedAt": "2026-12-21T23:35:11.074Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
       "lastReconciledAt": "2026-12-21T02:06:29.910Z",
-      "posts": 915
+      "posts": 913
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-21T23:05:08.473Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2026-12-21T23:35:11.965Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-21T21:05:24.787Z",
+      "lastRecentAt": "2026-12-21T23:35:11.965Z",
       "lastOlderAt": "2026-12-21T21:05:24.787Z",
       "lastReconciledAt": "2026-12-21T02:07:52.053Z",
       "posts": 112
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T23:15:34Z",
+    "from": "2026-11-21T23:41:38Z",
     "to": "2026-12-21T23:01:03Z",
-    "posts": 1913
+    "posts": 1910
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1913,
+    "posts": 1910,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqkkn1/ban_risk_moonlightonly_setup_and_how_future/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T23:01:03Z",
-      "score": 1,
-      "comments": 1,
+      "score": 0,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -87,6 +87,7 @@
         "https://github.com/Belopode/bedROPldn",
         "https://github.com/kazumogux/bedropldn-windows-esp32",
         "https://github.com/kayvzXD/bedropFS-kaihen",
+        "https://github.com/Alez36/Minecraft-BedROP-exploit-on-a-Switch-2-with-a-Mig-Switch-full-chain-no-LDN-host-needed-",
         "https://github.com/falsidge/bedROP"
       ],
       "externalUrl": null,
@@ -95,7 +96,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T20:37:03Z",
       "score": 9,
-      "comments": 25,
+      "comments": 29,
       "topReplies": [
         {
           "score": 4,
@@ -136,7 +137,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T19:45:26Z",
       "score": 2,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -149,7 +150,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqek6z/seedsow_hack/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T18:47:37Z",
-      "score": 2,
+      "score": 1,
       "comments": 8,
       "topReplies": [
         {
@@ -177,7 +178,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:38:02Z",
       "score": 0,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -200,7 +201,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -219,7 +220,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T16:42:05Z",
       "score": 2,
-      "comments": 5,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -260,7 +261,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T15:54:48Z",
       "score": 0,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -273,7 +274,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq991k/nx2_amiibo_virtual_amiibo_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T15:13:41Z",
-      "score": 53,
+      "score": 62,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -290,7 +291,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8os1/blur_xbox_360_recomp_fork_for_native_switch_2_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:50:04Z",
-      "score": 8,
+      "score": 11,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -304,8 +305,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:48:02Z",
-      "score": 210,
-      "comments": 12,
+      "score": 278,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -319,10 +320,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:40:38Z",
       "score": 0,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "if you can open smilebasic you re not supernagged. btw ,if i understand correctly, can i ask you why did you bought a copy of civ7 if you already had smilebasic?"
         },
         {
@@ -362,8 +363,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq3uc9/best_way_to_block_internet_without_blocking_local/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T10:38:05Z",
-      "score": 3,
-      "comments": 10,
+      "score": 1,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -438,7 +439,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T07:21:31Z",
       "score": 25,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -496,8 +497,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:07:54Z",
-      "score": 20,
-      "comments": 14,
+      "score": 26,
+      "comments": 16,
       "topReplies": [
         {
           "score": 14,
@@ -606,7 +607,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:55:55Z",
-      "score": 58,
+      "score": 59,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -621,7 +622,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:13:58Z",
       "score": 4,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
           "score": 1,
@@ -661,7 +662,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yprawc/successfuly_installed_kaihen_using_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:51:24Z",
-      "score": 32,
+      "score": 33,
       "comments": 26,
       "topReplies": [],
       "depth": "full"
@@ -902,19 +903,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
       "score": 4,
-      "comments": 29,
+      "comments": 30,
       "topReplies": [
         {
-          "score": 18,
+          "score": 21,
           "body": "Bro- you can play both of those without the update"
         },
         {
           "score": 9,
-          "body": "This was my thought process exactly. Staying om outdated firmware isn't worth it when I can't access my digital games or play online. It's too restrictive"
+          "body": "As always, the question is what you want to play if you update."
         },
         {
-          "score": 7,
-          "body": "As always, the question is what you want to play if you update."
+          "score": 9,
+          "body": "This was my thought process exactly. Staying om outdated firmware isn't worth it when I can't access my digital games or play online. It's too restrictive"
         }
       ],
       "depth": "full"
@@ -973,7 +974,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypch13/warband_nx_mount_blade_warband_running_natively/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-20T11:12:20Z",
-      "score": 10,
+      "score": 11,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -1002,7 +1003,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
       "score": 59,
-      "comments": 15,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -1033,7 +1034,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:25:20Z",
       "score": 7,
-      "comments": 4,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -1088,7 +1089,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
       "score": 29,
-      "comments": 18,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -1370,8 +1371,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T13:30:07Z",
-      "score": 169,
-      "comments": 21,
+      "score": 177,
+      "comments": 22,
       "topReplies": [],
       "depth": "body"
     },
@@ -1401,7 +1402,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoms8n/runx_network_an_experimental_alternative_online/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:37:37Z",
-      "score": 20,
+      "score": 23,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1416,7 +1417,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:24:42Z",
       "score": 3,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -1557,7 +1558,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T07:38:37Z",
       "score": 9,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "body"
     },
@@ -1901,7 +1902,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yo1kep/savetinker_universal_save_editor_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T17:44:01Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2019,7 +2020,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynuu0x/windows_11_runs_on_the_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T12:55:04Z",
-      "score": 75,
+      "score": 79,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -2117,7 +2118,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynobnq/a_free_iptv_app_for_nintendo_switch_with_over_17k/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T06:08:01Z",
-      "score": 18,
+      "score": 19,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -3859,7 +3860,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -29955,52 +29956,10 @@
       "comments": 51,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y2alnu",
-      "title": "Fire Emblem: Fortune's Weave runs smoothly on Lichii",
-      "authorHash": "7db8d79febe403fe",
-      "externalUrl": null,
-      "body": "Just a reference post to say that I'm having a lot of fun playing Fire Emblem: Fortune's Weave on Lichii nx2 build 366 (20/11/2026). Consistently get 60fps, though there are frame drops at times, infrequently Granted I am using an RTX 4090 and AMD 9900X, so I may not be representative of the general populus. Also, fuck nintendo.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2alnu/fire_emblem_fortunes_weave_runs_smoothly_on_lichii/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T23:29:00Z",
-      "score": 15,
-      "comments": 19,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2abzv",
-      "title": "Pokopia fix?",
-      "authorHash": "a19de0c8c22bb35c",
-      "externalUrl": null,
-      "body": "Tried for a few hours now trying to get a proper fix file for Pokopia but looks like every site has taken them down. Would anyone know of other \"methods\" of finding this?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2abzv/pokopia_fix/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T23:15:47Z",
-      "score": 2,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2abu8",
-      "title": "question regarding Switch 2 data transfer",
-      "authorHash": "5843e8330ac02872",
-      "externalUrl": null,
-      "body": "So I have been thinking of buying another switch 2 and selling my old one because it’s damaged and I know that i’d need to update to latest software to transfer data. I have smilebasic 4 on my switch 2 and am wondering if biting the bullet and updating is going to ruin my chances of modding the console with smilebasic 4.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2abu8/question_regarding_switch_2_data_transfer/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T23:15:34Z",
-      "score": 2,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T23:05:11Z",
+    "at": "2026-12-21T23:35:25Z",
     "threads": 30,
     "observations": []
   }
