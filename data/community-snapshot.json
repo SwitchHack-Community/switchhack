@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T02:35:01Z",
-  "collectedAt": "2026-12-21T02:35:01Z",
+  "updatedAt": "2026-12-21T03:05:01Z",
+  "collectedAt": "2026-12-21T03:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T02:35:04.645Z",
+      "checkedAt": "2026-12-21T03:05:04.043Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:05:07.363Z",
       "lastOlderAt": "2026-12-21T02:05:07.363Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 889
+      "posts": 888
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T02:35:05.293Z",
+      "checkedAt": "2026-12-21T03:05:04.946Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
@@ -37,26 +37,26 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
+      "fresh": 27,
       "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-21T02:35:06.433Z",
-      "newPosts": 0,
+      "pages": 2,
+      "checkedAt": "2026-12-21T03:05:05.852Z",
+      "newPosts": 13,
       "lastRecentAt": "2026-12-21T02:07:52.053Z",
       "lastOlderAt": "2026-12-21T02:07:52.053Z",
       "lastReconciledAt": "2026-12-21T02:07:52.053Z",
-      "posts": 99
+      "posts": 112
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T02:48:34Z",
+    "from": "2026-11-21T03:39:40Z",
     "to": "2026-12-21T02:04:18Z",
-    "posts": 1959
+    "posts": 1971
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1959,
+    "posts": 1971,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -99,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:55:55Z",
-      "score": 22,
+      "score": 25,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -332,6 +332,20 @@
       "depth": "full"
     },
     {
+      "id": "1ypj5qc",
+      "title": "Ultrahand theme maker",
+      "authorHash": "b0580b1ef27c2216",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypj5qc/ultrahand_theme_maker/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-20T16:50:19Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ypglwu",
       "title": "Jouons à la 3ds !",
       "authorHash": "16703c28011bfd39",
@@ -429,6 +443,23 @@
       "depth": "full"
     },
     {
+      "id": "1ypch13",
+      "title": "Warband NX: Mount & Blade: Warband running natively on Switch via static recompilation of the Linux x86-64 binary, deko3d renderer",
+      "authorHash": "dcef5f5305c4f812",
+      "sourceLinks": [
+        "https://github.com/SazukinPavel/warband-nx"
+      ],
+      "externalUrl": null,
+      "body": "I've released Warband NX, a native port of Mount & Blade: Warband to the Switch. Source and build guide: https://github.com/SazukinPavel/warband-nx How it works A static recompiler turns the Linux mb_warband_linux binary (x86-64, 15,281 functions) into C, which devkitA64 builds for ARM64. Virtual calls, jump tables, C++ exceptions and TLS are handled. Overhead vs the original on x86: 5-8%. A runtime on libnx replaces glibc, pthreads, the file system and SDL bits; FMOD Ex is replaced with our own mixer (SDL2 audio + stb_vorbis). The ~64 OpenGL calls the game uses are translated to deko3d. 3,500 draw calls cost 1.2 ms of CPU instead of ~38 ms on Mesa. uam was ported onto Mesa 20.1's NVIDIA codegen: the 2019 codegen miscompiled some of the game's shaders. We hit an off-by-one in dkCmdBufBindVtxBuffers (reserves 5 words per buffer, writes 6) and worked around it. Skeletons and render buffer prep run on 3 cores; each parallel step was verified on PC to be order-independent. -O3, LTO and PGO from a profiling build run on the console. Results (handheld 720p, MSAA 4x, HD textures, Horizon OC default profile: CPU 1224 MHz in battles): Scene FPS 1% low World map / towns 60 58 60 vs 60 battle",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypch13/warband_nx_mount_blade_warband_running_natively/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-20T11:12:20Z",
+      "score": 4,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ypc92v",
       "title": "Switch 2 (kaiHEN) port of switch-discord-activity",
       "authorHash": "a058c5c2df569e2f",
@@ -513,6 +544,20 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1yoznlu",
+      "title": "SwitchLink - stream your PC games to your Nintendo Switch",
+      "authorHash": "f85ace88b5fc7338",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoznlu/switchlink_stream_your_pc_games_to_your_nintendo/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-19T22:37:13Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yozepf",
@@ -611,6 +656,23 @@
       "depth": "full"
     },
     {
+      "id": "1yosh7h",
+      "title": "Half-life 2 port built from the source engine in portal (companion collection)",
+      "authorHash": "42c0aaa1ca7bf4c3",
+      "sourceLinks": [
+        "https://github.com/Randomgamerw/hl2-nx-native-builder"
+      ],
+      "externalUrl": null,
+      "body": "Hello, idk really how to announce this sort of thing but yea, its as the title says, I made a port of hl2 using the source engine that portal has from its official port, it runs at an amost locked 60fps, stock clocks and native resoltuon in both (720p handheld 1080p docked), it has gyro aiming, a pc tool to port mods over to the version, and all 3 games + lost coast together like the hl2 20th anniversary update If anyone wants to try it out you're gonna have to build it yourself, fortunately I made a builder so you can make it easier (provided you own portal on switch and made your own dump of it and own hl2 on steam so the app can build you the game from those two) that can be found here: https://github.com/Randomgamerw/hl2-nx-native-builder If you do try it out have fun!",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yosh7h/halflife_2_port_built_from_the_source_engine_in/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-19T17:08:28Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yorbh5",
       "title": "I have a Switch 22.5.0 - What should I do and what shouldn't I do?",
       "authorHash": "2c587c6e75b2e396",
@@ -668,6 +730,20 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1yor381",
+      "title": "I have found a way to stream on youtube directly, no PC/Cable/OBS",
+      "authorHash": "8b2c96e339375746",
+      "externalUrl": null,
+      "body": "I wanna know if that's new or if that's already been done, to check if I need to share it or not.I have already tested it on an youtube livestream btw",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yor381/i_have_found_a_way_to_stream_on_youtube_directly/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-19T16:06:26Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yoq548",
@@ -767,6 +843,20 @@
       "depth": "full"
     },
     {
+      "id": "1yonrdf",
+      "title": "Horizon OS booted natively on a Nvidia Jetson Nano 4GB Developer Board.",
+      "authorHash": "8b66ef7739cbb3cd",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-19T13:30:07Z",
+      "score": 4,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yonnvi",
       "title": "[Release] kaiDockPerf Fork – Unlocked Switch 2 Hardware Clock Ceilings (1389.75 MHz GPU / 3750 MHz LPDDR5X RAM)",
       "authorHash": "f78125d65fb8358c",
@@ -782,6 +872,34 @@
       "comments": 27,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1yoms8n",
+      "title": "RunX Network. An experimental alternative online infrastructure for Nintendo Switch",
+      "authorHash": "3548ab71edc99849",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoms8n/runx_network_an_experimental_alternative_online/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-19T12:37:37Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
+      "id": "1yomkl0",
+      "title": "STW on switch vis Amazon Luna streaming",
+      "authorHash": "c6e832cbde8f87d0",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yomkl0/stw_on_switch_vis_amazon_luna_streaming/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-19T12:24:42Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yol1fc",
@@ -909,6 +1027,20 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1yoi7g7",
+      "title": "Pepperland NX 1.1.0: Drums, Vocals, DLC, Theater Mode and Smart Auto Strum",
+      "authorHash": "3ef0a65f2cd7f78f",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoi7g7/pepperland_nx_110_drums_vocals_dlc_theater_mode/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-19T07:38:37Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yohldv",
@@ -1238,6 +1370,24 @@
       "depth": "full"
     },
     {
+      "id": "1yo1kep",
+      "title": "SaveTinker: Universal save editor for Switch, Switch 2, 3DS and PC",
+      "authorHash": "2113fedd54909849",
+      "sourceLinks": [
+        "https://github.com/mrissaoussama/SaveTinker",
+        "https://github.com/mrissaoussama/savetinker-editors"
+      ],
+      "externalUrl": null,
+      "body": "https://github.com/mrissaoussama/SaveTinker Sometimes when I want to edit a save, I have to back it up, send it through ftp, edit it, then send it back and restore it (which is a step I sometimes forget) so I made SaveTinker. It's a tool that loads lua scripts (save editors) made for a specific game directly on the console/PC The tool exposes UI and libraries while the scripts define what to display, offsets etc. The API lets the scripts verify the save before and after, read game files if needed, and choose what to display (lists, checkboxes, text or number inputs etc.) similar to an html form. It will show you what changed before confirming the change (it backs up the save first). There is also a hex editor in case you want to create a simple editor directly on your console if you know what you're doing, or verify offsets. It lets those who want to create a save editor focus on the editing itself and not the boilerplate A default editor repository is included with 12 games and 11 generic ones for engines like Godot and Unreal. PRs are welcome (you can also add your own repo) Currently the GUI is available for Switch 1 & 2, 3DS, and PC, but other platforms can also be added in the",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yo1kep/savetinker_universal_save_editor_for_switch/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-18T17:44:01Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yo1grc",
       "title": "SaveTinker: Universal save editor for Switch, Switch 2, 3DS and PC",
       "authorHash": "2113fedd54909849",
@@ -1283,6 +1433,20 @@
       "depth": "full"
     },
     {
+      "id": "1yny2g2",
+      "title": "[Request] Looking for archived Prelude .nro (Nextendo Network) to revert emuMMC back to Nintendo mode (Error 2123-0011)",
+      "authorHash": "f6c60fbb4956e769",
+      "externalUrl": null,
+      "body": "Hey everyone, I used Nextendo Network / Prelude on my emuMMC (Firmware 23.6.0, Atmosphère 1.12.3) and accidentally deleted the Prelude .nro before switching back to normal Nintendo mode. Since the Nextendo GitHub repos were taken down/archived, I can't find the latest Prelude .nro anywhere. Right now, my emuMMC is stuck in a broken network/system state: - Getting Error 2123-0011 (Program: 0100000000000025 / nim) - NexStatus news cache is still showing up in News - None of my installed games will launch I already wiped and freshly reinstalled my atmosphere and bootloader folders, checked hosts/exosphere, and even ran Daybreak (preserve settings) with 23.6.0, but the emuMMC itself still seems stuck with whatever Prelude/Nextendo modified in the NAND. Does anyone happen to have the latest Prelude .nro backed up/archived (or know what exact NAND/system files Prelude modifies so I can revert them manually without wiping my emuMMC and losing all my games)? Any help or a link to an archive would be massively appreciated!",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yny2g2/request_looking_for_archived_prelude_nro_nextendo/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-18T15:22:18Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ynxqvq",
       "title": "[Release] SWizardNeo — open-source macOS Switch file transfer & game installer (MTP, DBIbackend, FTP, Hekate USB)",
       "authorHash": "6c7ccd778cd052da",
@@ -1326,6 +1490,20 @@
       "comments": 1,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ynuu0x",
+      "title": "Windows 11 Runs on the Nintendo Switch!!",
+      "authorHash": "c04508d95870b530",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynuu0x/windows_11_runs_on_the_nintendo_switch/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-18T12:55:04Z",
+      "score": 6,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ynunxj",
@@ -1410,6 +1588,20 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ynobnq",
+      "title": "A free IPTV app for Nintendo Switch with Over 17k channels from 39 countries!",
+      "authorHash": "40dbc56c0e91dc8e",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynobnq/a_free_iptv_app_for_nintendo_switch_with_over_17k/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-18T06:08:01Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yno2kf",
@@ -2499,7 +2691,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 47,
+      "score": 48,
       "comments": 27,
       "topReplies": [],
       "depth": "body"
@@ -3148,7 +3340,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -5492,7 +5684,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
       "score": 9,
-      "comments": 56,
+      "comments": 57,
       "topReplies": [],
       "depth": "full"
     },
@@ -7122,7 +7314,7 @@
       "title": "I was playing Zelda OOT, and then this happened to the screen!",
       "authorHash": "7531683eff2f3a9e",
       "externalUrl": null,
-      "body": "I use \"Triforce\" port to play Zelda OoT remake, and it was working fine until this happened ... Does anyone have a clue what to do?",
+      "body": "I use \"Triforce\" port to play Zelda OoT remake, and it was working fine until this happened ...Does anyone have a clue what to do?",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfzaps/i_was_playing_zelda_oot_and_then_this_happened_to/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-08T14:58:35Z",
@@ -7130,7 +7322,7 @@
       "comments": 80,
       "topReplies": [
         {
-          "score": 58,
+          "score": 55,
           "body": "Do not feed random mushrooms from Lost Woods to Link..."
         },
         {
@@ -8784,7 +8976,7 @@
       "comments": 28,
       "topReplies": [
         {
-          "score": 9,
+          "score": 10,
           "body": "The texture packs you’re referring to are AI slop lol. Why is there so much hostility towards dumping the switch 2 versions of these games? Every time I see these games requested people are always saying to play the S1 version when the S2 version has better textures, Zelda notes etc."
         },
         {
@@ -10380,11 +10572,11 @@
         },
         {
           "score": 1,
-          "body": "finding updates for switch 2 roms is very difficult, ocarina has 2 updates not released in the wild"
+          "body": "apparently i have 1.0.0, i dunno how to manually update it but the emulator i've been using has been saying it's not 1.1 so 😵‍💫"
         },
         {
           "score": 1,
-          "body": "some emulator have updated roms but still show 1.0.0 as game version due to text bug only"
+          "body": "Do u see DLC menu option on the title screen? If yes u on 1.1.0"
         }
       ],
       "depth": "full"
@@ -13465,7 +13657,20 @@
       "createdAt": "2026-12-03T10:56:28Z",
       "score": 204,
       "comments": 351,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 70,
+          "body": "Longshot runs an absolute treat on my Steam Machine."
+        },
+        {
+          "score": 41,
+          "body": "You probably downloaded Triforce from a malicious site. I use Triforce and nothing is wrong with my computer. My temps are fine. You're on a good one yo."
+        },
+        {
+          "score": 26,
+          "body": "Op never mentioned where he download Triforce from. Pretty sus"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -14437,7 +14642,7 @@
       "comments": 30,
       "topReplies": [
         {
-          "score": 19,
+          "score": 20,
           "body": "Is nobody gonna mention the screenshot"
         },
         {
@@ -30409,24 +30614,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1m5uk",
-      "title": "Zelda Wind Waker HD now running with 50-60 FPS on Switch 2",
-      "authorHash": "5a18b6a466f060a3",
-      "externalUrl": null,
-      "body": "Quick fyi :) Video follows... Native (decomp/recomp) port",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1m5uk/zelda_wind_waker_hd_now_running_with_5060_fps_on/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T02:48:34Z",
-      "score": 45,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T02:35:20Z",
+    "at": "2026-12-21T03:05:21Z",
     "threads": 30,
     "observations": []
   }
