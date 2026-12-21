@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T09:05:00Z",
-  "collectedAt": "2026-12-21T09:05:00Z",
+  "updatedAt": "2026-12-21T09:35:01Z",
+  "collectedAt": "2026-12-21T09:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T09:05:03.228Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-21T09:35:04.472Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-21T08:35:02.758Z",
       "lastOlderAt": "2026-12-21T08:35:02.758Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 887
+      "posts": 888
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T09:05:03.618Z",
+      "checkedAt": "2026-12-21T09:35:04.915Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
       "lastReconciledAt": "2026-12-21T02:06:29.910Z",
-      "posts": 962
+      "posts": 960
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T09:05:04.759Z",
+      "checkedAt": "2026-12-21T09:35:05.815Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T08:35:18.333Z",
       "lastOlderAt": "2026-12-21T08:35:18.333Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T09:21:15Z",
-    "to": "2026-12-21T07:21:31Z",
-    "posts": 1963
+    "from": "2026-11-21T09:40:02Z",
+    "to": "2026-12-21T09:10:07Z",
+    "posts": 1962
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1963,
+    "posts": 1962,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yq2hbw",
+      "title": "BedROP - being friends with modded Switch 1",
+      "authorHash": "ced36fe1df108946",
+      "externalUrl": null,
+      "body": "If I understand right, to hack hack your Switch 2 with BedROP your Switch 2 profile needs to be friends with Switch 1 profile but trying to do that now would get you Supernag on Switch 2 and probably get you banned on your Switch 1 if it is already modded. Am I assuming that right? If yes, how did you guys know to already do that before when it was possible and prepare for something like this?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq2hbw/bedrop_being_friends_with_modded_switch_1/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T09:10:07Z",
+      "score": 1,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yq0t1v",
       "title": "[Release] kaiDockPerf Fork v1.0.3-oc – Unlocked Switch 2 Clock Ceilings (1389.75 MHz GPU / 3750 MHz RAM) + Handheld+ Mode & Force GPU Lock",
@@ -74,8 +88,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0t1v/release_kaidockperf_fork_v103oc_unlocked_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T07:21:31Z",
-      "score": 7,
-      "comments": 3,
+      "score": 9,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -88,8 +102,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0b53/is_there_another_way_to_jailbreak_other_than/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T06:51:26Z",
-      "score": 9,
-      "comments": 14,
+      "score": 10,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -174,7 +188,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypwng7/kaihen_works_but_hbmenu_never_launches_second_r/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T03:22:41Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -492,7 +506,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypj5qc/ultrahand_theme_maker/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-20T16:50:19Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -5878,7 +5892,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 141,
-      "comments": 200,
+      "comments": 201,
       "topReplies": [
         {
           "score": 35,
@@ -30611,38 +30625,10 @@
         }
       ],
       "depth": "full"
-    },
-    {
-      "id": "1y1szt6",
-      "title": "breathe of the wild 1.9 update anyone , does this exist online !?",
-      "authorHash": "d250cfbcc59fef8c",
-      "externalUrl": null,
-      "body": "HELP PLS MSG ME",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1szt6/breathe_of_the_wild_19_update_anyone_does_this/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T09:27:33Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1swdt",
-      "title": "which one will best performnce (oot remake)",
-      "authorHash": "d4bd65633004261d",
-      "externalUrl": null,
-      "body": "sooo, i was looking around at all the ports and the emulators going around. but i can't really decide which one would be best for my pc. Specs: r5 8400f (5600x equivalent) a 16 gig 9060xt and 16gigs of ddr5. can yall tell me which one would be better for me. also i have shitty box cooler for my cpu and it will boil water at max temp so maybe something with less impact on cpu if that matters??",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1swdt/which_one_will_best_performnce_oot_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T09:21:15Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T09:05:05Z",
+    "at": "2026-12-21T09:35:08Z",
     "threads": 30,
     "observations": []
   }
