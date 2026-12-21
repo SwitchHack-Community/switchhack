@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-21T04:05:06Z",
-  "collectedAt": "2026-12-21T04:05:06Z",
+  "updatedAt": "2026-12-21T04:35:03Z",
+  "collectedAt": "2026-12-21T04:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-21T04:05:09.024Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-21T04:35:06.674Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-21T04:05:09.024Z",
       "lastOlderAt": "2026-12-21T02:05:07.363Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 888
+      "posts": 887
     },
     {
       "name": "SwitchPirates2",
@@ -25,24 +25,24 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T04:05:14.198Z",
+      "checkedAt": "2026-12-21T04:35:07.305Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
       "lastReconciledAt": "2026-12-21T02:06:29.910Z",
-      "posts": 969
+      "posts": 968
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-21T04:05:15.094Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2026-12-21T04:35:08.208Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-21T02:07:52.053Z",
+      "lastRecentAt": "2026-12-21T04:35:08.208Z",
       "lastOlderAt": "2026-12-21T02:07:52.053Z",
       "lastReconciledAt": "2026-12-21T02:07:52.053Z",
       "posts": 112
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T04:19:46Z",
+    "from": "2026-11-21T04:35:46Z",
     "to": "2026-12-21T04:01:06Z",
-    "posts": 1969
+    "posts": 1967
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1969,
+    "posts": 1967,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypxcm5/is_it_over/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T04:01:06Z",
-      "score": 1,
-      "comments": 3,
+      "score": 0,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -100,8 +100,21 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T01:54:41Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "What you experience is plume type input is too quick therefore skipping characters. In your settings.txt, set enter_pause_ms to 1200 or higher."
+        },
+        {
+          "score": 1,
+          "body": "Cheers I will try everything again. Any idea what it sees at line 4 though? It is exactly the same as the 004.txt/line 4 text."
+        },
+        {
+          "score": 1,
+          "body": "Line 4 has an \"if\" statement that is supposed to end with \"then\", but Plume misseded the n so it typed \"the\". Therefore this is an invalid Lua keyword so the parser stops right there."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -476,7 +489,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypch13/warband_nx_mount_blade_warband_running_natively/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-20T11:12:20Z",
-      "score": 4,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -689,7 +702,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yosh7h/halflife_2_port_built_from_the_source_engine_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T17:08:28Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -762,7 +775,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yor381/i_have_found_a_way_to_stream_on_youtube_directly/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T16:06:26Z",
-      "score": 1,
+      "score": 0,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -873,7 +886,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T13:30:07Z",
-      "score": 4,
+      "score": 21,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -904,7 +917,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoms8n/runx_network_an_experimental_alternative_online/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:37:37Z",
-      "score": 2,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1463,7 +1476,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yny2g2/request_looking_for_archived_prelude_nro_nextendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T15:22:18Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1522,7 +1535,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynuu0x/windows_11_runs_on_the_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T12:55:04Z",
-      "score": 6,
+      "score": 14,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2713,7 +2726,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 48,
+      "score": 49,
       "comments": 27,
       "topReplies": [],
       "depth": "body"
@@ -2823,8 +2836,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yl3lc2/aliens_vs_predator_2_switch_recomp/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T01:08:43Z",
-      "score": 28,
-      "comments": 3,
+      "score": 29,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -3362,7 +3375,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -28494,7 +28507,20 @@
       "createdAt": "2026-11-22T14:16:59Z",
       "score": 66,
       "comments": 78,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 22,
+          "body": "Rekarina has felt the smoothest to me independent of FPS averages. Cool to see that measured out."
+        },
+        {
+          "score": 7,
+          "body": "YMMV, but IMO Longshot is probably going to be among the best due to their shadow and foliage settings that others may lack."
+        },
+        {
+          "score": 6,
+          "body": "Same here. It doesn't have the stuttering others do."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -28578,7 +28604,20 @@
       "createdAt": "2026-11-22T12:49:55Z",
       "score": 0,
       "comments": 21,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "Try Lichii latest build or Tasaren fork for emu, then try Rekarina for recomp,"
+        },
+        {
+          "score": 3,
+          "body": "Rekarina and Relink are most likely your best bet. Longshot loves vram and i regularly see it use 12GB and more so that’s out of the question."
+        },
+        {
+          "score": 3,
+          "body": "Im running longshot on a ci5 6th generation. 30fps on dungeons and a lot of crashes. So far im only missing the last 2 dungeons to end the game"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -28606,7 +28645,20 @@
       "createdAt": "2026-11-22T12:41:29Z",
       "score": 2,
       "comments": 5,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "i use heylisten and longshot on my og legion go."
+        },
+        {
+          "score": 2,
+          "body": "Which one is the better option and how is the performance"
+        },
+        {
+          "score": 1,
+          "body": "seems heylisten has less stuters to me but longshot gets updated more frequently. i use both so my duaghter and i can have different set of saves."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -28970,7 +29022,20 @@
       "createdAt": "2026-11-22T07:04:50Z",
       "score": 0,
       "comments": 11,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Im getting better results with heylisten(ended up finding it when I got home) than the ones that were suggested to me. Longshot was pretty good too though. Try heylisten, they actually cater to amd."
+        },
+        {
+          "score": 2,
+          "body": "Im getting 75-83fps with max settings, fsr 4, quality, and fgx2. I havent reached the market yet."
+        },
+        {
+          "score": 2,
+          "body": "I started tweaking the settings more and am able to hit 110+ fps and sometimes hitting 120ish now in majority of areas with fg on. I brought down the res to 1080 too"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -30627,38 +30692,10 @@
       "comments": 14,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1o3ej",
-      "title": "Cartridge Backup Predicament",
-      "authorHash": "e666117f8ad1313f",
-      "externalUrl": null,
-      "body": "Civ VII - 23.0.1 - MacOS Primarily I've been prepping my switch and following the news for a while, but finally did the exploit for the first time today. I've made it into game vault, but potentially screwed myself over. I have no digital games. Everything on my switch is physical, and Ideally I'd have a digital switch 2 game to serve as my homebrew host, and theres no hope of getting to the E-Shop obviously. Am I screwed or is there still a way to dump my switch 2 carts?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1o3ej/cartridge_backup_predicament/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T04:32:38Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1nv2x",
-      "title": "Ocarina of Time for low-end and mid-range PCs (4GB V-RAM)",
-      "authorHash": "df9f3db272fefee7",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1nv2x/ocarina_of_time_for_lowend_and_midrange_pcs_4gb/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T04:19:46Z",
-      "score": 298,
-      "comments": 94,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T04:05:27Z",
+    "at": "2026-12-21T04:35:20Z",
     "threads": 30,
     "observations": []
   }
