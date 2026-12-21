@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T07:05:04Z",
-  "collectedAt": "2026-12-21T07:05:04Z",
+  "updatedAt": "2026-12-21T07:35:00Z",
+  "collectedAt": "2026-12-21T07:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,7 +10,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T07:05:07.128Z",
+      "checkedAt": "2026-12-21T07:35:02.705Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-21T06:35:03.497Z",
       "lastOlderAt": "2026-12-21T02:05:07.363Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T07:05:07.513Z",
+      "checkedAt": "2026-12-21T07:35:03.453Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T07:05:08.531Z",
+      "checkedAt": "2026-12-21T07:35:04.866Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T06:35:09.380Z",
       "lastOlderAt": "2026-12-21T02:07:52.053Z",
@@ -50,8 +50,8 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T07:05:25Z",
-    "to": "2026-12-21T06:51:26Z",
+    "from": "2026-11-21T07:43:21Z",
+    "to": "2026-12-21T07:21:31Z",
     "posts": 1964
   },
   "windowDays": 30,
@@ -63,6 +63,23 @@
   },
   "posts": [
     {
+      "id": "1yq0t1v",
+      "title": "[Release] kaiDockPerf Fork v1.0.3-oc – Unlocked Switch 2 Clock Ceilings (1389.75 MHz GPU / 3750 MHz RAM) + Handheld+ Mode & Force GPU Lock",
+      "authorHash": "f78125d65fb8358c",
+      "sourceLinks": [
+        "https://github.com/bokalmaga/kaiDockPerf"
+      ],
+      "externalUrl": null,
+      "body": "Hey everyone, I wanted to share an update to my fork of kaiDockPerf (originally created by skyerday), a kaiHEN plugin + hbmenu app for Switch 2 that lets you run games with Docked performance and higher clock speeds while playing in handheld mode plugged into a charger. If you're new to kaiDockPerf, it lets your games run with boosted performance while connected to AC power in handheld play, and automatically reverts back to normal handheld behavior when you unplug or reach thermal limits. How This Fork Differs & Improves on the Original kaiDockPerf Unlocked Hardware Clock Limits (vs. Retail Docked Caps): How it works: The original kaiDockPerf caps clock choices at Nintendo's retail docked limits (998.4 MHz CPU / 1007.25 MHz GPU / 3200 MHz RAM). Why it helps: This fork exposes the Switch 2's native clkrst hardware ceilings (1702.4 MHz CPU or system automatic, 1389.75 MHz GPU, and 3750 MHz RAM) on AC power while keeping all retail presets available, giving you extra headroom for demanding games. New Handheld+ Mode (handheld+): How it works: The original only offers System, Docked, and Handheld. Docked tells the game it is connected to a TV, which makes many games render at heavy 144",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0t1v/release_kaidockperf_fork_v103oc_unlocked_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T07:21:31Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yq0b53",
       "title": "is there another way to jailbreak other than bedROP?",
       "authorHash": "53aa7951459cb80a",
@@ -71,8 +88,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0b53/is_there_another_way_to_jailbreak_other_than/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T06:51:26Z",
-      "score": 2,
-      "comments": 1,
+      "score": 3,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -157,7 +174,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypwng7/kaihen_works_but_hbmenu_never_launches_second_r/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T03:22:41Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -5861,7 +5878,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 141,
-      "comments": 199,
+      "comments": 200,
       "topReplies": [
         {
           "score": 35,
@@ -30636,24 +30653,10 @@
       "comments": 212,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1qrkg",
-      "title": "What can and can’t do as regular working with a 23.0.1 offline console forever?",
-      "authorHash": "4494369a994d9cb7",
-      "externalUrl": null,
-      "body": "I think I know the answer but just to be sureAlmost new console: plug it few times and prepare to jailbreak: 23.0.1, SD exfat update, seedsnow with lua editor, and two cards plugged: Mario kart world and Mario wonder While I have ten more games switch 1 never plugged. How can play that? Maybe some of them need to be update, so I only can play 1.0.0 version? Digital games never can play if this not be downloaded before, obviously but if so it requires check the last gereion to be launched? The question is that while scene not advance to skip some of this problems I have a hacked console but I can’t do any regular thing except play with card games with a preliminary version. Are other things gone “forever”?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1qrkg/what_can_and_cant_do_as_regular_working_with_a/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T07:05:25Z",
-      "score": 1,
-      "comments": 30,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T07:05:09Z",
+    "at": "2026-12-21T07:35:07Z",
     "threads": 30,
     "observations": []
   }
