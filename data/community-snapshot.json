@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-21T19:05:05Z",
-  "collectedAt": "2026-12-21T19:05:05Z",
+  "updatedAt": "2026-12-21T19:35:03Z",
+  "collectedAt": "2026-12-21T19:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-21T19:05:09.741Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-21T19:35:11.435Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-21T19:05:09.741Z",
       "lastOlderAt": "2026-12-21T14:35:12.039Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 885
+      "posts": 884
     },
     {
       "name": "SwitchPirates2",
@@ -25,24 +25,24 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T19:05:15.695Z",
+      "checkedAt": "2026-12-21T19:35:12.340Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
       "lastReconciledAt": "2026-12-21T02:06:29.910Z",
-      "posts": 935
+      "posts": 929
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-21T19:05:16.950Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2026-12-21T19:35:14.218Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-21T17:05:18.513Z",
+      "lastRecentAt": "2026-12-21T19:35:14.218Z",
       "lastOlderAt": "2026-12-21T14:35:28.164Z",
       "lastReconciledAt": "2026-12-21T02:07:52.053Z",
       "posts": 112
@@ -50,14 +50,14 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T19:05:16Z",
+    "from": "2026-11-21T20:07:54Z",
     "to": "2026-12-21T18:47:37Z",
-    "posts": 1932
+    "posts": 1925
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1932,
-    "gamesTracked": 40,
+    "posts": 1925,
+    "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
@@ -72,8 +72,21 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T18:47:37Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 6,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, better of all is mario world - it need for launch games. Man will finish guide in this week."
+        },
+        {
+          "score": 2,
+          "body": "Nope, you nedd cartridge, it emulate the game. And express is better becaouse the games are heavy ... i know it expensive, but it's tha way .. and DONT CONNECT IT TO THE INTERNET !"
+        },
+        {
+          "score": 1,
+          "body": "I have Mario kart world digital - would that work? I don’t have an express card only normal 128gb. Thanks for the help!"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -86,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:38:02Z",
       "score": 0,
-      "comments": 0,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -109,7 +122,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -1279,8 +1292,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T13:30:07Z",
-      "score": 147,
-      "comments": 19,
+      "score": 160,
+      "comments": 20,
       "topReplies": [],
       "depth": "body"
     },
@@ -1310,7 +1323,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoms8n/runx_network_an_experimental_alternative_online/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:37:37Z",
-      "score": 13,
+      "score": 18,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1424,8 +1437,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoj3if/i_ported_rimworld_to_nintendo_switch_colonynx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T08:37:11Z",
-      "score": 24,
-      "comments": 5,
+      "score": 25,
+      "comments": 7,
       "topReplies": [],
       "depth": "body"
     },
@@ -1465,7 +1478,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoi7g7/pepperland_nx_110_drums_vocals_dlc_theater_mode/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T07:38:37Z",
-      "score": 8,
+      "score": 9,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1928,8 +1941,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynuu0x/windows_11_runs_on_the_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T12:55:04Z",
-      "score": 58,
-      "comments": 8,
+      "score": 70,
+      "comments": 12,
       "topReplies": [],
       "depth": "body"
     },
@@ -2026,8 +2039,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynobnq/a_free_iptv_app_for_nintendo_switch_with_over_17k/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T06:08:01Z",
-      "score": 13,
-      "comments": 0,
+      "score": 17,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -3768,7 +3781,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -30130,121 +30143,10 @@
       "comments": 5,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y25fbe",
-      "title": "Is there currently a way to play Switch 1 backups (from a hacked Switch 1) on the Switch 2?",
-      "authorHash": "20de2814e2b53b11",
-      "externalUrl": null,
-      "body": "Context... haven't been keeping up with the progress of the jailbreak/hack and there seems to be a lot going on. My Switch 1 is also banned. If it's not doable now, is there a general expectation that it can be done in the near future?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y25fbe/is_there_currently_a_way_to_play_switch_1_backups/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T19:33:36Z",
-      "score": 7,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y259jm",
-      "title": "Why has nobody created a switchOS app for computers so that it looks like playing on a real switch just on your computer?",
-      "authorHash": "7adfed1c379ac8e0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y259jm/why_has_nobody_created_a_switchos_app_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T19:26:34Z",
-      "score": 0,
-      "comments": 24,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y257hi",
-      "title": "Request files?",
-      "authorHash": "7637e8a841113459",
-      "externalUrl": null,
-      "body": "Not asking for a URL or anything but does anyone know of a place we can request a certain game dump? I'm interested in Harold Halibut nup and haven't found it anywhere. Thank you!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y257hi/request_files/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T19:24:06Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2549m",
-      "title": "Triforce - Possible cryptominer infection using fake Windows executables",
-      "authorHash": "cd743385cd4e3d19",
-      "externalUrl": null,
-      "body": "hi, i dont normally post, but i recently moved over to Triforce after nx2navi merged with the project - i was following everything up until the merger and started to notice some problems going on with my pc. 3.5gb of my dedicated gpu ram was constantly working despite the pc standing idle i found suspicious looking .py installation launching execs named dllhost.exe charmap.exe and calc.exe from C:\\Windows\\Fonts via malwarebytes active detection i also found a registry entry masquerading as Possible cryptominer infection using fake Windows executables luckily ive been able to quarantine and delete the files in question see below - i do not knowingly use crypto mining software, and i have not used any other recomps to build my game be safe Process reported: C:\\Windows\\System32\\charmap.exe Domain: atomicplanets.cc IP: 104.21.68.62 Port: 443 Classification: Trojan Direction: Outbound Result: Blocked Process reported: C:\\Windows\\System32\\dllhost.exe Domain: de.pearl.herominers.com IP: 5.9.111.187 Port: 1200 Classification: Trojan Direction: Outbound Result: Blocked Process reported: C:\\Windows\\System32\\dllhost.exe Domain: prl-ru.kryptex.network IP: 155.212.215.227 Port: 7048 Classificat",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2549m/triforce_possible_cryptominer_infection_using/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T19:20:08Z",
-      "score": 44,
-      "comments": 38,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y24u4w",
-      "title": "The best recomp for AMD users ?",
-      "authorHash": "8fb176395eab3be1",
-      "externalUrl": null,
-      "body": "I teste Hookshot 10 days ago just out of curiosity, it was working well (60 fps) on my RX 7800XT, but now that there is many recomp, i wonder which one is the best for AMD as i want to play the game",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y24u4w/the_best_recomp_for_amd_users/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T19:08:14Z",
-      "score": 6,
-      "comments": 18,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y24sth",
-      "title": "LongShot recompiles nearly 40,000 pipelines every launch. Any way to avoid the 15–20 minute wait?",
-      "authorHash": "b5a1258e71e31761",
-      "externalUrl": null,
-      "body": "EDIT Open the NVIDIA app > Graphics > Global Settings tab > Shader Cache - change to 10GB or higher instead of Auto. I'm playing a game I purchased from amazon and dumped from my own OOT cartridge. Could that have anything to do with this? Every time I launch LongShot v3.0.0, it loads roughly 39,000 pipelines, taking 15–20 minutes. Is there a way to cache these so they don't reload every time? IHas anyone found a reliable solution? PC specs: RTX 5060 8GB Intel Core 7 240H 32GB RAM Windows 11 Thanks again to the devs for their work!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y24sth/longshot_recompiles_nearly_40000_pipelines_every/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T19:06:38Z",
-      "score": 40,
-      "comments": 66,
-      "topReplies": [
-        {
-          "score": 12,
-          "body": "It should take one second maybe in your Nvidia control panel shader cashe size is not unlimited should be unlimited"
-        },
-        {
-          "score": 11,
-          "body": "Nah, it's definitely a bug, it's been identified before and closed but looks like it was never fully fixed https://git.magicbean.dev/MagicBeanDev/Longshot/issues/1156"
-        },
-        {
-          "score": 9,
-          "body": "Try launcher 1.2.0 (fixed that NVIDIA pipeline issue)"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y24rp0",
-      "title": "Which version can I run?",
-      "authorHash": "3dd330b5aa61693a",
-      "externalUrl": null,
-      "body": "With all the recomps out there, Im so Confused to which version I can actually run on my pc. If anyone can point in the right direction, I'd appreciate it GPU 2070s/i7-8700k/16gb ram",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y24rp0/which_version_can_i_run/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T19:05:16Z",
-      "score": 1,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T19:05:23Z",
+    "at": "2026-12-21T19:35:20Z",
     "threads": 30,
     "observations": []
   }
