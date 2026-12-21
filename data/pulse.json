@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-21T00:13:51Z",
+  "updatedAt": "2026-12-21T00:43:58Z",
   "sourceTimes": {
-    "community": "2026-12-21T00:05:00Z",
+    "community": "2026-12-21T00:35:00Z",
     "gbatemp": "2026-12-20T21:13:42Z",
-    "discords": "2026-12-21T00:13:44Z"
+    "discords": "2026-12-21T00:43:50Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T00:21:02Z",
-    "to": "2026-12-20T23:03:43Z"
+    "from": "2026-11-21T01:33:03Z",
+    "to": "2026-12-21T00:13:58Z"
   },
   "stats": {
-    "posts": 1961,
+    "posts": 1960,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336678,
-    "online": 73927
+    "members": 336684,
+    "online": 73003
   },
   "lead": {
     "name": "Longshot",
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 84,
-      "score": 1749,
-      "comments": 1146,
+      "score": 1752,
+      "comments": 1148,
       "firstSeen": "2026-11-21T16:20:38Z",
       "lastSeen": "2026-12-20T22:51:24Z",
       "sample": {
@@ -601,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 65,
+      "mentions": 64,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1010,6 +1010,53 @@
       ]
     },
     {
+      "slug": "civilization-vii",
+      "name": "Sid Meier's Civilization VII",
+      "signal": "works",
+      "mentions": 11,
+      "works": 4,
+      "issues": 1,
+      "asks": 7,
+      "samples": [
+        {
+          "id": "1yad58b",
+          "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
+          "createdAt": "2026-12-01T19:48:18Z",
+          "score": 23,
+          "verdict": "mixed",
+          "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
+        },
+        {
+          "id": "1ykgq09",
+          "title": "Guide to Mod Switch 2",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
+          "createdAt": "2026-12-14T07:06:35Z",
+          "score": 7,
+          "verdict": "works",
+          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
+        },
+        {
+          "id": "1ypt1by",
+          "title": "Local internet setup",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypt1by/local_internet_setup/",
+          "createdAt": "2026-12-21T00:13:58Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to"
+        },
+        {
+          "id": "1y9o6r5",
+          "title": "Did civ 7 and got it working but my micro SD express died on me",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
+          "createdAt": "2026-12-01T00:02:38Z",
+          "score": 2,
+          "verdict": "works",
+          "quote": "Did civ 7 and got it working but my micro SD express died on me"
+        }
+      ]
+    },
+    {
       "slug": "the-legend-of-zelda-breath-of-the-wild",
       "name": "The Legend of Zelda: Breath of the Wild",
       "signal": "works",
@@ -1053,53 +1100,6 @@
           "score": 0,
           "verdict": "works",
           "quote": "So im currently trying to run Zelda BOTW natively on my computer, but i dont have the roms. Does anyone know how I could get them? I didnt choose to do emulation because I have a potato Laptop, that doesnt even have a dedicated GP"
-        }
-      ]
-    },
-    {
-      "slug": "civilization-vii",
-      "name": "Sid Meier's Civilization VII",
-      "signal": "works",
-      "mentions": 10,
-      "works": 4,
-      "issues": 1,
-      "asks": 6,
-      "samples": [
-        {
-          "id": "1yad58b",
-          "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
-          "createdAt": "2026-12-01T19:48:18Z",
-          "score": 23,
-          "verdict": "mixed",
-          "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
-        },
-        {
-          "id": "1ykgq09",
-          "title": "Guide to Mod Switch 2",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
-          "createdAt": "2026-12-14T07:06:35Z",
-          "score": 7,
-          "verdict": "works",
-          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
-        },
-        {
-          "id": "1y9o6r5",
-          "title": "Did civ 7 and got it working but my micro SD express died on me",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
-          "createdAt": "2026-12-01T00:02:38Z",
-          "score": 2,
-          "verdict": "works",
-          "quote": "Did civ 7 and got it working but my micro SD express died on me"
-        },
-        {
-          "id": "1y1ydp7",
-          "title": "civ 7, 23.0.1, not supernagged. have a macbook m1 and a pc.",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y1ydp7/civ_7_2301_not_supernagged_have_a_macbook_m1_and/",
-          "createdAt": "2026-11-21T14:30:46Z",
-          "score": 2,
-          "verdict": "works",
-          "quote": "What are my options? Also have a modded switch 1 with no working sd card reader and seedsow lulabuy demo."
         }
       ]
     },
@@ -1277,10 +1277,10 @@
       "slug": "smilebasic-4-4-9",
       "name": "SmileBASIC 4.4.9",
       "signal": "works",
-      "mentions": 5,
+      "mentions": 4,
       "works": 1,
       "issues": 0,
-      "asks": 4,
+      "asks": 3,
       "samples": [
         {
           "id": "1ydrk7c",
@@ -1502,10 +1502,10 @@
       "slug": "seedsow-lullaby",
       "name": "Seedsow Lullaby",
       "signal": "asked",
-      "mentions": 8,
+      "mentions": 7,
       "works": 0,
       "issues": 0,
-      "asks": 8,
+      "asks": 7,
       "samples": [
         {
           "id": "1ydy1dt",
@@ -1810,19 +1810,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T00:13:44Z",
+    "updatedAt": "2026-12-21T00:43:50Z",
     "servers": 6,
-    "members": 336678,
-    "online": 73927,
+    "members": 336684,
+    "online": 73003,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276691,
-        "online": 59971,
-        "change7d": 0.0007414480299183323
+        "members": 276695,
+        "online": 59378,
+        "change7d": 0.000755915308550885
       },
       {
         "name": "r/switch2hacks",
@@ -1830,7 +1830,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19406,
-        "online": 4977,
+        "online": 4862,
         "change7d": 0.0028940568475452197
       },
       {
@@ -1839,7 +1839,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15716,
-        "online": 4505,
+        "online": 4382,
         "change7d": 0.0001909247120218927
       },
       {
@@ -1847,9 +1847,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13420,
-        "online": 2442,
-        "change7d": 0.004716627985326047
+        "members": 13422,
+        "online": 2379,
+        "change7d": 0.004866362207082428
       },
       {
         "name": "SwitchModders",
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 1060,
+        "online": 1040,
         "change7d": 0.0028833107191316145
       },
       {
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5532,
-        "online": 972,
+        "online": 962,
         "change7d": 0.008568824065633546
       }
     ],

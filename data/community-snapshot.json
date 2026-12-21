@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T00:13:17Z",
-  "collectedAt": "2026-12-21T00:05:00Z",
+  "updatedAt": "2026-12-21T00:43:16Z",
+  "collectedAt": "2026-12-21T00:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 889
+      "posts": 888
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,37 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T00:21:02Z",
-    "to": "2026-12-20T23:03:43Z",
-    "posts": 1961
+    "from": "2026-11-21T01:33:03Z",
+    "to": "2026-12-21T00:13:58Z",
+    "posts": 1960
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1961,
+    "posts": 1960,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypt1by",
+      "title": "Local internet setup",
+      "authorHash": "f7641663815b113b",
+      "externalUrl": null,
+      "body": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to stream games from pc and the other stuff",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypt1by/local_internet_setup/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T00:13:58Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "^"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yprk00",
       "title": "Is bedrop working 23.6.0?",
@@ -64,8 +83,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yprawc/successfuly_installed_kaihen_using_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:51:24Z",
-      "score": 9,
-      "comments": 5,
+      "score": 12,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -30389,34 +30408,6 @@
       "createdAt": "2026-11-21T01:33:03Z",
       "score": 6,
       "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1jhwe",
-      "title": "Finally after a million tries",
-      "authorHash": "22f200183abdb139",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1jhwe/finally_after_a_million_tries/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T00:33:17Z",
-      "score": 40,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1j8rd",
-      "title": "What's the best way to get started with jailbreaking?",
-      "authorHash": "221d3f4caa478867",
-      "externalUrl": null,
-      "body": "Hi everyone, hope you all are well. I've been keeping in and out of the loop, my switch 2 has been sitting offline ever since I bought smilebasic and a bunch of demos such as seedsow I heard about. Now seeing alot more home-brew and everything, I do want to dive in, but I do have a few questions. - with Smilebasic, are there any PC/Intel Mac apps that streamline the process? I don't have a Silicon Mac so unfortunately I can't use mac2jb - I'm assuming that once home-brew is ran, the system would flag itself as running unauthorised software and banning is possible if an internet connection was ever restored (unless we get emunand working?) Please correct me if I'm wrong in anything Thank you all for any help :)",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1j8rd/whats_the_best_way_to_get_started_with/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T00:21:02Z",
-      "score": 1,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
