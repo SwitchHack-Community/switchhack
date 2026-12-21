@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T05:13:23Z",
-  "collectedAt": "2026-12-21T05:05:06Z",
+  "updatedAt": "2026-12-21T05:43:21Z",
+  "collectedAt": "2026-12-21T05:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 884
+      "posts": 885
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 967
+      "posts": 966
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T05:21:11Z",
-    "to": "2026-12-21T04:01:06Z",
+    "from": "2026-11-21T05:47:56Z",
+    "to": "2026-12-21T05:07:54Z",
     "posts": 1963
   },
   "windowDays": 30,
@@ -42,6 +42,33 @@
   },
   "posts": [
     {
+      "id": "1ypyk5q",
+      "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
+      "authorHash": "4f132d74c1aab38d",
+      "externalUrl": null,
+      "body": "I have a Switch 2 on firmware 23.0.1, completely safe and offline. It has never connected to the internet, and I've never used an Express microSD card or installed any SD card update. My setup: Switch 2 on firmware 23.0.1Civilization VII physical cartridgeMacBook Air M1Windows 11 LaptopLenovo Legion GO 1 Handheld (it's also windows 11)Samsung EVO Plus 1TB microSD card (non-Express)No modded Switch 1 or Pico device Is it still possible to jailbreak my Switch 2 with this setup? If yes, what exactly do I need, and what are the steps? any guide ? I'm honestly so lost. There doesn't seem to be a clear, beginner-friendly guide explaining the entire process. Any help would be greatly appreciated!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T05:07:54Z",
+      "score": 2,
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "You can boot a live linux image and then use auto civ loader or linux ldn https://github.com/SeanHeuc/civ-autoloader https://github.com/s8n/CivSwitchFS-kaiHEN (branch slop)"
+        },
+        {
+          "score": 2,
+          "body": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be 100% offline from the internet, protected from N servers."
+        },
+        {
+          "score": 1,
+          "body": "I highly recommend a 90dns network"
+        }
+      ],
+      "depth": "full"
+    },
+    {
       "id": "1ypxcm5",
       "title": "is it over?",
       "authorHash": "53aa7951459cb80a",
@@ -51,7 +78,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T04:01:06Z",
       "score": 0,
-      "comments": 6,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -30597,20 +30624,6 @@
           "body": "Yoo chill gng I found it don't gotta be so aggresive chillllll"
         }
       ],
-      "depth": "full"
-    },
-    {
-      "id": "1y1oz6b",
-      "title": "Best way to play OOTR on Base Xbox Rog Ally",
-      "authorHash": "a17fbf472ac43d28",
-      "externalUrl": null,
-      "body": "Hi there, I’m a new dad that just wants to play the new Ocarina of Time on my handheld while my baby sleeps. Not super adept in the world of emulation. What’s the most basic and surefire way to play this on the Xbox Ally? If I could get close to 30fps that would be a huge plus!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1oz6b/best_way_to_play_ootr_on_base_xbox_rog_ally/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T05:21:11Z",
-      "score": 3,
-      "comments": 1,
-      "topReplies": [],
       "depth": "full"
     }
   ]

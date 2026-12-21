@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-21T05:14:00Z",
+  "updatedAt": "2026-12-21T05:44:08Z",
   "sourceTimes": {
-    "community": "2026-12-21T05:05:06Z",
+    "community": "2026-12-21T05:35:04Z",
     "gbatemp": "2026-12-21T03:13:34Z",
-    "discords": "2026-12-21T05:13:52Z"
+    "discords": "2026-12-21T05:43:58Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T05:21:11Z",
-    "to": "2026-12-21T04:01:06Z"
+    "from": "2026-11-21T05:47:56Z",
+    "to": "2026-12-21T05:07:54Z"
   },
   "stats": {
     "posts": 1963,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336719,
-    "online": 63199
+    "members": 336724,
+    "online": 61371
   },
   "lead": {
     "name": "Longshot",
@@ -173,11 +173,11 @@
     {
       "key": "civ",
       "name": "Civ",
-      "mentions": 50,
-      "score": 454,
-      "comments": 725,
+      "mentions": 51,
+      "score": 456,
+      "comments": 729,
       "firstSeen": "2026-11-21T14:30:46Z",
-      "lastSeen": "2026-12-19T09:29:15Z",
+      "lastSeen": "2026-12-21T05:07:54Z",
       "sample": {
         "id": "1ydecge",
         "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
@@ -778,10 +778,10 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 149,
+      "mentions": 148,
       "works": 39,
       "issues": 26,
-      "asks": 100,
+      "asks": 99,
       "samples": [
         {
           "id": "1ybr8c2",
@@ -1013,10 +1013,10 @@
       "slug": "civilization-vii",
       "name": "Sid Meier's Civilization VII",
       "signal": "works",
-      "mentions": 11,
+      "mentions": 12,
       "works": 4,
       "issues": 1,
-      "asks": 7,
+      "asks": 8,
       "samples": [
         {
           "id": "1yad58b",
@@ -1046,13 +1046,13 @@
           "quote": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to"
         },
         {
-          "id": "1y9o6r5",
-          "title": "Did civ 7 and got it working but my micro SD express died on me",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
-          "createdAt": "2026-12-01T00:02:38Z",
+          "id": "1ypyk5q",
+          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
+          "createdAt": "2026-12-21T05:07:54Z",
           "score": 2,
-          "verdict": "works",
-          "quote": "Did civ 7 and got it working but my micro SD express died on me"
+          "verdict": "asked",
+          "quote": "You can boot a live linux image and then use auto civ loader or linux ldn https://github.com/SeanHeuc/civ-autoloader https://github.com/s8n/CivSwitchFS-kaiHEN (branch slop) I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Au"
         }
       ]
     },
@@ -1810,28 +1810,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T05:13:52Z",
+    "updatedAt": "2026-12-21T05:43:58Z",
     "servers": 6,
-    "members": 336719,
-    "online": 63199,
+    "members": 336724,
+    "online": 61371,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276718,
-        "online": 51442,
-        "change7d": 0.0008391021606880638
+        "members": 276723,
+        "online": 49990,
+        "change7d": 0.0008571862589787548
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19409,
-        "online": 4068,
-        "change7d": 0.0030490956072351423
+        "members": 19411,
+        "online": 3912,
+        "change7d": 0.0031524547803617573
       },
       {
         "name": "ReSwitched",
@@ -1839,7 +1839,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15717,
-        "online": 3825,
+        "online": 3756,
         "change7d": 0.0002545662826958569
       },
       {
@@ -1847,9 +1847,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13426,
-        "online": 2053,
-        "change7d": 0.005165830650595194
+        "members": 13425,
+        "online": 1987,
+        "change7d": 0.005090963539717002
       },
       {
         "name": "SwitchModders",
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5914,
-        "online": 984,
+        "online": 938,
         "change7d": 0.0030529172320217096
       },
       {
@@ -1865,9 +1865,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5535,
-        "online": 827,
-        "change7d": 0.009115770282588878
+        "members": 5534,
+        "online": 788,
+        "change7d": 0.008933454876937101
       }
     ],
     "announcements": []
