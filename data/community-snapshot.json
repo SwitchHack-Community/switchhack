@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T19:43:18Z",
-  "collectedAt": "2026-12-21T19:35:03Z",
+  "updatedAt": "2026-12-21T20:13:20Z",
+  "collectedAt": "2026-12-21T20:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 884
+      "posts": 885
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 929
+      "posts": 928
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T20:07:54Z",
-    "to": "2026-12-21T18:47:37Z",
+    "from": "2026-11-21T20:19:18Z",
+    "to": "2026-12-21T19:45:26Z",
     "posts": 1925
   },
   "windowDays": 30,
@@ -42,6 +42,20 @@
   },
   "posts": [
     {
+      "id": "1yqfzpa",
+      "title": "Erreur flash esp 32 s3",
+      "authorHash": "684a4804532c4f04",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yqfzpa/erreur_flash_esp_32_s3/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T19:45:26Z",
+      "score": 2,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yqek6z",
       "title": "Seedsow hack",
       "authorHash": "e2370c243afa3527",
@@ -51,10 +65,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T18:47:37Z",
       "score": 1,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, better of all is mario world - it need for launch games. Man will finish guide in this week."
         },
         {
@@ -30106,20 +30120,6 @@
       "createdAt": "2026-11-21T20:19:18Z",
       "score": 3,
       "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2686p",
-      "title": "Breath of the wild Savagewinds - stuck in installation",
-      "authorHash": "5c2fa62b984ed73a",
-      "externalUrl": null,
-      "body": "I've got the roms (.xci, .nsp). However, apparently I needed romfs and exefs instead. Can anyone help on what to do now? And have I just downloaded the wrong files and am better off just getting the romfs directly from somewhere?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2686p/breath_of_the_wild_savagewinds_stuck_in/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T20:07:54Z",
-      "score": 1,
-      "comments": 5,
       "topReplies": [],
       "depth": "full"
     }
