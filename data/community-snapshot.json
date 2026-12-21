@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T13:43:16Z",
-  "collectedAt": "2026-12-21T13:35:02Z",
+  "updatedAt": "2026-12-21T14:13:43Z",
+  "collectedAt": "2026-12-21T14:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T14:08:25Z",
-    "to": "2026-12-21T10:38:05Z",
+    "from": "2026-11-21T14:14:14Z",
+    "to": "2026-12-21T13:41:59Z",
     "posts": 1952
   },
   "windowDays": 30,
@@ -42,6 +42,23 @@
   },
   "posts": [
     {
+      "id": "1yq7544",
+      "title": "Dusklight NX2: unofficial native Switch 2 port of Dusklight (Twilight Princess PC port), for kaiHEN",
+      "authorHash": "6f4cf3a545277155",
+      "sourceLinks": [
+        "https://github.com/Tenno6/dusklight-nx2"
+      ],
+      "externalUrl": null,
+      "body": "Dusklight NX2 is a native Switch 2 build of Dusklight, based on Alexgg1014's Switch 1 NX Edition. Features • 60 fps (frame interpolation), handheld and docked • Up to 4K internal resolution docked, 1440p handheld • Dynamic Resolution keeps 60 in heavy areas • 16× anisotropic filtering, 8× shadows, full-resolution mist by default • Uses all 6 CPU cores; shaders load in parallel • Saves, sleep/resume, dock/undock, Joy-Con 2, exit back to hbmenu • In-app bug report (Settings → Tools → Help) Needs: a Switch 2 on kaiHEN and a dump of your own Twilight Princess disc (GameCube USA). No game data included. The first launch prepares shaders once (~18 min). Mods are untested. https://github.com/Tenno6/dusklight-nx2 Credits to Twilit Realm (Dusklight), Alexgg1014, encounter (Aurora), ouncebrew (kaiHEN/OunceVK) and everyone in CREDITS.md. Not affiliated with Nintendo, Twilit Realm or Alexgg1014.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq7544/dusklight_nx2_unofficial_native_switch_2_port_of/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T13:41:59Z",
+      "score": 4,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yq3uc9",
       "title": "Best way to block internet without blocking local network.",
       "authorHash": "51e87e21d2c5becf",
@@ -50,8 +67,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq3uc9/best_way_to_block_internet_without_blocking_local/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T10:38:05Z",
-      "score": 5,
-      "comments": 5,
+      "score": 4,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -30455,20 +30472,6 @@
       "createdAt": "2026-11-21T14:14:14Z",
       "score": 2,
       "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1xwfz",
-      "title": "Out of options for NS2 JB until a 3rd (4th?) entry point?",
-      "authorHash": "8ae7b148ff3a5998",
-      "externalUrl": null,
-      "body": "I have a Switch 2 (firmware 23.0.1) that was online until only a few days ago, so it likely has the supernag (no smilebasic or civ7 copy to check though) but now enabled 90DNS on my main wifi network and also turned on airplane mode just to be safe, with software auto updates turned off in settings. I believe I'm fully out of options to jailbreak my switch 2 for now until a 3rd or 4th method/entry point releases yes? I don't have a modded switch 1, nor Seedsow Lullaby/the demo. If I'm fully out of options for now and simply have to wait and sincerely hope a webkit or other physical game entry point releases for my firmware version, how long is that estimated to take? Is there even an estimate? I really just want to use Chiaki and Moonlight on my switch 2 and really bummed I missed my chances to do so. EDIT: I bought a new switch 2, am I able to update to 23.0.1 if it’s a lower version? I still have my current switch 2 (90DNS, airplane mode, 23.0.1, Supernag) with Oot physical cartridge and the oot software updated to 1.1.1 or something like that, I heard there’s a way to get to 23.0.1 using my current system?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1xwfz/out_of_options_for_ns2_jb_until_a_3rd_4th_entry/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T14:08:25Z",
-      "score": 0,
-      "comments": 18,
       "topReplies": [],
       "depth": "full"
     }
