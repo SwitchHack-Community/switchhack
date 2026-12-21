@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T15:43:18Z",
-  "collectedAt": "2026-12-21T15:35:02Z",
+  "updatedAt": "2026-12-21T16:13:19Z",
+  "collectedAt": "2026-12-21T16:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 888
+      "posts": 889
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,31 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-21T16:13:40Z",
-    "to": "2026-12-21T15:13:41Z",
-    "posts": 1947
+    "to": "2026-12-21T15:54:48Z",
+    "posts": 1948
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1947,
+    "posts": 1948,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yqa8cx",
+      "title": "So i might have found smthng",
+      "authorHash": "9c6ccd116f83cc70",
+      "externalUrl": null,
+      "body": "Warning: This is a messy mock-up, and ai has been used, I need more people to help me research Project Summary – Nintendo Switch 1 Mariko FS Vulnerability Research Our hardware and firmware \\- Console: Nintendo Switch 1 (Mariko). \\- Firmware: 22.5.0. \\- Hardware target: Mariko units that would normally require a modchip for custom firmware. \\- PC: 32 GB RAM, Erying motherboard, no overclock. 2. Our research hypothesis We are investigating the filesystem vulnerability associated with ns2jb, which demonstrated a security issue in Horizon OS on Switch 2. Our hypothesis is that the vulnerable filesystem implementation may also exist on Switch 1. The important possibility is that: \\- The vulnerability existed before researchers discovered it. \\- Nintendo may have patched it in a later firmware. \\- Switch 1 firmware 22.5.0 might retain the vulnerable implementation. However, this has not yet been proven. 3. What we need to establish Identify the filesystem vulnerability used by ns2jb. Examine the relevant Horizon FS implementation. Compare firmware 22.5.0 against 23.0.1. Establish whether the vulnerable implementation exists on Mariko. Determine whether the affected code path is reachabl",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yqa8cx/so_i_might_have_found_smthng/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T15:54:48Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yq991k",
       "title": "NX2 Amiibo: virtual amiibo for the Switch 2",
@@ -50,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq991k/nx2_amiibo_virtual_amiibo_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T15:13:41Z",
-      "score": 12,
-      "comments": 0,
+      "score": 25,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -67,7 +81,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8os1/blur_xbox_360_recomp_fork_for_native_switch_2_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:50:04Z",
-      "score": 2,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
