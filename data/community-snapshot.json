@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-21T03:35:04Z",
-  "collectedAt": "2026-12-21T03:35:04Z",
+  "updatedAt": "2026-12-21T04:05:06Z",
+  "collectedAt": "2026-12-21T04:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-21T03:35:07.089Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-21T02:05:07.363Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-21T04:05:09.024Z",
+      "newPosts": 1,
+      "lastRecentAt": "2026-12-21T04:05:09.024Z",
       "lastOlderAt": "2026-12-21T02:05:07.363Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
       "posts": 888
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T03:35:08.140Z",
+      "checkedAt": "2026-12-21T04:05:14.198Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
       "lastReconciledAt": "2026-12-21T02:06:29.910Z",
-      "posts": 971
+      "posts": 969
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T03:35:09.352Z",
+      "checkedAt": "2026-12-21T04:05:15.094Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:07:52.053Z",
       "lastOlderAt": "2026-12-21T02:07:52.053Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T03:39:40Z",
-    "to": "2026-12-21T02:04:18Z",
-    "posts": 1971
+    "from": "2026-11-21T04:19:46Z",
+    "to": "2026-12-21T04:01:06Z",
+    "posts": 1969
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1971,
+    "posts": 1969,
     "gamesTracked": 40,
-    "gamingWorks": 19,
+    "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypxcm5",
+      "title": "is it over?",
+      "authorHash": "53aa7951459cb80a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypxcm5/is_it_over/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T04:01:06Z",
+      "score": 1,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ypv5tt",
       "title": "How do I jailbreak my switch 2 (I have no prior knowledge or experience and all I have is a laptop and the switch)",
@@ -99,7 +113,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:55:55Z",
-      "score": 28,
+      "score": 29,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -113,8 +127,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypt1by/local_internet_setup/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:13:58Z",
-      "score": 3,
-      "comments": 2,
+      "score": 4,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
@@ -123,6 +137,10 @@
         {
           "score": 1,
           "body": "stream games ? use a elgato capture card ?"
+        },
+        {
+          "score": 1,
+          "body": "if your home network uses OpenWRT, its really easy to achieve. just make new SSID on different VLAN, and block WAN access. and to be able save connection. u need to create little docker service for redirect *.ctest.srv.nintendo.net."
         }
       ],
       "depth": "full"
@@ -150,8 +168,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yprawc/successfuly_installed_kaihen_using_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:51:24Z",
-      "score": 17,
-      "comments": 13,
+      "score": 21,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -165,11 +183,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:28:13Z",
       "score": 2,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "Everyone just watchout with supersnag, I'm on 22.5 and cannot play civ 7"
+        },
+        {
+          "score": 1,
+          "body": "Êtes vous sûr qu’il s’agisse de cartouche en version 1.0 ?"
         }
       ],
       "depth": "full"
@@ -184,7 +206,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T21:36:36Z",
       "score": 1,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [
         {
           "score": 5,
@@ -238,7 +260,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm33o/transferring_exploit_from_sb4_to_seedsow_lullaby/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:56:16Z",
-      "score": 2,
+      "score": 3,
       "comments": 7,
       "topReplies": [
         {
@@ -265,8 +287,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 19,
-      "comments": 20,
+      "score": 20,
+      "comments": 21,
       "topReplies": [],
       "depth": "full"
     },
@@ -313,15 +335,15 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 71,
-      "comments": 16,
+      "score": 78,
+      "comments": 17,
       "topReplies": [
         {
           "score": 10,
           "body": "For Switch 1 too? Unbelievable...!"
         },
         {
-          "score": 5,
+          "score": 6,
           "body": "Thanks, it should work on S1 if it can run the vanilla S2 OOT"
         },
         {
@@ -382,11 +404,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
-      "score": 4,
-      "comments": 27,
+      "score": 3,
+      "comments": 28,
       "topReplies": [
         {
-          "score": 15,
+          "score": 18,
           "body": "Bro- you can play both of those without the update"
         },
         {
@@ -437,8 +459,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypd48z/fear2_project_origin_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T11:53:56Z",
-      "score": 15,
-      "comments": 1,
+      "score": 16,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -555,7 +577,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T22:37:13Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -568,7 +590,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 28,
+      "score": 29,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -782,7 +804,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 219,
+      "score": 223,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -5726,7 +5748,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 140,
-      "comments": 198,
+      "comments": 199,
       "topReplies": [
         {
           "score": 35,
@@ -30633,56 +30655,10 @@
       "comments": 94,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1natu",
-      "title": "fefw-recomp by metrist38 or obelisk chamber or emblemweave",
-      "authorHash": "68ecd27ba821a4d8",
-      "externalUrl": null,
-      "body": "I'm currently on Goldoire's original v0.2.0 recomp, which has been taken down. From what I've seen, there are a few fork/continuation projects out there, but I'm not sure which one to pick. Anyone have any recommendations?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1natu/fefwrecomp_by_metrist38_or_obelisk_chamber_or/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T03:49:27Z",
-      "score": 6,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1n4rg",
-      "title": "[CivSwitchFS-kaiHEN] Semi-untethered tips using only a MacBook Pro",
-      "authorHash": "3bced6bf31945fe1",
-      "sourceLinks": [
-        "https://github.com/cpypwn/mac2jb",
-        "https://github.com/s8n/CivSwitchFS-kaiHEN"
-      ],
-      "externalUrl": null,
-      "body": "I wanted my Switch 2 on Wi-Fi so I could use the CivSwitch loader and OunceShell's FTP server, without it ever reaching Nintendo. The catch is that the console drops off Wi-Fi if its connection test fails. Here's how I got it all running, without any additional hardware. Going down this route will also let you get kaiHEN going again without any additional hardware or steps after a cold restart. My setup Switch 2 on firmware 23.0.1 Civilization VII cartridge, CivSwitch exploit triggered with mac2jb on an Apple Silicon Mac over a USB-C cable. kaiHEN installed with s8n/CivSwitchFS-kaiHEN (slop branch). mac2jb's bundled kaiHEN never worked for me. UniFi gateway, Pi-hole v6 and Docker on a home server. Step 1: get the exploit running with mac2jb mac2jb handles the CivSwitch side from the Mac over USB-C. While doing that I used its built-in DNSwitch, which runs a DNS and HTTP responder on the Mac and answers the connection test, so the console stayed connected. That works, but only while the Mac is running it. Steps 3 to 6 replace it with something always-on. Step 2: install kaiHEN with CivSwitchFS-kaiHEN mac2jb also bundles a kaiHEN option for Civ 7, but I couldn't get it to work. What",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1n4rg/civswitchfskaihen_semiuntethered_tips_using_only/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T03:40:04Z",
-      "score": 7,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1n4ic",
-      "title": "Great Fairy Fountain - OoT Remake",
-      "authorHash": "bb684b24fcc3205c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1n4ic/great_fairy_fountain_oot_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T03:39:40Z",
-      "score": 18,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T03:35:22Z",
+    "at": "2026-12-21T04:05:27Z",
     "threads": 30,
     "observations": []
   }
