@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-21T19:13:57Z",
+  "updatedAt": "2026-12-21T19:43:53Z",
   "sourceTimes": {
-    "community": "2026-12-21T19:05:05Z",
+    "community": "2026-12-21T19:35:03Z",
     "gbatemp": "2026-12-21T16:43:41Z",
-    "discords": "2026-12-21T19:13:49Z"
+    "discords": "2026-12-21T19:43:46Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T19:20:08Z",
+    "from": "2026-11-21T20:07:54Z",
     "to": "2026-12-21T18:47:37Z"
   },
   "stats": {
-    "posts": 1929,
+    "posts": 1925,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336754,
-    "online": 70842
+    "members": 336757,
+    "online": 72264
   },
   "lead": {
     "name": "Longshot",
@@ -135,7 +135,7 @@
       "name": "port",
       "mentions": 62,
       "score": 2214,
-      "comments": 580,
+      "comments": 583,
       "firstSeen": "2026-11-21T21:36:07Z",
       "lastSeen": "2026-12-21T17:38:02Z",
       "sample": {
@@ -1241,6 +1241,35 @@
       ]
     },
     {
+      "slug": "seedsow-lullaby",
+      "name": "Seedsow Lullaby",
+      "signal": "works",
+      "mentions": 8,
+      "works": 1,
+      "issues": 0,
+      "asks": 7,
+      "samples": [
+        {
+          "id": "1yqek6z",
+          "title": "Seedsow hack",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yqek6z/seedsow_hack/",
+          "createdAt": "2026-12-21T18:47:37Z",
+          "score": 1,
+          "verdict": "works",
+          "quote": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, bet"
+        },
+        {
+          "id": "1yjt248",
+          "title": "Is Seedsow Lullaby a good exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
+          "createdAt": "2026-12-13T11:39:47Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
+        }
+      ]
+    },
+    {
       "slug": "hyrule-warriors-age-of-imprisonment",
       "name": "Hyrule Warriors: Age of Imprisonment",
       "signal": "works",
@@ -1504,35 +1533,6 @@
       ]
     },
     {
-      "slug": "seedsow-lullaby",
-      "name": "Seedsow Lullaby",
-      "signal": "asked",
-      "mentions": 7,
-      "works": 0,
-      "issues": 0,
-      "asks": 7,
-      "samples": [
-        {
-          "id": "1ydy1dt",
-          "title": "Why are many games not starting?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ydy1dt/why_are_many_games_not_starting/",
-          "createdAt": "2026-12-06T01:46:25Z",
-          "score": 8,
-          "verdict": "asked",
-          "quote": "I've started using both seedswap and nx2 flow, im confused about how these launchers work, why a lot of games don't even start? they just crash at launch? im playing a native sw2 game, there shouldn't be any emulation/recompilation, so why "
-        },
-        {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
-        }
-      ]
-    },
-    {
       "slug": "hollow-knight-silksong-nintendo-switch-2-edition",
       "name": "Hollow Knight: Silksong - Nintendo Switch 2 Edition",
       "signal": "asked",
@@ -1680,26 +1680,6 @@
       ]
     },
     {
-      "slug": "outbound",
-      "name": "Outbound",
-      "signal": "asked",
-      "mentions": 1,
-      "works": 0,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1y2549m",
-          "title": "Triforce - Possible cryptominer infection using fake Windows executables",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2549m/triforce_possible_cryptominer_infection_using/",
-          "createdAt": "2026-11-21T19:20:08Z",
-          "score": 44,
-          "verdict": "asked",
-          "quote": "knowingly use crypto mining software, and i have not used any other recomps to build my game be safe Process reported: C:\\Windows\\System32\\charmap.exe Domain: atomicplanets.cc IP: 104.21.68.62 Port: 443 Classification: Trojan Direction: Out"
-        }
-      ]
-    },
-    {
       "slug": "splatoon-raiders",
       "name": "Splatoon Raiders",
       "signal": "asked",
@@ -1815,28 +1795,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T19:13:49Z",
+    "updatedAt": "2026-12-21T19:43:46Z",
     "servers": 6,
-    "members": 336754,
-    "online": 70842,
+    "members": 336757,
+    "online": 72264,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276748,
-        "online": 56522,
-        "change7d": 0.0009476067504322099
+        "members": 276750,
+        "online": 57714,
+        "change7d": 0.0009548403897484864
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19415,
-        "online": 5184,
-        "change7d": 0.003359173126614987
+        "members": 19416,
+        "online": 5248,
+        "change7d": 0.0034108527131782944
       },
       {
         "name": "ReSwitched",
@@ -1844,7 +1824,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15717,
-        "online": 4658,
+        "online": 4749,
         "change7d": 0.0002545662826958569
       },
       {
@@ -1852,18 +1832,18 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13429,
-        "online": 2483,
-        "change7d": 0.005390431983229767
+        "members": 13430,
+        "online": 2506,
+        "change7d": 0.005465299094107958
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5912,
-        "online": 1015,
-        "change7d": 0.0027137042062415195
+        "members": 5911,
+        "online": 1038,
+        "change7d": 0.002544097693351425
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1871,7 +1851,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5533,
-        "online": 980,
+        "online": 1009,
         "change7d": 0.008751139471285323
       }
     ],
