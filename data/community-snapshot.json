@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T13:35:02Z",
-  "collectedAt": "2026-12-21T13:35:02Z",
+  "updatedAt": "2026-12-21T14:05:02Z",
+  "collectedAt": "2026-12-21T14:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T13:35:05.591Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-21T14:05:05.520Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-21T13:05:05.177Z",
       "lastOlderAt": "2026-12-21T08:35:02.758Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 887
+      "posts": 888
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T13:35:06.232Z",
+      "checkedAt": "2026-12-21T14:05:06.166Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
@@ -37,10 +37,10 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-21T13:35:07.383Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-21T14:05:07.312Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T13:35:07.383Z",
       "lastOlderAt": "2026-12-21T08:35:18.333Z",
@@ -51,17 +51,34 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-21T14:08:25Z",
-    "to": "2026-12-21T10:38:05Z",
-    "posts": 1952
+    "to": "2026-12-21T13:41:59Z",
+    "posts": 1953
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1952,
+    "posts": 1953,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yq7544",
+      "title": "Dusklight NX2: unofficial native Switch 2 port of Dusklight (Twilight Princess PC port), for kaiHEN",
+      "authorHash": "6f4cf3a545277155",
+      "sourceLinks": [
+        "https://github.com/Tenno6/dusklight-nx2"
+      ],
+      "externalUrl": null,
+      "body": "Dusklight NX2 is a native Switch 2 build of Dusklight, based on Alexgg1014's Switch 1 NX Edition. Features • 60 fps (frame interpolation), handheld and docked • Up to 4K internal resolution docked, 1440p handheld • Dynamic Resolution keeps 60 in heavy areas • 16× anisotropic filtering, 8× shadows, full-resolution mist by default • Uses all 6 CPU cores; shaders load in parallel • Saves, sleep/resume, dock/undock, Joy-Con 2, exit back to hbmenu • In-app bug report (Settings → Tools → Help) Needs: a Switch 2 on kaiHEN and a dump of your own Twilight Princess disc (GameCube USA). No game data included. The first launch prepares shaders once (~18 min). Mods are untested. https://github.com/Tenno6/dusklight-nx2 Credits to Twilit Realm (Dusklight), Alexgg1014, encounter (Aurora), ouncebrew (kaiHEN/OunceVK) and everyone in CREDITS.md. Not affiliated with Nintendo, Twilit Realm or Alexgg1014.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq7544/dusklight_nx2_unofficial_native_switch_2_port_of/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T13:41:59Z",
+      "score": 4,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yq3uc9",
       "title": "Best way to block internet without blocking local network.",
@@ -71,8 +88,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq3uc9/best_way_to_block_internet_without_blocking_local/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T10:38:05Z",
-      "score": 5,
-      "comments": 5,
+      "score": 4,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -3568,7 +3585,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -30495,7 +30512,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T13:35:10Z",
+    "at": "2026-12-21T14:05:07Z",
     "threads": 30,
     "observations": []
   }
