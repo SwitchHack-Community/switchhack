@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-21T04:14:18Z",
+  "updatedAt": "2026-12-21T23:14:16Z",
   "entries": [
+    {
+      "date": "2026-12-21",
+      "type": "physical",
+      "title": "1 physical release added",
+      "diff": "The physical index now covers 239 titles.",
+      "touches": [
+        {
+          "label": "Physical",
+          "href": "/physical/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendoeverything-keycard",
+          "tier": 1,
+          "name": "Nintendo Everything key-card list",
+          "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+          "kind": "news",
+          "observedOn": "2026-12-21"
+        }
+      ],
+      "eventId": "physical:2026-12-21:aliens-fireteam-elite-2"
+    },
     {
       "date": "2026-12-21",
       "type": "project",
@@ -3126,6 +3149,9 @@
         },
         {
           "slug": "adorable-adventures"
+        },
+        {
+          "slug": "aliens-fireteam-elite-2"
         },
         {
           "slug": "animal-crossing-new-horizons-nintendo-switch-2-edition"
