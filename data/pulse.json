@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T05:44:08Z",
+  "updatedAt": "2026-12-21T06:14:14Z",
   "sourceTimes": {
-    "community": "2026-12-21T05:35:04Z",
-    "gbatemp": "2026-12-21T03:13:34Z",
-    "discords": "2026-12-21T05:43:58Z"
+    "community": "2026-12-21T06:05:03Z",
+    "gbatemp": "2026-12-21T06:13:35Z",
+    "discords": "2026-12-21T06:14:05Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T05:47:56Z",
-    "to": "2026-12-21T05:07:54Z"
+    "from": "2026-11-21T07:05:25Z",
+    "to": "2026-12-21T05:43:05Z"
   },
   "stats": {
     "posts": 1963,
@@ -16,7 +16,7 @@
     "threads": 30,
     "servers": 6,
     "members": 336724,
-    "online": 61371
+    "online": 58105
   },
   "lead": {
     "name": "Longshot",
@@ -88,11 +88,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 84,
-      "score": 1760,
+      "mentions": 86,
+      "score": 1762,
       "comments": 1155,
       "firstSeen": "2026-11-21T16:20:38Z",
-      "lastSeen": "2026-12-20T22:51:24Z",
+      "lastSeen": "2026-12-21T03:22:41Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -174,8 +174,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 51,
-      "score": 456,
-      "comments": 729,
+      "score": 455,
+      "comments": 731,
       "firstSeen": "2026-11-21T14:30:46Z",
       "lastSeen": "2026-12-21T05:07:54Z",
       "sample": {
@@ -1046,13 +1046,13 @@
           "quote": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to"
         },
         {
-          "id": "1ypyk5q",
-          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
-          "createdAt": "2026-12-21T05:07:54Z",
+          "id": "1y9o6r5",
+          "title": "Did civ 7 and got it working but my micro SD express died on me",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
+          "createdAt": "2026-12-01T00:02:38Z",
           "score": 2,
-          "verdict": "asked",
-          "quote": "You can boot a live linux image and then use auto civ loader or linux ldn https://github.com/SeanHeuc/civ-autoloader https://github.com/s8n/CivSwitchFS-kaiHEN (branch slop) I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Au"
+          "verdict": "works",
+          "quote": "Did civ 7 and got it working but my micro SD express died on me"
         }
       ]
     },
@@ -1767,6 +1767,13 @@
   ],
   "threads": [
     {
+      "title": "[Release] Orbit 0.1.0 for macOS and Linux – Browse a Switch 2 microSD over USB",
+      "url": "https://gbatemp.net/threads/release-orbit-0-1-0-for-macos-and-linux-browse-a-switch-2-microsd-over-usb.687791/",
+      "replies": 0,
+      "lastPostAt": "2026-12-21T05:36:04Z",
+      "relevant": true
+    },
+    {
       "title": "kaiHEN works but hbmenu never launches — second R just boots the game normally",
       "url": "https://gbatemp.net/threads/kaihen-works-but-hbmenu-never-launches-second-r-just-boots-the-game-normally.687788/",
       "replies": 0,
@@ -1800,29 +1807,22 @@
       "replies": 0,
       "lastPostAt": "2026-12-20T22:46:11Z",
       "relevant": false
-    },
-    {
-      "title": "Xenoblade X DE - Retranslation & Uncensor Patch (Switch 2 Edition)",
-      "url": "https://gbatemp.net/threads/xenoblade-x-de-retranslation-uncensor-patch-switch-2-edition.686636/",
-      "replies": 0,
-      "lastPostAt": "2026-12-20T22:44:24Z",
-      "relevant": false
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T05:43:58Z",
+    "updatedAt": "2026-12-21T06:14:05Z",
     "servers": 6,
     "members": 336724,
-    "online": 61371,
+    "online": 58105,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276723,
-        "online": 49990,
-        "change7d": 0.0008571862589787548
+        "members": 276724,
+        "online": 47011,
+        "change7d": 0.000860803078636893
       },
       {
         "name": "r/switch2hacks",
@@ -1830,7 +1830,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19411,
-        "online": 3912,
+        "online": 3817,
         "change7d": 0.0031524547803617573
       },
       {
@@ -1839,7 +1839,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15717,
-        "online": 3756,
+        "online": 3690,
         "change7d": 0.0002545662826958569
       },
       {
@@ -1847,9 +1847,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13425,
-        "online": 1987,
-        "change7d": 0.005090963539717002
+        "members": 13424,
+        "online": 1923,
+        "change7d": 0.005016096428838811
       },
       {
         "name": "SwitchModders",
@@ -1857,7 +1857,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5914,
-        "online": 938,
+        "online": 922,
         "change7d": 0.0030529172320217096
       },
       {
@@ -1866,7 +1866,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5534,
-        "online": 788,
+        "online": 742,
         "change7d": 0.008933454876937101
       }
     ],

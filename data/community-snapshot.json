@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T05:43:21Z",
-  "collectedAt": "2026-12-21T05:35:04Z",
+  "updatedAt": "2026-12-21T06:13:35Z",
+  "collectedAt": "2026-12-21T06:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 885
+      "posts": 886
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 966
+      "posts": 963
     },
     {
       "name": "SwitchHacks",
@@ -24,13 +24,13 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 112
+      "posts": 114
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T05:47:56Z",
-    "to": "2026-12-21T05:07:54Z",
+    "from": "2026-11-21T07:05:25Z",
+    "to": "2026-12-21T05:43:05Z",
     "posts": 1963
   },
   "windowDays": 30,
@@ -42,6 +42,37 @@
   },
   "posts": [
     {
+      "id": "1ypz649",
+      "title": "Orbit 0.1.0",
+      "authorHash": "e76287a88a0b06c6",
+      "sourceLinks": [
+        "https://github.com/appleforever11/orbit-switch"
+      ],
+      "externalUrl": "https://github.com/appleforever11/orbit-switch",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypz649/orbit_010/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T05:43:05Z",
+      "score": 5,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ypz1dq",
+      "title": "Bedrop Help",
+      "authorHash": "743c8b30377f8758",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypz1dq/bedrop_help/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T05:35:27Z",
+      "score": 1,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1ypyk5q",
       "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
       "authorHash": "4f132d74c1aab38d",
@@ -50,20 +81,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:07:54Z",
-      "score": 2,
-      "comments": 4,
+      "score": 1,
+      "comments": 6,
       "topReplies": [
         {
-          "score": 2,
-          "body": "You can boot a live linux image and then use auto civ loader or linux ldn https://github.com/SeanHeuc/civ-autoloader https://github.com/s8n/CivSwitchFS-kaiHEN (branch slop)"
-        },
-        {
-          "score": 2,
+          "score": 3,
           "body": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be 100% offline from the internet, protected from N servers."
         },
         {
-          "score": 1,
-          "body": "I highly recommend a 90dns network"
+          "score": 2,
+          "body": "https://github.com/SeanHeuc/civ-autoloader"
+        },
+        {
+          "score": 2,
+          "body": "You can boot a live linux image and then use auto civ loader or linux ldn https://github.com/SeanHeuc/civ-autoloader https://github.com/s8n/CivSwitchFS-kaiHEN (branch slop)"
         }
       ],
       "depth": "full"
@@ -81,6 +112,34 @@
       "comments": 9,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ypwng7",
+      "title": "kaiHEN works but hbmenu never launches — second R just boots the game normally",
+      "authorHash": "d990e937a9a7c35d",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypwng7/kaihen_works_but_hbmenu_never_launches_second_r/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-21T03:22:41Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
+      "id": "1ypwnfu",
+      "title": "kaiHEN works but hbmenu never launches — second R just boots the game normally",
+      "authorHash": "d990e937a9a7c35d",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypwnfu/kaihen_works_but_hbmenu_never_launches_second_r/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-21T03:22:40Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ypv5tt",
@@ -30555,75 +30614,6 @@
       "score": 1,
       "comments": 30,
       "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1pu6v",
-      "title": "Smallgames ch",
-      "authorHash": "328db691ba378fd0",
-      "externalUrl": null,
-      "body": "Has anyone tried the new one Premium tier Saftey(malware) Ads",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1pu6v/smallgames_ch/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T06:09:57Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1pi82",
-      "title": "When Will Cyberfoil be Available?",
-      "authorHash": "950556492f277eb5",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1pi82/when_will_cyberfoil_be_available/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T05:51:00Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1pi5d",
-      "title": "When Will Cyberfoil be Available?",
-      "authorHash": "950556492f277eb5",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1pi5d/when_will_cyberfoil_be_available/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T05:50:52Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1pg9s",
-      "title": "How to get the 1.9.0 update Zelda botw",
-      "authorHash": "0c270a5c4f3d2a3d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1pg9s/how_to_get_the_190_update_zelda_botw/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T05:47:56Z",
-      "score": 1,
-      "comments": 18,
-      "topReplies": [
-        {
-          "score": 2,
-          "body": "It is but not for repetitive post like thisThere are many posts who surely asked the same or mostly the sameand its not hard to use the search bar for typing some keywords in most cases u will definitly find something what you can work with"
-        },
-        {
-          "score": 1,
-          "body": "It is but not for repetitive post like thisThere are many posts who surely asked the same or mostly the sameand its not hard to use the search bar for typing some keywords in most cases u will definitly find something what you can work with"
-        },
-        {
-          "score": 1,
-          "body": "Yoo chill gng I found it don't gotta be so aggresive chillllll"
-        }
-      ],
       "depth": "full"
     }
   ]
