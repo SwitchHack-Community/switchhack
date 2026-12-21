@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-21T01:05:02Z",
-  "collectedAt": "2026-12-21T01:05:02Z",
+  "updatedAt": "2026-12-21T01:35:03Z",
+  "collectedAt": "2026-12-21T01:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-21T01:05:05.274Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-21T01:35:05.527Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-21T01:05:05.274Z",
       "lastOlderAt": "2026-12-20T20:35:04.066Z",
       "lastReconciledAt": "2026-12-20T02:05:03.334Z",
-      "posts": 889
+      "posts": 888
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T01:05:10.394Z",
+      "checkedAt": "2026-12-21T01:35:06.184Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T02:06:25.524Z",
       "lastOlderAt": "2026-12-20T02:06:25.524Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T01:05:11.282Z",
+      "checkedAt": "2026-12-21T01:35:07.326Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-20T08:35:06.428Z",
       "lastOlderAt": "2026-12-20T08:35:06.428Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T01:33:03Z",
+    "from": "2026-11-21T02:08:34Z",
     "to": "2026-12-21T00:55:55Z",
-    "posts": 1961
+    "posts": 1960
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1961,
+    "posts": 1960,
     "gamesTracked": 40,
     "gamingWorks": 21,
     "gamingIssues": 1
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:55:55Z",
-      "score": 8,
-      "comments": 0,
+      "score": 15,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,12 +85,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypt1by/local_internet_setup/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:13:58Z",
-      "score": 2,
-      "comments": 1,
+      "score": 3,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "^"
+        },
+        {
+          "score": 1,
+          "body": "stream games ? use a elgato capture card ?"
         }
       ],
       "depth": "full"
@@ -104,7 +108,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yprk00/is_bedrop_working_2360/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T23:03:43Z",
-      "score": 4,
+      "score": 5,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -30428,27 +30432,10 @@
       "comments": 4,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1kozn",
-      "title": "[Tool] Pokopia Editor RSH – Resident, Spawn & Habitat Editor | Windows Preview Release",
-      "authorHash": "14b93fd59f4df74c",
-      "sourceLinks": [
-        "https://github.com/Nymphikarosalpha/Pokopia-Editor-RSH"
-      ],
-      "externalUrl": "https://github.com/Nymphikarosalpha/Pokopia-Editor-RSH",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1kozn/tool_pokopia_editor_rsh_resident_spawn_habitat/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T01:33:03Z",
-      "score": 6,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T01:05:18Z",
+    "at": "2026-12-21T01:35:09Z",
     "threads": 30,
     "observations": []
   }
