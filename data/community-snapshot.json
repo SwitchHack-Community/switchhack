@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T11:05:06Z",
-  "collectedAt": "2026-12-21T11:05:06Z",
+  "updatedAt": "2026-12-21T11:35:03Z",
+  "collectedAt": "2026-12-21T11:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T11:05:14.728Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-21T11:35:06.586Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-21T10:35:09.792Z",
       "lastOlderAt": "2026-12-21T08:35:02.758Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T11:05:15.114Z",
+      "checkedAt": "2026-12-21T11:35:07.487Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
       "lastReconciledAt": "2026-12-21T02:06:29.910Z",
-      "posts": 957
+      "posts": 956
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-21T11:05:16.754Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-21T11:35:08.632Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T11:05:16.754Z",
       "lastOlderAt": "2026-12-21T08:35:18.333Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T11:29:57Z",
+    "from": "2026-11-21T11:52:18Z",
     "to": "2026-12-21T10:38:05Z",
-    "posts": 1960
+    "posts": 1959
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1960,
+    "posts": 1959,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -71,7 +71,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq3uc9/best_way_to_block_internet_without_blocking_local/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T10:38:05Z",
-      "score": 2,
+      "score": 1,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -3568,7 +3568,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -30590,24 +30590,10 @@
       "comments": 32,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1uxic",
-      "title": "Pokopia crashing on launch after 2nd startup, using Pokedinner",
-      "authorHash": "a7791c3724015437",
-      "externalUrl": null,
-      "body": "Originally failed a couple times with a bad dump, but eventually found a good 2.0.1.nup Loaded file and got the game running perfect, played like 12 hours. But on my second load, it now crashes back to eglantine. I thought I was in the clear :(",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1uxic/pokopia_crashing_on_launch_after_2nd_startup/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T11:29:57Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T11:05:19Z",
+    "at": "2026-12-21T11:35:09Z",
     "threads": 30,
     "observations": []
   }
