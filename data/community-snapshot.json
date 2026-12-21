@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T03:43:19Z",
-  "collectedAt": "2026-12-21T03:35:04Z",
+  "updatedAt": "2026-12-21T04:13:19Z",
+  "collectedAt": "2026-12-21T04:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 887
+      "posts": 888
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 970
+      "posts": 969
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T03:49:27Z",
-    "to": "2026-12-21T02:04:18Z",
+    "from": "2026-11-21T04:19:46Z",
+    "to": "2026-12-21T04:01:06Z",
     "posts": 1969
   },
   "windowDays": 30,
@@ -41,6 +41,20 @@
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ypxcm5",
+      "title": "is it over?",
+      "authorHash": "53aa7951459cb80a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypxcm5/is_it_over/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T04:01:06Z",
+      "score": 1,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ypv5tt",
       "title": "How do I jailbreak my switch 2 (I have no prior knowledge or experience and all I have is a laptop and the switch)",
@@ -78,7 +92,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:55:55Z",
-      "score": 28,
+      "score": 29,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -92,8 +106,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypt1by/local_internet_setup/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:13:58Z",
-      "score": 3,
-      "comments": 2,
+      "score": 4,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
@@ -102,6 +116,10 @@
         {
           "score": 1,
           "body": "stream games ? use a elgato capture card ?"
+        },
+        {
+          "score": 1,
+          "body": "if your home network uses OpenWRT, its really easy to achieve. just make new SSID on different VLAN, and block WAN access. and to be able save connection. u need to create little docker service for redirect *.ctest.srv.nintendo.net."
         }
       ],
       "depth": "full"
@@ -129,8 +147,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yprawc/successfuly_installed_kaihen_using_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:51:24Z",
-      "score": 17,
-      "comments": 13,
+      "score": 21,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -144,11 +162,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:28:13Z",
       "score": 2,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "Everyone just watchout with supersnag, I'm on 22.5 and cannot play civ 7"
+        },
+        {
+          "score": 1,
+          "body": "Êtes vous sûr qu’il s’agisse de cartouche en version 1.0 ?"
         }
       ],
       "depth": "full"
@@ -163,7 +185,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T21:36:36Z",
       "score": 1,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [
         {
           "score": 5,
@@ -217,7 +239,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm33o/transferring_exploit_from_sb4_to_seedsow_lullaby/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:56:16Z",
-      "score": 2,
+      "score": 3,
       "comments": 7,
       "topReplies": [
         {
@@ -244,8 +266,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 19,
-      "comments": 20,
+      "score": 20,
+      "comments": 21,
       "topReplies": [],
       "depth": "full"
     },
@@ -292,15 +314,15 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 71,
-      "comments": 16,
+      "score": 78,
+      "comments": 17,
       "topReplies": [
         {
           "score": 10,
           "body": "For Switch 1 too? Unbelievable...!"
         },
         {
-          "score": 5,
+          "score": 6,
           "body": "Thanks, it should work on S1 if it can run the vanilla S2 OOT"
         },
         {
@@ -361,11 +383,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
-      "score": 4,
-      "comments": 27,
+      "score": 3,
+      "comments": 28,
       "topReplies": [
         {
-          "score": 15,
+          "score": 18,
           "body": "Bro- you can play both of those without the update"
         },
         {
@@ -416,8 +438,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypd48z/fear2_project_origin_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T11:53:56Z",
-      "score": 15,
-      "comments": 1,
+      "score": 16,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -534,7 +556,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T22:37:13Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -547,7 +569,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yozepf/full_guide_how_to_install_linux_kde_plasma_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T22:24:43Z",
-      "score": 28,
+      "score": 29,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -761,7 +783,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 219,
+      "score": 223,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -5705,7 +5727,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 140,
-      "comments": 198,
+      "comments": 199,
       "topReplies": [
         {
           "score": 35,
@@ -30610,20 +30632,6 @@
       "createdAt": "2026-11-21T04:19:46Z",
       "score": 298,
       "comments": 94,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1natu",
-      "title": "fefw-recomp by metrist38 or obelisk chamber or emblemweave",
-      "authorHash": "68ecd27ba821a4d8",
-      "externalUrl": null,
-      "body": "I'm currently on Goldoire's original v0.2.0 recomp, which has been taken down. From what I've seen, there are a few fork/continuation projects out there, but I'm not sure which one to pick. Anyone have any recommendations?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1natu/fefwrecomp_by_metrist38_or_obelisk_chamber_or/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T03:49:27Z",
-      "score": 6,
-      "comments": 12,
       "topReplies": [],
       "depth": "full"
     }
