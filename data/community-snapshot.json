@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-21T10:05:01Z",
-  "collectedAt": "2026-12-21T10:05:01Z",
+  "updatedAt": "2026-12-21T10:35:01Z",
+  "collectedAt": "2026-12-21T10:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-21T10:05:04.902Z",
-      "newPosts": 2,
-      "lastRecentAt": "2026-12-21T08:35:02.758Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-21T10:35:09.792Z",
+      "newPosts": 0,
+      "lastRecentAt": "2026-12-21T10:35:09.792Z",
       "lastOlderAt": "2026-12-21T08:35:02.758Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 890
+      "posts": 888
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T10:05:05.302Z",
+      "checkedAt": "2026-12-21T10:35:15.045Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T10:05:06.444Z",
+      "checkedAt": "2026-12-21T10:35:16.833Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T08:35:18.333Z",
       "lastOlderAt": "2026-12-21T08:35:18.333Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-21T10:08:52Z",
+    "from": "2026-11-21T10:53:17Z",
     "to": "2026-12-21T09:52:39Z",
-    "posts": 1962
+    "posts": 1960
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1962,
+    "posts": 1960,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -74,9 +74,22 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq34t2/can_civswitchfskaihen_be_altered_to_have_switch_1/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T09:52:39Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
+      "score": 3,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "i had no idea switch 1 games already worked, thank you edit: confirm working with switch 1 games I have - super mario maker 2 but mario party jamboree ns2 does not work still"
+        },
+        {
+          "score": 1,
+          "body": "all titles work for me both switch 1 & 2. Choose the latest Kaihen version."
+        },
+        {
+          "score": 1,
+          "body": "what switch 2 games do you have?"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -103,7 +116,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T09:10:07Z",
       "score": 1,
-      "comments": 12,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -119,7 +132,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0t1v/release_kaidockperf_fork_v103oc_unlocked_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T07:21:31Z",
-      "score": 9,
+      "score": 12,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -133,8 +146,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0b53/is_there_another_way_to_jailbreak_other_than/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T06:51:26Z",
-      "score": 10,
-      "comments": 15,
+      "score": 11,
+      "comments": 22,
       "topReplies": [],
       "depth": "full"
     },
@@ -150,7 +163,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypz649/orbit_010/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:43:05Z",
-      "score": 7,
+      "score": 8,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -165,7 +178,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:35:27Z",
       "score": 0,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -178,11 +191,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:07:54Z",
-      "score": 3,
-      "comments": 7,
+      "score": 5,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 6,
+          "score": 7,
           "body": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be 100% offline from the internet, protected from N servers."
         },
         {
@@ -206,7 +219,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T04:01:06Z",
       "score": 0,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -248,7 +261,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T02:04:18Z",
       "score": 0,
-      "comments": 17,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -288,7 +301,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:55:55Z",
-      "score": 34,
+      "score": 40,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -303,7 +316,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:13:58Z",
       "score": 4,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [
         {
           "score": 1,
@@ -357,16 +370,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypqu02/civilization_7_wersja_fizyczna_na_empikpl/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:28:13Z",
-      "score": 2,
-      "comments": 2,
+      "score": 3,
+      "comments": 5,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "Everyone just watchout with supersnag, I'm on 22.5 and cannot play civ 7"
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "Êtes vous sûr qu’il s’agisse de cartouche en version 1.0 ?"
+        },
+        {
+          "score": 2,
+          "body": "Ich habe es nun von empik bestellt. Preis ist das günstigste was ich je gesehen habe. Danke für die Info!"
         }
       ],
       "depth": "full"
@@ -462,7 +479,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 21,
+      "score": 22,
       "comments": 21,
       "topReplies": [],
       "depth": "full"
@@ -510,7 +527,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 88,
+      "score": 90,
       "comments": 19,
       "topReplies": [
         {
@@ -679,7 +696,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 52,
+      "score": 54,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -911,7 +928,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T16:13:59Z",
       "score": 36,
-      "comments": 20,
+      "comments": 21,
       "topReplies": [
         {
           "score": 5,
@@ -923,7 +940,7 @@
         },
         {
           "score": 4,
-          "body": "Thank you so much this is the most awesome thing the true GOAT. It was a real pain in the rear end updating Kaihen re-entering those 87 lines of code which took over an hour to do and not always working at the end of it all. You saved us so much time. God bless you and the devs for this miraculous gift. May we soon have kernel"
+          "body": "This is a quality post."
         }
       ],
       "depth": "full"
@@ -979,7 +996,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 227,
+      "score": 229,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -30587,38 +30604,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y1tukm",
-      "title": "Booting Switch2 games twice holding R does nothing",
-      "authorHash": "250e4b45bad64b13",
-      "externalUrl": null,
-      "body": "I recently installed Kaihen through Civswitch and it showed the message that I was now able to launch Kaihen by booting a game whilst holding R. I'm doing exactly this and I tried several games (Ocarina of Time on cartridge as well as a digital copy of Pokopia. I'm pretty sure I'm doing at least this step right so I thought maybe my folder structure on the SD card is wrong. I'm using a microSD Express card my Switch2 formatted for me (exFAT). This is the folder structure (I simply dumped everything from the kaiHEN-20261117.1-civswitchfs zip into the main directory): Any ideas why this doesn't work at all?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1tukm/booting_switch2_games_twice_holding_r_does_nothing/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T10:22:27Z",
-      "score": 3,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1tmqy",
-      "title": "How did the Switch 2 get software hacked before the Switch 1? Or does the Switch 2 still need a modchip to be hacked?",
-      "authorHash": "284957117af81ae9",
-      "externalUrl": null,
-      "body": "I just found a cheap switch lite and wondering whether to sell it now or wait till a software hack!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1tmqy/how_did_the_switch_2_get_software_hacked_before/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T10:08:52Z",
-      "score": 0,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T10:05:09Z",
+    "at": "2026-12-21T10:35:29Z",
     "threads": 30,
     "observations": []
   }
