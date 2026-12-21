@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T18:13:21Z",
-  "collectedAt": "2026-12-21T18:05:05Z",
+  "updatedAt": "2026-12-21T18:43:18Z",
+  "collectedAt": "2026-12-21T18:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 889
+      "posts": 884
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 938
+      "posts": 936
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T18:15:43Z",
+    "from": "2026-11-21T18:49:34Z",
     "to": "2026-12-21T17:38:02Z",
-    "posts": 1939
+    "posts": 1932
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1939,
+    "posts": 1932,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -65,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:36:47Z",
       "score": 0,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -79,7 +79,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
       "score": 2,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -30218,104 +30218,6 @@
       "createdAt": "2026-11-21T18:49:34Z",
       "score": 5,
       "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y247tt",
-      "title": "Is staying on older S2 firmware still worth it for future homebrew, or are you updating?",
-      "authorHash": "04056163f865c3a6",
-      "externalUrl": null,
-      "body": "I’m currently keeping my Switch 2 on an older firmware because I’m interested in the future homebrew and jailbreak scene.I’m not necessarily looking to do anything right now. I’m mostly interested in eventually being able to:Run homebrew apps and gamesExperiment with community-developed softwareBack up my own legally purchased games and potentially play them without constantly swapping cartridgesHowever, staying on older firmware comes with some annoying downsides. I can’t access the eShop without updating, and I also can’t download Diablo IV, which I already purchased as a digital code.So I’m starting to wonder whether holding off on updates is actually worth it.A few questions for people following the scene:Do you expect meaningful progress for regular users in the next few weeks or months, or are we potentially looking at years?Is there any concrete technical reason to believe the current older firmware will become particularly valuable for homebrew?Are you personally staying on older firmware, or have you decided to update and enjoy your console normally?Is the current jailbreak research actually getting closer to practical homebrew and game backup functionality, or are we stil",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y247tt/is_staying_on_older_s2_firmware_still_worth_it/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T18:42:15Z",
-      "score": 0,
-      "comments": 19,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y240v5",
-      "title": "Question about Supernag",
-      "authorHash": "7538476906ffe757",
-      "externalUrl": null,
-      "body": "So, I got my Switch 2 on version 22.0.0 and updated to version 23.0.1. I got myself Civ 7, and after successfully completing the py installation (I had to turn on Wi-Fi with 90DNS to install it), I forgot to turn airplane mode back on after restarting the console. ​I got the SNag now, is there anything I can do? ​I have already wiped the cache, tried restarting only, went into the system recovery options, restarted, formatted the SD Express card, and did both a soft and hard reset, and nothing works. ​Civ always asks me to update. ​I also have a Switch 1 game, tried to run it, and it worked fine. ​If someone could please share some advice or solutions, I would really appreciate it. ​Best regards to all 😊",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y240v5/question_about_supernag/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T18:33:54Z",
-      "score": 0,
-      "comments": 16,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y240kx",
-      "title": "Homebrew: Kodi 21.3 running natively on Switch 2 (kaiHEN / hbmenu)",
-      "authorHash": "7a4c37e50ab50cb9",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y240kx/homebrew_kodi_213_running_natively_on_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T18:33:34Z",
-      "score": 96,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y23vc6",
-      "title": "will we get exploits without needing a game?",
-      "authorHash": "18005680bb5e54f6",
-      "externalUrl": null,
-      "body": "Title",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y23vc6/will_we_get_exploits_without_needing_a_game/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T18:27:18Z",
-      "score": 0,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y23ue9",
-      "title": "Would kaiHEN be able in some way to remove the nag in the future?",
-      "authorHash": "1d93d5bbba23a63d",
-      "externalUrl": null,
-      "body": "I have a switch 2 with nag but i was able to setup both seedsow and sb2 and civ7 is on the way, would kaiHEN be able to remove the nag anytime soon or later? If not i will just stick with seedsow or use one of my other switches for modding purposes",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y23ue9/would_kaihen_be_able_in_some_way_to_remove_the/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T18:26:14Z",
-      "score": 2,
-      "comments": 20,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y23ocs",
-      "title": "Whats the difference between recomp and pirated games?",
-      "authorHash": "9a2c107e955432e1",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y23ocs/whats_the_difference_between_recomp_and_pirated/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T18:19:22Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y23l9q",
-      "title": "I cant Find Any pirated games on the web can someone give me a file all i got is oot remake i want mkw or dkb",
-      "authorHash": "9a2c107e955432e1",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y23l9q/i_cant_find_any_pirated_games_on_the_web_can/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T18:15:43Z",
-      "score": 0,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }

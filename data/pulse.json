@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-21T18:14:02Z",
+  "updatedAt": "2026-12-21T18:44:01Z",
   "sourceTimes": {
-    "community": "2026-12-21T18:05:05Z",
+    "community": "2026-12-21T18:35:01Z",
     "gbatemp": "2026-12-21T16:43:41Z",
-    "discords": "2026-12-21T18:13:53Z"
+    "discords": "2026-12-21T18:43:53Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-21T18:15:43Z",
+    "from": "2026-11-21T18:49:34Z",
     "to": "2026-12-21T17:38:02Z"
   },
   "stats": {
-    "posts": 1939,
+    "posts": 1932,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 336753,
-    "online": 67643
+    "online": 69076
   },
   "lead": {
     "name": "Longshot",
@@ -63,10 +63,10 @@
     {
       "key": "oot",
       "name": "OOT",
-      "mentions": 110,
+      "mentions": 109,
       "score": 1659,
-      "comments": 1835,
-      "firstSeen": "2026-11-21T18:15:43Z",
+      "comments": 1831,
+      "firstSeen": "2026-11-21T21:36:07Z",
       "lastSeen": "2026-12-20T17:10:18Z",
       "sample": {
         "id": "1y5eta3",
@@ -88,10 +88,10 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 88,
-      "score": 1783,
-      "comments": 1176,
-      "firstSeen": "2026-11-21T18:26:14Z",
+      "mentions": 86,
+      "score": 1685,
+      "comments": 1152,
+      "firstSeen": "2026-11-21T23:05:02Z",
       "lastSeen": "2026-12-21T17:27:07Z",
       "sample": {
         "id": "1ybpuyc",
@@ -113,10 +113,10 @@
     {
       "key": "recomp",
       "name": "recomp",
-      "mentions": 71,
+      "mentions": 70,
       "score": 3346,
-      "comments": 1625,
-      "firstSeen": "2026-11-21T18:19:22Z",
+      "comments": 1613,
+      "firstSeen": "2026-11-21T19:08:14Z",
       "lastSeen": "2026-12-21T14:50:04Z",
       "sample": {
         "id": "1ye72cq",
@@ -218,10 +218,10 @@
     {
       "key": "homebrew",
       "name": "homebrew",
-      "mentions": 40,
-      "score": 1103,
-      "comments": 347,
-      "firstSeen": "2026-11-21T18:33:34Z",
+      "mentions": 38,
+      "score": 1007,
+      "comments": 323,
+      "firstSeen": "2026-11-22T18:35:05Z",
       "lastSeen": "2026-12-17T15:48:01Z",
       "sample": {
         "id": "1yhrbzv",
@@ -606,7 +606,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 62,
+      "mentions": 61,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1815,10 +1815,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-21T18:13:53Z",
+    "updatedAt": "2026-12-21T18:43:53Z",
     "servers": 6,
     "members": 336753,
-    "online": 67643,
+    "online": 69076,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1826,7 +1826,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276744,
-        "online": 53736,
+        "online": 54938,
         "change7d": 0.0009331394717996571
       },
       {
@@ -1834,9 +1834,9 @@
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19413,
-        "online": 5046,
-        "change7d": 0.0032558139534883722
+        "members": 19414,
+        "online": 5151,
+        "change7d": 0.0033074935400516795
       },
       {
         "name": "ReSwitched",
@@ -1844,7 +1844,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15719,
-        "online": 4550,
+        "online": 4616,
         "change7d": 0.0003818494240437854
       },
       {
@@ -1852,9 +1852,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13431,
-        "online": 2362,
-        "change7d": 0.00554016620498615
+        "members": 13430,
+        "online": 2407,
+        "change7d": 0.005465299094107958
       },
       {
         "name": "SwitchModders",
@@ -1862,7 +1862,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 998,
+        "online": 1014,
         "change7d": 0.0028833107191316145
       },
       {
@@ -1871,7 +1871,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5533,
-        "online": 951,
+        "online": 950,
         "change7d": 0.008751139471285323
       }
     ],
