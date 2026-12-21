@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T04:43:16Z",
-  "collectedAt": "2026-12-21T04:35:03Z",
+  "updatedAt": "2026-12-21T05:13:23Z",
+  "collectedAt": "2026-12-21T05:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 887
+      "posts": 884
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T05:03:27Z",
+    "from": "2026-11-21T05:21:11Z",
     "to": "2026-12-21T04:01:06Z",
-    "posts": 1966
+    "posts": 1963
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1966,
+    "posts": 1963,
     "gamesTracked": 40,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T04:01:06Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T02:04:18Z",
       "score": 0,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -79,7 +79,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T01:54:41Z",
       "score": 1,
-      "comments": 4,
+      "comments": 6,
       "topReplies": [
         {
           "score": 1,
@@ -30610,51 +30610,6 @@
       "createdAt": "2026-11-21T05:21:11Z",
       "score": 3,
       "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1ore3",
-      "title": "Micro SD Express",
-      "authorHash": "c56396dcbe6cc20b",
-      "externalUrl": null,
-      "body": "Will there be an option to get the sd driver? Im on 23.0.1 with no nag but i just read that for sd support a one time internet connection is required",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1ore3/micro_sd_express/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T05:09:17Z",
-      "score": 3,
-      "comments": 23,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1opdp",
-      "title": "z4tools v1.8",
-      "authorHash": "10692f0129970575",
-      "sourceLinks": [
-        "https://github.com/z4d3l/z4tools"
-      ],
-      "externalUrl": null,
-      "body": "this took long to make [release] z4tools v1.8.0 — a management and development toolkit for gpubrewlauncher! after a lot of development, debugging, and testing, i'm excited to announce that z4tools v1.8.0 is officially released! z4tools is a terminal-based toolkit designed to make working with gpubrewlauncher easier. it brings launcher management, customization, development utilities, diagnostics, and experimental features together in one place. this release is a major upgrade, introducing 8 major feature systems, improved multi-instance support, and separate editions for android/termux and debian/ubuntu. ✨ what's new in v1.8.0? - plugin system — support for extending z4tools through plugins. - multiple launcher profiles — register and manage separate gpubrewlauncher installations. - launcher health monitor — inspect launcher health and identify potential problems. - instance comparison — compare different launcher installations. - update manager — version checking, staging, and backup-related utilities. automatic replacement remains restricted. - compatibility lab — inspect gpubrew apps, dependencies, and shader files. - z4 dev studio — developer tools for project creation, build p",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1opdp/z4tools_v18/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T05:06:04Z",
-      "score": 4,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1onq3",
-      "title": "How to use android phone to autotype bootstrap in smilebasic",
-      "authorHash": "734356d4788f6ee7",
-      "externalUrl": null,
-      "body": "I have already rooted my android phone but i dont understand how to use it to auto typing the bootstrap.bas on my smilebasic. I have visited RemiPelloux's github and i cant understand anything inside it 😅. Can anyone help mw with the step by step guide ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1onq3/how_to_use_android_phone_to_autotype_bootstrap_in/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T05:03:27Z",
-      "score": 3,
-      "comments": 13,
       "topReplies": [],
       "depth": "full"
     }
