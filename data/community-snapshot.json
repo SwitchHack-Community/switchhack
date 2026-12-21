@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T19:35:03Z",
-  "collectedAt": "2026-12-21T19:35:03Z",
+  "updatedAt": "2026-12-21T20:05:02Z",
+  "collectedAt": "2026-12-21T20:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T19:35:11.435Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-21T20:05:10.484Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-21T19:05:09.741Z",
       "lastOlderAt": "2026-12-21T14:35:12.039Z",
       "lastReconciledAt": "2026-12-21T02:05:07.363Z",
-      "posts": 884
+      "posts": 885
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-21T19:35:12.340Z",
+      "checkedAt": "2026-12-21T20:05:11.161Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T02:06:29.910Z",
       "lastOlderAt": "2026-12-21T02:06:29.910Z",
@@ -37,10 +37,10 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-21T19:35:14.218Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-21T20:05:12.580Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-21T19:35:14.218Z",
       "lastOlderAt": "2026-12-21T14:35:28.164Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-21T20:07:54Z",
-    "to": "2026-12-21T18:47:37Z",
-    "posts": 1925
+    "to": "2026-12-21T19:45:26Z",
+    "posts": 1926
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1925,
+    "posts": 1926,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yqfzpa",
+      "title": "Erreur flash esp 32 s3",
+      "authorHash": "684a4804532c4f04",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yqfzpa/erreur_flash_esp_32_s3/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T19:45:26Z",
+      "score": 2,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yqek6z",
       "title": "Seedsow hack",
@@ -72,10 +86,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T18:47:37Z",
       "score": 1,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, better of all is mario world - it need for launch games. Man will finish guide in this week."
         },
         {
@@ -3781,7 +3795,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -30146,7 +30160,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-21T19:35:20Z",
+    "at": "2026-12-21T20:05:15Z",
     "threads": 30,
     "observations": []
   }
