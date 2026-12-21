@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T03:13:34Z",
-  "collectedAt": "2026-12-21T03:05:01Z",
+  "updatedAt": "2026-12-21T03:43:19Z",
+  "collectedAt": "2026-12-21T03:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 888
+      "posts": 887
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 971
+      "posts": 970
     },
     {
       "name": "SwitchHacks",
@@ -29,15 +29,15 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-21T03:39:40Z",
+    "from": "2026-11-21T03:49:27Z",
     "to": "2026-12-21T02:04:18Z",
-    "posts": 1971
+    "posts": 1969
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1971,
+    "posts": 1969,
     "gamesTracked": 40,
-    "gamingWorks": 19,
+    "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T02:04:18Z",
       "score": 0,
-      "comments": 11,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -78,7 +78,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:55:55Z",
-      "score": 25,
+      "score": 28,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -534,7 +534,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T22:37:13Z",
       "score": 0,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "body"
     },
@@ -23276,13 +23276,26 @@
       "title": "I have a tuff gaming laptop w a 1650, will TLOZ OOT Remake run on it?",
       "authorHash": "9475376f79e7e170",
       "externalUrl": null,
-      "body": "",
+      "body": "I've tried w a couple emulators and recomps but it's still running horrible, i have a 1650 mobile, 16 gbs of ram ddr4, intel core i5 10300 h and the google ai it's telling me it should run between 30 and 45 fps on something like hookshot, I don't really believe in anything ai says but i just want to play it",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5jkva/i_have_a_tuff_gaming_laptop_w_a_1650_will_tloz/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-11-25T21:39:55Z",
       "score": 4,
       "comments": 34,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 13,
+          "body": "Don't listen to all the people in the subreddit talk about low end pc, they always take out a graphic card with 8 gb vram and 11th gen processors.Like you, i have a 1650 mobile (4gb vram), 16gb ram, i7 9750H, so all the same except for an older cpu. I tried almost everything, firtchii, lichii, rekarina, relink, hookshot, longshot, n2xnavi, heylisten. Most of them i tried some time ago, but now i'm switching between relink, rekarina, and longshot, and belive that longshot (IF RUN FROM THE .EXE DI"
+        },
+        {
+          "score": 8,
+          "body": "the performance on Rekarina's test build is much better. Once the update is out it will probably end up being the best option for low end GPUs (for context I'm on 4gb vram as well but I have an rtx 3050 laptop) 30- 40 FPS in hyrule field 60 FPS in dungeons 45-50 FPS in hyrule castle town 50-60 FPS in kakariko village"
+        },
+        {
+          "score": 7,
+          "body": "You should feel blessed if this was years ago this wouldn’t run on your machine. With these recomps and native compilers of these games it makes it run that much better for PC. In time it will get better if the people who make these keep updating and optimizing it further. Good luck have fun 🎉"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -24157,13 +24170,26 @@
       "title": "Having some problems running Zelda Oot on PC",
       "authorHash": "5a5b70525303ba31",
       "externalUrl": null,
-      "body": "",
+      "body": "I have a low-to-mid-range laptop with the following specifications: Intel i5 10th Gen, GTX 1650 Ti 4GB, and 16 GB RAM. Basically, I downloaded the Longshot Launcher to run the game and tweaked a few settings to get a stable 30 FPS. It worked fine at first, but then when I entered Kokiri Forest, the FPS dropped to 19. When I went to the town, it dropped to 15 FPS. So, I know exactly where the issue comes from, it's the RAM. Both the CPU and GPU average around 75% usage, but RAM usage is 100%. What settings do you think I need to change to fix this? Here are my current settings: (btw i have my original OoT ROM, I didn't pirate anything. Keep it legal!)",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y545r5/having_some_problems_running_zelda_oot_on_pc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-11-25T10:34:14Z",
       "score": 0,
       "comments": 21,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 11,
+          "body": "I find it quite funny that people complain about bad performance, with Hardware that has less power than the actual Switch 2. Should the recomp do some black magic or something?"
+        },
+        {
+          "score": 7,
+          "body": "You should try updating long shot as well. The new version will give you a healthy fps boost"
+        },
+        {
+          "score": 2,
+          "body": "Well its definitely doable. A 1650ti isn't too far off from original Switch 2 hardware."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -24205,7 +24231,20 @@
       "createdAt": "2026-11-25T10:03:24Z",
       "score": 4,
       "comments": 81,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 40,
+          "body": "Longshot and it's not even close"
+        },
+        {
+          "score": 18,
+          "body": "We have a core team of real developers working on it. We have PRs waiting that still improve fps by 40%. We have a team of 5 that just work on low end hardware. We are well organized. Long shot is great, but we aren’t finished by a longshot."
+        },
+        {
+          "score": 14,
+          "body": "Longshot runs like magic for me now, I have no idea which crazy shit they pull but i am never getting any stutters in hyrule field or the market, constant 60 fps in 1440p on my low end 6700 xt with no upscale at all, its insane !!"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -24771,7 +24810,20 @@
       "createdAt": "2026-11-24T19:44:46Z",
       "score": 28,
       "comments": 23,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 21,
+          "body": "Me: Deep fried Zelda isn't real, it can't hurt me Internet:"
+        },
+        {
+          "score": 6,
+          "body": "you just make a \"mods\" folder where longshot exe is and put the mods in there."
+        },
+        {
+          "score": 5,
+          "body": "I tried it, DLSS5 is really not worth the trade off"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -26095,7 +26147,20 @@
       "createdAt": "2026-11-23T22:08:54Z",
       "score": 1,
       "comments": 21,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 5,
+          "body": "i use longshot, and get 60fps no dlss, i have a laptop with a 5070ti"
+        },
+        {
+          "score": 3,
+          "body": "Use longshot"
+        },
+        {
+          "score": 3,
+          "body": "Your HDMI is probably not plugged into your GPU lol"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -30559,38 +30624,6 @@
       "createdAt": "2026-11-21T03:49:27Z",
       "score": 6,
       "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1n4rg",
-      "title": "[CivSwitchFS-kaiHEN] Semi-untethered tips using only a MacBook Pro",
-      "authorHash": "3bced6bf31945fe1",
-      "sourceLinks": [
-        "https://github.com/cpypwn/mac2jb",
-        "https://github.com/s8n/CivSwitchFS-kaiHEN"
-      ],
-      "externalUrl": null,
-      "body": "I wanted my Switch 2 on Wi-Fi so I could use the CivSwitch loader and OunceShell's FTP server, without it ever reaching Nintendo. The catch is that the console drops off Wi-Fi if its connection test fails. Here's how I got it all running, without any additional hardware. Going down this route will also let you get kaiHEN going again without any additional hardware or steps after a cold restart. My setup Switch 2 on firmware 23.0.1 Civilization VII cartridge, CivSwitch exploit triggered with mac2jb on an Apple Silicon Mac over a USB-C cable. kaiHEN installed with s8n/CivSwitchFS-kaiHEN (slop branch). mac2jb's bundled kaiHEN never worked for me. UniFi gateway, Pi-hole v6 and Docker on a home server. Step 1: get the exploit running with mac2jb mac2jb handles the CivSwitch side from the Mac over USB-C. While doing that I used its built-in DNSwitch, which runs a DNS and HTTP responder on the Mac and answers the connection test, so the console stayed connected. That works, but only while the Mac is running it. Steps 3 to 6 replace it with something always-on. Step 2: install kaiHEN with CivSwitchFS-kaiHEN mac2jb also bundles a kaiHEN option for Civ 7, but I couldn't get it to work. What",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y1n4rg/civswitchfskaihen_semiuntethered_tips_using_only/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-21T03:40:04Z",
-      "score": 7,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y1n4ic",
-      "title": "Great Fairy Fountain - OoT Remake",
-      "authorHash": "bb684b24fcc3205c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y1n4ic/great_fairy_fountain_oot_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-21T03:39:40Z",
-      "score": 18,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }
