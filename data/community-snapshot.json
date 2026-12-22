@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T04:35:01Z",
-  "collectedAt": "2026-12-22T04:35:01Z",
+  "updatedAt": "2026-12-22T05:05:02Z",
+  "collectedAt": "2026-12-22T05:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-22T04:35:04.310Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-22T05:05:05.442Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T04:35:04.310Z",
       "lastOlderAt": "2026-12-22T02:05:09.984Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
-      "posts": 883
+      "posts": 881
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T04:35:09.643Z",
+      "checkedAt": "2026-12-22T05:05:06.083Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
@@ -37,10 +37,10 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-22T04:35:10.539Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-22T05:05:06.978Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T04:35:10.539Z",
       "lastOlderAt": "2026-12-22T02:07:50.950Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T04:37:50Z",
+    "from": "2026-11-22T05:33:27Z",
     "to": "2026-12-22T03:52:27Z",
-    "posts": 1895
+    "posts": 1893
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1895,
+    "posts": 1893,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -312,7 +312,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -622,7 +622,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 12,
+      "score": 13,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1049,7 +1049,7 @@
           "body": "Bro- you can play both of those without the update"
         },
         {
-          "score": 9,
+          "score": 10,
           "body": "As always, the question is what you want to play if you update."
         },
         {
@@ -6342,7 +6342,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygxnrf/steamdeck_as_a_switch_2_realistic_replacement/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
-      "score": 11,
+      "score": 12,
       "comments": 58,
       "topReplies": [],
       "depth": "full"
@@ -29770,38 +29770,10 @@
       "comments": 23,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y2grfu",
-      "title": "Is this the right one?",
-      "authorHash": "f77878b7f971ea08",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2grfu/is_this_the_right_one/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T04:49:10Z",
-      "score": 1,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2gkbx",
-      "title": "Worth getting SmileBasic?",
-      "authorHash": "b723d73376f72c04",
-      "externalUrl": null,
-      "body": "I'm wondering if it's still worth it to get smilebasic? Does it still work? If it does not work now, is there a possibility that it will work at some point in the future",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2gkbx/worth_getting_smilebasic/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T04:37:50Z",
-      "score": 0,
-      "comments": 19,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T04:35:25Z",
+    "at": "2026-12-22T05:05:09Z",
     "threads": 30,
     "observations": []
   }
