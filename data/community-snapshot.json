@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T02:13:41Z",
-  "collectedAt": "2026-12-22T02:05:02Z",
+  "updatedAt": "2026-12-22T02:43:34Z",
+  "collectedAt": "2026-12-22T02:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 888
+      "posts": 887
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T02:28:11Z",
+    "from": "2026-11-22T02:54:02Z",
     "to": "2026-12-22T02:01:42Z",
-    "posts": 1908
+    "posts": 1907
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1908,
+    "posts": 1907,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -79,19 +79,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T01:07:44Z",
       "score": 0,
-      "comments": 6,
+      "comments": 9,
       "topReplies": [
+        {
+          "score": 2,
+          "body": "Oh sounds cool, im seeing alot of cool tools that are coming out. Are there any custom themes for the home menu?"
+        },
         {
           "score": 2,
           "body": "Can’t speak for how, but KaiHEN has some useful homebrew tools, media apps, and ports. I can use my sw2 as a local ps portal and stream PlayStation to it. I can watch movies through Jellyfin, I have all the 3D Zelda games ports (excl. SS and Wild series obv). Seedswap lets me play sports resort, and there’s even a local update tool to bring game updates over to the hacked switch."
         },
         {
-          "score": 1,
-          "body": "Honestly, i love my hacked s2. I had exactly your set. Once you get through it, it works really well. Everything i throw at it runs flawless (s2 games) and so do s1 games. Loving it"
-        },
-        {
-          "score": 1,
-          "body": "Local update tool huh? 🤔First time i hear about it !"
+          "score": 2,
+          "body": "I just used it last night to send over updates for silksong, OOT, and just a minute ago for Orbitals. Really helpful."
         }
       ],
       "depth": "full"
@@ -7378,16 +7378,16 @@
       "comments": 12,
       "topReplies": [
         {
+          "score": 2,
+          "body": "I really struggled to find the NSP, but the dump exists, as for the voice packs, I hope the dumps exists but I doubt it Also I have Skyrim AE 1.7.89 for Switch 2, do you think it's worth it to dump and upload, and how can I do it without getting demolished by Nintendo's Ninjas ?"
+        },
+        {
           "score": 1,
           "body": "I didn't even know they dumped Cyberpunk for the Switch 2"
         },
         {
           "score": 1,
           "body": "stupid question: just play it on pc ? i did it years ago, i also made a tiny mod that boosted reward on hacking since it seems it was not worth the time"
-        },
-        {
-          "score": 0,
-          "body": "J’ai récupéré la version Ultimate avec huit DLC mais quand je lance, j’ai un écran vert"
         }
       ],
       "depth": "full"
@@ -9311,16 +9311,16 @@
       "comments": 52,
       "topReplies": [
         {
-          "score": 15,
-          "body": "Thank you for this. Was just looking for an up-to-date recap and you came in clutch 5 mins ago. "
+          "score": 16,
+          "body": "Thank you for this. Was just looking for an up-to-date recap and you came in clutch 5 mins ago."
         },
         {
           "score": 5,
-          "body": "Thank you for the hard work!!!"
+          "body": "Do you have numbers for Linux vs windows on longshot?"
         },
         {
           "score": 4,
-          "body": "Do you have numbers for Linux vs windows on longshot?"
+          "body": "You're welcome! I figured this could help other people to make a choice without having to try everything possibly available like I did! hahahahah"
         }
       ],
       "depth": "full"
@@ -11662,7 +11662,20 @@
       "createdAt": "2026-12-05T17:36:41Z",
       "score": 4,
       "comments": 10,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Nop. It's on the repo under know limitations, says this: \"Updates of Switch 1 games cannot be dumped. The console only merges an update into its game while that game is running, and kaiHEN can only run KaiDump inside Switch 2 games. KaiDump then dumps the base version. This also applies to the Switch 1 version of Switch 2 Editions; their Switch 2 version usually comes complete with the update and is dumped as normal. It is a kaiHEN limitation that KaiDump cannot fix for now.\" So I can only dump "
+        },
+        {
+          "score": 1,
+          "body": "try gamevault"
+        },
+        {
+          "score": 1,
+          "body": "Already tried that one but it doesn't dump game with update, only base game"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -29904,20 +29917,6 @@
       "createdAt": "2026-11-22T02:54:02Z",
       "score": 0,
       "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2e5m8",
-      "title": "Update Zelda switch 2 or not?",
-      "authorHash": "5e127ae92fac1adb",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2e5m8/update_zelda_switch_2_or_not/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T02:28:11Z",
-      "score": 31,
-      "comments": 21,
       "topReplies": [],
       "depth": "full"
     }
