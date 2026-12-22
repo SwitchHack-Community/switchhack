@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T17:05:04Z",
-  "collectedAt": "2026-12-22T17:05:04Z",
+  "updatedAt": "2026-12-22T17:35:04Z",
+  "collectedAt": "2026-12-22T17:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2026-12-22T17:05:07.608Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-22T17:35:07.890Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-22T17:05:07.608Z",
       "lastOlderAt": "2026-12-22T14:35:07.351Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
-      "posts": 871
+      "posts": 869
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T17:05:15.260Z",
+      "checkedAt": "2026-12-22T17:35:08.287Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
       "lastReconciledAt": "2026-12-22T02:06:31.222Z",
-      "posts": 864
+      "posts": 862
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T17:05:16.157Z",
+      "checkedAt": "2026-12-22T17:35:09.475Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T11:05:08.874Z",
       "lastOlderAt": "2026-12-22T08:35:13.580Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T17:07:56Z",
+    "from": "2026-11-22T17:39:23Z",
     "to": "2026-12-22T16:45:23Z",
-    "posts": 1848
+    "posts": 1844
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1848,
+    "posts": 1844,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -72,19 +72,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T16:45:23Z",
       "score": 0,
-      "comments": 6,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Starting around November 10th, Nintendo added games like Civilization VII and SmileBASIC to a blacklist. Because of this, they won't launch unless the console is on a specific firmware version or the game itself has a certain update installed. If the Switch 2 is brand new and has never been online before 22.5.0, it shouldn't have this issue. However, if it connected to the internet—either via saved Wi-Fi settings or through Ethernet in the dock—even for just a few seconds, it likely received the"
+        },
+        {
+          "score": 2,
+          "body": "Did you connect it to the internet after November 10th? If it's brand new and has never been online, it shouldn't have the supersnag"
         },
         {
           "score": 1,
           "body": "As long as it's on firmware 22.5.0 or lower, it should work. Tested this myself on a brand new switch 2 on 21.2.0 after updating it to 22.5.0 via game cartridge"
-        },
-        {
-          "score": 1,
-          "body": "Did you connect it to the internet after November 10th? If it's brand new and has never been online, it shouldn't have the supersnag"
         }
       ],
       "depth": "full"
@@ -99,11 +99,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T16:31:58Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "https://switch2.cfw.guide/"
+        },
+        {
+          "score": 1,
+          "body": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/ (a pc can also be used)"
         }
       ],
       "depth": "full"
@@ -117,8 +121,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr3mcb/dekinaicheat_an_onconsole_cheat_engine_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T15:52:48Z",
-      "score": 17,
-      "comments": 3,
+      "score": 19,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -492,7 +496,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -802,7 +806,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 39,
+      "score": 40,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -29069,69 +29073,10 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y2ulc9",
-      "title": "Back to Basics: Hookshot",
-      "authorHash": "4682b40a906eeeab",
-      "externalUrl": null,
-      "body": "I decided since NX2Navi and Triforce are going around doing far too much and overcomplicating things, that I'd go to hookshot and test the waters. If you have a steamdeck; just do it. Holy shit. This is working SO well, the recomp only took 30 minutes, the game itself is so smooth that I didn't need to dumb down the graphics to have it run. It's just PERFECT. If anyone wants it, assuming the other websites got taken down, I uploaded the setup shiz to my drive, feel free to ask for it!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2ulc9/back_to_basics_hookshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:21:04Z",
-      "score": 6,
-      "comments": 28,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2uk5x",
-      "title": "Check your local not online game stores",
-      "authorHash": "d59b68587486a39c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2uk5x/check_your_local_not_online_game_stores/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T17:19:44Z",
-      "score": 23,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2udrn",
-      "title": "[question] do we have access to the control section of carts on switch 2?",
-      "authorHash": "5dabb959299168c3",
-      "sourceLinks": [
-        "https://github.com/Gabriel28020/NACP-Editor"
-      ],
-      "externalUrl": null,
-      "body": "see ( https://switchbrew.org/wiki/NCA#PFS0 into https://switchbrew.org/wiki/NCA_Content_FS into https://switchbrew.org/wiki/NACP ) if we do a homebrew could be made in order to spit out the system version required by a cart (for carts with updates use update instead of base game) file would be control.nacp this would help alot with people trying to do version matches to have more options to do so (using crowdsourced info by anyone willing to volunteer to test their cart) as far as im aware tho, all current implementations of dumping tools only access exefs and romfs, (no logo) which is part of the program section im unsure about the meta control legal or html sections hence why i ask if we can access these kinds of things also this should help with https://github.com/Gabriel28020/NACP-Editor if you understand python",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2udrn/question_do_we_have_access_to_the_control_section/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T17:12:50Z",
-      "score": 5,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2u9mn",
-      "title": "How yo use Lichii for switch 2 games",
-      "authorHash": "eaa275dba7fec379",
-      "externalUrl": null,
-      "body": "Hello, I've seen that RomEnix has switch 2 games so I was wondering if they are safe to download? (I have used RomEnix to download switch 1 games and they have been okay, just the download speed is really slow) Also, once downloaded how do I play them on Lichii? Is there any guide I can follow on how to properly install them on Lichii?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2u9mn/how_yo_use_lichii_for_switch_2_games/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:07:56Z",
-      "score": 1,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T17:05:29Z",
+    "at": "2026-12-22T17:35:14Z",
     "threads": 30,
     "observations": []
   }
