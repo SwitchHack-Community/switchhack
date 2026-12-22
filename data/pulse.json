@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-22T16:44:21Z",
+  "updatedAt": "2026-12-22T17:13:59Z",
   "sourceTimes": {
-    "community": "2026-12-22T16:35:02Z",
+    "community": "2026-12-22T17:05:04Z",
     "gbatemp": "2026-12-22T16:43:37Z",
-    "discords": "2026-12-22T16:44:11Z"
+    "discords": "2026-12-22T17:13:52Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-22T17:07:56Z",
-    "to": "2026-12-22T16:31:58Z"
+    "from": "2026-11-22T17:19:44Z",
+    "to": "2026-12-22T16:45:23Z"
   },
   "stats": {
-    "posts": 1847,
+    "posts": 1846,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 336830,
-    "online": 62718
+    "online": 64429
   },
   "lead": {
     "name": "Longshot",
@@ -64,7 +64,7 @@
       "key": "oot",
       "name": "OOT",
       "mentions": 98,
-      "score": 1581,
+      "score": 1583,
       "comments": 1700,
       "firstSeen": "2026-11-22T19:59:03Z",
       "lastSeen": "2026-12-20T17:10:18Z",
@@ -174,8 +174,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 48,
-      "score": 473,
-      "comments": 701,
+      "score": 474,
+      "comments": 702,
       "firstSeen": "2026-11-23T09:20:54Z",
       "lastSeen": "2026-12-21T05:07:54Z",
       "sample": {
@@ -260,7 +260,7 @@
       "name": "exploit",
       "mentions": 32,
       "score": 781,
-      "comments": 740,
+      "comments": 741,
       "firstSeen": "2026-11-23T22:58:43Z",
       "lastSeen": "2026-12-22T05:48:32Z",
       "sample": {
@@ -591,21 +591,16 @@
       }
     },
     {
-      "id": "1y61ayd",
-      "title": "PSA: Avoid longshotrecomp[.]com — I found evidence of a backdoor after downloading its Longshot launcher (17 evidence screenshots)",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y61ayd/psa_avoid_longshotrecompcom_i_found_evidence_of_a/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-11-26",
-      "score": 589,
-      "comments": 362,
-      "topic": "Longshot",
+      "id": "1yq8n3v",
+      "title": "xbox",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-21",
+      "score": 596,
+      "comments": 34,
+      "topic": "Xbox",
       "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
+      "match": null
     }
   ],
   "tools": [
@@ -1080,7 +1075,7 @@
           "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
           "createdAt": "2026-12-21T05:07:54Z",
-          "score": 34,
+          "score": 35,
           "verdict": "asked",
           "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
         },
@@ -1791,28 +1786,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-22T16:44:11Z",
+    "updatedAt": "2026-12-22T17:13:52Z",
     "servers": 6,
     "members": 336830,
-    "online": 62718,
+    "online": 64429,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276803,
-        "online": 49551,
-        "change7d": 0.0008497006161233404
+        "members": 276801,
+        "online": 50964,
+        "change7d": 0.0008424691215180353
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19421,
-        "online": 4759,
-        "change7d": 0.0028400289166580603
+        "members": 19423,
+        "online": 4872,
+        "change7d": 0.0029433026954456265
       },
       {
         "name": "ReSwitched",
@@ -1820,7 +1815,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15719,
-        "online": 4327,
+        "online": 4414,
         "change7d": 0.0002545338848234171
       },
       {
@@ -1829,7 +1824,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13440,
-        "online": 2239,
+        "online": 2300,
         "change7d": 0.005160421808391295
       },
       {
@@ -1838,7 +1833,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5912,
-        "online": 960,
+        "online": 1002,
         "change7d": 0.0022037633497202914
       },
       {
@@ -1847,7 +1842,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5535,
-        "online": 882,
+        "online": 877,
         "change7d": 0.008380397157952269
       }
     ],

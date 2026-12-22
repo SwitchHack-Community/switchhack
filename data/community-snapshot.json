@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T16:43:37Z",
-  "collectedAt": "2026-12-22T16:35:02Z",
+  "updatedAt": "2026-12-22T17:13:22Z",
+  "collectedAt": "2026-12-22T17:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 864
+      "posts": 863
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,45 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T17:07:56Z",
-    "to": "2026-12-22T16:31:58Z",
-    "posts": 1847
+    "from": "2026-11-22T17:19:44Z",
+    "to": "2026-12-22T16:45:23Z",
+    "posts": 1846
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1847,
+    "posts": 1846,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yr4xw2",
+      "title": "Does anybody know if brand new switch 2 has supersnag on civ7",
+      "authorHash": "6070044c0209edc2",
+      "externalUrl": null,
+      "body": ".",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yr4xw2/does_anybody_know_if_brand_new_switch_2_has/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T16:45:23Z",
+      "score": 0,
+      "comments": 6,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Starting around November 10th, Nintendo added games like Civilization VII and SmileBASIC to a blacklist. Because of this, they won't launch unless the console is on a specific firmware version or the game itself has a certain update installed. If the Switch 2 is brand new and has never been online before 22.5.0, it shouldn't have this issue. However, if it connected to the internet—either via saved Wi-Fi settings or through Ethernet in the dock—even for just a few seconds, it likely received the"
+        },
+        {
+          "score": 1,
+          "body": "As long as it's on firmware 22.5.0 or lower, it should work. Tested this myself on a brand new switch 2 on 21.2.0 after updating it to 22.5.0 via game cartridge"
+        },
+        {
+          "score": 1,
+          "body": "Did you connect it to the internet after November 10th? If it's brand new and has never been online, it shouldn't have the supersnag"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yr4lnv",
       "title": "Any written guide for update to 23.0.1 with jailbreak oled?",
@@ -51,8 +78,13 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T16:31:58Z",
       "score": 0,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "https://switch2.cfw.guide/"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -64,8 +96,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr3mcb/dekinaicheat_an_onconsole_cheat_engine_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T15:52:48Z",
-      "score": 13,
-      "comments": 2,
+      "score": 17,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -93,7 +125,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T13:59:05Z",
       "score": 2,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -106,8 +138,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqz9vv/why_an_unlocked_switch_2_with_arm64_linux_could/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T12:36:26Z",
-      "score": 21,
-      "comments": 4,
+      "score": 25,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -120,7 +152,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqxzyx/romm2nx_download_games_from_your_romm_server_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T11:23:30Z",
-      "score": 25,
+      "score": 29,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -172,7 +204,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T05:20:38Z",
       "score": 4,
-      "comments": 30,
+      "comments": 33,
       "topReplies": [
         {
           "score": 4,
@@ -184,7 +216,7 @@
         },
         {
           "score": 2,
-          "body": "Oh no I'm sorry then, seems like they already patched this limitation away if you were able to play other Switch 2 Edition games just fine with MKW as host. Can you provide a crash log? It could be related to the dlc folder, maybe try packing the .nup without it and test if its the cause"
+          "body": "Interesting! Mario Wonder Switch 2 Edition, Xenoblade Switch 2 Edition and Zelda TOTK work for me fine, I just need to make sure it’s LayeredFS and use Mario Kart World as the donor which works fine, it’s just this game that’s giving me probs! Could it be how the game is extracted? Anything that has a dlc folder is what’s causing me problems. I’ll try your suggestion though bro, appreciate it!"
         }
       ],
       "depth": "full"
@@ -199,7 +231,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T03:52:27Z",
       "score": 0,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -295,8 +327,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqlcfe/favorite_tweaks/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T23:36:54Z",
-      "score": 3,
-      "comments": 2,
+      "score": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -471,11 +503,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqb64e/waiting_for_switch_2_offline/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T16:32:05Z",
-      "score": 4,
-      "comments": 3,
+      "score": 5,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Or it could be the last exploit known to mankind before we get hit by an asteroid"
         },
         {
@@ -484,7 +516,7 @@
         },
         {
           "score": 1,
-          "body": "updates for games released on 23.0.1 and before can be ported to 23.0.1 afaik, but if you have games you have purchased and want to play just update."
+          "body": "There is a homebrew developer who has run the most common Switch 2 homebrew launcher THOUSANDS of times while developing homebrew and hasn't bricked once. It's a very slim probability that only happens if you're unlucky. Going online will merk your copy of Civ 7, and you will probably have to settle for Bedrop (I think it's called) or the new Smash Ultimate exploit in the works. It's ultimately not worth it—you also get locked out of some Switch games like BOTW and other entry exploits, although"
         }
       ],
       "depth": "full"
@@ -543,8 +575,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:48:02Z",
-      "score": 557,
-      "comments": 31,
+      "score": 596,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -704,8 +736,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0b53/is_there_another_way_to_jailbreak_other_than/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T06:51:26Z",
-      "score": 15,
-      "comments": 35,
+      "score": 16,
+      "comments": 36,
       "topReplies": [],
       "depth": "full"
     },
@@ -721,7 +753,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypz649/orbit_010/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:43:05Z",
-      "score": 13,
+      "score": 14,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -763,11 +795,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:07:54Z",
-      "score": 34,
-      "comments": 18,
+      "score": 35,
+      "comments": 19,
       "topReplies": [
         {
-          "score": 16,
+          "score": 18,
           "body": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be 100% offline from the internet, protected from N servers."
         },
         {
@@ -833,7 +865,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T02:04:18Z",
       "score": 0,
-      "comments": 21,
+      "comments": 22,
       "topReplies": [],
       "depth": "full"
     },
@@ -1051,7 +1083,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 31,
+      "score": 32,
       "comments": 37,
       "topReplies": [],
       "depth": "full"
@@ -1099,7 +1131,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 114,
+      "score": 116,
       "comments": 22,
       "topReplies": [
         {
@@ -1568,7 +1600,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 265,
+      "score": 268,
       "comments": 26,
       "topReplies": [],
       "depth": "full"
@@ -1797,7 +1829,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T07:49:58Z",
       "score": 5,
-      "comments": 20,
+      "comments": 21,
       "topReplies": [
         {
           "score": 10,
@@ -29042,37 +29074,6 @@
       "createdAt": "2026-11-22T17:19:44Z",
       "score": 23,
       "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2udrn",
-      "title": "[question] do we have access to the control section of carts on switch 2?",
-      "authorHash": "5dabb959299168c3",
-      "sourceLinks": [
-        "https://github.com/Gabriel28020/NACP-Editor"
-      ],
-      "externalUrl": null,
-      "body": "see ( https://switchbrew.org/wiki/NCA#PFS0 into https://switchbrew.org/wiki/NCA_Content_FS into https://switchbrew.org/wiki/NACP ) if we do a homebrew could be made in order to spit out the system version required by a cart (for carts with updates use update instead of base game) file would be control.nacp this would help alot with people trying to do version matches to have more options to do so (using crowdsourced info by anyone willing to volunteer to test their cart) as far as im aware tho, all current implementations of dumping tools only access exefs and romfs, (no logo) which is part of the program section im unsure about the meta control legal or html sections hence why i ask if we can access these kinds of things also this should help with https://github.com/Gabriel28020/NACP-Editor if you understand python",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2udrn/question_do_we_have_access_to_the_control_section/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T17:12:50Z",
-      "score": 5,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2u9mn",
-      "title": "How yo use Lichii for switch 2 games",
-      "authorHash": "eaa275dba7fec379",
-      "externalUrl": null,
-      "body": "Hello, I've seen that RomEnix has switch 2 games so I was wondering if they are safe to download? (I have used RomEnix to download switch 1 games and they have been okay, just the download speed is really slow) Also, once downloaded how do I play them on Lichii? Is there any guide I can follow on how to properly install them on Lichii?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2u9mn/how_yo_use_lichii_for_switch_2_games/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:07:56Z",
-      "score": 1,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }
