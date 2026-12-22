@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T05:43:19Z",
-  "collectedAt": "2026-12-22T05:35:04Z",
+  "updatedAt": "2026-12-22T06:13:24Z",
+  "collectedAt": "2026-12-22T06:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 898
+      "posts": 897
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,41 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T05:52:26Z",
-    "to": "2026-12-22T05:20:38Z",
-    "posts": 1893
+    "from": "2026-11-22T06:46:22Z",
+    "to": "2026-12-22T05:48:32Z",
+    "posts": 1892
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1893,
+    "posts": 1892,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yqsmls",
+      "title": "Heads up if you have SSB Exploit inbound",
+      "authorHash": "dbec1d11b3e8d21e",
+      "externalUrl": null,
+      "body": "Super Smash Bros ultimate could be the next offline exploit game just a heads up ;)",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yqsmls/heads_up_if_you_have_ssb_exploit_inbound/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T05:48:32Z",
+      "score": 2,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "Bro stop taking edibles"
+        },
+        {
+          "score": 0,
+          "body": "You'll be laughing when the files are out buddy"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yqs542",
       "title": "Xenoblade Chronicles 3 Switch 2 Edition - Fails to boot up via NX2-Flow 0.91",
@@ -50,20 +73,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqs542/xenoblade_chronicles_3_switch_2_edition_fails_to/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T05:20:38Z",
-      "score": 1,
-      "comments": 4,
+      "score": 3,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Bro Mario Kart World is NOT a Switch 2 Edition game, its a native Switch 2 game. If I remember correctly you gotta use a Switch 2 EDITION game as host, something like BOTW, TOTK, Metroid Prime 4, Pokemon Legends Z-A, etc."
+        },
+        {
+          "score": 2,
+          "body": "Oh no I'm sorry then, seems like they already patched this limitation away if you were able to play other Switch 2 Edition games just fine with MKW as host. Can you provide a crash log? It could be related to the dlc folder, maybe try packing the .nup without it and test if its the cause"
         },
         {
           "score": 1,
           "body": "Don't you have to use Switch 2 Edition games as donor host title in order to boot them?"
-        },
-        {
-          "score": 1,
-          "body": "Correct, I used Mario Kart World which is my digital copy, but still seems to fail when it boots up."
         }
       ],
       "depth": "full"
@@ -78,7 +101,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T03:52:27Z",
       "score": 0,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -628,7 +651,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 15,
+      "score": 17,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -29732,34 +29755,6 @@
       "createdAt": "2026-11-22T06:46:22Z",
       "score": 3,
       "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2i4al",
-      "title": "Losing save data",
-      "authorHash": "8ae7b148ff3a5998",
-      "externalUrl": null,
-      "body": "My current Switch 2 (23.0.1, offline, supernagged) has all my game save data (OOT, botw, totk, as well as my digital games) and I have the physical cartridges of OOT, botw, and totk. I don’t really care about the saves of my digital games but I’d really wish to transfer my physical game saves if possible. I’m getting a new switch 2 that’s below 23.5.0 (confirmed via serial number when I called in) to be able to mod, as well as a 256gb micro sd express card and a USB sd card reader. I’ll be updating the system to 23.0.1 while completely offline using the OoT physical game cartridge and “Match game version with local users” feature to download both the OOT game update and the 23.0.1 system update. However, this would mean I’d lose all my save data on my original Switch 2 since I’m planning to sell it after doing all the required stuff to jb my new switch 2 (I’m not rich enough to eat the cost of 2 switch 2s) and I really don’t wanna lose my TOTK progress as I have 200 hours on that game and haven’t even finished it. I heard there’s basically no way to do anything about it unless I keep my old switch 2 for a while, wait for 23.0.1 to have another entry point and then copy my saves ont",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2i4al/losing_save_data/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T06:06:02Z",
-      "score": 1,
-      "comments": 25,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2hvq3",
-      "title": "R (RB) Button Not Working During Ocarina Playing – Longshot",
-      "authorHash": "ccdf0233e7474391",
-      "externalUrl": null,
-      "body": "I’m currently playing The Legend of Zelda: Ocarina of Time using Longshot, but suddenly the R button (RB) stops working only when I try to play the ocarina. It works fine everywhere else. Does anyone know how to fix this issue?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2hvq3/r_rb_button_not_working_during_ocarina_playing/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T05:52:26Z",
-      "score": 2,
-      "comments": 1,
       "topReplies": [],
       "depth": "full"
     }
