@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-22T02:44:14Z",
+  "updatedAt": "2026-12-22T03:13:59Z",
   "sourceTimes": {
-    "community": "2026-12-22T02:35:00Z",
+    "community": "2026-12-22T03:05:01Z",
     "gbatemp": "2026-12-22T02:43:35Z",
-    "discords": "2026-12-22T02:44:05Z"
+    "discords": "2026-12-22T03:13:51Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-22T02:54:02Z",
+    "from": "2026-11-22T03:16:07Z",
     "to": "2026-12-22T02:01:42Z"
   },
   "stats": {
-    "posts": 1907,
+    "posts": 1902,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336789,
-    "online": 71053
+    "members": 336790,
+    "online": 70444
   },
   "lead": {
     "name": "Longshot",
@@ -63,10 +63,10 @@
     {
       "key": "oot",
       "name": "OOT",
-      "mentions": 107,
-      "score": 1673,
+      "mentions": 106,
+      "score": 1672,
       "comments": 1828,
-      "firstSeen": "2026-11-22T03:00:39Z",
+      "firstSeen": "2026-11-22T03:33:06Z",
       "lastSeen": "2026-12-20T17:10:18Z",
       "sample": {
         "id": "1y5eta3",
@@ -113,10 +113,10 @@
     {
       "key": "recomp",
       "name": "recomp",
-      "mentions": 69,
+      "mentions": 68,
       "score": 3354,
-      "comments": 1601,
-      "firstSeen": "2026-11-22T03:08:25Z",
+      "comments": 1579,
+      "firstSeen": "2026-11-22T03:16:07Z",
       "lastSeen": "2026-12-21T14:50:04Z",
       "sample": {
         "id": "1ye72cq",
@@ -133,10 +133,10 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 61,
+      "mentions": 60,
       "score": 2219,
-      "comments": 589,
-      "firstSeen": "2026-11-22T03:08:25Z",
+      "comments": 567,
+      "firstSeen": "2026-11-22T12:45:02Z",
       "lastSeen": "2026-12-21T17:38:02Z",
       "sample": {
         "id": "1y5j1hq",
@@ -788,9 +788,9 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 141,
+      "mentions": 140,
       "works": 37,
-      "issues": 25,
+      "issues": 24,
       "asks": 94,
       "samples": [
         {
@@ -879,6 +879,53 @@
       ]
     },
     {
+      "slug": "donkey-kong-bananza",
+      "name": "Donkey Kong Bananza",
+      "signal": "works",
+      "mentions": 19,
+      "works": 5,
+      "issues": 2,
+      "asks": 13,
+      "samples": [
+        {
+          "id": "1yfiep5",
+          "title": "Donkey Kong Bananza Recomp run awesome.",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfiep5/donkey_kong_bananza_recomp_run_awesome/",
+          "createdAt": "2026-12-07T23:51:02Z",
+          "score": 332,
+          "verdict": "works",
+          "quote": "Donkey Kong Bananza Recomp run awesome."
+        },
+        {
+          "id": "1yg0doh",
+          "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
+          "createdAt": "2026-12-08T15:43:45Z",
+          "score": 286,
+          "verdict": "asked",
+          "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
+        },
+        {
+          "id": "1yea19z",
+          "title": "Donkey Kong Bananza Recomp v0.57 - RTX 3070 4K60",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yea19z/donkey_kong_bananza_recomp_v057_rtx_3070_4k60/",
+          "createdAt": "2026-12-06T13:25:09Z",
+          "score": 275,
+          "verdict": "mixed",
+          "quote": "Actual link: [https://github.com/Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) Unless you have a very high end PC, it gets much worse as you get to later stages. I also had locked 60 in the starting cave but"
+        },
+        {
+          "id": "1y8ws1g",
+          "title": "Need a nup file of donkey Kong bananza for the native pc port",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8ws1g/need_a_nup_file_of_donkey_kong_bananza_for_the/",
+          "createdAt": "2026-11-30T02:43:40Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "nxbrew Fitgirl Is it really working ? The github page seems to say only level 1 is ok."
+        }
+      ]
+    },
+    {
       "slug": "pokemon-pokopia",
       "name": "Pokémon Pokopia",
       "signal": "works",
@@ -922,53 +969,6 @@
           "score": 0,
           "verdict": "works",
           "quote": "You don't run ports in Lichii. Lichii is an emulator and it runs ROMs. Why is this down voted aren't you right Who knows. This guy is way ouy of his depth though."
-        }
-      ]
-    },
-    {
-      "slug": "donkey-kong-bananza",
-      "name": "Donkey Kong Bananza",
-      "signal": "works",
-      "mentions": 19,
-      "works": 4,
-      "issues": 2,
-      "asks": 14,
-      "samples": [
-        {
-          "id": "1yfiep5",
-          "title": "Donkey Kong Bananza Recomp run awesome.",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfiep5/donkey_kong_bananza_recomp_run_awesome/",
-          "createdAt": "2026-12-07T23:51:02Z",
-          "score": 332,
-          "verdict": "works",
-          "quote": "Donkey Kong Bananza Recomp run awesome."
-        },
-        {
-          "id": "1yg0doh",
-          "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
-          "createdAt": "2026-12-08T15:43:45Z",
-          "score": 286,
-          "verdict": "asked",
-          "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
-        },
-        {
-          "id": "1yea19z",
-          "title": "Donkey Kong Bananza Recomp v0.57 - RTX 3070 4K60",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yea19z/donkey_kong_bananza_recomp_v057_rtx_3070_4k60/",
-          "createdAt": "2026-12-06T13:25:09Z",
-          "score": 275,
-          "verdict": "mixed",
-          "quote": "Actual link: [https://github.com/Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) Unless you have a very high end PC, it gets much worse as you get to later stages. I also had locked 60 in the starting cave but"
-        },
-        {
-          "id": "1y6n0wa",
-          "title": "problems with dkb recomp.",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6n0wa/problems_with_dkb_recomp/",
-          "createdAt": "2026-11-27T07:14:39Z",
-          "score": 0,
-          "verdict": "issues",
-          "quote": "problems with dkb recomp."
         }
       ]
     },
@@ -1791,10 +1791,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-22T02:44:05Z",
+    "updatedAt": "2026-12-22T03:13:51Z",
     "servers": 6,
-    "members": 336789,
-    "online": 71053,
+    "members": 336790,
+    "online": 70444,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1802,7 +1802,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276782,
-        "online": 57775,
+        "online": 57437,
         "change7d": 0.0007737699227676376
       },
       {
@@ -1811,7 +1811,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19409,
-        "online": 4647,
+        "online": 4520,
         "change7d": 0.0022203862439326657
       },
       {
@@ -1819,9 +1819,9 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15716,
-        "online": 4264,
-        "change7d": 0.00006363347120585428
+        "members": 15717,
+        "online": 4203,
+        "change7d": 0.00012726694241170855
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1829,7 +1829,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13433,
-        "online": 2370,
+        "online": 2329,
         "change7d": 0.004636900755366091
       },
       {
@@ -1838,7 +1838,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 1051,
+        "online": 1025,
         "change7d": 0.002373283607391083
       },
       {
@@ -1847,7 +1847,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5536,
-        "online": 946,
+        "online": 930,
         "change7d": 0.008562579704864274
       }
     ],
