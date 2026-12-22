@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-22T06:14:07Z",
+  "updatedAt": "2026-12-22T06:44:20Z",
   "sourceTimes": {
-    "community": "2026-12-22T06:05:05Z",
+    "community": "2026-12-22T06:35:05Z",
     "gbatemp": "2026-12-22T04:43:44Z",
-    "discords": "2026-12-22T06:13:58Z"
+    "discords": "2026-12-22T06:44:10Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-22T06:46:22Z",
-    "to": "2026-12-22T05:48:32Z"
+    "to": "2026-12-22T06:17:01Z"
   },
   "stats": {
-    "posts": 1892,
+    "posts": 1893,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336802,
-    "online": 59168
+    "members": 336803,
+    "online": 56782
   },
   "lead": {
     "name": "Longshot",
@@ -89,7 +89,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 85,
-      "score": 1692,
+      "score": 1693,
       "comments": 1166,
       "firstSeen": "2026-11-22T08:06:42Z",
       "lastSeen": "2026-12-21T17:27:07Z",
@@ -114,7 +114,7 @@
       "key": "recomp",
       "name": "recomp",
       "mentions": 67,
-      "score": 3354,
+      "score": 3355,
       "comments": 1577,
       "firstSeen": "2026-11-22T06:46:22Z",
       "lastSeen": "2026-12-21T14:50:04Z",
@@ -174,7 +174,7 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 50,
-      "score": 480,
+      "score": 481,
       "comments": 721,
       "firstSeen": "2026-11-22T08:28:45Z",
       "lastSeen": "2026-12-21T05:07:54Z",
@@ -199,7 +199,7 @@
       "key": "native",
       "name": "native",
       "mentions": 44,
-      "score": 2554,
+      "score": 2555,
       "comments": 790,
       "firstSeen": "2026-11-22T15:34:53Z",
       "lastSeen": "2026-12-21T14:50:04Z",
@@ -256,33 +256,13 @@
       "theme": true
     },
     {
-      "key": "exploit",
-      "name": "exploit",
-      "mentions": 33,
-      "score": 783,
-      "comments": 736,
-      "firstSeen": "2026-11-22T10:16:34Z",
-      "lastSeen": "2026-12-22T05:48:32Z",
-      "sample": {
-        "id": "1yhkdp5",
-        "title": "New Switch 2 exploit entry point discovered.",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-10",
-        "score": 441,
-        "comments": 112
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "mario",
       "name": "Mario",
-      "mentions": 32,
-      "score": 1554,
+      "mentions": 33,
+      "score": 1555,
       "comments": 608,
       "firstSeen": "2026-11-22T12:45:02Z",
-      "lastSeen": "2026-12-13T07:49:10Z",
+      "lastSeen": "2026-12-22T06:17:01Z",
       "sample": {
         "id": "1yayf6l",
         "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
@@ -299,6 +279,26 @@
         "href": "/games/mario-kart-world/"
       },
       "theme": false
+    },
+    {
+      "key": "exploit",
+      "name": "exploit",
+      "mentions": 33,
+      "score": 784,
+      "comments": 738,
+      "firstSeen": "2026-11-22T10:16:34Z",
+      "lastSeen": "2026-12-22T05:48:32Z",
+      "sample": {
+        "id": "1yhkdp5",
+        "title": "New Switch 2 exploit entry point discovered.",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-10",
+        "score": 441,
+        "comments": 112
+      },
+      "match": null,
+      "theme": true
     }
   ],
   "hot": [
@@ -668,7 +668,7 @@
     },
     {
       "name": "n launcher",
-      "mentions": 10,
+      "mentions": 11,
       "tracked": true,
       "match": {
         "type": "project",
@@ -835,9 +835,9 @@
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
       "signal": "mixed",
-      "mentions": 12,
-      "works": 7,
-      "issues": 4,
+      "mentions": 13,
+      "works": 8,
+      "issues": 5,
       "asks": 3,
       "samples": [
         {
@@ -859,6 +859,15 @@
           "quote": "Hey everyone! I'm happy to share that my recompilation project for Xenoblade Chronicles: Definitive Edition (Switch 2 version) is now available! The project builds upon the work already done on the Xenoblade Chronicles 2 recompil"
         },
         {
+          "id": "1yqs542",
+          "title": "Xenoblade Chronicles 3 Switch 2 Edition - Fails to boot up via NX2-Flow 0.91",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yqs542/xenoblade_chronicles_3_switch_2_edition_fails_to/",
+          "createdAt": "2026-12-22T05:20:38Z",
+          "score": 3,
+          "verdict": "mixed",
+          "quote": "Xenoblade Chronicles 3 Switch 2 Edition - Fails to boot up via NX2-Flow 0.91"
+        },
+        {
           "id": "1ygqva4",
           "title": "Xenoblade Chronicles 3 NS2E Recomp/Dump",
           "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygqva4/xenoblade_chronicles_3_ns2e_recompdump/",
@@ -866,15 +875,6 @@
           "score": 3,
           "verdict": "works",
           "quote": "He ask recomp = PC version i mean you cant dump anything after 23.5 update but this game has a physical version and can be run preupdate so its possible to dump it that way On recomp pages....go to see comments......"
-        },
-        {
-          "id": "1y88i9r",
-          "title": "Xenoblade chronicles 1 and 2 switch 2 editions and X",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y88i9r/xenoblade_chronicles_1_and_2_switch_2_editions/",
-          "createdAt": "2026-11-29T07:12:01Z",
-          "score": 2,
-          "verdict": "works",
-          "quote": "Have these been tested Yet? Do they work good on The new emulators?"
         }
       ]
     },
@@ -1080,7 +1080,7 @@
           "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
           "createdAt": "2026-12-21T05:07:54Z",
-          "score": 28,
+          "score": 29,
           "verdict": "asked",
           "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
         },
@@ -1250,7 +1250,7 @@
           "title": "Seedsow hack",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yqek6z/seedsow_hack/",
           "createdAt": "2026-12-21T18:47:37Z",
-          "score": 1,
+          "score": 3,
           "verdict": "works",
           "quote": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, bet"
         },
@@ -1791,10 +1791,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-22T06:13:58Z",
+    "updatedAt": "2026-12-22T06:44:10Z",
     "servers": 6,
-    "members": 336802,
-    "online": 59168,
+    "members": 336803,
+    "online": 56782,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1802,7 +1802,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 276788,
-        "online": 47962,
+        "online": 45991,
         "change7d": 0.0007954644065835527
       },
       {
@@ -1811,7 +1811,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19413,
-        "online": 3907,
+        "online": 3757,
         "change7d": 0.0024269338015077972
       },
       {
@@ -1820,7 +1820,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15716,
-        "online": 3730,
+        "online": 3600,
         "change7d": 0.00006363347120585428
       },
       {
@@ -1829,7 +1829,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13435,
-        "online": 1943,
+        "online": 1858,
         "change7d": 0.004786478199087577
       },
       {
@@ -1838,7 +1838,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5914,
-        "online": 899,
+        "online": 873,
         "change7d": 0.0025428038650618747
       },
       {
@@ -1846,9 +1846,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5536,
-        "online": 727,
-        "change7d": 0.008562579704864274
+        "members": 5537,
+        "online": 703,
+        "change7d": 0.00874476225177628
       }
     ],
     "announcements": []
