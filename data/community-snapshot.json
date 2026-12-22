@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T03:43:19Z",
-  "collectedAt": "2026-12-22T03:35:00Z",
+  "updatedAt": "2026-12-22T04:13:14Z",
+  "collectedAt": "2026-12-22T04:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 883
+      "posts": 884
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 901
+      "posts": 899
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T03:50:01Z",
-    "to": "2026-12-22T02:01:42Z",
-    "posts": 1898
+    "from": "2026-11-22T04:15:29Z",
+    "to": "2026-12-22T03:52:27Z",
+    "posts": 1897
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1898,
+    "posts": 1897,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yqqi3z",
+      "title": "has anyone started looking into a fs exploit for 23.5?",
+      "authorHash": "6cf2cdaa8d80d508",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yqqi3z/has_anyone_started_looking_into_a_fs_exploit_for/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T03:52:27Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yqockl",
       "title": "Is there a way to install updates to Switch 1 games? (or 2)",
@@ -65,7 +79,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T02:01:03Z",
       "score": 0,
-      "comments": 0,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -587,7 +601,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 7,
+      "score": 10,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -29789,34 +29803,6 @@
       "createdAt": "2026-11-22T04:15:29Z",
       "score": 51,
       "comments": 14,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2fycz",
-      "title": "Rekarina is actually playable on 4GB Vram!",
-      "authorHash": "3f2045a1b14e2608",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2fycz/rekarina_is_actually_playable_on_4gb_vram/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T04:04:00Z",
-      "score": 103,
-      "comments": 68,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2fp1j",
-      "title": "Zelda OOT Remake finalizado no Rekarina",
-      "authorHash": "a18638f264f5a081",
-      "externalUrl": null,
-      "body": "apenas para relatar. fui alternando entre:- Relink- Fritz- Finalizei no Rekarina considero ele o melhor. mas todos são bons!! SPECS: - Ryzen 7 5700X- RTX 5070- 32GB 3200 mhz",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2fp1j/zelda_oot_remake_finalizado_no_rekarina/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T03:50:01Z",
-      "score": 2,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }
