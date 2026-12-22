@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-22T01:13:57Z",
+  "updatedAt": "2026-12-22T01:44:07Z",
   "sourceTimes": {
-    "community": "2026-12-22T01:05:01Z",
+    "community": "2026-12-22T01:35:00Z",
     "gbatemp": "2026-12-22T00:43:35Z",
-    "discords": "2026-12-22T01:13:48Z"
+    "discords": "2026-12-22T01:43:58Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-22T01:46:28Z",
-    "to": "2026-12-22T01:00:42Z"
+    "to": "2026-12-22T01:07:44Z"
   },
   "stats": {
-    "posts": 1907,
+    "posts": 1908,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336769,
-    "online": 72143
+    "members": 336772,
+    "online": 71785
   },
   "lead": {
     "name": "Longshot",
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 85,
-      "score": 1691,
-      "comments": 1159,
+      "score": 1690,
+      "comments": 1160,
       "firstSeen": "2026-11-22T08:06:42Z",
       "lastSeen": "2026-12-21T17:27:07Z",
       "sample": {
@@ -114,7 +114,7 @@
       "key": "recomp",
       "name": "recomp",
       "mentions": 69,
-      "score": 3347,
+      "score": 3348,
       "comments": 1595,
       "firstSeen": "2026-11-22T03:08:25Z",
       "lastSeen": "2026-12-21T14:50:04Z",
@@ -135,7 +135,7 @@
       "name": "port",
       "mentions": 61,
       "score": 2216,
-      "comments": 585,
+      "comments": 586,
       "firstSeen": "2026-11-22T03:08:25Z",
       "lastSeen": "2026-12-21T17:38:02Z",
       "sample": {
@@ -174,7 +174,7 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 50,
-      "score": 478,
+      "score": 479,
       "comments": 720,
       "firstSeen": "2026-11-22T08:28:45Z",
       "lastSeen": "2026-12-21T05:07:54Z",
@@ -199,8 +199,8 @@
       "key": "native",
       "name": "native",
       "mentions": 45,
-      "score": 2546,
-      "comments": 788,
+      "score": 2547,
+      "comments": 789,
       "firstSeen": "2026-11-22T03:42:52Z",
       "lastSeen": "2026-12-21T14:50:04Z",
       "sample": {
@@ -284,8 +284,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 31,
-      "score": 774,
-      "comments": 723,
+      "score": 775,
+      "comments": 724,
       "firstSeen": "2026-11-22T10:16:34Z",
       "lastSeen": "2026-12-21T20:37:03Z",
       "sample": {
@@ -606,7 +606,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 61,
+      "mentions": 62,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1075,7 +1075,7 @@
           "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
           "createdAt": "2026-12-21T05:07:54Z",
-          "score": 26,
+          "score": 27,
           "verdict": "asked",
           "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
         },
@@ -1786,19 +1786,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-22T01:13:48Z",
+    "updatedAt": "2026-12-22T01:43:58Z",
     "servers": 6,
-    "members": 336769,
-    "online": 72143,
+    "members": 336772,
+    "online": 71785,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276768,
-        "online": 58583,
-        "change7d": 0.0007231494605305025
+        "members": 276769,
+        "online": 58317,
+        "change7d": 0.000726765207833155
       },
       {
         "name": "r/switch2hacks",
@@ -1806,7 +1806,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19407,
-        "online": 4786,
+        "online": 4718,
         "change7d": 0.0021171124651450995
       },
       {
@@ -1815,7 +1815,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15717,
-        "online": 4394,
+        "online": 4377,
         "change7d": 0.00012726694241170855
       },
       {
@@ -1824,7 +1824,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13431,
-        "online": 2418,
+        "online": 2399,
         "change7d": 0.004487323311644604
       },
       {
@@ -1832,18 +1832,18 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5911,
-        "online": 1043,
-        "change7d": 0.0020342430920494998
+        "members": 5912,
+        "online": 1024,
+        "change7d": 0.0022037633497202914
       },
       {
         "name": "r/NintendoSwitch2",
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5535,
-        "online": 919,
-        "change7d": 0.008380397157952269
+        "members": 5536,
+        "online": 950,
+        "change7d": 0.008562579704864274
       }
     ],
     "announcements": []
