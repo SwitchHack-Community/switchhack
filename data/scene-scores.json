@@ -337,6 +337,19 @@
       "consoleSources": []
     },
     {
+      "id": "monster hunter stories 3 twisted reflection",
+      "slug": null,
+      "name": "Monster Hunter Stories 3: Twisted Reflection",
+      "attempts": [
+        "https://lichii.zortos.me/games/monster-hunter-stories-3-twisted-reflection-5497561"
+      ],
+      "pc": "unknown",
+      "console": "unverified",
+      "conflict": false,
+      "pcSource": null,
+      "consoleSources": []
+    },
+    {
       "id": "nintendo switch 2 welcome tour",
       "slug": "nintendo-switch-2-welcome-tour",
       "name": "Nintendo Switch 2 Welcome Tour",
@@ -853,8 +866,8 @@
     }
   ],
   "attention": {
-    "titles": 39,
-    "reports": 993,
+    "titles": 40,
+    "reports": 994,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
       "count": 571,
@@ -867,7 +880,7 @@
     {
       "id": "pc",
       "title": "On PC",
-      "points": 40.116279069767444,
+      "points": 40.05681818181818,
       "parts": [
         {
           "id": "setup",
@@ -920,13 +933,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.20930232558139536,
+              "credit": 0.20454545454545456,
               "demonstrated": 9,
-              "attempted": 43,
+              "attempted": 44,
               "eligible": true
             }
           ],
-          "points": 15.116279069767442,
+          "points": 15.056818181818182,
           "weight": 25
         },
         {
@@ -1062,6 +1075,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-22T14:14:13Z",
+      "version": 2,
+      "scores": {
+        "pc": 40.05681818181818,
+        "console": 44.75524475524476
+      },
+      "moves": [
+        {
+          "bar": "pc",
+          "part": "play",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": -0.05946088794926002
+        }
+      ]
+    },
     {
       "at": "2026-12-20T13:44:29Z",
       "version": 2,
