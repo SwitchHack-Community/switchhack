@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T17:13:22Z",
-  "collectedAt": "2026-12-22T17:05:04Z",
+  "updatedAt": "2026-12-22T17:43:23Z",
+  "collectedAt": "2026-12-22T17:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 870
+      "posts": 869
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 863
+      "posts": 860
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T17:19:44Z",
+    "from": "2026-11-22T17:53:13Z",
     "to": "2026-12-22T16:45:23Z",
-    "posts": 1846
+    "posts": 1842
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1846,
+    "posts": 1842,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -51,19 +51,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T16:45:23Z",
       "score": 0,
-      "comments": 6,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Starting around November 10th, Nintendo added games like Civilization VII and SmileBASIC to a blacklist. Because of this, they won't launch unless the console is on a specific firmware version or the game itself has a certain update installed. If the Switch 2 is brand new and has never been online before 22.5.0, it shouldn't have this issue. However, if it connected to the internet—either via saved Wi-Fi settings or through Ethernet in the dock—even for just a few seconds, it likely received the"
+        },
+        {
+          "score": 2,
+          "body": "Did you connect it to the internet after November 10th? If it's brand new and has never been online, it shouldn't have the supersnag"
         },
         {
           "score": 1,
           "body": "As long as it's on firmware 22.5.0 or lower, it should work. Tested this myself on a brand new switch 2 on 21.2.0 after updating it to 22.5.0 via game cartridge"
-        },
-        {
-          "score": 1,
-          "body": "Did you connect it to the internet after November 10th? If it's brand new and has never been online, it shouldn't have the supersnag"
         }
       ],
       "depth": "full"
@@ -78,11 +78,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T16:31:58Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "https://switch2.cfw.guide/"
+        },
+        {
+          "score": 1,
+          "body": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/ (a pc can also be used)"
         }
       ],
       "depth": "full"
@@ -96,8 +100,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr3mcb/dekinaicheat_an_onconsole_cheat_engine_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T15:52:48Z",
-      "score": 17,
-      "comments": 3,
+      "score": 19,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -781,7 +785,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 39,
+      "score": 40,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -29018,62 +29022,6 @@
       "createdAt": "2026-11-22T17:53:13Z",
       "score": 17,
       "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2v2mc",
-      "title": "tengo la nintendo liberada, pero me gustaria instalar el jack box para jugar con mis amigos pero he buscado en linea y no encuentro nada de información ni de como instalar, ni de si puedo jugar online me ayudan porfa?",
-      "authorHash": "1564395433b3e542",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2v2mc/tengo_la_nintendo_liberada_pero_me_gustaria/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:41:25Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2v0ww",
-      "title": "What is PGO and how to use it?",
-      "authorHash": "eaa275dba7fec379",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2v0ww/what_is_pgo_and_how_to_use_it/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:39:23Z",
-      "score": 3,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2ulc9",
-      "title": "Back to Basics: Hookshot",
-      "authorHash": "4682b40a906eeeab",
-      "externalUrl": null,
-      "body": "I decided since NX2Navi and Triforce are going around doing far too much and overcomplicating things, that I'd go to hookshot and test the waters. If you have a steamdeck; just do it. Holy shit. This is working SO well, the recomp only took 30 minutes, the game itself is so smooth that I didn't need to dumb down the graphics to have it run. It's just PERFECT. If anyone wants it, assuming the other websites got taken down, I uploaded the setup shiz to my drive, feel free to ask for it!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2ulc9/back_to_basics_hookshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:21:04Z",
-      "score": 6,
-      "comments": 28,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2uk5x",
-      "title": "Check your local not online game stores",
-      "authorHash": "d59b68587486a39c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2uk5x/check_your_local_not_online_game_stores/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T17:19:44Z",
-      "score": 23,
-      "comments": 5,
       "topReplies": [],
       "depth": "full"
     }
