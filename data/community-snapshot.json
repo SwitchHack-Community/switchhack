@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T08:05:04Z",
-  "collectedAt": "2026-12-22T08:05:04Z",
+  "updatedAt": "2026-12-22T08:35:04Z",
+  "collectedAt": "2026-12-22T08:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-22T08:05:12.183Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-22T08:35:11.745Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T08:05:12.183Z",
       "lastOlderAt": "2026-12-22T08:05:12.183Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
-      "posts": 881
+      "posts": 879
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T08:05:27.597Z",
+      "checkedAt": "2026-12-22T08:35:12.140Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
@@ -37,26 +37,26 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-22T08:05:28.492Z",
+      "fresh": 27,
+      "mode": "week",
+      "pages": 2,
+      "checkedAt": "2026-12-22T08:35:13.580Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-22T06:35:16.989Z",
-      "lastOlderAt": "2026-12-22T02:07:50.950Z",
+      "lastRecentAt": "2026-12-22T08:35:13.580Z",
+      "lastOlderAt": "2026-12-22T08:35:13.580Z",
       "lastReconciledAt": "2026-12-22T02:07:50.950Z",
       "posts": 113
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T08:06:42Z",
+    "from": "2026-11-22T08:41:05Z",
     "to": "2026-12-22T06:17:01Z",
-    "posts": 1887
+    "posts": 1885
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1887,
+    "posts": 1885,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -72,7 +72,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T06:17:01Z",
       "score": 1,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -108,8 +108,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqs542/xenoblade_chronicles_3_switch_2_edition_fails_to/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T05:20:38Z",
-      "score": 3,
-      "comments": 20,
+      "score": 4,
+      "comments": 23,
       "topReplies": [
         {
           "score": 3,
@@ -376,7 +376,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -1278,7 +1278,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T22:37:13Z",
       "score": 0,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "body"
     },
@@ -1574,8 +1574,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T13:30:07Z",
-      "score": 204,
-      "comments": 23,
+      "score": 212,
+      "comments": 24,
       "topReplies": [],
       "depth": "body"
     },
@@ -1605,7 +1605,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoms8n/runx_network_an_experimental_alternative_online/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:37:37Z",
-      "score": 30,
+      "score": 31,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -2223,7 +2223,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynuu0x/windows_11_runs_on_the_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T12:55:04Z",
-      "score": 97,
+      "score": 105,
       "comments": 14,
       "topReplies": [],
       "depth": "body"
@@ -2321,7 +2321,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynobnq/a_free_iptv_app_for_nintendo_switch_with_over_17k/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T06:08:01Z",
-      "score": 27,
+      "score": 30,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -3079,7 +3079,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ymewmm/openlf2nx_fixed_audio_and_some_extras/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-16T17:12:47Z",
-      "score": 15,
+      "score": 16,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -29667,38 +29667,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y2kfqg",
-      "title": "Need help launching kaiHEN via Civ 7 on a Japanese Switch 2 (FW 23.0.1) - FS acquisition timeout",
-      "authorHash": "cf1a223ae70f9962",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2kfqg/need_help_launching_kaihen_via_civ_7_on_a/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T08:28:45Z",
-      "score": 11,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2k3sr",
-      "title": "Is it safe to remove the microSD card after exiting kaiHEN? How do you transfer large files?",
-      "authorHash": "5bd764fa10de0fd4",
-      "externalUrl": null,
-      "body": "I'm currently running CivSwitchFS-kaiHEN on my Switch 2, and everything is working great. However, I'm trying to find a faster and safer way to transfer larger files to my microSD card. Game Vault's MTP feature works well for smaller files, but transfers are extremely slow when dealing with larger files. FTP is another option, but I'd rather avoid connecting my Switch 2 to a network with internet access due to the risk of Nintendo updates or getting blocked. So I'm wondering: Is it safe to remove the microSD card after exiting kaiHEN, or does the console need to be completely powered off first? Can removing the SD card cause issues with kaiHEN, CivSwitch, or the installed homebrew? How are other kaiHEN users transferring large files efficiently? Is there a faster offline transfer method that doesn't require exposing the Switch to the internet? Ideally, I'd like to remove the SD card, transfer files directly from my PC using a card reader, and insert it again without having to reinstall or reconfigure anything. Curious how everyone else handles this. Thanks!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2k3sr/is_it_safe_to_remove_the_microsd_card_after/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T08:06:42Z",
-      "score": 2,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T08:05:43Z",
+    "at": "2026-12-22T08:35:18Z",
     "threads": 30,
     "observations": []
   }
