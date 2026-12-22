@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T22:35:03Z",
-  "collectedAt": "2026-12-22T22:35:03Z",
+  "updatedAt": "2026-12-22T23:05:05Z",
+  "collectedAt": "2026-12-22T23:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-22T22:35:10.197Z",
-      "newPosts": 8,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-22T23:05:12.911Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-22T22:35:10.197Z",
       "lastOlderAt": "2026-12-22T22:35:10.197Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T22:35:25.123Z",
+      "checkedAt": "2026-12-22T23:05:13.560Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
       "lastReconciledAt": "2026-12-22T02:06:31.222Z",
-      "posts": 840
+      "posts": 837
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T22:35:26.529Z",
+      "checkedAt": "2026-12-22T23:05:15.004Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T11:05:08.874Z",
       "lastOlderAt": "2026-12-22T08:35:13.580Z",
@@ -50,18 +50,41 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T22:37:44Z",
-    "to": "2026-12-22T20:55:37Z",
-    "posts": 1824
+    "from": "2026-11-22T23:16:26Z",
+    "to": "2026-12-22T22:45:22Z",
+    "posts": 1821
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1824,
+    "posts": 1821,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yrdjlm",
+      "title": "Gona jb in few days do I need sw2 card?",
+      "authorHash": "1c34ee65e7e2c9a5",
+      "externalUrl": null,
+      "body": "Got my micro sd and pico on order for the JB. I have civ 7 ready in my mig flash card. Will switch 2 game backups only work with a switch 2 game card? As I am to lazy to keep swapping card and games lol. And if so what cheap games are actually on the card? I'm willing to buy tears of the kingdom or something cool I guess. I owned all my games digitally but got banned for mig switch and I factory reset and lost access to them so cant use a digital game I assume I can do switch 1 games using a switch 2 card to if this is the case? If not i can use mig switch game or I got a copy of Mario odyssey. E love",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yrdjlm/gona_jb_in_few_days_do_i_need_sw2_card/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T22:45:22Z",
+      "score": 2,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "You generally need a matching system game to host the back ups. But I feel you on switching. If you have a switch 2 game you can install seedswap and kaidump, backup the switch 2 game as a nup file install it to home screen and then you can use that installed game as an entry point so you don't have to swap cartridges. I set mine up this way so civ 7 can just live in my system now."
+        },
+        {
+          "score": 1,
+          "body": "Wait that works? You sir are a genius! I assumed that it would not work as you couldn't launch the backup unless you did the launch game into homebrew and launch from there"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yrb359",
       "title": "Switch 2 Zelda 40th Anniversary on 23.5.0 — wait for an exploit or sell it and buy a retail unit on lower firmware?",
@@ -72,7 +95,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T20:55:37Z",
       "score": 0,
-      "comments": 11,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -636,7 +659,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -964,11 +987,11 @@
       "comments": 22,
       "topReplies": [
         {
-          "score": 18,
+          "score": 19,
           "body": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be 100% offline from the internet, protected from N servers."
         },
         {
-          "score": 6,
+          "score": 5,
           "body": "https://github.com/SeanHeuc/civ-autoloader"
         },
         {
@@ -6726,16 +6749,16 @@
       "comments": 204,
       "topReplies": [
         {
-          "score": 37,
+          "score": 38,
           "body": "Download from here. Base64-decode.aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
-        },
-        {
-          "score": 17,
-          "body": "we are all looking right now hope someone finds it"
         },
         {
           "score": 11,
           "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+        },
+        {
+          "score": 9,
+          "body": "someone got FEFW DLC 2 and Update 1.2.0? I also coulndt find DLC 1. I guess people thought its not significant enough to upload it."
         }
       ],
       "depth": "full"
@@ -28779,66 +28802,10 @@
       "comments": 10,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y329d7",
-      "title": "Still can’t figure this out",
-      "authorHash": "c01e39c6e716de9b",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y329d7/still_cant_figure_this_out/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T22:49:44Z",
-      "score": 7,
-      "comments": 16,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3287f",
-      "title": "lf bananza prod.key",
-      "authorHash": "3da2e2f204b78358",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3287f/lf_bananza_prodkey/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T22:48:08Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y326l6",
-      "title": "Audio Bug",
-      "authorHash": "7299dbde3166303b",
-      "externalUrl": null,
-      "body": "Im trying to use Fritchii V6.5 to play the Ocarina of Time remake but every time I open the game, I either hear no audio at all or I hear a constant buzz sound. I should be able to run it and back in V6.2 I simply had no audio, does anyone else have this same issue or have an solutions? Any help would be greatly appreciated. Specs:9060XT 16GBR5 9600X32GB DDR5",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y326l6/audio_bug/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T22:45:53Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3203t",
-      "title": "Fritchii V6.5 Audio Bug",
-      "authorHash": "553e0ebe70bf760a",
-      "externalUrl": null,
-      "body": "I'm using Fritchii to play the Ocarina of Time remake but every time I open the game, I either hear no audio at all, or I hear a constant buzz sound, and I should be able to run it. Back in version 6.2 I simply had no audio, does anyone else have this same issue or have any solutions? Any help would be greatly appreciated. 9060XT 16GB R5 9600X 32GB DDR5",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3203t/fritchii_v65_audio_bug/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T22:37:44Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T22:35:39Z",
+    "at": "2026-12-22T23:05:28Z",
     "threads": 30,
     "observations": []
   }
