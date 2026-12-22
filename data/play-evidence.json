@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-22T17:43:49Z",
+    "verifiedAt": "2026-12-22T18:53:56Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2026-12-22T17:44:05Z",
+    "verifiedAt": "2026-12-22T18:54:10Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -289,9 +289,16 @@
       ]
     },
     "mario-kart-world": {
-      "verifiedAt": "2026-12-22T06:44:20Z",
-      "stamp": "https://lichii.zortos.me/games/mario-kart-world-5483943|2026-12-18T16:42:36.604Z|68|Playable|Playable",
+      "verifiedAt": "2026-12-22T18:54:10Z",
+      "stamp": "https://lichii.zortos.me/games/mario-kart-world-5483943|2026-12-22T18:15:14.887Z|69|Playable|Playable",
       "rows": [
+        {
+          "id": "5cd12169-48f4-483e-9657-49b48c73e65c",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-12-22",
+          "caution": null
+        },
         {
           "id": "d448e538-8a95-4677-9926-73ee32b56866",
           "status": "Playable",
@@ -494,18 +501,11 @@
           "build": "228",
           "date": "2026-11-15",
           "caution": "stability"
-        },
-        {
-          "id": "5553f5d7-baa1-416c-917b-e5abb9f35957",
-          "status": "Playable",
-          "build": "228",
-          "date": "2026-11-15",
-          "caution": null
         }
       ]
     },
     "kirby-air-riders": {
-      "verifiedAt": "2026-12-22T06:14:07Z",
+      "verifiedAt": "2026-12-22T18:54:10Z",
       "stamp": "https://lichii.zortos.me/games/kirby-air-riders-5483963|2026-12-19T04:19:21.468Z|48|Unplayable|Runs",
       "rows": [
         {
@@ -721,7 +721,7 @@
       ]
     },
     "donkey-kong-bananza": {
-      "verifiedAt": "2026-12-22T06:44:20Z",
+      "verifiedAt": "2026-12-22T18:54:10Z",
       "stamp": "https://lichii.zortos.me/games/donkey-kong-bananza-5483961|2026-12-19T04:32:00.393Z|39|Playable|Playable",
       "rows": [
         {
@@ -2244,7 +2244,7 @@
       ]
     },
     "yoshi-and-the-mysterious-book": {
-      "verifiedAt": "2026-12-22T06:14:07Z",
+      "verifiedAt": "2026-12-22T18:54:10Z",
       "stamp": "https://lichii.zortos.me/games/yoshi-and-the-mysterious-book-5510100|2026-12-19T04:28:34.754Z|10|Playable|Runs",
       "rows": [
         {
@@ -2320,7 +2320,7 @@
       ]
     },
     "mario-tennis-fever": {
-      "verifiedAt": "2026-12-22T06:14:07Z",
+      "verifiedAt": "2026-12-22T18:54:10Z",
       "stamp": "https://lichii.zortos.me/games/mario-tennis-fever-5504602|2026-12-19T03:57:20.695Z|8|Unplayable|Unplayable",
       "rows": [
         {
@@ -2493,10 +2493,11 @@
   ],
   "feeds": {
     "reddit": "2026-12-22T17:35:04Z",
-    "forum": "2026-12-22T17:35:14.000Z",
-    "forumViaCollector": true,
+    "forum": null,
+    "forumViaCollector": false,
     "discord": false,
     "degraded": [
+      "community",
       "gbatempRss"
     ]
   }

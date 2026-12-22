@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-22T17:43:23Z",
+  "updatedAt": "2026-12-22T18:53:31Z",
   "collectedAt": "2026-12-22T17:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 869
+      "posts": 866
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 860
+      "posts": 856
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 113
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-22T17:53:13Z",
+    "from": "2026-11-22T19:12:57Z",
     "to": "2026-12-22T16:45:23Z",
-    "posts": 1842
+    "posts": 1835
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1842,
+    "posts": 1835,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -28924,104 +28924,6 @@
       "createdAt": "2026-11-22T19:12:57Z",
       "score": 0,
       "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2wqi3",
-      "title": "So sad. Accidentally updated to 23.5.0",
-      "authorHash": "c06c0cca83864b9c",
-      "externalUrl": null,
-      "body": "I deleted my internet settings on the switch 2 after the update rolled out so unfortunately the pop up to update was present. I bought civ 7 physical, bought a pico 2 and a pico 2w and as I was trying to jailbreak, I accidentally hit update. I can only hope a new entry point is found on the current firmware. DoubtFul, I know.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2wqi3/so_sad_accidentally_updated_to_2350/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T18:50:35Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2wkyg",
-      "title": "Longshot help",
-      "authorHash": "7bdee249884c5edc",
-      "externalUrl": null,
-      "body": "Hey guys, got longshot running and it seems super smooth and stable BUT, whatever I seem to do doesn't remove screen tearing and light flickering. I've tried messing around with Upscaling, V sync etc. Has anyone got any ideas for fixes? Specs for PC RX5700XT Ryzen 5 5600X 32gb Ram Thanks!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2wkyg/longshot_help/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T18:44:21Z",
-      "score": 3,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2wcws",
-      "title": "Browser homebrew with remote play",
-      "authorHash": "9695bc8128b24a82",
-      "externalUrl": null,
-      "body": "Somebody already tried to use the homebrew browser with the Xbox remote play? That will be nice to play GTA VI. I can only try tomorrow but if someone already tried it it’s good to know if it works",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2wcws/browser_homebrew_with_remote_play/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T18:35:05Z",
-      "score": 6,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2w7vf",
-      "title": "Problems with RomEnix's Pokemon Pokopia download",
-      "authorHash": "eaa275dba7fec379",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2w7vf/problems_with_romenixs_pokemon_pokopia_download/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T18:29:16Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2w01l",
-      "title": "Zelda Ocarina of Time Remake | New Game + | Redesign Phantom Ganon",
-      "authorHash": "d26c56955d6a60f4",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2w01l/zelda_ocarina_of_time_remake_new_game_redesign/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T18:20:03Z",
-      "score": 21,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2vxan",
-      "title": "Should I buy a new switch and sell my supernagged one?",
-      "authorHash": "6ad39c849207865f",
-      "externalUrl": null,
-      "body": "Here’s the full context. Give me y’all’s opinions. I have a super nagged Switch 2 on firmware 23.0.1 and I have all my Switch 2 games as virtual carts on my console. (Oot, pokopia, dkb and mkw) considering the fact that they are all digital, if I were to buy a new Switch 2 would I lose all my games to be able to stay offline for the jailbreak and how would I transfer over the 23.0.1 fw? Any advice/help will be much appreciated.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2vxan/should_i_buy_a_new_switch_and_sell_my_supernagged/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T18:16:50Z",
-      "score": 0,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2vct7",
-      "title": "My experience For the Intel handheld users - Device: MSI CLAW 8 AI+ | longshot team please show us more love 🫶",
-      "authorHash": "2e4557b355fcfdbb",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2vct7/my_experience_for_the_intel_handheld_users_device/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:53:13Z",
-      "score": 17,
-      "comments": 10,
       "topReplies": [],
       "depth": "full"
     }

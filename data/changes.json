@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-22T04:14:03Z",
+  "updatedAt": "2026-12-22T18:54:19Z",
   "entries": [
+    {
+      "date": "2026-12-22",
+      "type": "project",
+      "title": "BedROP republished v1.1.0",
+      "diff": "Latest release v1.1.0 → v1.1.0.",
+      "touches": [
+        {
+          "label": "BedROP",
+          "href": "/projects/bedrop/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "bedrop-release",
+          "tier": 0,
+          "name": "BedROP releases",
+          "url": "https://github.com/falsidge/bedROP/releases",
+          "kind": "release",
+          "observedOn": "2026-12-22"
+        }
+      ],
+      "eventId": "bedrop:1"
+    },
     {
       "date": "2026-12-22",
       "type": "project",
@@ -2041,7 +2064,7 @@
     "bedrop": {
       "version": "v1.1.0",
       "publishedOn": "2026-12-09",
-      "seq": 0,
+      "seq": 1,
       "upstream": true
     },
     "chromium-nx": {
