@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T05:05:02Z",
-  "collectedAt": "2026-12-22T05:05:02Z",
+  "updatedAt": "2026-12-22T05:35:04Z",
+  "collectedAt": "2026-12-22T05:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T05:05:05.442Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-22T05:35:07.595Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-22T04:35:04.310Z",
       "lastOlderAt": "2026-12-22T02:05:09.984Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T05:05:06.083Z",
+      "checkedAt": "2026-12-22T05:35:07.979Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T05:05:06.978Z",
+      "checkedAt": "2026-12-22T05:35:08.885Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T04:35:10.539Z",
       "lastOlderAt": "2026-12-22T02:07:50.950Z",
@@ -50,18 +50,45 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T05:33:27Z",
-    "to": "2026-12-22T03:52:27Z",
+    "from": "2026-11-22T05:52:26Z",
+    "to": "2026-12-22T05:20:38Z",
     "posts": 1893
   },
   "windowDays": 30,
   "summary": {
     "posts": 1893,
     "gamesTracked": 39,
-    "gamingWorks": 20,
+    "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yqs542",
+      "title": "Xenoblade Chronicles 3 Switch 2 Edition - Fails to boot up via NX2-Flow 0.91",
+      "authorHash": "39d12583a33eb2b1",
+      "externalUrl": null,
+      "body": "As the title suggests, I can’t seem to get this game working on any of my loaders. Using the latest Kaihen, booting via Mario Kart World Digital with the latest NX2-Flow. I ensured the NUP file includes the base game, plus the 5 DLC’s, which also includes the game update. However, it keeps failing every time I try and start the game, both via Game loader and LayeredFS Has anyone got this game working on their Switch 2 via Civ 7 exploit? Thanks!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yqs542/xenoblade_chronicles_3_switch_2_edition_fails_to/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T05:20:38Z",
+      "score": 1,
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Bro Mario Kart World is NOT a Switch 2 Edition game, its a native Switch 2 game. If I remember correctly you gotta use a Switch 2 EDITION game as host, something like BOTW, TOTK, Metroid Prime 4, Pokemon Legends Z-A, etc."
+        },
+        {
+          "score": 1,
+          "body": "Don't you have to use Switch 2 Edition games as donor host title in order to boot them?"
+        },
+        {
+          "score": 1,
+          "body": "Correct, I used Mario Kart World which is my digital copy, but still seems to fail when it boots up."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yqqi3z",
       "title": "has anyone started looking into a fs exploit for 23.5?",
@@ -474,7 +501,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yq4re9/switch_playtime_tracker/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T11:35:19Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -622,7 +649,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 13,
+      "score": 15,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -678,7 +705,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T03:22:41Z",
       "score": 3,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -29756,24 +29783,10 @@
       "comments": 1,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y2hjzp",
-      "title": "Is Civilization VII likely to work for future jailbreaks as well?",
-      "authorHash": "72be9341409c2eef",
-      "externalUrl": null,
-      "body": "I'm getting a Switch 2 soon and have the opportunity to buy Civilization VII for cheap, is it likely to be usable to jailbreak newer firmwares?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2hjzp/is_civilization_vii_likely_to_work_for_future/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T05:33:27Z",
-      "score": 5,
-      "comments": 23,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T05:05:09Z",
+    "at": "2026-12-22T05:35:11Z",
     "threads": 30,
     "observations": []
   }
