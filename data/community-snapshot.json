@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T15:43:19Z",
-  "collectedAt": "2026-12-22T15:35:05Z",
+  "updatedAt": "2026-12-22T16:13:18Z",
+  "collectedAt": "2026-12-22T16:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 869
+      "posts": 870
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 868
+      "posts": 865
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T15:44:56Z",
-    "to": "2026-12-22T14:39:43Z",
-    "posts": 1850
+    "from": "2026-11-22T16:21:24Z",
+    "to": "2026-12-22T15:52:48Z",
+    "posts": 1848
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1850,
+    "posts": 1848,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yr3mcb",
+      "title": "dekinaiCheat — An on-console cheat engine and overlay for Nintendo Switch 2",
+      "authorHash": "db27484e26256551",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yr3mcb/dekinaicheat_an_onconsole_cheat_engine_and/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T15:52:48Z",
+      "score": 5,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yr1vy5",
       "title": "Switch Deck 2",
@@ -50,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr1vy5/switch_deck_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T14:39:43Z",
-      "score": 7,
-      "comments": 7,
+      "score": 11,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -721,7 +735,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 35,
+      "score": 36,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -29073,48 +29087,6 @@
       "createdAt": "2026-11-22T16:21:24Z",
       "score": 0,
       "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2spox",
-      "title": "orbitals graphic texture bug",
-      "authorHash": "13d04954314ec5ad",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2spox/orbitals_graphic_texture_bug/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T16:02:26Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2sovd",
-      "title": "[Rekarina v1.2.10 or oldest] Request: Modular HUD option or RomFS mod to toggle individual HUD elements (e.g., hiding bottom action prompts)",
-      "authorHash": "ae48d0eb76813104",
-      "externalUrl": null,
-      "body": "Hi everyone, I'm currently playing Ocarina of Time on Rekarina (v1.2.10) and I'm looking for a way to customize which HUD elements are displayed on screen. Right now, the vanilla game only offers an \"all or nothing\" approach (Standard / Pro / Master). I don't want a complete UI redesign or style overhaul—I love the default look, I just want the freedom to toggle individual elements on or off (for example, keeping my hearts, minimap, and item slots visible, while completely hiding the bottom action/control prompts). I've already tried several existing HUD mods, but none of them work on Rekarina because it currently only supports RomFS-based mods and blocks exefs / subsdk code mods (like Classic Item Slots & Smart HUD). Does anyone know if a pure RomFS mod exists that actually works on Rekarina and hides only the bottom action bar/prompts? Or are there any plans to add native per-element HUD toggles in a future Rekarina update? Thanks in advance for any help or pointers!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2sovd/rekarina_v1210_or_oldest_request_modular_hud/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T16:01:29Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2saqq",
-      "title": "Rekarina vs Longshot 3.1.1 on a 4 GB 3050 Ti (same save, Shadow Temple)",
-      "authorHash": "229538ba532bb96c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2saqq/rekarina_vs_longshot_311_on_a_4_gb_3050_ti_same/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T15:44:56Z",
-      "score": 44,
-      "comments": 36,
       "topReplies": [],
       "depth": "full"
     }
