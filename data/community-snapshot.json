@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T06:35:05Z",
-  "collectedAt": "2026-12-22T06:35:05Z",
+  "updatedAt": "2026-12-22T07:05:02Z",
+  "collectedAt": "2026-12-22T07:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2026-12-22T06:35:07.891Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-22T07:05:05.240Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-22T06:35:07.891Z",
       "lastOlderAt": "2026-12-22T02:05:09.984Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
@@ -25,38 +25,38 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T06:35:15.339Z",
+      "checkedAt": "2026-12-22T07:05:05.628Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
       "lastReconciledAt": "2026-12-22T02:06:31.222Z",
-      "posts": 897
+      "posts": 895
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-22T06:35:16.989Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-22T07:05:06.523Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T06:35:16.989Z",
       "lastOlderAt": "2026-12-22T02:07:50.950Z",
       "lastReconciledAt": "2026-12-22T02:07:50.950Z",
-      "posts": 114
+      "posts": 113
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T06:46:22Z",
+    "from": "2026-11-22T07:19:34Z",
     "to": "2026-12-22T06:17:01Z",
-    "posts": 1893
+    "posts": 1890
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1893,
+    "posts": 1890,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -72,7 +72,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T06:17:01Z",
       "score": 1,
-      "comments": 0,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -109,7 +109,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T05:20:38Z",
       "score": 3,
-      "comments": 14,
+      "comments": 17,
       "topReplies": [
         {
           "score": 3,
@@ -136,7 +136,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T03:52:27Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -376,7 +376,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -538,7 +538,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yq4re9/switch_playtime_tracker/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T11:35:19Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -686,7 +686,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 18,
+      "score": 19,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -29737,65 +29737,10 @@
       "comments": 3,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y2j3i8",
-      "title": "Best way to run oot?",
-      "authorHash": "3731b71f571ef0bc",
-      "externalUrl": null,
-      "body": "I have an asus rog flow z13 64gb. It has a strix halo(AI Max 395+/8060s) i have my sysram and vram allocated evenly(32/32) majority of the time and wanted to know what the best one to use is and what your experience was if you had the same computer. Are there any amd focused ways to run it that you guys would suggest? If not, what would you suggest?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2j3i8/best_way_to_run_oot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T07:04:50Z",
-      "score": 0,
-      "comments": 11,
-      "topReplies": [
-        {
-          "score": 2,
-          "body": "Im getting better results with heylisten(ended up finding it when I got home) than the ones that were suggested to me. Longshot was pretty good too though. Try heylisten, they actually cater to amd."
-        },
-        {
-          "score": 2,
-          "body": "Im getting 75-83fps with max settings, fsr 4, quality, and fgx2. I havent reached the market yet."
-        },
-        {
-          "score": 2,
-          "body": "I started tweaking the settings more and am able to hit 110+ fps and sometimes hitting 120ish now in majority of areas with fg on. I brought down the res to 1080 too"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y2iu9o",
-      "title": "Sonic Riders Recomp on almost any device now :) With some in-game changes! Check out the details",
-      "authorHash": "75064ac1f33fc5f0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y2iu9o/sonic_riders_recomp_on_almost_any_device_now_with/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-22T06:49:22Z",
-      "score": 7,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y2isim",
-      "title": "Sonic Riders Recomp on almost any device now :) With some in-game changes! Check out the details",
-      "authorHash": "75064ac1f33fc5f0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2isim/sonic_riders_recomp_on_almost_any_device_now_with/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T06:46:22Z",
-      "score": 3,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T06:35:31Z",
+    "at": "2026-12-22T07:05:08Z",
     "threads": 30,
     "observations": []
   }
