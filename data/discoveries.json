@@ -1,13 +1,33 @@
 {
-  "updatedAt": "2026-12-21T23:44:11Z",
+  "updatedAt": "2026-12-22T00:13:58Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 147,
-    "newThisRun": 0,
-    "stored": 125
+    "seen": 143,
+    "newThisRun": 1,
+    "stored": 126
   },
   "items": [
+    {
+      "host": "gitlab",
+      "repo": "alez36-docs/sw2-bedrop-guide",
+      "url": "https://gitlab.com/alez36-docs/sw2-bedrop-guide",
+      "description": "",
+      "stars": 0,
+      "pushedAt": "2026-12-21",
+      "pushedAtIso": "2026-12-21T23:52:40.170Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2026-12-22T00:13:58Z",
+      "lastSeen": "2026-12-22T00:13:58Z",
+      "sample": {
+        "title": "[Guide] Minecraft BedROP exploit on a Switch 2 with a Mig Switch — full chain, no LDN host needed",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yqh9jr/guide_minecraft_bedrop_exploit_on_a_switch_2_with/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
     {
       "host": "github",
       "repo": "Belopode/bedROPldn",
