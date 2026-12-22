@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-22T22:14:11Z",
+  "updatedAt": "2026-12-22T22:44:06Z",
   "sourceTimes": {
-    "community": "2026-12-22T17:35:04Z",
+    "community": "2026-12-22T22:35:03Z",
     "gbatemp": "2026-12-22T16:43:37Z",
-    "discords": "2026-12-22T22:14:03Z"
+    "discords": "2026-12-22T22:43:58Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-22T22:37:44Z",
-    "to": "2026-12-22T16:45:23Z"
+    "from": "2026-11-22T22:45:53Z",
+    "to": "2026-12-22T20:55:37Z"
   },
   "stats": {
-    "posts": 1816,
+    "posts": 1823,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336874,
-    "online": 76157
+    "members": 336881,
+    "online": 75671
   },
   "lead": {
     "name": "Longshot",
@@ -64,8 +64,8 @@
       "key": "oot",
       "name": "OOT",
       "mentions": 94,
-      "score": 1530,
-      "comments": 1652,
+      "score": 1533,
+      "comments": 1653,
       "firstSeen": "2026-11-23T00:27:54Z",
       "lastSeen": "2026-12-20T17:10:18Z",
       "sample": {
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 82,
-      "score": 1680,
-      "comments": 1114,
+      "score": 1682,
+      "comments": 1117,
       "firstSeen": "2026-11-23T00:17:24Z",
       "lastSeen": "2026-12-21T17:27:07Z",
       "sample": {
@@ -175,7 +175,7 @@
       "name": "Civ",
       "mentions": 48,
       "score": 474,
-      "comments": 702,
+      "comments": 705,
       "firstSeen": "2026-11-23T09:20:54Z",
       "lastSeen": "2026-12-21T05:07:54Z",
       "sample": {
@@ -258,11 +258,11 @@
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 32,
-      "score": 781,
-      "comments": 741,
+      "mentions": 33,
+      "score": 785,
+      "comments": 752,
       "firstSeen": "2026-11-23T22:58:43Z",
-      "lastSeen": "2026-12-22T05:48:32Z",
+      "lastSeen": "2026-12-22T20:55:37Z",
       "sample": {
         "id": "1yhkdp5",
         "title": "New Switch 2 exploit entry point discovered.",
@@ -280,7 +280,7 @@
       "name": "Mario",
       "mentions": 31,
       "score": 1517,
-      "comments": 556,
+      "comments": 558,
       "firstSeen": "2026-11-25T01:36:11Z",
       "lastSeen": "2026-12-22T06:17:01Z",
       "sample": {
@@ -504,6 +504,18 @@
       "match": null
     },
     {
+      "id": "1yq8n3v",
+      "title": "xbox",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-21",
+      "score": 713,
+      "comments": 34,
+      "topic": "Xbox",
+      "theme": false,
+      "match": null
+    },
+    {
       "id": "1y95ht9",
       "title": "Ocarina Of time en GTX 1060 6gb longshot 3.2.0",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y95ht9/ocarina_of_time_en_gtx_1060_6gb_longshot_320/",
@@ -589,24 +601,12 @@
         "name": "Longshot",
         "href": "/projects/longshot/"
       }
-    },
-    {
-      "id": "1yq8n3v",
-      "title": "xbox",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-21",
-      "score": 596,
-      "comments": 34,
-      "topic": "Xbox",
-      "theme": false,
-      "match": null
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 60,
+      "mentions": 61,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1245,7 +1245,7 @@
           "title": "Seedsow hack",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yqek6z/seedsow_hack/",
           "createdAt": "2026-12-21T18:47:37Z",
-          "score": 3,
+          "score": 4,
           "verdict": "works",
           "quote": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, bet"
         },
@@ -1786,46 +1786,46 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-22T22:14:03Z",
+    "updatedAt": "2026-12-22T22:43:58Z",
     "servers": 6,
-    "members": 336874,
-    "online": 76157,
+    "members": 336881,
+    "online": 75671,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276826,
-        "online": 61342,
-        "change7d": 0.0009328628040843482
+        "members": 276830,
+        "online": 61003,
+        "change7d": 0.0009473257932949582
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19425,
-        "online": 5301,
-        "change7d": 0.0030465764742331923
+        "members": 19427,
+        "online": 5245,
+        "change7d": 0.003149850253020758
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15725,
-        "online": 4840,
-        "change7d": 0.0006363347120585428
+        "members": 15727,
+        "online": 4787,
+        "change7d": 0.0007636016544702514
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13444,
-        "online": 2594,
-        "change7d": 0.0054595766958342685
+        "members": 13443,
+        "online": 2573,
+        "change7d": 0.0053847879739735245
       },
       {
         "name": "SwitchModders",
@@ -1833,7 +1833,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5915,
-        "online": 1082,
+        "online": 1074,
         "change7d": 0.0027123241227326664
       },
       {
@@ -1842,7 +1842,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5539,
-        "online": 998,
+        "online": 989,
         "change7d": 0.009109127345600291
       }
     ],
