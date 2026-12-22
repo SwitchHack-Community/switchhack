@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T17:35:04Z",
-  "collectedAt": "2026-12-22T17:35:04Z",
+  "updatedAt": "2026-12-22T22:35:03Z",
+  "collectedAt": "2026-12-22T22:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-22T17:35:07.890Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-22T17:05:07.608Z",
-      "lastOlderAt": "2026-12-22T14:35:07.351Z",
+      "fresh": 152,
+      "mode": "week",
+      "pages": 7,
+      "checkedAt": "2026-12-22T22:35:10.197Z",
+      "newPosts": 8,
+      "lastRecentAt": "2026-12-22T22:35:10.197Z",
+      "lastOlderAt": "2026-12-22T22:35:10.197Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
-      "posts": 869
+      "posts": 871
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T17:35:08.287Z",
+      "checkedAt": "2026-12-22T22:35:25.123Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
       "lastReconciledAt": "2026-12-22T02:06:31.222Z",
-      "posts": 862
+      "posts": 840
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T17:35:09.475Z",
+      "checkedAt": "2026-12-22T22:35:26.529Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T11:05:08.874Z",
       "lastOlderAt": "2026-12-22T08:35:13.580Z",
@@ -50,18 +50,158 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T17:39:23Z",
-    "to": "2026-12-22T16:45:23Z",
-    "posts": 1844
+    "from": "2026-11-22T22:37:44Z",
+    "to": "2026-12-22T20:55:37Z",
+    "posts": 1824
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1844,
+    "posts": 1824,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yrb359",
+      "title": "Switch 2 Zelda 40th Anniversary on 23.5.0 — wait for an exploit or sell it and buy a retail unit on lower firmware?",
+      "authorHash": "f88e3ef4cd9fdbb3",
+      "externalUrl": null,
+      "body": "Hey everyone, I have a Switch 2 Zelda 40th Anniversary Edition. I messed up and updated it to 23.5.0 (fuse burned, main exploit patched, no more full homebrew / kaiHEN). It keeps prompting for newer updates (23.6.0 etc.) but I’ve stayed offline and refused them. From what I understand: There’s currently no full system exploit on 23.5.0 or higher, and it might take a long time (or never come). New retail Switch 2s are still shipping on lower firmware (22.1.0, 22.5.0, etc. — confirmed in recent posts here). Those can then be updated offline to 23.0.1 via version matching or a modded Switch 1 if needed. My situation: the Zelda edition is rare and I’d rather not sell it for nothing. At the same time, staying stuck on 23.5.0 means no proper homebrew/dumping/modding for the foreseeable future. Question:Is it worth ordering a standard Switch 2 on Amazon (or elsewhere) hoping to get a lower-firmware batch, testing it, and only selling the Zelda one if the new console is good? Or is it better to just keep the Zelda edition and wait offline? Looking for opinions from people who’ve already done this, or anyone with recent data on firmware versions from Amazon/Best Buy/etc. batches in December",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yrb359/switch_2_zelda_40th_anniversary_on_2350_wait_for/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T20:55:37Z",
+      "score": 0,
+      "comments": 11,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yraz5n",
+      "title": "ozMagic: a RAM editor / Cheat engine for your Switch 2, with a PC/Android Client !",
+      "authorHash": "c34075229fee0e6c",
+      "sourceLinks": [
+        "https://github.com/DidierSardine/ozMagic"
+      ],
+      "externalUrl": "https://github.com/DidierSardine/ozMagic",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yraz5n/ozmagic_a_ram_editor_cheat_engine_for_your_switch/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T20:50:28Z",
+      "score": 6,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yr9uom",
+      "title": "Keep Seedsow Lua Editor or replace with Artmeis Launcher directly? (and how to delete a slot?)",
+      "authorHash": "0f44ea022417f5d4",
+      "externalUrl": null,
+      "body": "I'm still learning but I have a Switch 2 on 23.0.1 with Seedsow Lullaby Demo and I transferred the Seedsow Lua Editor savegame(s) from my Switch 1. Everything is working great and the Lua Editor launches fine and it looks like slot 9 was preloaded with the Alula Artmeis Launcher. Is there any benefit to keeping the Lua Editor and all of these different slots/savegames? Do I need to update the Artemis Launcher at all? Can I delete something in slot (20) ? I mistakenly uploaded an Artemis uploader script because I didn't know it was already loaded in slot 9.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yr9uom/keep_seedsow_lua_editor_or_replace_with_artmeis/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T20:01:51Z",
+      "score": 0,
+      "comments": 6,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "once youre loaded into kaihen you can use this to replace the save directly with the latest version for fs (it also updates your kaihen as well if you need to): https://github.com/Shinygati/Seedsow-Save-Updater"
+        },
+        {
+          "score": 1,
+          "body": "Neat! I used it and now I simply load Seedsow Lullaby Demo and it boots into the Artemis Launcher. I'm surprised I don't even have to select Load Game or anything inside the demo though?"
+        },
+        {
+          "score": 1,
+          "body": "Replace. With the launcher you already can deploy FS exploit and KaiHEN. If you really want the editor, use JSKV to load the save to another profile afterwards."
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1yr9sp6",
+      "title": "Free S2E Update Dumpable?",
+      "authorHash": "659830300f80b0b4",
+      "externalUrl": null,
+      "body": "Has the title said…. Are the S2E free upgrades dumpables? Anyone have done this with success?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yr9sp6/free_s2e_update_dumpable/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T20:00:08Z",
+      "score": 3,
+      "comments": 9,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yr8ric",
+      "title": "Am I out of luck",
+      "authorHash": "36369aa1bc657a41",
+      "externalUrl": null,
+      "body": "hello all, My switch 2 is currently on firmware version 22.5.0 i know the firmware the jailbreaks are targeted to 23.0.1 Am I out of luck should I keep it at the version it is now?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yr8ric/am_i_out_of_luck/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T19:16:49Z",
+      "score": 0,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yr8grh",
+      "title": "Donkey Kong Bananza (physical cart, v1.0.0) asking for mandatory update on 23.0.1 — Safe to use \"Match Version with Local Users\" from a 23.6.0 Switch 2?",
+      "authorHash": "3b18ca15e1346f33",
+      "externalUrl": null,
+      "body": "Hi everyone, ​I have two Switch 2 consoles: ​Console A (offline / airplane mode): Firmware 23.0.1 (trying to keep it here). ​Console B (online): Firmware 23.6.0 with the latest Donkey Kong Bananza update (v3.2.0). ​I own Donkey Kong Bananza on a physical cartridge. As you can see in the screenshots, it is currently on v1.0.0 (0.0 MB update data), and even in airplane mode, launching the cart pops up \"A software update is required. The data will be downloaded now.\" (Spanish: \"Es necesario actualizar el programa\"). ​Note: I also noticed I only have 4.6 MB free on internal storage (and no microSD Express inserted), so I know I'll need to free up space first if this works. ​My questions before I try anything: ​1. Can I safely use \"Match Version with Local Users\" completely offline to transfer just the Donkey Kong Bananza update from the 23.6.0 console to the 23.0.1 console? ​2. Is there any risk of triggering a supernag or forcing the 23.0.1 console to update its system firmware to 23.6.0 just by matching versions with a 23.6.0 donor? ​3. Since v3.2.0 came out on Feb 24, 2026 (well before FW 23.x), it shouldn't require >23.0.1—will Match Version let just the game patch go through witho",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yr8grh/donkey_kong_bananza_physical_cart_v100_asking_for/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T19:04:34Z",
+      "score": 3,
+      "comments": 18,
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "You have smilebasic. Maybe run kaihen with https://gitlab.com/so1anum/ns2jb before doing it just to be safe, takes a few seconds and is considered the current safest jailbreak method. You could also then remove the blacklist entry and play it as is."
+        },
+        {
+          "score": 2,
+          "body": "Thank you so much for taking the time to share the photo and confirming this works! Seeing it say \"Game update installed. Firmware not requested.\" is super reassuring and honestly makes me even more tempted to hack it. Just to clarify: I noticed you're running Local Update Tool 1.1.0 on the 23.0.1 console—do you know if it's possible to pull this off completely stock/official (no homebrew on either console) without triggering a FW update or nag? If not, I'll probably go ahead and hack it soon."
+        },
+        {
+          "score": 1,
+          "body": "I have been local updating all my games using my unpacked switch 2. Been working fine so far."
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1yr699j",
+      "title": "Any option for 23.0.1 supernag, soft factory reset?",
+      "authorHash": "c6566e8c3b0d3bbd",
+      "externalUrl": null,
+      "body": "It seems as though I'm in the worst of situations regarding exploits. I've a switch 2 on 23.0.1, civ 7, supernag, and a modded switch 1 with minecraft. The problem is that i soft factory reset the switch 2 weeks ago, keeping my accounts and saves in an attempt to rid myself of civ 7 supernag before it was known to not work. This of course wipes your friend list even though the Nintendo account is kept. I'm assuming i am SOL for any exploit right now? Hopefully not though.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yr699j/any_option_for_2301_supernag_soft_factory_reset/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T17:36:58Z",
+      "score": 5,
+      "comments": 9,
+      "topReplies": [
+        {
+          "score": 7,
+          "body": "Without a friend added and with the supernag on 23.0.1, there's no known workaround or fix yet. Your best bet is just to wait and see if another entry point gets found."
+        },
+        {
+          "score": 6,
+          "body": "I was afraid so. Thanks for replying. 😭😭😭"
+        },
+        {
+          "score": 5,
+          "body": "Stay where you are, don't update and delete al wifi profiles; I read that there's an exploit for the game Super Smash Bros. Ultimate https://github.com/Malev0/smash-ldn-exploit"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yr4xw2",
       "title": "Does anybody know if brand new switch 2 has supersnag on civ7",
@@ -121,8 +261,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr3mcb/dekinaicheat_an_onconsole_cheat_engine_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T15:52:48Z",
-      "score": 19,
-      "comments": 4,
+      "score": 31,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -135,8 +275,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr1vy5/switch_deck_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T14:39:43Z",
-      "score": 12,
-      "comments": 11,
+      "score": 25,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -163,8 +303,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqz9vv/why_an_unlocked_switch_2_with_arm64_linux_could/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T12:36:26Z",
-      "score": 25,
-      "comments": 6,
+      "score": 28,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -177,8 +317,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqxzyx/romm2nx_download_games_from_your_romm_server_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T11:23:30Z",
-      "score": 29,
-      "comments": 3,
+      "score": 36,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -192,7 +332,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T06:17:01Z",
       "score": 3,
-      "comments": 12,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -228,20 +368,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqs542/xenoblade_chronicles_3_switch_2_edition_fails_to/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T05:20:38Z",
-      "score": 4,
-      "comments": 33,
+      "score": 5,
+      "comments": 39,
       "topReplies": [
         {
-          "score": 4,
-          "body": "Bro Mario Kart World is NOT a Switch 2 Edition game, its a native Switch 2 game. If I remember correctly you gotta use a Switch 2 EDITION game as host, something like BOTW, TOTK, Metroid Prime 4, Pokemon Legends Z-A, etc."
-        },
-        {
-          "score": 3,
-          "body": "switch 2 edition is differ from switch 2 native titles, try using Z-A sw2 edition or Rune Factory Azuma sw2 edition"
+          "score": 2,
+          "body": "I just launched it with NX Flow 9.1 and it works perfectly."
         },
         {
           "score": 2,
-          "body": "Interesting! Mario Wonder Switch 2 Edition, Xenoblade Switch 2 Edition and Zelda TOTK work for me fine, I just need to make sure it’s LayeredFS and use Mario Kart World as the donor which works fine, it’s just this game that’s giving me probs! Could it be how the game is extracted? Anything that has a dlc folder is what’s causing me problems. I’ll try your suggestion though bro, appreciate it!"
+          "body": "Yes, via Gameloader, using the Nup version of the game Xenoblade. Launched using Zelda: Ocarina of Time."
+        },
+        {
+          "score": 2,
+          "body": "Same with botw + dlc expansion pass. The problem is combining NUP files with NSP DLC."
         }
       ],
       "depth": "full"
@@ -298,19 +438,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T01:07:44Z",
       "score": 0,
-      "comments": 11,
+      "comments": 12,
       "topReplies": [
         {
-          "score": 4,
+          "score": 7,
           "body": "Nah, you can even play emulators on your phone... and what’s more, the battery lasts over 3 hours! Just enjoy the new games... a decent CFW is still a long way off, and Kaihen isn’t worth it at all."
+        },
+        {
+          "score": 3,
+          "body": "I just used it last night to send over updates for silksong, OOT, and just a minute ago for Orbitals. Really helpful."
         },
         {
           "score": 2,
           "body": "Can’t speak for how, but KaiHEN has some useful homebrew tools, media apps, and ports. I can use my sw2 as a local ps portal and stream PlayStation to it. I can watch movies through Jellyfin, I have all the 3D Zelda games ports (excl. SS and Wild series obv). Seedswap lets me play sports resort, and there’s even a local update tool to bring game updates over to the hacked switch."
-        },
-        {
-          "score": 2,
-          "body": "I just used it last night to send over updates for silksong, OOT, and just a minute ago for Orbitals. Really helpful."
         }
       ],
       "depth": "full"
@@ -339,7 +479,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T00:16:17Z",
       "score": 0,
-      "comments": 33,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -390,7 +530,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqh9jr/guide_minecraft_bedrop_exploit_on_a_switch_2_with/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T20:37:03Z",
-      "score": 16,
+      "score": 20,
       "comments": 42,
       "topReplies": [
         {
@@ -445,7 +585,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqek6z/seedsow_hack/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T18:47:37Z",
-      "score": 3,
+      "score": 4,
       "comments": 11,
       "topReplies": [
         {
@@ -496,12 +636,12 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
-      "score": 2,
-      "comments": 8,
+      "score": 3,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -515,7 +655,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T16:42:05Z",
       "score": 2,
-      "comments": 8,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -569,8 +709,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq991k/nx2_amiibo_virtual_amiibo_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T15:13:41Z",
-      "score": 82,
-      "comments": 2,
+      "score": 88,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -600,7 +740,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:48:02Z",
-      "score": 596,
+      "score": 713,
       "comments": 34,
       "topReplies": [],
       "depth": "full"
@@ -615,19 +755,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:40:38Z",
       "score": 0,
-      "comments": 11,
+      "comments": 12,
       "topReplies": [
         {
-          "score": 3,
+          "score": 4,
           "body": "if you can open smilebasic you re not supernagged. btw ,if i understand correctly, can i ask you why did you bought a copy of civ7 if you already had smilebasic?"
         },
         {
-          "score": 2,
+          "score": 3,
           "body": "Copy and paste the guide to your favorite ai to translate it to you"
         },
         {
-          "score": 2,
-          "body": "yo te puedo ayudar papito hablame por mensaje privado si?"
+          "score": 3,
+          "body": "You keep the switch2 offline to never find out. Launching the game will tell you your safe."
         }
       ],
       "depth": "full"
@@ -673,7 +813,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T10:38:05Z",
       "score": 1,
-      "comments": 12,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -690,7 +830,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T09:52:39Z",
       "score": 5,
-      "comments": 14,
+      "comments": 15,
       "topReplies": [
         {
           "score": 3,
@@ -806,7 +946,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 40,
+      "score": 42,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -821,7 +961,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:07:54Z",
       "score": 35,
-      "comments": 19,
+      "comments": 22,
       "topReplies": [
         {
           "score": 18,
@@ -890,7 +1030,21 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T02:04:18Z",
       "score": 0,
-      "comments": 22,
+      "comments": 23,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ypv0js",
+      "title": "Downloading a store game without updating my Switch 2 firmware?",
+      "authorHash": "6b622862d98844a2",
+      "externalUrl": null,
+      "body": "Hi! I'm new to the switch, so I'm still learning how everything works. I recently got a Switch 2 that is still running an older firmware version. It has never been connected to the internet, and I would really like to keep it on its current state. I would like to purchase the last CoD that comes with a download code. My question is: Is there a way to connect the console to the internet, redeem the download code, and download the full game without being forced to update the system firmware? I've read about DNS blocking methods, which supposedly prevent firmware updates. But I'm still confused about whether these methods would also block access to the game download servers. Thanks for feedbacks",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ypv0js/downloading_a_store_game_without_updating_my/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-21T01:56:41Z",
+      "score": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -930,7 +1084,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yptuu4/soon_amiibo_plugin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T00:55:55Z",
-      "score": 62,
+      "score": 63,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -985,7 +1139,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yprawc/successfuly_installed_kaihen_using_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:51:24Z",
-      "score": 33,
+      "score": 34,
       "comments": 28,
       "topReplies": [],
       "depth": "full"
@@ -1156,7 +1310,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 116,
+      "score": 119,
       "comments": 22,
       "topReplies": [
         {
@@ -1225,7 +1379,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypg1o0/thinking_of_bowing_out_and_just_updating/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T14:30:33Z",
-      "score": 2,
+      "score": 3,
       "comments": 33,
       "topReplies": [
         {
@@ -1325,7 +1479,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 61,
+      "score": 62,
       "comments": 16,
       "topReplies": [],
       "depth": "full"
@@ -1625,7 +1779,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 268,
+      "score": 274,
       "comments": 26,
       "topReplies": [],
       "depth": "full"
@@ -2153,8 +2307,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
-      "score": 25,
-      "comments": 28,
+      "score": 26,
+      "comments": 29,
       "topReplies": [],
       "depth": "full"
     },
@@ -2257,7 +2411,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T16:31:11Z",
       "score": 3,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -2399,8 +2553,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 200,
-      "comments": 40,
+      "score": 208,
+      "comments": 42,
       "topReplies": [],
       "depth": "full"
     },
@@ -2558,7 +2712,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:42:05Z",
       "score": 21,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -2575,7 +2729,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynhyfz/how_to_play_gamekey_card_games_on_a_jailbroken/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T00:21:55Z",
-      "score": 23,
+      "score": 24,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -2589,8 +2743,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
-      "score": 15,
-      "comments": 26,
+      "score": 17,
+      "comments": 31,
       "topReplies": [
         {
           "score": 7,
@@ -2766,7 +2920,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn5htq/switch_2_dumps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:34:04Z",
-      "score": 44,
+      "score": 45,
       "comments": 39,
       "topReplies": [],
       "depth": "full"
@@ -2794,8 +2948,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 564,
-      "comments": 78,
+      "score": 601,
+      "comments": 79,
       "topReplies": [],
       "depth": "full"
     },
@@ -2893,7 +3047,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T07:37:47Z",
       "score": 0,
-      "comments": 21,
+      "comments": 22,
       "topReplies": [
         {
           "score": 3,
@@ -3144,8 +3298,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ymh6eh/bedropfskaihen_release_yes_bedrop_can_now_be_used/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-16T18:43:24Z",
-      "score": 81,
-      "comments": 47,
+      "score": 84,
+      "comments": 48,
       "topReplies": [],
       "depth": "full"
     },
@@ -3381,7 +3535,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ylu8ts/pokopia_switch_1_edition/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:13:16Z",
-      "score": 11,
+      "score": 12,
       "comments": 6,
       "topReplies": [
         {
@@ -6569,7 +6723,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 143,
-      "comments": 203,
+      "comments": 204,
       "topReplies": [
         {
           "score": 37,
@@ -28681,402 +28835,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y31eua",
-      "title": "Obrigado a todos! Graças a comunidade pude jogar e finalizar o OOT no meu PC!",
-      "authorHash": "c1276ec2a2cfd417",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y31eua/obrigado_a_todos_graças_a_comunidade_pude_jogar_e/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T22:10:55Z",
-      "score": 52,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y31dzk",
-      "title": "how to install mods OOTR longshot",
-      "authorHash": "8fd10363bbc24c27",
-      "externalUrl": null,
-      "body": "so I got the game running flawless and i got some mods from gamebanana but I have no idea how to install them, for example I have the simple tunics mod and the jap voice mod for navi so she says HEY LISTEN like the og game lol",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y31dzk/how_to_install_mods_ootr_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T22:09:52Z",
-      "score": 1,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y30u3r",
-      "title": "Longshot Nightly 755. 753fb5af build is really good",
-      "authorHash": "c8c7d0132658e01d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y30u3r/longshot_nightly_755_753fb5af_build_is_really_good/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T21:45:11Z",
-      "score": 96,
-      "comments": 54,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y30msa",
-      "title": "Lichii Audio Stutter",
-      "authorHash": "229ddd8c5f9f71c1",
-      "externalUrl": null,
-      "body": "First time using Lichii today and graphically it has been amazing, but i am having audio stutter issues similar to when I had used eden. As im playing a game the audio will randomly cut out for maybe half a second and kick back in. There's no frame drop, game delay, anything like that it seems to be purely an audio issue. Has anybody experienced this previously? Its weird that its happened on both eden and lichii but not on other games I play. I debated it was a my system issue but that doesn't make much sense given how its just these 2 emulators. System: I5-12400 Rx 6700 16 gb ddr4 If anybody has any advice/recommendations that woukd be very welcome. TIA!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y30msa/lichii_audio_stutter/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T21:36:16Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y30l6d",
-      "title": "RE Requiem or Pragmata?",
-      "authorHash": "c3bcbf7f02710811",
-      "externalUrl": null,
-      "body": "Any chance of these releasing as NUP files anytime soon?I’m not familiar with the process which is why I am asking the question. Thanks!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y30l6d/re_requiem_or_pragmata/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T21:34:20Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y30i3h",
-      "title": "Help with switch v1 and jailbreak",
-      "authorHash": "452085d9c3dc3bfc",
-      "externalUrl": null,
-      "body": "Okay. Please be patient with me, so here goes.Few info for background.I have everything i need to perform a jailbreak myself, i have the knowledge of following steps and understanding of what i am doing, and I am aware of some terminology, what i dont have is the knowledge of how to go back and really money/time to brick my switch and then trying to get it fixed or buying another one.I have in past jailbroken multiple consoles from nintendo and other manufecturers but havent done it with switch. Now for the question.I have a switch v1 that has been jailbroken by someone else, and i know its rcm jailbreak, and havent updated it for a while and for a last few times ive used it trying to install games they didnt work and switch would power off mid install of some games (it has been a while since then so I cant even remember what i did and how i got there).What I would like to do is get it back to original state, wipe everything from switch and sd card and do a fresh install of jailbreak.Would there be a proper guide here or somewhere else? I dont even wanna try to follow youtube videos as i know that is not the smartest move.If anyone is willing to help me out, and they need more info",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y30i3h/help_with_switch_v1_and_jailbreak/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T21:30:31Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y305ji",
-      "title": "OOT Save game - Dodongo / Zora",
-      "authorHash": "52176df68fad74b1",
-      "externalUrl": null,
-      "body": "Good evening, Following some issues I had with graphical artifacts (discussed here: LINK)—which turned out to be caused by a faulty shader compilation rather than my GPU failing—I ended up installing NX2Apple, nxnative, NX Play, and NXnative_Launcher... and somewhere along the way, my save file disappeared. The thing is, I was sharing this experience with my son, and I simply don’t have the heart or the time to start everything over from scratch. Would any kind soul happen to have a save file from just after Dodongo’s Cavern, or perhaps from when you first reach Zora’s Domain? Thanks on his behalf (and my own—I’ve been a fan of Ocarina of Time ever since it was first released, back when I was his age).",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y305ji/oot_save_game_dodongo_zora/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T21:15:09Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2zwiw",
-      "title": "How do I get Link and Zelda Masks on Longshot?",
-      "authorHash": "c9639dd6d190bb8f",
-      "externalUrl": null,
-      "body": "I see there's a way to import tags, and I also see I could connect a Switch 2 Pro Controller and actually scan the amiibos too. Is there a place where NFC tags just exist to grab?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2zwiw/how_do_i_get_link_and_zelda_masks_on_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T21:04:08Z",
-      "score": 3,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2zqnc",
-      "title": "OoT Remake playing exceptionally on the Switch 2",
-      "authorHash": "eb72be186236b3b2",
-      "externalUrl": null,
-      "body": "I've managed to get Hyrule Field and Castle Town all running at a very smooth consistent 60fps, it's absolutely incredible, no frame drops or stutters whatsoever in any area",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2zqnc/oot_remake_playing_exceptionally_on_the_switch_2/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T20:57:20Z",
-      "score": 0,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2zeuf",
-      "title": "Looking for advice",
-      "authorHash": "b3a7bd2c08ce07a3",
-      "externalUrl": null,
-      "body": "I’m a college student, just getting back home for thanksgiving break and I’ve been away from my Switch 2 for some months. Right now, looking to crack into my SWITCH 2 if possible. I have very surface-level knowledge on the smile basic / C7 exploits. Right now my FW is 22.5.0. I have a cracked switch 1 if that helps in any way. So, do I keep my FW as is and go through with the C7 exploit? Or update, wait, and keep C7 in the meantime?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2zeuf/looking_for_advice/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T20:42:44Z",
-      "score": 1,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2zav8",
-      "title": "Firmware picofly",
-      "authorHash": "0f1e22d5ad206187",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2zav8/firmware_picofly/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T20:37:38Z",
-      "score": 0,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2yvon",
-      "title": "Hi everyone! Has anyone here successfully used CivSwitch on a Switch 2 running firmware 23.0.0 specificall",
-      "authorHash": "60e73ae3f9d0087c",
-      "externalUrl": null,
-      "body": "I’m trying to understand how far people have actually managed to get: just the initial “Awaiting payload” screen, or a working CivHomebrew launcher with apps like Moonlight? If you’ve done it on 23.0.0, could you share which tools and versions you used, any issues you encountered, and the guide you followed? I’d really appreciate some help getting started. I’m interested in the userland setup, since the FS/kaiHEN chain currently warns against using it below 23.0.1.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2yvon/hi_everyone_has_anyone_here_successfully_used/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T20:19:40Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2yvdq",
-      "title": "Help with forks or emulation, The Legend of Zelda Ocarina of Time Remake",
-      "authorHash": "06c60054abaa2178",
-      "externalUrl": null,
-      "body": "Does anyone know of a fork or emulator that would be good for this hardware Ryzen 5 5500 8GB Ram (DDR4) I'll be upgrading to 16GB later this month RX580 2048sp",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2yvdq/help_with_forks_or_emulation_the_legend_of_zelda/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T20:19:19Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2ypvq",
-      "title": "Thanks everyone, but is over for Me",
-      "authorHash": "73cabfcd7cbee22c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2ypvq/thanks_everyone_but_is_over_for_me/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T20:12:50Z",
-      "score": 287,
-      "comments": 52,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2ypej",
-      "title": "Is there a way to use my phone or 2 phones as joy cons for sport resort",
-      "authorHash": "d09e82a6856a4adb",
-      "externalUrl": null,
-      "body": "Hi guys, not sure if its the right sub ,if not feel free to delete. I was wondering if there is a way to use two phones as joy cons to play switch sport resort. Tried with DSU manager but its not working properly. Any help will do, thank you.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2ypej/is_there_a_way_to_use_my_phone_or_2_phones_as_joy/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T20:12:19Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2ykhy",
-      "title": "Enemy focus glitch",
-      "authorHash": "3f10583aca939c54",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2ykhy/enemy_focus_glitch/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T20:06:34Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2ydit",
-      "title": "Which recomp should I use for Zelda oot remake?",
-      "authorHash": "2e8b9c946754a21d",
-      "externalUrl": null,
-      "body": "Hey guys so i want to play the zelda oot remake on my laptop. used the fritchii emulator to play but there it barely playable like 10-15 fps. I heard there is a pc port.But when i looked it up on the internet i got so many port it made me confused, which one to choose which one will at least give me 25-30 fps. SO please help in this cause i really wanna play the game Here's my laptop's specifications: intel 12450H RTX 3050 4gb 16gb ddr 4 ram 3200mhz Thank you. *Update: I tried 3 recomp: 1) longshot ,2)relink ,3) Rekarina Among 3 of them longshot is giving me a consistent performance like in hyrule field I am getting 25 fps and other parts around 30-33 fps, with output set to 720p and using handheld mode and also using dlss upscaler ultra performance. For me this is more than enough playable ( Believe me I played totk in lower fps than this 💀) For me i will go with longshot also another thing i noticed the other 2 had significant stutters but with longshot I had little to bone stutter. So longshot is what I went for. Thank you everyone for your option.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2ydit/which_recomp_should_i_use_for_zelda_oot_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T19:59:03Z",
-      "score": 0,
-      "comments": 23,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2xoi7",
-      "title": "NSO Gamecube Emulator",
-      "authorHash": "92343480a615e410",
-      "externalUrl": null,
-      "body": "Anyone have it? I've been looking for it everywhere but can't find it. Would really appreciate if anyone had it.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2xoi7/nso_gamecube_emulator/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T19:29:24Z",
-      "score": 2,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2xadq",
-      "title": "🔥ZELDA OCARINA OF TIME REMAKE PC — FULL PLAYTHROUGH PART 1 | 1440p 60FPS NO COMMENTARY",
-      "authorHash": "f8e8c3c4123dcc60",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2xadq/zelda_ocarina_of_time_remake_pc_full_playthrough/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T19:12:57Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2wqi3",
-      "title": "So sad. Accidentally updated to 23.5.0",
-      "authorHash": "c06c0cca83864b9c",
-      "externalUrl": null,
-      "body": "I deleted my internet settings on the switch 2 after the update rolled out so unfortunately the pop up to update was present. I bought civ 7 physical, bought a pico 2 and a pico 2w and as I was trying to jailbreak, I accidentally hit update. I can only hope a new entry point is found on the current firmware. DoubtFul, I know.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2wqi3/so_sad_accidentally_updated_to_2350/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T18:50:35Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2wkyg",
-      "title": "Longshot help",
-      "authorHash": "7bdee249884c5edc",
-      "externalUrl": null,
-      "body": "Hey guys, got longshot running and it seems super smooth and stable BUT, whatever I seem to do doesn't remove screen tearing and light flickering. I've tried messing around with Upscaling, V sync etc. Has anyone got any ideas for fixes? Specs for PC RX5700XT Ryzen 5 5600X 32gb Ram Thanks!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2wkyg/longshot_help/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T18:44:21Z",
-      "score": 3,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2wcws",
-      "title": "Browser homebrew with remote play",
-      "authorHash": "9695bc8128b24a82",
-      "externalUrl": null,
-      "body": "Somebody already tried to use the homebrew browser with the Xbox remote play? That will be nice to play GTA VI. I can only try tomorrow but if someone already tried it it’s good to know if it works",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2wcws/browser_homebrew_with_remote_play/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T18:35:05Z",
-      "score": 6,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2w7vf",
-      "title": "Problems with RomEnix's Pokemon Pokopia download",
-      "authorHash": "eaa275dba7fec379",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2w7vf/problems_with_romenixs_pokemon_pokopia_download/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T18:29:16Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2w01l",
-      "title": "Zelda Ocarina of Time Remake | New Game + | Redesign Phantom Ganon",
-      "authorHash": "d26c56955d6a60f4",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2w01l/zelda_ocarina_of_time_remake_new_game_redesign/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T18:20:03Z",
-      "score": 21,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2vxan",
-      "title": "Should I buy a new switch and sell my supernagged one?",
-      "authorHash": "6ad39c849207865f",
-      "externalUrl": null,
-      "body": "Here’s the full context. Give me y’all’s opinions. I have a super nagged Switch 2 on firmware 23.0.1 and I have all my Switch 2 games as virtual carts on my console. (Oot, pokopia, dkb and mkw) considering the fact that they are all digital, if I were to buy a new Switch 2 would I lose all my games to be able to stay offline for the jailbreak and how would I transfer over the 23.0.1 fw? Any advice/help will be much appreciated.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2vxan/should_i_buy_a_new_switch_and_sell_my_supernagged/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T18:16:50Z",
-      "score": 0,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2vct7",
-      "title": "My experience For the Intel handheld users - Device: MSI CLAW 8 AI+ | longshot team please show us more love 🫶",
-      "authorHash": "2e4557b355fcfdbb",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2vct7/my_experience_for_the_intel_handheld_users_device/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:53:13Z",
-      "score": 17,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2v2mc",
-      "title": "tengo la nintendo liberada, pero me gustaria instalar el jack box para jugar con mis amigos pero he buscado en linea y no encuentro nada de información ni de como instalar, ni de si puedo jugar online me ayudan porfa?",
-      "authorHash": "1564395433b3e542",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2v2mc/tengo_la_nintendo_liberada_pero_me_gustaria/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:41:25Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2v0ww",
-      "title": "What is PGO and how to use it?",
-      "authorHash": "eaa275dba7fec379",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2v0ww/what_is_pgo_and_how_to_use_it/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T17:39:23Z",
-      "score": 3,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T17:35:14Z",
+    "at": "2026-12-22T22:35:39Z",
     "threads": 30,
     "observations": []
   }
