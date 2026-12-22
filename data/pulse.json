@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-22T23:13:53Z",
+  "updatedAt": "2026-12-22T23:44:01Z",
   "sourceTimes": {
-    "community": "2026-12-22T23:05:05Z",
+    "community": "2026-12-22T23:35:04Z",
     "gbatemp": "2026-12-22T16:43:37Z",
-    "discords": "2026-12-22T23:13:46Z"
+    "discords": "2026-12-22T23:43:52Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-22T23:16:26Z",
-    "to": "2026-12-22T22:45:22Z"
+    "from": "2026-11-22T23:57:06Z",
+    "to": "2026-12-22T23:32:01Z"
   },
   "stats": {
-    "posts": 1821,
+    "posts": 1818,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336882,
-    "online": 75257
+    "members": 336885,
+    "online": 74163
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 212,
-    "score": 24561,
-    "weightedScore": 12280.5,
+    "mentions": 210,
+    "score": 24547,
+    "weightedScore": 12273.5,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 212,
-      "score": 24561,
-      "comments": 6846,
-      "firstSeen": "2026-11-22T23:29:29Z",
+      "mentions": 210,
+      "score": 24547,
+      "comments": 6800,
+      "firstSeen": "2026-11-23T02:50:54Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -260,7 +260,7 @@
       "name": "exploit",
       "mentions": 33,
       "score": 785,
-      "comments": 753,
+      "comments": 759,
       "firstSeen": "2026-11-23T22:58:43Z",
       "lastSeen": "2026-12-22T20:55:37Z",
       "sample": {
@@ -644,7 +644,7 @@
     },
     {
       "name": "bedrop",
-      "mentions": 25,
+      "mentions": 26,
       "tracked": true,
       "match": {
         "type": "project",
@@ -719,26 +719,6 @@
       }
     },
     {
-      "name": "eden nx2",
-      "mentions": 6,
-      "tracked": false,
-      "match": {
-        "type": "tool",
-        "slug": null,
-        "name": "eden nx2",
-        "href": null,
-        "tracked": false
-      },
-      "sample": {
-        "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhgpns/ops_i_did_it_again_sons_of_sparta_ported_to/",
-        "where": "Reddit",
-        "date": "2026-12-10",
-        "score": 44,
-        "comments": 0
-      }
-    },
-    {
       "name": "kanso",
       "mentions": 5,
       "tracked": true,
@@ -754,6 +734,26 @@
         "where": "Reddit",
         "date": "2026-12-10",
         "score": 75,
+        "comments": 0
+      }
+    },
+    {
+      "name": "eden nx2",
+      "mentions": 5,
+      "tracked": false,
+      "match": {
+        "type": "tool",
+        "slug": null,
+        "name": "eden nx2",
+        "href": null,
+        "tracked": false
+      },
+      "sample": {
+        "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhgpns/ops_i_did_it_again_sons_of_sparta_ported_to/",
+        "where": "Reddit",
+        "date": "2026-12-10",
+        "score": 44,
         "comments": 0
       }
     },
@@ -783,8 +783,8 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 128,
-      "works": 35,
+      "mentions": 127,
+      "works": 34,
       "issues": 21,
       "asks": 86,
       "samples": [
@@ -1714,7 +1714,7 @@
   "blindSpots": [
     {
       "name": "eden nx2",
-      "mentions": 6,
+      "mentions": 5,
       "score": 44,
       "sample": {
         "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
@@ -1786,19 +1786,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-22T23:13:46Z",
+    "updatedAt": "2026-12-22T23:43:52Z",
     "servers": 6,
-    "members": 336882,
-    "online": 75257,
+    "members": 336885,
+    "online": 74163,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276830,
-        "online": 60869,
-        "change7d": 0.0009473257932949582
+        "members": 276832,
+        "online": 60029,
+        "change7d": 0.0009545572879002632
       },
       {
         "name": "r/switch2hacks",
@@ -1806,7 +1806,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19428,
-        "online": 5170,
+        "online": 5064,
         "change7d": 0.003201487142414541
       },
       {
@@ -1814,9 +1814,9 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15727,
-        "online": 4676,
-        "change7d": 0.0007636016544702514
+        "members": 15728,
+        "online": 4600,
+        "change7d": 0.0008272351256761056
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1824,7 +1824,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13443,
-        "online": 2500,
+        "online": 2483,
         "change7d": 0.0053847879739735245
       },
       {
@@ -1833,7 +1833,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5915,
-        "online": 1060,
+        "online": 1033,
         "change7d": 0.0027123241227326664
       },
       {
@@ -1842,7 +1842,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5539,
-        "online": 982,
+        "online": 954,
         "change7d": 0.009109127345600291
       }
     ],

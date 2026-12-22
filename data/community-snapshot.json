@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:13:18Z",
-  "collectedAt": "2026-12-22T23:05:05Z",
+  "updatedAt": "2026-12-22T23:43:20Z",
+  "collectedAt": "2026-12-22T23:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 837
+      "posts": 834
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T23:16:26Z",
-    "to": "2026-12-22T22:45:22Z",
-    "posts": 1821
+    "from": "2026-11-22T23:57:06Z",
+    "to": "2026-12-22T23:32:01Z",
+    "posts": 1818
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1821,
+    "posts": 1818,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yrej0n",
+      "title": "Minecraft Bedrop",
+      "authorHash": "743c8b30377f8758",
+      "externalUrl": null,
+      "body": "I’ve gotten the exploit part done it’s just sending the payload i’m on 23.0.1 and i even have the sd card setup with the kaihen files it’s just sending the payload over so kaihen can start i haven’t been getting any progress when it sends over the payload it keeps showing what is in the picture, im just wondering do i just have to keep on doing it over and over until i get kaihen to start or am i missing something do i just have to get lucky for it to say “ hen is running “ not so sure ive only modded my sw1",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yrej0n/minecraft_bedrop/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T23:32:01Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yrdjlm",
       "title": "Gona jb in few days do I need sw2 card?",
@@ -50,16 +64,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrdjlm/gona_jb_in_few_days_do_i_need_sw2_card/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T22:45:22Z",
-      "score": 2,
-      "comments": 2,
+      "score": 0,
+      "comments": 6,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "You generally need a matching system game to host the back ups. But I feel you on switching. If you have a switch 2 game you can install seedswap and kaidump, backup the switch 2 game as a nup file install it to home screen and then you can use that installed game as an entry point so you don't have to swap cartridges. I set mine up this way so civ 7 can just live in my system now."
         },
         {
+          "score": 2,
+          "body": "Is there an easy to follow tutorial on how to do this? I am trying to do it right now, but I m worried that I may mess it up."
+        },
+        {
           "score": 1,
-          "body": "Wait that works? You sir are a genius! I assumed that it would not work as you couldn't launch the backup unless you did the launch game into homebrew and launch from there"
+          "body": "Sorry for another question, but this seems to answer something I’ve been wondering: In order to backup another physical cartridge, you’d have to be able to remove the Civ7 cartridge first. This is possible now? I wasn’t sure if doing this would affect the jailbreak."
         }
       ],
       "depth": "full"
@@ -74,7 +92,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T20:55:37Z",
       "score": 0,
-      "comments": 12,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -6725,7 +6743,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 143,
-      "comments": 204,
+      "comments": 205,
       "topReplies": [
         {
           "score": 38,
@@ -28716,69 +28734,6 @@
       "createdAt": "2026-11-22T23:57:06Z",
       "score": 0,
       "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y33a7x",
-      "title": "Ocarina Journal: a free, read-only Zelda Notes-style companion for the Ocarina of Time PC recompilation (Longshot), now on Windows and Linux. Work in progress, help welcome",
-      "authorHash": "2f933488a85f3c0b",
-      "sourceLinks": [
-        "https://github.com/Recomper/Longshot",
-        "https://github.com/KeyErrorFinn/ocarina-journal"
-      ],
-      "externalUrl": null,
-      "body": "Hi everyone, I've been building Ocarina Journal, an unofficial companion app for the native PC recompilation of Ocarina of Time (Longshot). It's a fan-made take on the idea behind Nintendo's Zelda Notes: a pocket journal showing what you've found, what you've missed, and how your day of play went. It runs on your own PC, from your own saves and your own game files. Just released: v1.1.0 adds a Linux version (.deb, .rpm and AppImage) next to the Windows installer. Linux is an early release: I installed and started it on clean Ubuntu and Fedora machines, but it hasn't been run against a live Linux Longshot game yet, so Linux testers would be especially welcome. What it does right now Map: the world map and every area, with chests, Gold Skulltulas and hearts, what's found and what's missing, and Link's position live while you play. Rumor Hunt: go and find places from the game's maps, with points and rewards. Hall of Foes, My Journey (medals), Slot Compare, Today's Journal and History, Tapestry and a Quiz. Ocarina: play the game's own ocarina sounds and songs with a controller-style button layout, record your own songs, and share them as QR cards. How it behaves Read-only: it never cha",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y33a7x/ocarina_journal_a_free_readonly_zelda_notesstyle/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T23:37:58Z",
-      "score": 9,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y333wm",
-      "title": "Whats better right now Rekarina or Longshot",
-      "authorHash": "44828d4e3087f6f2",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y333wm/whats_better_right_now_rekarina_or_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T23:29:29Z",
-      "score": 5,
-      "comments": 46,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y32ype",
-      "title": "Is this pretty standard? Is there anything I can change to help performance",
-      "authorHash": "61d47a566be7bb18",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y32ype/is_this_pretty_standard_is_there_anything_i_can/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T23:22:30Z",
-      "score": 1,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y32u4s",
-      "title": "Roms not loading on eden-nx2",
-      "authorHash": "1044555b28412943",
-      "sourceLinks": [
-        "https://github.com/davidkalil10/eden-nx2"
-      ],
-      "externalUrl": null,
-      "body": "I just installed this eden fork https://github.com/davidkalil10/eden-nx2 in my switch 2 with kaihen but the games are not launching I installed the prod.keys in sdmc/switch/eden-nx2/keys and tried with different rom formats (nsp, xci and nsz all of them supported by the emulator) but the game isn't launching allways get this error. Btw the rom works with the Eden windows version on my PC and boots into the game.Thanks in advanceEDIT: putting the prod.keys file in switch/eden-nx2/.local/share/eden/keys fixes the issue",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y32u4s/roms_not_loading_on_edennx2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T23:16:26Z",
-      "score": 8,
-      "comments": 10,
       "topReplies": [],
       "depth": "full"
     }
