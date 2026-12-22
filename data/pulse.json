@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-22T04:13:54Z",
+  "updatedAt": "2026-12-22T04:44:23Z",
   "sourceTimes": {
-    "community": "2026-12-22T04:05:03Z",
-    "gbatemp": "2026-12-22T02:43:35Z",
-    "discords": "2026-12-22T04:13:46Z"
+    "community": "2026-12-22T04:35:01Z",
+    "gbatemp": "2026-12-22T04:43:44Z",
+    "discords": "2026-12-22T04:44:14Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-22T04:15:29Z",
+    "from": "2026-11-22T04:49:10Z",
     "to": "2026-12-22T03:52:27Z"
   },
   "stats": {
-    "posts": 1897,
+    "posts": 1894,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336794,
-    "online": 67911
+    "members": 336799,
+    "online": 66112
   },
   "lead": {
     "name": "Longshot",
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 85,
-      "score": 1691,
-      "comments": 1163,
+      "score": 1692,
+      "comments": 1165,
       "firstSeen": "2026-11-22T08:06:42Z",
       "lastSeen": "2026-12-21T17:27:07Z",
       "sample": {
@@ -114,7 +114,7 @@
       "key": "recomp",
       "name": "recomp",
       "mentions": 67,
-      "score": 3352,
+      "score": 3354,
       "comments": 1577,
       "firstSeen": "2026-11-22T06:46:22Z",
       "lastSeen": "2026-12-21T14:50:04Z",
@@ -134,7 +134,7 @@
       "key": "port",
       "name": "port",
       "mentions": 60,
-      "score": 2219,
+      "score": 2220,
       "comments": 567,
       "firstSeen": "2026-11-22T12:45:02Z",
       "lastSeen": "2026-12-21T17:38:02Z",
@@ -174,8 +174,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 50,
-      "score": 479,
-      "comments": 720,
+      "score": 480,
+      "comments": 721,
       "firstSeen": "2026-11-22T08:28:45Z",
       "lastSeen": "2026-12-21T05:07:54Z",
       "sample": {
@@ -199,7 +199,7 @@
       "key": "native",
       "name": "native",
       "mentions": 44,
-      "score": 2551,
+      "score": 2554,
       "comments": 790,
       "firstSeen": "2026-11-22T15:34:53Z",
       "lastSeen": "2026-12-21T14:50:04Z",
@@ -284,8 +284,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 32,
-      "score": 779,
-      "comments": 727,
+      "score": 781,
+      "comments": 732,
       "firstSeen": "2026-11-22T10:16:34Z",
       "lastSeen": "2026-12-22T03:52:27Z",
       "sample": {
@@ -1080,7 +1080,7 @@
           "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
           "createdAt": "2026-12-21T05:07:54Z",
-          "score": 27,
+          "score": 28,
           "verdict": "asked",
           "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
         },
@@ -1748,6 +1748,13 @@
   ],
   "threads": [
     {
+      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
+      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
+      "replies": 0,
+      "lastPostAt": "2026-12-22T03:04:53Z",
+      "relevant": true
+    },
+    {
       "title": "Hack now, hack later, or make a kid super happy for Christmas",
       "url": "https://gbatemp.net/threads/hack-now-hack-later-or-make-a-kid-super-happy-for-christmas.687819/",
       "replies": 0,
@@ -1781,29 +1788,22 @@
       "replies": 0,
       "lastPostAt": "2026-12-21T20:45:20Z",
       "relevant": true
-    },
-    {
-      "title": "Switch 2 jailbreak",
-      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
-      "replies": 0,
-      "lastPostAt": "2026-12-21T20:11:12Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-22T04:13:46Z",
+    "updatedAt": "2026-12-22T04:44:14Z",
     "servers": 6,
-    "members": 336794,
-    "online": 67911,
+    "members": 336799,
+    "online": 66112,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276784,
-        "online": 55414,
-        "change7d": 0.0007810014173729427
+        "members": 276788,
+        "online": 53980,
+        "change7d": 0.0007954644065835527
       },
       {
         "name": "r/switch2hacks",
@@ -1811,7 +1811,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19410,
-        "online": 4318,
+        "online": 4183,
         "change7d": 0.0022720231333264486
       },
       {
@@ -1820,7 +1820,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15717,
-        "online": 4061,
+        "online": 3962,
         "change7d": 0.00012726694241170855
       },
       {
@@ -1828,9 +1828,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13433,
-        "online": 2202,
-        "change7d": 0.004636900755366091
+        "members": 13434,
+        "online": 2141,
+        "change7d": 0.004711689477226834
       },
       {
         "name": "SwitchModders",
@@ -1838,7 +1838,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5914,
-        "online": 1025,
+        "online": 977,
         "change7d": 0.0025428038650618747
       },
       {
@@ -1847,7 +1847,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5536,
-        "online": 891,
+        "online": 869,
         "change7d": 0.008562579704864274
       }
     ],
