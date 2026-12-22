@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T09:43:18Z",
-  "collectedAt": "2026-12-22T09:35:01Z",
+  "updatedAt": "2026-12-22T10:13:26Z",
+  "collectedAt": "2026-12-22T10:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 876
+      "posts": 875
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 890
+      "posts": 888
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T09:47:52Z",
+    "from": "2026-11-22T10:16:34Z",
     "to": "2026-12-22T06:17:01Z",
-    "posts": 1879
+    "posts": 1876
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1879,
+    "posts": 1876,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T06:17:01Z",
       "score": 2,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -88,7 +88,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T05:20:38Z",
       "score": 4,
-      "comments": 23,
+      "comments": 24,
       "topReplies": [
         {
           "score": 3,
@@ -665,7 +665,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 27,
+      "score": 28,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -29518,48 +29518,6 @@
       "createdAt": "2026-11-22T10:16:34Z",
       "score": 6,
       "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2m05t",
-      "title": "Oot remake on Mac neo",
-      "authorHash": "23843da38785a86d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2m05t/oot_remake_on_mac_neo/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T10:11:01Z",
-      "score": 14,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2ls99",
-      "title": "PSA: Longshot v3.1.1 stable now includes RenHDrum HD Haptics/HD Rumble support out of the box",
-      "authorHash": "0dd1c6c4a5fa6f72",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2ls99/psa_longshot_v311_stable_now_includes_renhdrum_hd/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T09:57:20Z",
-      "score": 77,
-      "comments": 35,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2ln4z",
-      "title": "Instructions/help on modding non-nagged 23.0.1 using civswitch kaihen?",
-      "authorHash": "8ae7b148ff3a5998",
-      "externalUrl": null,
-      "body": "I have a non-nagged 23.0.1 switch in airplane mode with all wifi network unregistered, with a 256gb micro SDXC express card, civilization 7 switch 1 cartridge, SD card reader, and PC. Right now all I've done is transfer my photos to my micro SD card from my old, supernagged switch 2 to transfer to my new non-nagged one (E:\\Nintendo\\Album is the only thing inside it, with my photos/videos being inside the Album folder). It's formatted as FAT32 since both my old and new switch 2 didn't previously download the exFAT update so they can't use exFAT micro SD cards without connecting to the internet to download the update. Where exactly do I start? What do I do? There aren't clear instructions on the github repos that I checked and the ones I did already require something called CivSwitch which I can't find any info on how to enable. What do I download onto my micro SD card before putting it into the system? What after that? And if the system restarts/fully powers off what do I need to do to replicate it and relaunch Homebrew? My goal is a traditional homebrew menu/browser with Moonlight, Chiaki, and RetroArch (PC cloud gaming, PS5 cloud gaming, and emulating) for now, until the homebrew",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y2ln4z/instructionshelp_on_modding_nonnagged_2301_using/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-22T09:47:52Z",
-      "score": 0,
-      "comments": 24,
       "topReplies": [],
       "depth": "full"
     }
