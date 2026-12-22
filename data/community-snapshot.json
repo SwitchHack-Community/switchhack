@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T12:35:00Z",
-  "collectedAt": "2026-12-22T12:35:00Z",
+  "updatedAt": "2026-12-22T13:05:04Z",
+  "collectedAt": "2026-12-22T13:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-22T12:35:02.735Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-22T10:35:02.835Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-22T13:05:11.571Z",
+      "newPosts": 1,
+      "lastRecentAt": "2026-12-22T13:05:11.571Z",
       "lastOlderAt": "2026-12-22T08:05:12.183Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
-      "posts": 870
+      "posts": 871
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T12:35:03.378Z",
+      "checkedAt": "2026-12-22T13:05:17.052Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
       "lastReconciledAt": "2026-12-22T02:06:31.222Z",
-      "posts": 883
+      "posts": 879
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T12:35:04.271Z",
+      "checkedAt": "2026-12-22T13:05:18.195Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T11:05:08.874Z",
       "lastOlderAt": "2026-12-22T08:35:13.580Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T12:41:29Z",
-    "to": "2026-12-22T11:23:30Z",
-    "posts": 1866
+    "from": "2026-11-22T13:20:50Z",
+    "to": "2026-12-22T12:36:26Z",
+    "posts": 1863
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1866,
+    "posts": 1863,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yqz9vv",
+      "title": "Why an unlocked Switch 2 with ARM64 Linux could be the biggest handheld jump yet",
+      "authorHash": "e61faa7676780dd8",
+      "externalUrl": null,
+      "body": "Been thinking a lot about the Switch 2’s hardware ceiling lately. On paper, it keeps the slim, ergonomic hybrid design of a Nintendo console, but with the T239 chip, 1,536 Ampere CUDA cores, DLSS, 12 GB of LPDDR5X RAM (9 GB usable), and a 1080p 120Hz VRR screen, it’s basically in portable PS4 Pro territory. When the Switch 1 got modded, it was still stuck struggling with PS3/Wii U-era ports. If full, GPU-accelerated ARM64 Linux (NX2Linux + real NVIDIA Vulkan drivers) eventually matures on Switch 2, we won’t even need individual source-code ports for every game. Running the existing PC versions of PS4/Xbox One-era games through FEX-Emu / Box64 + Wine/Proton + DXVK/VKD3D could open up decades of libraries on a thin, silent, Nintendo-built handheld. Obviously, there are real limits—x86-to-ARM64 translation overhead will still choke super heavy CPU-bound open-world games, and proper Vulkan drivers plus a broader exploit are still a ways out. Curious what everyone else thinks: once GPU-accelerated Linux finally lands, which PS4-era or older PC games are you hoping to test first through FEX/Box64?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yqz9vv/why_an_unlocked_switch_2_with_arm64_linux_could/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T12:36:26Z",
+      "score": 5,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yqxzyx",
       "title": "RomM2NX - download games from your romm server on your PC",
@@ -71,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqxzyx/romm2nx_download_games_from_your_romm_server_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T11:23:30Z",
-      "score": 18,
+      "score": 22,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -122,8 +136,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqs542/xenoblade_chronicles_3_switch_2_edition_fails_to/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T05:20:38Z",
-      "score": 3,
-      "comments": 27,
+      "score": 4,
+      "comments": 29,
       "topReplies": [
         {
           "score": 4,
@@ -150,7 +164,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T03:52:27Z",
       "score": 0,
-      "comments": 4,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -219,7 +233,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T01:00:42Z",
       "score": 1,
-      "comments": 4,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -233,7 +247,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T00:16:17Z",
       "score": 0,
-      "comments": 32,
+      "comments": 33,
       "topReplies": [],
       "depth": "full"
     },
@@ -247,7 +261,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T23:36:54Z",
       "score": 2,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -285,7 +299,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T20:37:03Z",
       "score": 15,
-      "comments": 39,
+      "comments": 42,
       "topReplies": [
         {
           "score": 5,
@@ -326,7 +340,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T19:45:26Z",
       "score": 1,
-      "comments": 9,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -340,19 +354,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T18:47:37Z",
       "score": 3,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [
         {
           "score": 6,
           "body": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, better of all is mario world - it need for launch games. Man will finish guide in this week."
         },
         {
-          "score": 3,
-          "body": "Nope, you nedd cartridge, it emulate the game. And express is better becaouse the games are heavy ... i know it expensive, but it's tha way .. and DONT CONNECT IT TO THE INTERNET !"
+          "score": 2,
+          "body": "I used AI to translate the UltraNX2 Wiki into English, then gave the key sections a quick look-over and fixed a few things that stood out. https://github.com/Ultra-NX/UltraNX2/wiki/Home-EN"
         },
         {
           "score": 2,
-          "body": "I translated the UltraNX2 Wiki into English using an AI, but I took a quick look through the key sections and made some adjustments where I spotted things that needed fixing. https://github.com/Ultra-NX/UltraNX2/wiki/Home-EN"
+          "body": "Nope, you nedd cartridge, it emulate the game. And express is better becaouse the games are heavy ... i know it expensive, but it's tha way .. and DONT CONNECT IT TO THE INTERNET !"
         }
       ],
       "depth": "full"
@@ -390,12 +404,12 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
       "score": 2,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -463,7 +477,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq991k/nx2_amiibo_virtual_amiibo_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T15:13:41Z",
-      "score": 77,
+      "score": 81,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -494,7 +508,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:48:02Z",
-      "score": 498,
+      "score": 529,
       "comments": 31,
       "topReplies": [],
       "depth": "full"
@@ -552,7 +566,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yq4re9/switch_playtime_tracker/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T11:35:19Z",
-      "score": 7,
+      "score": 8,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -656,7 +670,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T06:51:26Z",
       "score": 13,
-      "comments": 31,
+      "comments": 32,
       "topReplies": [],
       "depth": "full"
     },
@@ -672,7 +686,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypz649/orbit_010/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:43:05Z",
-      "score": 12,
+      "score": 13,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -714,7 +728,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:07:54Z",
-      "score": 31,
+      "score": 34,
       "comments": 18,
       "topReplies": [
         {
@@ -1002,8 +1016,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 30,
-      "comments": 36,
+      "score": 31,
+      "comments": 37,
       "topReplies": [],
       "depth": "full"
     },
@@ -1050,11 +1064,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypjmqx/project_termina_for_oot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T17:10:18Z",
-      "score": 112,
-      "comments": 21,
+      "score": 113,
+      "comments": 22,
       "topReplies": [
         {
-          "score": 13,
+          "score": 15,
           "body": "For Switch 1 too? Unbelievable...!"
         },
         {
@@ -6573,7 +6587,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T16:55:28Z",
       "score": 0,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -29319,92 +29333,10 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y2oo6s",
-      "title": "I made an Orbitals Recomp",
-      "authorHash": "d4e936ebc3404af5",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2oo6s/i_made_an_orbitals_recomp/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T12:53:48Z",
-      "score": 6,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2olml",
-      "title": "Any good OOT recomp/emulator for low-end PC?",
-      "authorHash": "1f93e1d82e661ea4",
-      "externalUrl": null,
-      "body": "So I have an 1650gtx 4GB laptop with 16GB RAM and a I5-11300H. I tried to use longshot and fritchii, but I get 15 fps max. I want to know if someone with close specs to mine got at least 30fps in one of these recomp/emulators",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2olml/any_good_oot_recompemulator_for_lowend_pc/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T12:49:55Z",
-      "score": 0,
-      "comments": 21,
-      "topReplies": [
-        {
-          "score": 4,
-          "body": "Try Lichii latest build or Tasaren fork for emu, then try Rekarina for recomp,"
-        },
-        {
-          "score": 3,
-          "body": "Rekarina and Relink are most likely your best bet. Longshot loves vram and i regularly see it use 12GB and more so that’s out of the question."
-        },
-        {
-          "score": 3,
-          "body": "Im running longshot on a ci5 6th generation. 30fps on dungeons and a lot of crashes. So far im only missing the last 2 dungeons to end the game"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y2oihs",
-      "title": "mkw-recomp + RenHDrum 0.5.0 (Mario Kart World PC port with HD Rumble & DualSense HD Haptics)",
-      "authorHash": "0dd1c6c4a5fa6f72",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2oihs/mkwrecomp_renhdrum_050_mario_kart_world_pc_port/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T12:45:02Z",
-      "score": 39,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y2ogad",
-      "title": "Best way to play oot on rog ally x?",
-      "authorHash": "d2697d72e7811f0f",
-      "externalUrl": null,
-      "body": "Asking for a friend if i had the device I would have tested the recomps and the emus myself but they aren’t good with these things so I figured the best way to know is by asking you guys",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y2ogad/best_way_to_play_oot_on_rog_ally_x/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T12:41:29Z",
-      "score": 2,
-      "comments": 5,
-      "topReplies": [
-        {
-          "score": 2,
-          "body": "i use heylisten and longshot on my og legion go."
-        },
-        {
-          "score": 2,
-          "body": "Which one is the better option and how is the performance"
-        },
-        {
-          "score": 1,
-          "body": "seems heylisten has less stuters to me but longshot gets updated more frequently. i use both so my duaghter and i can have different set of saves."
-        }
-      ],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T12:35:04Z",
+    "at": "2026-12-22T13:05:27Z",
     "threads": 30,
     "observations": []
   }
