@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-23T11:35:00Z",
-  "collectedAt": "2026-12-23T11:35:00Z",
+  "updatedAt": "2026-12-23T12:05:00Z",
+  "collectedAt": "2026-12-23T12:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-23T11:35:01.919Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-23T12:05:03.290Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-23T11:35:01.919Z",
       "lastOlderAt": "2026-12-23T09:05:10.075Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-23T11:35:06.984Z",
+      "checkedAt": "2026-12-23T12:05:03.687Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-23T02:06:30.278Z",
       "lastOlderAt": "2026-12-23T02:06:30.278Z",
       "lastReconciledAt": "2026-12-23T02:06:30.278Z",
-      "posts": 799
+      "posts": 797
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-23T11:35:08.135Z",
+      "checkedAt": "2026-12-23T12:05:04.605Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-23T02:07:43.267Z",
       "lastOlderAt": "2026-12-23T02:07:43.267Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-23T11:41:50Z",
+    "from": "2026-11-23T12:14:18Z",
     "to": "2026-12-23T08:04:09Z",
-    "posts": 1771
+    "posts": 1769
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1771,
+    "posts": 1769,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -851,7 +851,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -28229,34 +28229,6 @@
       "createdAt": "2026-11-23T12:14:18Z",
       "score": 5,
       "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3gf3c",
-      "title": "Personal best recomps?",
-      "authorHash": "1eacc257c231ff0d",
-      "externalUrl": null,
-      "body": "Since there's a lot of forks and whatever, I'd like to know about which ones work best for you. I've tried emulating through Lichii, then tried Hookshot, Nx2navi -> Triforce, and finally Rekarina in that order, with the last one being by far the best in terms of performance. For some reason I get like 80+ stable frames with FG on the market and almost no stutters throughout the entire game, whereas the other ones barely reached 60 on market with FG on and had a LOT of stutters, even in zones I had already visited. Also, might just be me but I think Rekarina makes the game look a bit \"brighter\" than the others? My specs: Ryzen 5500, RTX 4060, 16 RAM.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3gf3c/personal_best_recomps/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T11:56:24Z",
-      "score": 0,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3g685",
-      "title": "Best Switch 2 emulator to play oot remake for Oppo K13 Turbo Pro",
-      "authorHash": "cae47a5bf143de26",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3g685/best_switch_2_emulator_to_play_oot_remake_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T11:41:50Z",
-      "score": 0,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }
