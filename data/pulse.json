@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-23T02:44:01Z",
+  "updatedAt": "2026-12-23T03:14:13Z",
   "sourceTimes": {
-    "community": "2026-12-23T02:35:05Z",
-    "gbatemp": "2026-12-22T16:43:37Z",
-    "discords": "2026-12-23T02:43:53Z"
+    "community": "2026-12-23T03:05:06Z",
+    "gbatemp": "2026-12-23T03:13:33Z",
+    "discords": "2026-12-23T03:14:03Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-23T02:50:52Z",
+    "from": "2026-11-23T03:28:39Z",
     "to": "2026-12-22T23:57:20Z"
   },
   "stats": {
-    "posts": 1801,
+    "posts": 1795,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 336900,
-    "online": 70655
+    "members": 336895,
+    "online": 70049
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 210,
-    "score": 24560,
-    "weightedScore": 12280,
+    "mentions": 208,
+    "score": 24378,
+    "weightedScore": 12189,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 210,
-      "score": 24560,
-      "comments": 6803,
-      "firstSeen": "2026-11-23T02:50:54Z",
+      "mentions": 208,
+      "score": 24378,
+      "comments": 6782,
+      "firstSeen": "2026-11-23T03:39:32Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -778,9 +778,9 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 125,
-      "works": 34,
-      "issues": 21,
+      "mentions": 124,
+      "works": 33,
+      "issues": 20,
       "asks": 84,
       "samples": [
         {
@@ -791,15 +791,6 @@
           "score": 204,
           "verdict": "works",
           "quote": "This might be repetitive because some of you guys are seeing people complain that there’s malware on this recomp and others claiming there isn’t. I’m here to tell you that there 100% is. I downloaded Triforce to play ocarina of Time, and th"
-        },
-        {
-          "id": "1y3775g",
-          "title": "Thank you to the Longshot team!",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3775g/thank_you_to_the_longshot_team/",
-          "createdAt": "2026-11-23T02:50:54Z",
-          "score": 158,
-          "verdict": "mixed",
-          "quote": "Just finished OOT remake on the longshot recomp. Thanks to their work i was able to enjoy the game at 120fps on 4k usIng DLSS! I ran into virtually no issues, glitches and very little dips in fps or stuttering. I am lucky to have a prett"
         },
         {
           "id": "1yfba1v",
@@ -818,6 +809,15 @@
           "score": 79,
           "verdict": "works",
           "quote": "Quick performance tip for anyone playing Zelda Ocarina of Time (Longshot builds) on handhelds, especially tested on my setup, ROG Ally X. I’ve been testing this a lot on my Ally X (Z1 Extreme) and the difference is pretty consistent. If I s"
+        },
+        {
+          "id": "1y67hgh",
+          "title": "RenHDrum 0.6.0 is out: Contextual DualSense adaptive triggers for Longshot (Zelda OoT) + experimental Switch 2 Pro HD rumble",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y67hgh/renhdrum_060_is_out_contextual_dualsense_adaptive/",
+          "createdAt": "2026-11-26T17:57:15Z",
+          "score": 71,
+          "verdict": "works",
+          "quote": "i love these type of details, good work! Not yet, I've only sent it to Hckrman101 to take a look. He'll decide which ones to integrate. Tks Bro"
         }
       ]
     },
@@ -1057,6 +1057,53 @@
       ]
     },
     {
+      "slug": "mario-kart-world",
+      "name": "Mario Kart World",
+      "signal": "mixed",
+      "mentions": 15,
+      "works": 3,
+      "issues": 3,
+      "asks": 11,
+      "samples": [
+        {
+          "id": "1ygmzyh",
+          "title": "MKW local multiplayer lichi",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygmzyh/mkw_local_multiplayer_lichi/",
+          "createdAt": "2026-12-09T10:33:19Z",
+          "score": 5,
+          "verdict": "mixed",
+          "quote": "Seems wild to not use that recomp. This runs perfect in the recomp.... Had massive texture problems with the recomp, but lichii runs fine for me."
+        },
+        {
+          "id": "1ybmzqd",
+          "title": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmzqd/mkwrecomp_nonstop_stuttering_during_races_on/",
+          "createdAt": "2026-12-03T06:32:32Z",
+          "score": 2,
+          "verdict": "issues",
+          "quote": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)"
+        },
+        {
+          "id": "1yf6qe9",
+          "title": "MKW Running at 20 FPS on RX5700XT 16GB Ram",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yf6qe9/mkw_running_at_20_fps_on_rx5700xt_16gb_ram/",
+          "createdAt": "2026-12-07T15:57:53Z",
+          "score": 1,
+          "verdict": "mixed",
+          "quote": "MKW Running at 20 FPS on RX5700XT 16GB Ram"
+        },
+        {
+          "id": "1y8a62j",
+          "title": "I got it while I could!",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8a62j/i_got_it_while_i_could/",
+          "createdAt": "2026-11-29T08:56:09Z",
+          "score": 1,
+          "verdict": "works",
+          "quote": "Since Hookshot is gone and NotRexed website is down. I'm glad I grabbed ''Blueshell''. It's a recomp of Mario Kart World from Switch 2. He didn't update much but it does run. Anyone else have it?"
+        }
+      ]
+    },
+    {
       "slug": "civilization-vii",
       "name": "Sid Meier's Civilization VII",
       "signal": "works",
@@ -1100,53 +1147,6 @@
           "score": 4,
           "verdict": "asked",
           "quote": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to"
-        }
-      ]
-    },
-    {
-      "slug": "mario-kart-world",
-      "name": "Mario Kart World",
-      "signal": "mixed",
-      "mentions": 15,
-      "works": 2,
-      "issues": 3,
-      "asks": 11,
-      "samples": [
-        {
-          "id": "1ygmzyh",
-          "title": "MKW local multiplayer lichi",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygmzyh/mkw_local_multiplayer_lichi/",
-          "createdAt": "2026-12-09T10:33:19Z",
-          "score": 5,
-          "verdict": "issues",
-          "quote": "I tried to play multiplayer local but inmediatly the game turn into a black screen anyone happen too? how do i fix? im using lichii build 596"
-        },
-        {
-          "id": "1ybmzqd",
-          "title": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmzqd/mkwrecomp_nonstop_stuttering_during_races_on/",
-          "createdAt": "2026-12-03T06:32:32Z",
-          "score": 2,
-          "verdict": "issues",
-          "quote": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)"
-        },
-        {
-          "id": "1yf6qe9",
-          "title": "MKW Running at 20 FPS on RX5700XT 16GB Ram",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yf6qe9/mkw_running_at_20_fps_on_rx5700xt_16gb_ram/",
-          "createdAt": "2026-12-07T15:57:53Z",
-          "score": 1,
-          "verdict": "mixed",
-          "quote": "MKW Running at 20 FPS on RX5700XT 16GB Ram"
-        },
-        {
-          "id": "1y8a62j",
-          "title": "I got it while I could!",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8a62j/i_got_it_while_i_could/",
-          "createdAt": "2026-11-29T08:56:09Z",
-          "score": 1,
-          "verdict": "works",
-          "quote": "Since Hookshot is gone and NotRexed website is down. I'm glad I grabbed ''Blueshell''. It's a recomp of Mario Kart World from Switch 2. He didn't update much but it does run. Anyone else have it?"
         }
       ]
     },
@@ -1738,6 +1738,20 @@
   ],
   "threads": [
     {
+      "title": "Switch 2 jailbreak",
+      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
+      "replies": 0,
+      "lastPostAt": "2026-12-22T23:00:56Z",
+      "relevant": true
+    },
+    {
+      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
+      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
+      "replies": 0,
+      "lastPostAt": "2026-12-22T17:34:52Z",
+      "relevant": true
+    },
+    {
       "title": "A new contender for hacking the switch 2! BedROP!",
       "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
       "replies": 0,
@@ -1764,45 +1778,31 @@
       "replies": 0,
       "lastPostAt": "2026-12-22T12:32:16Z",
       "relevant": false
-    },
-    {
-      "title": "How to pass through the Mirage Desert from Gerudo Fortress to the Evil Desert Colossus in OOT remake",
-      "url": "https://gbatemp.net/threads/how-to-pass-through-the-mirage-desert-from-gerudo-fortress-to-the-evil-desert-colossus-in-oot-remake.687816/",
-      "replies": 0,
-      "lastPostAt": "2026-12-22T07:34:44Z",
-      "relevant": false
-    },
-    {
-      "title": "Hack now, hack later, or make a kid super happy for Christmas",
-      "url": "https://gbatemp.net/threads/hack-now-hack-later-or-make-a-kid-super-happy-for-christmas.687819/",
-      "replies": 0,
-      "lastPostAt": "2026-12-22T06:24:26Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-23T02:43:53Z",
+    "updatedAt": "2026-12-23T03:14:03Z",
     "servers": 6,
-    "members": 336900,
-    "online": 70655,
+    "members": 336895,
+    "online": 70049,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276841,
-        "online": 57706,
-        "change7d": 0.0009870990136241359
+        "members": 276839,
+        "online": 57266,
+        "change7d": 0.0009798675190188309
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19431,
-        "online": 4561,
-        "change7d": 0.0033563978105958896
+        "members": 19430,
+        "online": 4454,
+        "change7d": 0.0033047609212021067
       },
       {
         "name": "ReSwitched",
@@ -1810,7 +1810,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15730,
-        "online": 4199,
+        "online": 4166,
         "change7d": 0.0009545020680878142
       },
       {
@@ -1818,9 +1818,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13446,
-        "online": 2266,
-        "change7d": 0.005609154139555755
+        "members": 13444,
+        "online": 2242,
+        "change7d": 0.0054595766958342685
       },
       {
         "name": "SwitchModders",
@@ -1828,7 +1828,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5912,
-        "online": 1006,
+        "online": 1002,
         "change7d": 0.0022037633497202914
       },
       {
@@ -1837,7 +1837,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5540,
-        "online": 917,
+        "online": 919,
         "change7d": 0.009291309892512298
       }
     ],
