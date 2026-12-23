@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:43:46Z",
+  "updatedAt": "2026-12-23T14:43:25Z",
   "collectedAt": "2026-12-23T13:05:04Z",
   "subreddits": [
     {
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 863
+      "posts": 862
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 792
+      "posts": 791
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-23T14:18:27Z",
+    "from": "2026-11-23T14:44:56Z",
     "to": "2026-12-23T12:47:54Z",
-    "posts": 1764
+    "posts": 1762
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1764,
+    "posts": 1762,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -28110,34 +28110,6 @@
       "createdAt": "2026-11-23T14:44:56Z",
       "score": 0,
       "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3jnxs",
-      "title": "More then half way through an OOTR randomizer I'v been making.",
-      "authorHash": "0a4503ed41a900a0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3jnxs/more_then_half_way_through_an_ootr_randomizer_iv/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T14:28:23Z",
-      "score": 30,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3jf2j",
-      "title": "Why does kaiHen not disable NAND access to avoid/minimize bricks?",
-      "authorHash": "92b721cc7a60dd55",
-      "externalUrl": null,
-      "body": "Hi all, and thanks to the kaiHEN / OunceBrew team for the work on this. I'm starting to write my own homebrew with ounce-devkit (an emulator port). Before I run anything on a real console, I'm trying to understand the safety model. The kaiHEN README says homebrew is given full access to the system, including the system NAND, and that a malicious homebrew could brick the console. I had a look through hen/, common/ and ro/ and didn't find any filtering on what the file service handle can reach. GetFilesystemRoot appears to hand out a clone of the FS proxy root as is. That is a quick read on my part, so please correct me if I missed something. A few questions: Is full NAND access a deliberate design choice, for example because tools like NAND backup/restore or save managers need it, or is it just a limitation at this stage? Is there any plan for a restricted mode, such as an allowlist or a filtering FS proxy similar to the SM proxy that already exists, so ordinary homebrew can be limited to sdmc:/? Until then, what do you recommend for developers who want to test their own builds safely? Is there a recommended way to back up the NAND before testing? I understand this is early and that",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y3jf2j/why_does_kaihen_not_disable_nand_access_to/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-23T14:18:27Z",
-      "score": 28,
-      "comments": 24,
       "topReplies": [],
       "depth": "full"
     }
