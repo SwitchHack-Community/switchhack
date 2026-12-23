@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:43:26Z",
+  "updatedAt": "2026-12-23T20:13:24Z",
   "collectedAt": "2026-12-23T13:05:04Z",
   "subreddits": [
     {
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 856
+      "posts": 855
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 775
+      "posts": 770
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-23T19:48:44Z",
+    "from": "2026-11-23T20:25:15Z",
     "to": "2026-12-23T12:47:54Z",
-    "posts": 1740
+    "posts": 1734
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1740,
+    "posts": 1734,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -27712,90 +27712,6 @@
       "createdAt": "2026-11-23T20:25:15Z",
       "score": 0,
       "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3slg9",
-      "title": "Best way to play OoT on a Linux ?",
-      "authorHash": "34283bf7df6531f1",
-      "externalUrl": null,
-      "body": "I have a mini PC with better than steam deck specs but running Bazzite (Steam OS alternative). I have been running DK Bananza (on Eglantine) really well and planning to run OoT remake next. I tried to run OoT on Eglantine & Lichii but no help. I was waiting for the most efficient version to come out. Any tips? I don't personally care for crazy maxed out 60fps settings but enough that I can get little to no stutters and audio sync issues aren't too crazy. Edit: latest version of Longshot Nightly works nicely for anyone looking!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3slg9/best_way_to_play_oot_on_a_linux/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T20:04:15Z",
-      "score": 1,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3skw4",
-      "title": "Is TriforceSetup.exe accessing Windows IdentityCRL registry values normal, or is this suspicious?",
-      "authorHash": "43107e543788b855",
-      "externalUrl": null,
-      "body": "Hi everyone, I recently downloaded and ran TriforceSetup.exe from the official Triforce website on Windows 11 Pro. I submitted the installer to Hybrid Analysis, which gave it an 85/100 malicious score. One of its findings was: “Tries to steal Mail credentials from registry” (relevance 3/10). Hybrid Analysis report: https://www.hybrid-analysis.com/sample/64b17a8f77e7dfdf3e9540d5e9fda9e645ee9a531f29848ec53fb2361e5616f8 The report shows msedgewebview2.exe accessing Windows registry values under: HKCU\\SOFTWARE\\MICROSOFT\\IDENTITYCRL\\IMMERSIVE\\PRODUCTION\\TOKEN Including: DEVICETICKET DEVICEID APPLICATIONFLAGS It also recorded writes to some of these values. A few details: The installer was unsigned. Triforce ran using WebView2. VirusTotal reported 0 detections. ESET and Malwarebytes full scans after deleting the installer and all game files reported 0 threats. Hybrid Analysis showed 0/28 antivirus detections. My questions: Is accessing or writing to Windows IdentityCRL and DEVICETICKET normal behaviour for a WebView2 application? Does this behaviour actually indicate credential theft, or could it be Windows identity integration? Does the report provide evidence that the device ticket or",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3skw4/is_triforcesetupexe_accessing_windows_identitycrl/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T20:03:39Z",
-      "score": 1,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3skqx",
-      "title": "please help",
-      "authorHash": "81f5a869a6cc89a9",
-      "externalUrl": null,
-      "body": "can someone please tell me where i can get the rom for the oot remake or maybe even send it to me. please dm if u can help.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3skqx/please_help/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T20:03:29Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3sjnp",
-      "title": "new news(?) regarding firmware update to 23.0.1 via day 1 update cards",
-      "authorHash": "5dabb959299168c3",
-      "externalUrl": null,
-      "body": "as per https://www.reddit.com/r/switch2hacks/s/6muxx2rWNW it appears that any game requiring a day 1 update (so first revisions of the game) before use will let you version match with a second system even if you are of a higher firmware than the minimum required firmware of it (totk first version is a 19.x game and they updated from 22.1.0) so version matching is not only tied to firmware updates and game updates but also required updates so it seems that it will use the blacklist to determine if the firmware needs to be sent over as well is there any list of cart revisions that require a day 1 update to use? this would be helpful to many people also would like to have more confirmations of this info as well so anyone thats tried it let me know",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y3sjnp/new_news_regarding_firmware_update_to_2301_via/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-23T20:02:23Z",
-      "score": 18,
-      "comments": 25,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3sdzy",
-      "title": "Decided to give Hookshot a try (Ryzen 7 5800X3D, 3060Ti, 64GB RAM) (No DLSS or FSR, 1440p with full render resolution and 50% sharpness, ×1 anisotropic, Game's Shadow resolution, normal base quality, and Full texture detail)",
-      "authorHash": "74fe461ff0b2998e",
-      "externalUrl": null,
-      "body": "So far, Castletown and a handful of sequences in Hyrule Field caused the framerate to drop with the sequences in Hyrule Field being the worst culprit with framerate dipping into low-mid 40s while Castletown mostly hovered around 52-60fps. While it's not perfect by any means, it is MORE than playable.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3sdzy/decided_to_give_hookshot_a_try_ryzen_7_5800x3d/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T19:57:11Z",
-      "score": 8,
-      "comments": 16,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3s5xr",
-      "title": "Which Little Green Guy will be best for me?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "Hey guys! been messing around with Triforce, Longshot, Relink, and Fritchii since they all pretty much came out, havent tried HeyListen or Rekarina yet, just seeing which recomp will be the best performance while also balancing quality decently. My specs are - i7-10700k (OC'd to 5.0ghz) 3060 12gb and 32gb RAM DDR4-3200Mhz.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3s5xr/which_little_green_guy_will_be_best_for_me/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T19:48:44Z",
-      "score": 0,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }
