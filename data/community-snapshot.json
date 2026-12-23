@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T13:13:33Z",
+  "updatedAt": "2026-12-23T13:43:46Z",
   "collectedAt": "2026-12-23T13:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 863
     },
@@ -14,7 +14,7 @@
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 792
     },
@@ -22,12 +22,12 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 109
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
     "from": "2026-11-23T14:18:27Z",
     "to": "2026-12-23T12:47:54Z",
