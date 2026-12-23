@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-23T00:35:04Z",
-  "collectedAt": "2026-12-23T00:35:04Z",
+  "updatedAt": "2026-12-23T01:05:01Z",
+  "collectedAt": "2026-12-23T01:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-23T00:35:10.984Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-23T01:05:09.108Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-23T00:35:10.984Z",
       "lastOlderAt": "2026-12-22T22:35:10.197Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
-      "posts": 868
+      "posts": 867
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-23T00:35:16.556Z",
+      "checkedAt": "2026-12-23T01:05:10.385Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-23T00:35:17.446Z",
+      "checkedAt": "2026-12-23T01:05:11.283Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T11:05:08.874Z",
       "lastOlderAt": "2026-12-22T08:35:13.580Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-23T00:46:34Z",
+    "from": "2026-11-23T01:24:15Z",
     "to": "2026-12-22T23:57:20Z",
-    "posts": 1809
+    "posts": 1808
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1809,
+    "posts": 1808,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -98,7 +98,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrej0n/minecraft_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T23:32:01Z",
-      "score": 7,
+      "score": 8,
       "comments": 6,
       "topReplies": [
         {
@@ -126,7 +126,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T22:45:22Z",
       "score": 0,
-      "comments": 13,
+      "comments": 16,
       "topReplies": [
         {
           "score": 2,
@@ -717,7 +717,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -1027,7 +1027,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 42,
+      "score": 43,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -28631,24 +28631,10 @@
       "comments": 7,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y34qp1",
-      "title": "Good question",
-      "authorHash": "e4fe88a19ec8aea0",
-      "externalUrl": null,
-      "body": "So I'm still on 2.30.1 without updating to the latest firmware with Seedsow Is Possible for me to Jailbreak my Switch 2 without a modded Switch 1 and without an Ethernet Cable? The reason I'm questioning this is because I wanna Put Kaihen on it but I don't have an Ethernet Cable and unfortunately have a Mariko switch while that was repairing 4 years ago",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y34qp1/good_question/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-23T00:46:34Z",
-      "score": 0,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-23T00:35:30Z",
+    "at": "2026-12-23T01:05:14Z",
     "threads": 30,
     "observations": []
   }
