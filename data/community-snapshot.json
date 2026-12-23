@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:43:20Z",
-  "collectedAt": "2026-12-22T23:35:04Z",
+  "updatedAt": "2026-12-23T00:13:24Z",
+  "collectedAt": "2026-12-23T00:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 834
+      "posts": 832
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,46 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 113
+      "posts": 112
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-22T23:57:06Z",
-    "to": "2026-12-22T23:32:01Z",
-    "posts": 1818
+    "from": "2026-11-23T00:17:12Z",
+    "to": "2026-12-22T23:57:20Z",
+    "posts": 1815
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1818,
+    "posts": 1815,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yrf1ow",
+      "title": "Need help with seedsow Lua editor",
+      "authorHash": "f1584b3a8b92c797",
+      "externalUrl": null,
+      "body": "Hello guys, I need some help installing the Artemis launcher inside the Lua editor of seedsow demo. I'm in 23.0.1 and used an switch1 with plume USB to copy the script down to the Lua editor. I used the slot 9 - I dunno why i pick that one - and have been having trouble to run buffer",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yrf1ow/need_help_with_seedsow_lua_editor/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T23:57:20Z",
+      "score": 1,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Is there an error?"
+        },
+        {
+          "score": 1,
+          "body": "Yes. Please look at the second image. It says the following"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yrej0n",
       "title": "Minecraft Bedrop",
@@ -50,7 +73,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrej0n/minecraft_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T23:32:01Z",
-      "score": 2,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -65,7 +88,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T22:45:22Z",
       "score": 0,
-      "comments": 6,
+      "comments": 11,
       "topReplies": [
         {
           "score": 2,
@@ -76,8 +99,8 @@
           "body": "Is there an easy to follow tutorial on how to do this? I am trying to do it right now, but I m worried that I may mess it up."
         },
         {
-          "score": 1,
-          "body": "Sorry for another question, but this seems to answer something I’ve been wondering: In order to backup another physical cartridge, you’d have to be able to remove the Civ7 cartridge first. This is possible now? I wasn’t sure if doing this would affect the jailbreak."
+          "score": 2,
+          "body": "Civ 7 gets you into KaiHEN and into Switch 1 version of hbmenu. Once you're in KaiHEN you do not need to keep the civ 7 cartridge in the slot. I reccomend grabbing a Switch 2 Physical (mario kart world, dk bonanza, star fox, zelda, etc) and then you hold down the R button to launch hbmenu from that title. Thats now hbmenu in switch 2 mode. From there use Kaidump to dump the switch 2 game to a NUP, Use seedswap to install that NUP to the home screen. Now you can remove the switch 2 cartridge and "
         }
       ],
       "depth": "full"
@@ -28672,68 +28695,6 @@
       "createdAt": "2026-11-23T00:17:12Z",
       "score": 17,
       "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y341kv",
-      "title": "I did it ! and how I did it",
-      "authorHash": "bf07f1c9d7c95ab2",
-      "sourceLinks": [
-        "https://github.com/jackspence7/CivSwitch-SerialBridge",
-        "https://github.com/Gezine/CivSwitch",
-        "https://github.com/ouncebrew/kaihen",
-        "https://github.com/s8n/CivSwitchFS-kaiHEN"
-      ],
-      "externalUrl": null,
-      "body": "Hey fam! Here's how I installed kaiHEN on Switch 2 I’m close to a noob, so I wrote this with all the questions I had along the way. It wasn’t hard, but it needed some patience. There are probably faster ways, but this is the all in one tutorial I wish I had before starting. My setup MacSwitch on firmware 23.0.1microSD activated (Support → “③ B”)Physical Civilization VII v1.0.0 cartridgePico (to inject the first CivSwitch payload)ESP32 (to create an offline network) 1. Create an offline network with an ESP32 Repo: jackspence7/CivSwitch-SerialBridge This is very important. The ESP32 creates a Wi-Fi network called Switch2Bridge that tricks the Switch into thinking it has internet (Civ 7 needs a connection to create a game for the exploit). Tip: In my case, connecting the Mac to the same Wi-Fi network (Switch2Bridge) worked better than pure USB serial to later inject payloads. 2. Install the base loader (CivSwitch) Repo: Gezine/CivSwitch I compiled the Pico UF2 and injected the payload via the multiplayer chat in Civ 7.Once I had the “Awaiting payload” screen, I used the ESP32 network to install persistence from the Mac (connecting the mac to Switch2Bridge) 3. Prepare the microSD card",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y341kv/i_did_it_and_how_i_did_it/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-23T00:12:20Z",
-      "score": 55,
-      "comments": 22,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y33xa9",
-      "title": "Rx 7600,Ryzen 5 5500 no hookshot",
-      "authorHash": "3fdea29beb49f5f2",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y33xa9/rx_7600ryzen_5_5500_no_hookshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T00:06:32Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y33ubq",
-      "title": "[Release] Greeny – an achievement system for Switch: pop-ups, bronze/silver/gold medals, Tesla overlay and online rankings",
-      "authorHash": "57d84bfe899e6c07",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y33ubq/release_greeny_an_achievement_system_for_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-23T00:02:55Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y33obg",
-      "title": "DLC…",
-      "authorHash": "69888edb7c33ccf7",
-      "externalUrl": null,
-      "body": "New to Emulation and pirating ROMS. My first game I’m playing is Pokémon Pokopia via Lichii and I’m hooked. I’m even playing with switch joy cons. My question is though, the game has DLCS. How does one go about using them? For example if I can find the DLC for this game, would that be a separate ROM and I’d have to move my save file or can I load a DLC in with the existing game ROM?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y33obg/dlc/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T23:57:06Z",
-      "score": 0,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
