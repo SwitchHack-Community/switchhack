@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:35:04Z",
-  "collectedAt": "2026-12-22T23:35:04Z",
+  "updatedAt": "2026-12-23T00:05:00Z",
+  "collectedAt": "2026-12-23T00:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T23:35:12.310Z",
+      "checkedAt": "2026-12-23T00:05:08.654Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-22T22:35:10.197Z",
       "lastOlderAt": "2026-12-22T22:35:10.197Z",
       "lastReconciledAt": "2026-12-22T02:05:09.984Z",
-      "posts": 871
+      "posts": 872
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T23:35:12.720Z",
+      "checkedAt": "2026-12-23T00:05:09.301Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T02:06:31.222Z",
       "lastOlderAt": "2026-12-22T02:06:31.222Z",
       "lastReconciledAt": "2026-12-22T02:06:31.222Z",
-      "posts": 835
+      "posts": 833
     },
     {
       "name": "SwitchHacks",
@@ -40,28 +40,51 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-22T23:35:14.119Z",
+      "checkedAt": "2026-12-23T00:05:11.726Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-22T11:05:08.874Z",
       "lastOlderAt": "2026-12-22T08:35:13.580Z",
       "lastReconciledAt": "2026-12-22T02:07:50.950Z",
-      "posts": 113
+      "posts": 112
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-22T23:37:58Z",
-    "to": "2026-12-22T23:32:01Z",
-    "posts": 1819
+    "from": "2026-11-23T00:06:32Z",
+    "to": "2026-12-22T23:57:20Z",
+    "posts": 1817
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1819,
+    "posts": 1817,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yrf1ow",
+      "title": "Need help with seedsow Lua editor",
+      "authorHash": "f1584b3a8b92c797",
+      "externalUrl": null,
+      "body": "Hello guys, I need some help installing the Artemis launcher inside the Lua editor of seedsow demo. I'm in 23.0.1 and used an switch1 with plume USB to copy the script down to the Lua editor. I used the slot 9 - I dunno why i pick that one - and have been having trouble to run buffer",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yrf1ow/need_help_with_seedsow_lua_editor/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-22T23:57:20Z",
+      "score": 1,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Is there an error?"
+        },
+        {
+          "score": 1,
+          "body": "Yes. Please look at the second image. It says the following"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yrej0n",
       "title": "Minecraft Bedrop",
@@ -71,7 +94,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrej0n/minecraft_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T23:32:01Z",
-      "score": 2,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -86,7 +109,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T22:45:22Z",
       "score": 0,
-      "comments": 6,
+      "comments": 11,
       "topReplies": [
         {
           "score": 2,
@@ -97,8 +120,8 @@
           "body": "Is there an easy to follow tutorial on how to do this? I am trying to do it right now, but I m worried that I may mess it up."
         },
         {
-          "score": 1,
-          "body": "Sorry for another question, but this seems to answer something I’ve been wondering: In order to backup another physical cartridge, you’d have to be able to remove the Civ7 cartridge first. This is possible now? I wasn’t sure if doing this would affect the jailbreak."
+          "score": 2,
+          "body": "Civ 7 gets you into KaiHEN and into Switch 1 version of hbmenu. Once you're in KaiHEN you do not need to keep the civ 7 cartridge in the slot. I reccomend grabbing a Switch 2 Physical (mario kart world, dk bonanza, star fox, zelda, etc) and then you hold down the R button to launch hbmenu from that title. Thats now hbmenu in switch 2 mode. From there use Kaidump to dump the switch 2 game to a NUP, Use seedswap to install that NUP to the home screen. Now you can remove the switch 2 cartridge and "
         }
       ],
       "depth": "full"
@@ -28729,56 +28752,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y33ubq",
-      "title": "[Release] Greeny – an achievement system for Switch: pop-ups, bronze/silver/gold medals, Tesla overlay and online rankings",
-      "authorHash": "57d84bfe899e6c07",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y33ubq/release_greeny_an_achievement_system_for_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-23T00:02:55Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y33obg",
-      "title": "DLC…",
-      "authorHash": "69888edb7c33ccf7",
-      "externalUrl": null,
-      "body": "New to Emulation and pirating ROMS. My first game I’m playing is Pokémon Pokopia via Lichii and I’m hooked. I’m even playing with switch joy cons. My question is though, the game has DLCS. How does one go about using them? For example if I can find the DLC for this game, would that be a separate ROM and I’d have to move my save file or can I load a DLC in with the existing game ROM?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y33obg/dlc/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T23:57:06Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y33a7x",
-      "title": "Ocarina Journal: a free, read-only Zelda Notes-style companion for the Ocarina of Time PC recompilation (Longshot), now on Windows and Linux. Work in progress, help welcome",
-      "authorHash": "2f933488a85f3c0b",
-      "sourceLinks": [
-        "https://github.com/Recomper/Longshot",
-        "https://github.com/KeyErrorFinn/ocarina-journal"
-      ],
-      "externalUrl": null,
-      "body": "Hi everyone, I've been building Ocarina Journal, an unofficial companion app for the native PC recompilation of Ocarina of Time (Longshot). It's a fan-made take on the idea behind Nintendo's Zelda Notes: a pocket journal showing what you've found, what you've missed, and how your day of play went. It runs on your own PC, from your own saves and your own game files. Just released: v1.1.0 adds a Linux version (.deb, .rpm and AppImage) next to the Windows installer. Linux is an early release: I installed and started it on clean Ubuntu and Fedora machines, but it hasn't been run against a live Linux Longshot game yet, so Linux testers would be especially welcome. What it does right now Map: the world map and every area, with chests, Gold Skulltulas and hearts, what's found and what's missing, and Link's position live while you play. Rumor Hunt: go and find places from the game's maps, with points and rewards. Hall of Foes, My Journey (medals), Slot Compare, Today's Journal and History, Tapestry and a Quiz. Ocarina: play the game's own ocarina sounds and songs with a controller-style button layout, record your own songs, and share them as QR cards. How it behaves Read-only: it never cha",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y33a7x/ocarina_journal_a_free_readonly_zelda_notesstyle/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-22T23:37:58Z",
-      "score": 9,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-22T23:35:21Z",
+    "at": "2026-12-23T00:05:16Z",
     "threads": 30,
     "observations": []
   }
