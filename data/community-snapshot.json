@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T04:13:20Z",
-  "collectedAt": "2026-12-23T04:05:05Z",
+  "updatedAt": "2026-12-23T04:43:40Z",
+  "collectedAt": "2026-12-23T04:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 864
+      "posts": 865
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 819
+      "posts": 818
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-23T04:25:30Z",
-    "to": "2026-12-23T03:47:11Z",
+    "from": "2026-11-23T05:11:59Z",
+    "to": "2026-12-23T04:14:17Z",
     "posts": 1793
   },
   "windowDays": 30,
@@ -42,6 +42,25 @@
   },
   "posts": [
     {
+      "id": "1yrk42k",
+      "title": "Success! MIG Civ VII → bedROP injection (no friend needed) → kaiHEN/hbmenu",
+      "authorHash": "d30bfda7ef1cfefe",
+      "sourceLinks": [
+        "https://gitlab.com/alez36-docs/sw2-bedrop-guide",
+        "https://github.com/dougchansan/ns2-savekit",
+        "https://github.com/MacleodTW/MCSwitchFS-kaiHEN"
+      ],
+      "externalUrl": null,
+      "body": "After several days of bashing my head against the wall with CIV Autoloader and MIG Switch Civ VII posts and repos, I’ve now got the full chain working on my Switch 2, firmware 23.0.1. I’m sharing what actually helped rather than a universal guide, because the FS stages are very sensitive to timing, session state, and payloads. **Note that I used a MIG Switch with Civ VII and then an original Minecraft cart for bedROP once the exploit world was injected. I would not suggest attempting this without some sort of good AI doing most of the work. I used Kimi K3.1 Pro Abliterated through Nano-GPT as ChatGPT and Gemini both refused to help with this. The same AI wrote most of the summary below as it knows it much better than me** 1. Civilization VII on MIG Switch → privileged FS I used kingjulien’s cv7sw2-migswitch, not the standard Civ Switch chain. Everything was locally networked over LAN cable to a windows PC and isolated. I used LDN-NX loader-only on the modified Switch 1, hosted the Civ lobby on Switch 2, sent its temporary JS loader once. This reaches the stock Awaiting payload behavior needed by the MIG chain without modifying Civ savedata again. The MIG acquisitions were not perfe",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yrk42k/success_mig_civ_vii_bedrop_injection_no_friend/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-23T04:14:17Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yrjm5a",
       "title": "Smile Basic 4, 23.0.1, JB Switch 1, what is the safest way I can JB?",
       "authorHash": "19a8e0dbd6d46acd",
@@ -51,7 +70,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T03:47:11Z",
       "score": 3,
-      "comments": 7,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -28499,20 +28518,6 @@
       "createdAt": "2026-11-23T05:11:59Z",
       "score": 232,
       "comments": 21,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y38zc4",
-      "title": "(Update) Performance with Eden Nightly on Ally X (SteamOS)",
-      "authorHash": "d918a6f9cf9923cb",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y38zc4/update_performance_with_eden_nightly_on_ally_x/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T04:25:30Z",
-      "score": 0,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }
