@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T03:05:06Z",
-  "collectedAt": "2026-12-23T03:05:06Z",
+  "updatedAt": "2026-12-23T03:35:02Z",
+  "collectedAt": "2026-12-23T03:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-23T03:05:09.074Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-23T03:35:05.557Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-23T02:05:09.573Z",
       "lastOlderAt": "2026-12-23T02:05:09.573Z",
       "lastReconciledAt": "2026-12-23T02:05:09.573Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-23T03:05:09.473Z",
+      "checkedAt": "2026-12-23T03:35:06.199Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-23T02:06:30.278Z",
       "lastOlderAt": "2026-12-23T02:06:30.278Z",
       "lastReconciledAt": "2026-12-23T02:06:30.278Z",
-      "posts": 822
+      "posts": 820
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-23T03:05:10.936Z",
+      "checkedAt": "2026-12-23T03:35:07.098Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-23T02:07:43.267Z",
       "lastOlderAt": "2026-12-23T02:07:43.267Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-23T03:07:23Z",
-    "to": "2026-12-22T23:57:20Z",
-    "posts": 1797
+    "from": "2026-11-23T03:39:32Z",
+    "to": "2026-12-23T03:26:40Z",
+    "posts": 1795
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1797,
+    "posts": 1795,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yrj8eh",
+      "title": "MKW revision question",
+      "authorHash": "fa622a9e97b73eac",
+      "externalUrl": null,
+      "body": "I have a mkw with revision 0059D on the back. Is it safe to use as a donor? I didn’t want to risk throwing it in if they have added an update or blacklist n such. Anyone else have this revision of the cartridge?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yrj8eh/mkw_revision_question/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-23T03:26:40Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yrf1ow",
       "title": "Need help with seedsow Lua editor",
@@ -1027,7 +1041,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 46,
+      "score": 49,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -19568,7 +19582,20 @@
       "createdAt": "2026-11-29T15:23:22Z",
       "score": 0,
       "comments": 18,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "It is literally 1 Google search away. You cannot not find the game if you start looking. Don't be lazy."
+        },
+        {
+          "score": 4,
+          "body": "I wouldn't even bother trying tbh."
+        },
+        {
+          "score": 3,
+          "body": "No gpu?? U probably don't even have 3 GB of ram. Your not running anything natively on that but your web browser. Maybe you could have some frun with cmc+ or something."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -21969,7 +21996,20 @@
       "createdAt": "2026-11-27T17:21:21Z",
       "score": 0,
       "comments": 23,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 9,
+          "body": "yeah.. thanks but no thanks."
+        },
+        {
+          "score": 6,
+          "body": "Sure….seems safe."
+        },
+        {
+          "score": 5,
+          "body": "Yeah why get your games from a reputable source when you could download it from a random gofile url!"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -25001,7 +25041,7 @@
           "body": "Incorrect. It can be dumped. Pre-reqs:Switch A: Spare Switch 2 on 23.5.0.Switch B: Jailbroken Switch 2 on 23.0.1 with access to KaiHENGame with desirable update How to:Switch A: Open the game and update the game title, e.g. OoT to 1.1.2Switch B: Install local-update-tool.nro from: https://github.com/AlexTech01/local-update-toolSwitch B: Launch LUT and create a room.Switch A: Highlight the game, press (+) --> Software Update --> Match Version With Local UsersSwitch A: Join the room created by Swi"
         },
         {
-          "score": 15,
+          "score": 16,
           "body": "aHR0cHM6Ly9nb2ZpbGUuaW8vZC9rRmpRZ1N6cg=="
         }
       ],
@@ -25797,7 +25837,20 @@
       "createdAt": "2026-11-25T00:17:03Z",
       "score": 2,
       "comments": 7,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "your first mistake is using an emulator when the recomp is better than any of the other switch 2 recomps out."
+        },
+        {
+          "score": 1,
+          "body": "I'm still having trouble with the actual rom, everything I download is just fix or whatever I want to play the recomp."
+        },
+        {
+          "score": 1,
+          "body": "I downloaded the recomp can I dm you?"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -28506,52 +28559,10 @@
       "comments": 3,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y37xes",
-      "title": "Are there any 90DNS users without supernag",
-      "authorHash": "4dfac0c279519050",
-      "externalUrl": null,
-      "body": "I have successfully installed CivSwitchFS-kaiHEN with 90DNS active and havent had super nag come up. I am wondering how many others are running 90DNS without issues.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y37xes/are_there_any_90dns_users_without_supernag/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-23T03:28:39Z",
-      "score": 10,
-      "comments": 26,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y37mmm",
-      "title": "Longshot Nightly 756 | Fedora 45, Ryzen 9 5900X & RX 6800 XT",
-      "authorHash": "8e28c333774471c4",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y37mmm/longshot_nightly_756_fedora_45_ryzen_9_5900x_rx/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T03:13:03Z",
-      "score": 24,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y37iot",
-      "title": "Explanation on roms for either eglantine/AI compilation",
-      "authorHash": "d2b06c0ec69c994c",
-      "externalUrl": null,
-      "body": "Hello everyone,I am really sorry to annoy you with that but I am trying to play FE fortune weave and for that i went and installed some files on some websites , and i dont understand how do i need to use the folders to use them on eglantine for example or with AI compilation tools.Can someone help me ?Thank you all",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y37iot/explanation_on_roms_for_either_eglantineai/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T03:07:23Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-23T03:05:23Z",
+    "at": "2026-12-23T03:35:17Z",
     "threads": 30,
     "observations": []
   }
