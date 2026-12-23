@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:43:24Z",
+  "updatedAt": "2026-12-23T18:13:31Z",
   "collectedAt": "2026-12-23T13:05:04Z",
   "subreddits": [
     {
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 858
+      "posts": 857
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "none",
       "fresh": 0,
-      "posts": 782
+      "posts": 779
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-23T17:48:08Z",
+    "from": "2026-11-23T18:22:31Z",
     "to": "2026-12-23T12:47:54Z",
-    "posts": 1749
+    "posts": 1745
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1749,
+    "posts": 1745,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -27869,62 +27869,6 @@
       "createdAt": "2026-11-23T18:22:31Z",
       "score": 435,
       "comments": 24,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3pg53",
-      "title": "Best recomp/emu to play Oot remake?",
-      "authorHash": "9b51dc38c6a9e33e",
-      "externalUrl": null,
-      "body": "Which emulator/recomp would work best with my system? 5090 7800X3D 32GB (2x16GB) 6000MHz CL30 RAM Lexar 1TB SSD I’m currently using Longshot. While it runs decently, it still suffers from stuttering. My goal is to play at a locked 90 FPS, at the game’s native resolution—without any upscaling or similar techniques—to keep it as faithful to the Switch version as possible.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3pg53/best_recompemu_to_play_oot_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T18:08:25Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3pfq7",
-      "title": "Hi guys, news regarding Civswitch fs-KAIhen for 22.1.0?",
-      "authorHash": "efa62bcd58eab08d",
-      "externalUrl": null,
-      "body": "Waiting to do the exploit on my 22.1.0 for the first time. Anyone in the same situation as mine?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y3pfq7/hi_guys_news_regarding_civswitch_fskaihen_for_2210/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-23T18:07:58Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3p3tt",
-      "title": "Please help with artifacting",
-      "authorHash": "1d6739192e7fd93f",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3p3tt/please_help_with_artifacting/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T17:56:15Z",
-      "score": 2,
-      "comments": 29,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3ovr3",
-      "title": "If Longshot v3.1.1 takes 10 minutes on \"Loading pipelines\" every boot, check your NVIDIA Shader Cache Size",
-      "authorHash": "0dd1c6c4a5fa6f72",
-      "externalUrl": null,
-      "body": "My game kept getting stuck on \"Loading pipelines\" (0 / 42,650) for about 10 minutes every single time I launched it, even though older versions booted right up. I checked the logs and it turns out two things were tripping over each other: Longshot's pipeline cache takes up around 1.25 GB in NVIDIA's GLCache to boot fast. If your NVIDIA Shader Cache Size is still set to Driver Default, it can be too small (or get wiped whenever you play other Vulkan games in between). Once too many shaders miss the cache, Longshot drops a flag file called longshot_load_start.txt inside the cache folder that forces a full 42k precompile on every startup, trapping you in a loop. What fixed it for me: Open NVIDIA Control Panel -> Manage 3D Settings -> Global Settings -> change Shader Cache Size to 10 GB or Unlimited and click Apply (you can also change this in the NVIDIA App under Graphics -> Global Settings). Open your Longshot install folder -> cache -> delete longshot_load_start.txt (leave all the .bin files alone). Launch the game and let it finish compiling to the title screen one last time without closing it early. After that, subsequent launches skip the long pipeline screen and reach the title",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3ovr3/if_longshot_v311_takes_10_minutes_on_loading/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T17:48:08Z",
-      "score": 59,
-      "comments": 21,
       "topReplies": [],
       "depth": "full"
     }
