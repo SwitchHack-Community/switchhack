@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T02:13:29Z",
-  "collectedAt": "2026-12-23T02:05:05Z",
+  "updatedAt": "2026-12-23T02:43:24Z",
+  "collectedAt": "2026-12-23T02:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 866
+      "posts": 865
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 826
+      "posts": 824
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-23T02:16:41Z",
+    "from": "2026-11-23T02:50:52Z",
     "to": "2026-12-22T23:57:20Z",
-    "posts": 1804
+    "posts": 1801
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1804,
+    "posts": 1801,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -105,7 +105,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T22:45:22Z",
       "score": 0,
-      "comments": 17,
+      "comments": 18,
       "topReplies": [
         {
           "score": 2,
@@ -1006,7 +1006,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 45,
+      "score": 46,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -6970,11 +6970,11 @@
         },
         {
           "score": 3,
-          "body": "Some of the pirated mig dumps online are \"mixed\" dumps, in that they use a certificate file from a different game. Not sure if this would get around nag but it is possible to use some other game files. But mixed dumps almost always end up getting the console banned so just a heads up for that. Mines already banned so I could do a mixed dump BUT I don't want to let it get supernagged to test it"
+          "body": "It has been on the radar as a possible entry point for some time. This is the current state: https://www.reddit.com/r/switch2hacks/s/S3Hohach49 The reason is that some Minecraft versions use the same vulnerable javascript engines as civ7. So keep in mind to stay offline and wait for what the future might bring to us."
         },
         {
-          "score": 1,
-          "body": "I've no knowledge about this stuff but I think seedswap does just that. It uses the signature of a normal game to launch a backup. I think it's called \"title takeover\" But that's AFTER you've jailbroken the console, of course. I would guess a \"normal\" mig switch wouldn't pull that off"
+          "score": 3,
+          "body": "Some of the pirated mig dumps online are \"mixed\" dumps, in that they use a certificate file from a different game. Not sure if this would get around nag but it is possible to use some other game files. But mixed dumps almost always end up getting the console banned so just a heads up for that. Mines already banned so I could do a mixed dump BUT I don't want to let it get supernagged to test it"
         }
       ],
       "depth": "full"
@@ -7033,12 +7033,16 @@
       "comments": 9,
       "topReplies": [
         {
-          "score": 8,
+          "score": 11,
           "body": "https://gofile.io/d/kbAr1d1N"
         },
         {
-          "score": 1,
-          "body": "rutracker"
+          "score": 4,
+          "body": "🐐"
+        },
+        {
+          "score": 4,
+          "body": "U can get also version 3.0.0 on that site. Works great on Recompia."
         }
       ],
       "depth": "full"
@@ -16297,7 +16301,20 @@
       "createdAt": "2026-12-02T00:06:28Z",
       "score": 14,
       "comments": 12,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 16,
+          "body": "Latest nx2-flow (0.6.1) writes and reads saves directly to SD, it no longer needs to write to NAND (the title's \"official\" save). It also \"fakes\" services that would make things otherwise crash in many games."
+        },
+        {
+          "score": 10,
+          "body": "Mostly, yes. Not every game will work, but it's already way more than before. Sorry, I haven't tested on seedsow, but yeah, it should work. Disclaimer: there's risks and all that."
+        },
+        {
+          "score": 4,
+          "body": "i cant launch any s2edition games someone help meet 😔"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -20649,7 +20666,20 @@
       "createdAt": "2026-11-28T17:57:17Z",
       "score": 6,
       "comments": 10,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "You'll need to dump it again using that tool https://github.com/kraibse/KaiDump (052b44c) but build the latest version from source yourself...the release build doesn't include the fix for these games"
+        },
+        {
+          "score": 1,
+          "body": "I’m kinda struggling like OP.I have both BoTW and TotK on cartridge (Switch 2 Editions), both updated to the latest versions on my switch.I built KaiDump from source and I can see that this KaiDump version allows to extract program1 (Switch 2) instead of program0 (Switch 1) but when trying to extract all to NUP, it only extracts the DLC. If I don’t select the DLC, it extracts the program1 data only which is only 30-50MBs.I tried to extract as raw files/tar to rebuild as .nup on PC but that extra"
+        },
+        {
+          "score": 1,
+          "body": "Ah, this probably explains why no one has been able to emulate the Switch 2 versions of breath of the wild and tears of the kingdom yet"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -21573,7 +21603,20 @@
       "createdAt": "2026-11-27T21:03:26Z",
       "score": 60,
       "comments": 53,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 50,
+          "body": "Why update? Keep it hacked and wait for scene to progress"
+        },
+        {
+          "score": 49,
+          "body": "if you havent already, dont if you have, we appreciate your sacrifice"
+        },
+        {
+          "score": 22,
+          "body": "Why waste a perfectly good hackable system"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -28517,51 +28560,6 @@
       "createdAt": "2026-11-23T02:50:52Z",
       "score": 39,
       "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y36sa1",
-      "title": "Lost saves after fritchii v6.5",
-      "authorHash": "162f48271532fc78",
-      "externalUrl": null,
-      "body": "I lost my saves after updating to the latest version from v 5.7. This had also occurred when I had updated from v 5.5 to v 5.7. I suddenly lose progress and I only have access to save files from v 5.5 which are from even before i meet zelda and her ocarina debrief. At first I thought it was an issue on my side that I had mistakenly deleted save files while cleaning up Hookshot and other build files. But right now I have only kept Fritchii on my computer before updating and my save files are still gone. Can I get some help with this?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y36sa1/lost_saves_after_fritchii_v65/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T02:29:40Z",
-      "score": 2,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y36ksv",
-      "title": "Dónde puedo conseguir roms?",
-      "authorHash": "63e9c5032eaec1c9",
-      "externalUrl": null,
-      "body": "Dónde puedo conseguir roms y que emulador puedo usar?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y36ksv/dónde_puedo_conseguir_roms/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T02:18:59Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y36j58",
-      "title": "SwitchNetBridge",
-      "authorHash": "2180bc013b450cf6",
-      "sourceLinks": [
-        "https://github.com/MacleodTW/SwitchNetBridge"
-      ],
-      "externalUrl": "https://github.com/MacleodTW/SwitchNetBridge",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y36j58/switchnetbridge/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-23T02:16:41Z",
-      "score": 31,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
