@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T11:19:25Z",
-  "collectedAt": "2026-12-23T09:05:02Z",
+  "updatedAt": "2026-12-23T11:43:19Z",
+  "collectedAt": "2026-12-23T11:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 863
     },
@@ -14,28 +14,28 @@
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 800
+      "posts": 798
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 109
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-23T11:34:36Z",
+    "from": "2026-11-23T11:56:24Z",
     "to": "2026-12-23T08:04:09Z",
-    "posts": 1772
+    "posts": 1770
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1772,
+    "posts": 1770,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T08:04:09Z",
       "score": 0,
-      "comments": 5,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T06:29:36Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -79,15 +79,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T06:14:26Z",
       "score": 1,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "there are many Google should lead you to many very easy to get your save and load it to them or wait for some guy cheat engine here"
         },
         {
           "score": 1,
           "body": "i saw some game editor, mostly on pc. im looking for direct use on switch."
+        },
+        {
+          "score": 1,
+          "body": "Look at this, This is what they have developed so far for switch 2https://github.com/DidierSardine/ozMagic"
         }
       ],
       "depth": "full"
@@ -101,8 +105,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrksax/switch_2_has_some_more_potential_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T04:52:56Z",
-      "score": 117,
-      "comments": 31,
+      "score": 168,
+      "comments": 36,
       "topReplies": [],
       "depth": "full"
     },
@@ -120,20 +124,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrk42k/success_mig_civ_vii_bedrop_injection_no_friend/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T04:14:17Z",
-      "score": 21,
-      "comments": 6,
+      "score": 26,
+      "comments": 10,
       "topReplies": [
         {
-          "score": 2,
+          "score": 5,
           "body": "this is somehow even more complicated."
         },
         {
-          "score": 2,
+          "score": 5,
           "body": "My brain hurts"
         },
         {
           "score": 1,
-          "body": "Thanks for sharing your experience"
+          "body": "yeah, the plan was always to follow a method that already existed but thought the MIG card with Civ Vii would be straightforward. Also had no friends on this switch 2 for bedROP. This is the only way I got it working in 3 days after doing all the straight forward methods and it failing."
         }
       ],
       "depth": "full"
@@ -147,8 +151,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrjm5a/smile_basic_4_2301_jb_switch_1_what_is_the_safest/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T03:47:11Z",
-      "score": 3,
-      "comments": 13,
+      "score": 7,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -208,10 +212,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T23:32:01Z",
       "score": 6,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "BedropFS-kaihen or MCSwitchFS-kaiHEN?"
         },
         {
@@ -235,7 +239,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T22:45:22Z",
       "score": 0,
-      "comments": 33,
+      "comments": 35,
       "topReplies": [
         {
           "score": 3,
@@ -347,8 +351,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr8grh/donkey_kong_bananza_physical_cart_v100_asking_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T19:04:34Z",
-      "score": 5,
-      "comments": 18,
+      "score": 6,
+      "comments": 19,
       "topReplies": [
         {
           "score": 3,
@@ -356,11 +360,11 @@
         },
         {
           "score": 2,
-          "body": "Thank you so much for taking the time to share the photo and confirming this works! Seeing it say \"Game update installed. Firmware not requested.\" is super reassuring and honestly makes me even more tempted to hack it. Just to clarify: I noticed you're running Local Update Tool 1.1.0 on the 23.0.1 console—do you know if it's possible to pull this off completely stock/official (no homebrew on either console) without triggering a FW update or nag? If not, I'll probably go ahead and hack it soon."
+          "body": "My hackable switch 2 is 23.0.1 and my other switch 2 i just keep updated."
         },
         {
-          "score": 1,
-          "body": "I have been local updating all my games using my unpacked switch 2. Been working fine so far."
+          "score": 2,
+          "body": "Thank you so much for taking the time to share the photo and confirming this works! Seeing it say \"Game update installed. Firmware not requested.\" is super reassuring and honestly makes me even more tempted to hack it. Just to clarify: I noticed you're running Local Update Tool 1.1.0 on the 23.0.1 console—do you know if it's possible to pull this off completely stock/official (no homebrew on either console) without triggering a FW update or nag? If not, I'll probably go ahead and hack it soon."
         }
       ],
       "depth": "full"
@@ -451,7 +455,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr3mcb/dekinaicheat_an_onconsole_cheat_engine_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T15:52:48Z",
-      "score": 44,
+      "score": 45,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -493,7 +497,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqz9vv/why_an_unlocked_switch_2_with_arm64_linux_could/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T12:36:26Z",
-      "score": 40,
+      "score": 41,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -507,7 +511,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqxzyx/romm2nx_download_games_from_your_romm_server_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T11:23:30Z",
-      "score": 45,
+      "score": 46,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -558,7 +562,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqs542/xenoblade_chronicles_3_switch_2_edition_fails_to/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T05:20:38Z",
-      "score": 6,
+      "score": 7,
       "comments": 38,
       "topReplies": [
         {
@@ -858,7 +862,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqb64e/waiting_for_switch_2_offline/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T16:32:05Z",
-      "score": 5,
+      "score": 6,
       "comments": 8,
       "topReplies": [
         {
@@ -899,7 +903,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq991k/nx2_amiibo_virtual_amiibo_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T15:13:41Z",
-      "score": 89,
+      "score": 90,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -930,7 +934,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:48:02Z",
-      "score": 851,
+      "score": 881,
       "comments": 38,
       "topReplies": [],
       "depth": "full"
@@ -1091,7 +1095,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0b53/is_there_another_way_to_jailbreak_other_than/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T06:51:26Z",
-      "score": 15,
+      "score": 16,
       "comments": 37,
       "topReplies": [],
       "depth": "full"
@@ -1136,7 +1140,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 51,
+      "score": 53,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1150,7 +1154,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T05:07:54Z",
-      "score": 39,
+      "score": 40,
       "comments": 23,
       "topReplies": [
         {
@@ -6925,11 +6929,11 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 144,
+      "score": 145,
       "comments": 206,
       "topReplies": [
         {
-          "score": 38,
+          "score": 39,
           "body": "Download from here. Base64-decode.aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
         },
         {
@@ -28218,34 +28222,6 @@
       "createdAt": "2026-11-23T11:56:24Z",
       "score": 0,
       "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3g685",
-      "title": "Best Switch 2 emulator to play oot remake for Oppo K13 Turbo Pro",
-      "authorHash": "cae47a5bf143de26",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3g685/best_switch_2_emulator_to_play_oot_remake_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T11:41:50Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y3g1pm",
-      "title": "Thank you Rekarina",
-      "authorHash": "2eb1b7a5a73d0e11",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y3g1pm/thank_you_rekarina/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-23T11:34:36Z",
-      "score": 9,
-      "comments": 9,
       "topReplies": [],
       "depth": "full"
     }

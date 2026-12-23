@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-23T11:20:23Z",
+  "updatedAt": "2026-12-23T11:44:10Z",
   "sourceTimes": {
-    "community": "2026-12-23T09:05:02Z",
+    "community": "2026-12-23T11:35:00Z",
     "gbatemp": "2026-12-23T09:13:40Z",
-    "discords": "2026-12-23T11:20:14Z"
+    "discords": "2026-12-23T11:44:01Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-23T11:34:36Z",
+    "from": "2026-11-23T11:56:24Z",
     "to": "2026-12-23T08:04:09Z"
   },
   "stats": {
-    "posts": 1772,
+    "posts": 1770,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 336911,
-    "online": 47399
+    "online": 47829
   },
   "lead": {
     "name": "Longshot",
@@ -63,10 +63,10 @@
     {
       "key": "oot",
       "name": "OOT",
-      "mentions": 90,
+      "mentions": 89,
       "score": 1530,
-      "comments": 1629,
-      "firstSeen": "2026-11-23T11:41:50Z",
+      "comments": 1630,
+      "firstSeen": "2026-11-23T12:34:51Z",
       "lastSeen": "2026-12-23T06:14:26Z",
       "sample": {
         "id": "1y5eta3",
@@ -89,8 +89,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 82,
-      "score": 1703,
-      "comments": 1116,
+      "score": 1708,
+      "comments": 1120,
       "firstSeen": "2026-11-23T14:18:27Z",
       "lastSeen": "2026-12-23T04:14:17Z",
       "sample": {
@@ -174,8 +174,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 48,
-      "score": 450,
-      "comments": 688,
+      "score": 456,
+      "comments": 692,
       "firstSeen": "2026-11-23T14:53:44Z",
       "lastSeen": "2026-12-23T04:14:17Z",
       "sample": {
@@ -451,6 +451,18 @@
       }
     },
     {
+      "id": "1yq8n3v",
+      "title": "xbox",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-21",
+      "score": 881,
+      "comments": 38,
+      "topic": "Xbox",
+      "theme": false,
+      "match": null
+    },
+    {
       "id": "1ybu9za",
       "title": "I'm so happy that I can finally play this game at a comfortable frame rate. Gratitude for the Devs of Longshot for their amazing work!",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybu9za/im_so_happy_that_i_can_finally_play_this_game_at/",
@@ -466,18 +478,6 @@
         "name": "Longshot",
         "href": "/projects/longshot/"
       }
-    },
-    {
-      "id": "1yq8n3v",
-      "title": "xbox",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-21",
-      "score": 851,
-      "comments": 38,
-      "topic": "Xbox",
-      "theme": false,
-      "match": null
     },
     {
       "id": "1ye72cq",
@@ -778,10 +778,10 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 120,
+      "mentions": 119,
       "works": 32,
       "issues": 19,
-      "asks": 82,
+      "asks": 81,
       "samples": [
         {
           "id": "1ybr8c2",
@@ -1117,7 +1117,7 @@
           "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
           "createdAt": "2026-12-21T05:07:54Z",
-          "score": 39,
+          "score": 40,
           "verdict": "asked",
           "quote": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be "
         },
@@ -1781,28 +1781,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-23T11:20:14Z",
+    "updatedAt": "2026-12-23T11:44:01Z",
     "servers": 6,
     "members": 336911,
-    "online": 47399,
+    "online": 47829,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276845,
-        "online": 36976,
-        "change7d": 0.0010015620028347458
+        "members": 276844,
+        "online": 37337,
+        "change7d": 0.0009979462555320933
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19435,
-        "online": 3736,
-        "change7d": 0.0035629453681710215
+        "members": 19436,
+        "online": 3750,
+        "change7d": 0.0036145822575648044
       },
       {
         "name": "ReSwitched",
@@ -1810,7 +1810,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15730,
-        "online": 3531,
+        "online": 3575,
         "change7d": 0.0009545020680878142
       },
       {
@@ -1819,7 +1819,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13449,
-        "online": 1740,
+        "online": 1742,
         "change7d": 0.005833520305137985
       },
       {
@@ -1828,7 +1828,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5912,
-        "online": 758,
+        "online": 768,
         "change7d": 0.0022037633497202914
       },
       {
@@ -1837,7 +1837,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5540,
-        "online": 658,
+        "online": 657,
         "change7d": 0.009291309892512298
       }
     ],
