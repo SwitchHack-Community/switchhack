@@ -667,6 +667,19 @@
       ]
     },
     {
+      "id": "super mario party jamboree",
+      "slug": "super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv",
+      "name": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
+      "attempts": [
+        "https://lichii.zortos.me/games/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv-5483966"
+      ],
+      "pc": "unknown",
+      "console": "unverified",
+      "conflict": false,
+      "pcSource": null,
+      "consoleSources": []
+    },
+    {
       "id": "the adventures of elliot the millennium tales",
       "slug": null,
       "name": "The Adventures of Elliot: The Millennium Tales",
@@ -892,8 +905,8 @@
     }
   ],
   "attention": {
-    "titles": 42,
-    "reports": 998,
+    "titles": 43,
+    "reports": 999,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
       "count": 571,
@@ -906,7 +919,7 @@
     {
       "id": "pc",
       "title": "On PC",
-      "points": 39.94565217391305,
+      "points": 39.8936170212766,
       "parts": [
         {
           "id": "setup",
@@ -959,13 +972,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.1956521739130435,
+              "credit": 0.19148936170212766,
               "demonstrated": 9,
-              "attempted": 46,
+              "attempted": 47,
               "eligible": true
             }
           ],
-          "points": 14.945652173913043,
+          "points": 14.893617021276595,
           "weight": 25
         },
         {
@@ -1101,6 +1114,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-23T09:53:45Z",
+      "version": 2,
+      "scores": {
+        "pc": 39.8936170212766,
+        "console": 44.75524475524476
+      },
+      "moves": [
+        {
+          "bar": "pc",
+          "part": "play",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": -0.052035152636447854
+        }
+      ]
+    },
     {
       "at": "2026-12-23T05:44:23Z",
       "version": 2,
