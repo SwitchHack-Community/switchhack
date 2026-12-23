@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-23T04:14:03Z",
+  "updatedAt": "2026-12-23T08:15:31Z",
   "entries": [
+    {
+      "date": "2026-12-23",
+      "type": "project",
+      "title": "Longshot v4.3.1",
+      "diff": "Latest release v4.3.0 → v4.3.1.",
+      "touches": [
+        {
+          "label": "Longshot",
+          "href": "/projects/longshot/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "longshot-release",
+          "tier": 0,
+          "name": "Longshot releases",
+          "url": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases",
+          "kind": "release",
+          "observedOn": "2026-12-23"
+        }
+      ],
+      "eventId": "longshot:3"
+    },
     {
       "date": "2026-12-23",
       "type": "project",
@@ -2124,9 +2147,9 @@
       "upstream": false
     },
     "longshot": {
-      "version": "v4.3.0",
+      "version": "v4.3.1",
       "publishedOn": "2026-12-23",
-      "seq": 2,
+      "seq": 3,
       "upstream": true
     },
     "bedrop": {
