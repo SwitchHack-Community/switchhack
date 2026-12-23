@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-23T09:53:45Z",
+  "updatedAt": "2026-12-23T15:44:13Z",
   "entries": [
+    {
+      "date": "2026-12-23",
+      "type": "project",
+      "title": "SilkSync v1.1.0",
+      "diff": "Latest release v1.0.0 → v1.1.0.",
+      "touches": [
+        {
+          "label": "SilkSync",
+          "href": "/projects/silksync/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "silksync-release",
+          "tier": 0,
+          "name": "SilkSync v1.0.0",
+          "url": "https://github.com/notrealryan/SilkSync/releases/tag/v1.0.0",
+          "kind": "release",
+          "observedOn": "2026-12-11"
+        }
+      ],
+      "eventId": "silksync:1"
+    },
     {
       "date": "2026-12-23",
       "type": "game",
@@ -2157,9 +2180,9 @@
       "upstream": false
     },
     "silksync": {
-      "version": "v1.0.0",
-      "publishedOn": "2026-12-11",
-      "seq": 0,
+      "version": "v1.1.0",
+      "publishedOn": "2026-12-23",
+      "seq": 1,
       "upstream": false
     },
     "pokopia-save-editor": {
