@@ -16,6 +16,19 @@
       "consoleSources": []
     },
     {
+      "id": "assassin s creed shadows",
+      "slug": null,
+      "name": "Assassin's Creed Shadows",
+      "attempts": [
+        "https://lichii.zortos.me/games/assassin-s-creed-shadows-5353927"
+      ],
+      "pc": "unknown",
+      "console": "unverified",
+      "conflict": false,
+      "pcSource": null,
+      "consoleSources": []
+    },
+    {
       "id": "cyberpunk 2077 ultimate edition",
       "slug": "cyberpunk-2077-ultimate",
       "name": "Cyberpunk 2077: Ultimate Edition",
@@ -905,8 +918,8 @@
     }
   ],
   "attention": {
-    "titles": 43,
-    "reports": 1001,
+    "titles": 44,
+    "reports": 1002,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
       "count": 572,
@@ -919,7 +932,7 @@
     {
       "id": "pc",
       "title": "On PC",
-      "points": 39.8936170212766,
+      "points": 39.84375,
       "parts": [
         {
           "id": "setup",
@@ -972,13 +985,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.19148936170212766,
+              "credit": 0.1875,
               "demonstrated": 9,
-              "attempted": 47,
+              "attempted": 48,
               "eligible": true
             }
           ],
-          "points": 14.893617021276595,
+          "points": 14.84375,
           "weight": 25
         },
         {
@@ -1114,6 +1127,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-24T23:14:03Z",
+      "version": 2,
+      "scores": {
+        "pc": 39.84375,
+        "console": 44.75524475524476
+      },
+      "moves": [
+        {
+          "bar": "pc",
+          "part": "play",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": -0.04986702127659573
+        }
+      ]
+    },
     {
       "at": "2026-12-23T09:53:45Z",
       "version": 2,
