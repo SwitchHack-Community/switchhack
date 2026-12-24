@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T21:35:07Z",
-  "collectedAt": "2026-12-24T21:35:07Z",
+  "updatedAt": "2026-12-24T22:05:04Z",
+  "collectedAt": "2026-12-24T22:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-24T21:35:10.715Z",
+      "checkedAt": "2026-12-24T22:05:11.323Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-24T21:05:08.335Z",
       "lastOlderAt": "2026-12-24T21:05:08.335Z",
       "lastReconciledAt": "2026-12-24T21:05:08.335Z",
-      "posts": 841
+      "posts": 839
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-24T21:35:11.760Z",
+      "checkedAt": "2026-12-24T22:05:11.991Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-24T21:06:23.700Z",
       "lastOlderAt": "2026-12-24T21:06:23.700Z",
       "lastReconciledAt": "2026-12-24T21:06:23.700Z",
-      "posts": 698
+      "posts": 696
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-24T21:35:12.869Z",
+      "checkedAt": "2026-12-24T22:05:13.379Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-24T21:07:21.160Z",
       "lastOlderAt": "2026-12-24T21:07:21.160Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-24T21:41:23Z",
+    "from": "2026-11-24T22:09:32Z",
     "to": "2026-12-24T19:10:31Z",
-    "posts": 1652
+    "posts": 1648
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1652,
+    "posts": 1648,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -98,7 +98,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysrn6s/i_got_kde_plasma_running_at_60_fps_with_gpu/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T18:05:50Z",
-      "score": 24,
+      "score": 25,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -726,12 +726,12 @@
           "body": "You generally need a matching system game to host the back ups. But I feel you on switching. If you have a switch 2 game you can install seedswap and kaidump, backup the switch 2 game as a nup file install it to home screen and then you can use that installed game as an entry point so you don't have to swap cartridges. I set mine up this way so civ 7 can just live in my system now."
         },
         {
-          "score": 2,
-          "body": "Is there an easy to follow tutorial on how to do this? I am trying to do it right now, but I m worried that I may mess it up."
+          "score": 3,
+          "body": "Civ 7 gets you into KaiHEN and into Switch 1 version of hbmenu. Once you're in KaiHEN you do not need to keep the civ 7 cartridge in the slot. I reccomend grabbing a Switch 2 Physical (mario kart world, dk bonanza, star fox, zelda, etc) and then you hold down the R button to launch hbmenu from that title. Thats now hbmenu in switch 2 mode. From there use Kaidump to dump the switch 2 game to a NUP, Use seedswap to install that NUP to the home screen. Now you can remove the switch 2 cartridge and "
         },
         {
           "score": 2,
-          "body": "Civ 7 gets you into KaiHEN and into Switch 1 version of hbmenu. Once you're in KaiHEN you do not need to keep the civ 7 cartridge in the slot. I reccomend grabbing a Switch 2 Physical (mario kart world, dk bonanza, star fox, zelda, etc) and then you hold down the R button to launch hbmenu from that title. Thats now hbmenu in switch 2 mode. From there use Kaidump to dump the switch 2 game to a NUP, Use seedswap to install that NUP to the home screen. Now you can remove the switch 2 cartridge and "
+          "body": "Is there an easy to follow tutorial on how to do this? I am trying to do it right now, but I m worried that I may mess it up."
         }
       ],
       "depth": "full"
@@ -1063,16 +1063,16 @@
       "comments": 39,
       "topReplies": [
         {
-          "score": 4,
-          "body": "Bro Mario Kart World is NOT a Switch 2 Edition game, its a native Switch 2 game. If I remember correctly you gotta use a Switch 2 EDITION game as host, something like BOTW, TOTK, Metroid Prime 4, Pokemon Legends Z-A, etc."
-        },
-        {
           "score": 3,
           "body": "I just launched it with NX Flow 9.1 and it works perfectly."
         },
         {
-          "score": 3,
-          "body": "switch 2 edition is differ from switch 2 native titles, try using Z-A sw2 edition or Rune Factory Azuma sw2 edition"
+          "score": 2,
+          "body": "Yes, via Gameloader, using the Nup version of the game Xenoblade. Launched using Zelda: Ocarina of Time."
+        },
+        {
+          "score": 1,
+          "body": "Via Game loader? You copied the nup file straight to the games folder and played it? Or was it LayeredFS?"
         }
       ],
       "depth": "full"
@@ -1243,12 +1243,12 @@
           "body": "i have all requirement ready. let see, i will report here."
         },
         {
-          "score": 4,
-          "body": "One requirement not mentioned is that you must not have supernag."
+          "score": 2,
+          "body": "im stuck on cd //SW2-Mod/cv7sw2-migswitch NS2_NEIGHBOR_PRIME_BLOCKS=2 node engine/run.cjs --target civ7 --rpc 192.168.2.174Waiting for Civilization VII via CivSwitch at 192.168.2.174:39380.Set PC_IP='192.168.2.174' and PC_PORT=39380 in civ_bridge.js, then launch the completed CivSwitch bridge.Run folder: /home/indra/src/SW2-Mod/cv7sw2-migswitch/engine/runs/switch2-HajxqtConnected. Checking the application...1/4 Checking the console2/4 Acquiring FS memory ---> still need wait until 4/4 ?"
         },
         {
           "score": 2,
-          "body": "im stuck on cd //SW2-Mod/cv7sw2-migswitch NS2_NEIGHBOR_PRIME_BLOCKS=2 node engine/run.cjs --target civ7 --rpc 192.168.2.174Waiting for Civilization VII via CivSwitch at 192.168.2.174:39380.Set PC_IP='192.168.2.174' and PC_PORT=39380 in civ_bridge.js, then launch the completed CivSwitch bridge.Run folder: /home/indra/src/SW2-Mod/cv7sw2-migswitch/engine/runs/switch2-HajxqtConnected. Checking the application...1/4 Checking the console2/4 Acquiring FS memory ---> still need wait until 4/4 ?"
+          "body": "im using vlan. it full isolates blocked from wan. u right, the ethernet make result fast now. first try ethernet still failed but let see another try"
         }
       ],
       "depth": "full"
@@ -1381,12 +1381,12 @@
           "body": "Or it could be the last exploit known to mankind before we get hit by an asteroid"
         },
         {
-          "score": 1,
-          "body": "No one knows. It could be tomorrow or it could be in a year"
+          "score": 2,
+          "body": "There is a homebrew developer who has run the most common Switch 2 homebrew launcher THOUSANDS of times while developing homebrew and hasn't bricked once. It's a very slim probability that only happens if you're unlucky. Going online will merk your copy of Civ 7, and you will probably have to settle for Bedrop (I think it's called) or the new Smash Ultimate exploit in the works. It's ultimately not worth it—you also get locked out of some Switch games like BOTW and other entry exploits, although"
         },
         {
-          "score": 1,
-          "body": "There is a homebrew developer who has run the most common Switch 2 homebrew launcher THOUSANDS of times while developing homebrew and hasn't bricked once. It's a very slim probability that only happens if you're unlucky. Going online will merk your copy of Civ 7, and you will probably have to settle for Bedrop (I think it's called) or the new Smash Ultimate exploit in the works. It's ultimately not worth it—you also get locked out of some Switch games like BOTW and other entry exploits, although"
+          "score": 2,
+          "body": "Just so everyone reading this have a clear view : modding the Switch 2 now means there is a chance of never being able to play the next Nintendo games on it, right ?If so, I think the choice should be made around this question : do I value a lot the next games to come, or do I value more the games already out. Is that right ?"
         }
       ],
       "depth": "full"
@@ -26574,70 +26574,10 @@
       "comments": 13,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y4pz89",
-      "title": "news for updating: now with several confirmations",
-      "authorHash": "5dabb959299168c3",
-      "sourceLinks": [
-        "https://github.com/Knight1/match-version-unlocker",
-        "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892"
-      ],
-      "externalUrl": null,
-      "body": "sorry for updating on this many times before but i want to confirm this now (and thanks to u/pnut2trill u/Original_Time_8083 u/axTactics and other testers who tested my theory (and especially pnut who kept having to buy and trade the games and deal with me constantly asking the same questions repeatedly lol..)) here is a list of games + updates and what firmware you have to be below to firmware match during a version match [updates listed with a * are not (to my knowledge) available on cart and must be transferred using a modded switch 1 system if you dont already have it]: Game Name Update Version Required Firmware Maximum Firmware Reported Updated Mario Kart 8 Deluxe 4.0.1* 23.0.1 In Theory: 23.0.1 In Practice: Unable Minecraft for Nintendo Switch [SW1] 1.26.62* 23.0.1 23.0.0 Dragon Quest Monsters: The Witthered World 1.0.1* 23.0.1 23.0.0 Cyberpunk 2077: Ultimate Edition 2.5a* [This Is Not The Latest Update] 23.0.1 23.0.0 Civilization 7 [Not Recommended, Will Block CivSwitch] 1.5.1* [This Is Not The Latest Update] 23.0.1 23.0.0 [Untested For Obvious Reasons] Pokopia [GKC] 3.0.0* 23.0.1 23.0.0 for a full list of games see https://www.reddit.com/r/switch2hacks/comments/1xzx300/requ",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y4pz89/news_for_updating_now_with_several_confirmations/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-24T21:52:45Z",
-      "score": 34,
-      "comments": 53,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4putq",
-      "title": "Anyone have where I can find some rom?",
-      "authorHash": "460388642c99a7c8",
-      "externalUrl": null,
-      "body": "Anyone have some place to get few rom? Looking for poko and ocarina",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4putq/anyone_have_where_i_can_find_some_rom/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-24T21:47:40Z",
-      "score": 0,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4ppw6",
-      "title": "Genuinely - which should I use?",
-      "authorHash": "fc0c8f3fb9f34255",
-      "externalUrl": null,
-      "body": "Fritchii runs very smoothly with default settings and one caveat - it stutters whenever something quick happens, especially an initial enemy attack. Since everything else is so smooth, I'm wondering if this is normal, or if settings changes would help? I've got Longshot, but I'm running a mid-tier MSI laptop and it's labeled me as lower performance in the startup screen. So... worth switching to Longshot or giving Triforce a try or just dealing with the stutters? EDIT - I noticed some of the devs are active here and I just wanna say you guys are amazing ♡♡",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4ppw6/genuinely_which_should_i_use/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-24T21:42:04Z",
-      "score": 0,
-      "comments": 22,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4ppa6",
-      "title": "Any idea on when proper system backup and restore tools will arrive?",
-      "authorHash": "77aa67694490235e",
-      "externalUrl": null,
-      "body": "Hard refraining from doing anything with my console until there's a way to revert fuckups.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y4ppa6/any_idea_on_when_proper_system_backup_and_restore/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-24T21:41:23Z",
-      "score": 2,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-24T21:35:25Z",
+    "at": "2026-12-24T22:05:25Z",
     "threads": 30,
     "observations": []
   }
