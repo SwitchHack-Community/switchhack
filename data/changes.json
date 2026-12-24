@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-24T13:44:22Z",
+  "updatedAt": "2026-12-24T23:44:20Z",
   "entries": [
+    {
+      "date": "2026-12-24",
+      "type": "project",
+      "title": "Lichii build-797",
+      "diff": "Latest release build-753 → build-797.",
+      "touches": [
+        {
+          "label": "Lichii",
+          "href": "/projects/lichii/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-release",
+          "tier": 0,
+          "name": "Lichii releases",
+          "url": "https://github.com/zortos293/Lichii/releases",
+          "kind": "release",
+          "observedOn": "2026-12-24"
+        }
+      ],
+      "eventId": "lichii:7"
+    },
     {
       "date": "2026-12-24",
       "type": "project",
@@ -2178,9 +2201,9 @@
       "upstream": false
     },
     "lichii": {
-      "version": "build-753",
-      "publishedOn": "2026-12-23",
-      "seq": 6,
+      "version": "build-797",
+      "publishedOn": "2026-12-24",
+      "seq": 7,
       "upstream": false
     },
     "orchid": {

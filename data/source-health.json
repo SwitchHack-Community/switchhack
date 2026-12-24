@@ -205,13 +205,13 @@
       "checkedAt": "2026-12-24T05:44:23.404Z"
     }
   ],
-  "attemptedAt": "2026-12-24T23:14:03Z",
-  "checkedAt": "2026-12-24T23:14:03Z",
+  "attemptedAt": "2026-12-24T23:44:20Z",
+  "checkedAt": "2026-12-24T23:44:20Z",
   "summary": {
     "total": 29,
-    "ok": 22,
+    "ok": 20,
     "blocked": 7,
-    "failed": 0
+    "failed": 2
   },
   "sources": [
     {
@@ -224,8 +224,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:13:57Z",
-      "lastSuccess": "2026-12-24T23:13:57Z",
+      "checkedAt": "2026-12-24T23:44:13Z",
+      "lastSuccess": "2026-12-24T23:44:13Z",
       "staleAfterHours": 2
     },
     {
@@ -238,8 +238,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:13:57Z",
-      "lastSuccess": "2026-12-24T23:13:57Z",
+      "checkedAt": "2026-12-24T23:44:13Z",
+      "lastSuccess": "2026-12-24T23:44:13Z",
       "staleAfterHours": 48
     },
     {
@@ -252,8 +252,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:13:58Z",
-      "lastSuccess": "2026-12-24T23:13:58Z",
+      "checkedAt": "2026-12-24T23:44:14Z",
+      "lastSuccess": "2026-12-24T23:44:14Z",
       "staleAfterHours": 2
     },
     {
@@ -266,8 +266,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:13:59Z",
-      "lastSuccess": "2026-12-24T23:13:59Z",
+      "checkedAt": "2026-12-24T23:44:14Z",
+      "lastSuccess": "2026-12-24T23:44:14Z",
       "staleAfterHours": 2
     },
     {
@@ -280,8 +280,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:00Z",
-      "lastSuccess": "2026-12-24T23:14:00Z",
+      "checkedAt": "2026-12-24T23:44:15Z",
+      "lastSuccess": "2026-12-24T23:44:15Z",
       "staleAfterHours": 48
     },
     {
@@ -290,11 +290,11 @@
       "name": "Eglantine compatibility wiki",
       "url": "https://raw.githubusercontent.com/wiki/Eglantine-Community/Eglantine/Game-Compatibility.md",
       "cadence": "6 h",
-      "status": 200,
-      "ok": true,
+      "status": 503,
+      "ok": false,
       "blocked": false,
-      "error": "",
-      "checkedAt": "2026-12-24T23:14:00Z",
+      "error": "HTTP 503",
+      "checkedAt": "2026-12-24T23:44:15Z",
       "lastSuccess": "2026-12-24T23:14:00Z",
       "staleAfterHours": 12
     },
@@ -308,8 +308,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:00Z",
-      "lastSuccess": "2026-12-24T23:14:00Z",
+      "checkedAt": "2026-12-24T23:44:16Z",
+      "lastSuccess": "2026-12-24T23:44:16Z",
       "staleAfterHours": 6
     },
     {
@@ -322,7 +322,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-24T23:14:00Z",
+      "checkedAt": "2026-12-24T23:44:16Z",
       "lastSuccess": "2026-12-14T16:39:05Z",
       "staleAfterHours": 12
     },
@@ -336,7 +336,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-24T23:14:00Z",
+      "checkedAt": "2026-12-24T23:44:16Z",
       "lastSuccess": "2026-12-14T20:36:45Z",
       "staleAfterHours": 12
     },
@@ -350,8 +350,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:01Z",
-      "lastSuccess": "2026-12-24T23:14:01Z",
+      "checkedAt": "2026-12-24T23:44:18Z",
+      "lastSuccess": "2026-12-24T23:44:18Z",
       "staleAfterHours": 48
     },
     {
@@ -364,7 +364,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-24T23:14:01Z",
+      "checkedAt": "2026-12-24T23:44:18Z",
       "lastSuccess": "2026-12-24T22:14:18Z",
       "staleAfterHours": 12
     },
@@ -378,8 +378,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:01Z",
-      "lastSuccess": "2026-12-24T23:14:01Z",
+      "checkedAt": "2026-12-24T23:44:18Z",
+      "lastSuccess": "2026-12-24T23:44:18Z",
       "staleAfterHours": 48
     },
     {
@@ -392,8 +392,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:02Z",
-      "lastSuccess": "2026-12-24T23:14:02Z",
+      "checkedAt": "2026-12-24T23:44:18Z",
+      "lastSuccess": "2026-12-24T23:44:18Z",
       "staleAfterHours": 48
     },
     {
@@ -406,8 +406,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:02Z",
-      "lastSuccess": "2026-12-24T23:14:02Z",
+      "checkedAt": "2026-12-24T23:44:18Z",
+      "lastSuccess": "2026-12-24T23:44:18Z",
       "staleAfterHours": 48
     },
     {
@@ -420,8 +420,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:02Z",
-      "lastSuccess": "2026-12-24T23:14:02Z",
+      "checkedAt": "2026-12-24T23:44:18Z",
+      "lastSuccess": "2026-12-24T23:44:18Z",
       "staleAfterHours": 48
     },
     {
@@ -434,8 +434,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:02Z",
-      "lastSuccess": "2026-12-24T23:14:02Z",
+      "checkedAt": "2026-12-24T23:44:19Z",
+      "lastSuccess": "2026-12-24T23:44:19Z",
       "staleAfterHours": 48
     },
     {
@@ -448,8 +448,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:02Z",
-      "lastSuccess": "2026-12-24T23:14:02Z",
+      "checkedAt": "2026-12-24T23:44:19Z",
+      "lastSuccess": "2026-12-24T23:44:19Z",
       "staleAfterHours": 2
     },
     {
@@ -458,11 +458,11 @@
       "name": "N Launcher compatibility list",
       "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
       "cadence": "30 min",
-      "status": 200,
-      "ok": true,
+      "status": 503,
+      "ok": false,
       "blocked": false,
-      "error": "",
-      "checkedAt": "2026-12-24T23:14:02Z",
+      "error": "HTTP 503",
+      "checkedAt": "2026-12-24T23:44:19Z",
       "lastSuccess": "2026-12-24T23:14:02Z",
       "staleAfterHours": 2
     },
@@ -476,8 +476,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:02Z",
-      "lastSuccess": "2026-12-24T23:14:02Z",
+      "checkedAt": "2026-12-24T23:44:19Z",
+      "lastSuccess": "2026-12-24T23:44:19Z",
       "staleAfterHours": 48
     },
     {
@@ -490,8 +490,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:03Z",
-      "lastSuccess": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:19Z",
+      "lastSuccess": "2026-12-24T23:44:19Z",
       "staleAfterHours": 48
     },
     {
@@ -504,7 +504,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
       "lastSuccess": null,
       "staleAfterHours": 12
     },
@@ -518,7 +518,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
       "lastSuccess": null,
       "staleAfterHours": 12
     },
@@ -532,7 +532,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
       "lastSuccess": null,
       "staleAfterHours": 12
     },
@@ -546,7 +546,7 @@
       "ok": false,
       "blocked": true,
       "error": "Blocked (HTTP 403) — browser or OAuth needed",
-      "checkedAt": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
       "lastSuccess": null,
       "staleAfterHours": 12
     },
@@ -560,8 +560,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:03Z",
-      "lastSuccess": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
+      "lastSuccess": "2026-12-24T23:44:20Z",
       "staleAfterHours": 12
     },
     {
@@ -574,8 +574,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:03Z",
-      "lastSuccess": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
+      "lastSuccess": "2026-12-24T23:44:20Z",
       "staleAfterHours": 12
     },
     {
@@ -588,8 +588,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:03Z",
-      "lastSuccess": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
+      "lastSuccess": "2026-12-24T23:44:20Z",
       "staleAfterHours": 12
     },
     {
@@ -602,8 +602,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:03Z",
-      "lastSuccess": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
+      "lastSuccess": "2026-12-24T23:44:20Z",
       "staleAfterHours": 12
     },
     {
@@ -616,8 +616,8 @@
       "ok": true,
       "blocked": false,
       "error": "",
-      "checkedAt": "2026-12-24T23:14:03Z",
-      "lastSuccess": "2026-12-24T23:14:03Z",
+      "checkedAt": "2026-12-24T23:44:20Z",
+      "lastSuccess": "2026-12-24T23:44:20Z",
       "staleAfterHours": 12
     }
   ]
