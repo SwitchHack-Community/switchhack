@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-24T21:44:00Z",
+  "updatedAt": "2026-12-24T22:14:12Z",
   "sourceTimes": {
-    "community": "2026-12-24T21:35:07Z",
-    "gbatemp": "2026-12-24T20:43:44Z",
-    "discords": "2026-12-24T21:43:52Z"
+    "community": "2026-12-24T22:05:04Z",
+    "gbatemp": "2026-12-24T22:13:38Z",
+    "discords": "2026-12-24T22:14:03Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-24T21:47:40Z",
+    "from": "2026-11-24T22:50:55Z",
     "to": "2026-12-24T19:10:31Z"
   },
   "stats": {
-    "posts": 1650,
+    "posts": 1645,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 337082,
-    "online": 69979
+    "online": 70058
   },
   "lead": {
     "name": "Longshot",
@@ -154,7 +154,7 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 52,
-      "score": 9474,
+      "score": 9475,
       "comments": 2232,
       "firstSeen": "2026-11-24T22:50:55Z",
       "lastSeen": "2026-12-24T18:05:50Z",
@@ -388,18 +388,6 @@
       }
     },
     {
-      "id": "1y4qfqh",
-      "title": "I'm opening the flood gates (Running Backups)",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y4qfqh/im_opening_the_flood_gates_running_backups/",
-      "where": "r/switch2hacks",
-      "date": "2026-11-24",
-      "score": 1227,
-      "comments": 219,
-      "topic": "Backups",
-      "theme": true,
-      "match": null
-    },
-    {
       "id": "1yq8n3v",
       "title": "xbox",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
@@ -596,6 +584,23 @@
         "name": "Longshot",
         "href": "/projects/longshot/"
       }
+    },
+    {
+      "id": "1yk33q3",
+      "title": "Hey everyone, I’ve got SmileBASIC now—what’s next?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/hey_everyone_ive_got_smilebasic_nowwhats_next/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-13",
+      "score": 573,
+      "comments": 23,
+      "topic": "SmileBASIC",
+      "theme": false,
+      "match": {
+        "type": "game",
+        "slug": "smilebasic-4-4-9",
+        "name": "SmileBASIC 4.4.9",
+        "href": "/games/smilebasic-4-4-9/"
+      }
     }
   ],
   "tools": [
@@ -733,26 +738,6 @@
       }
     },
     {
-      "name": "eden nx2",
-      "mentions": 4,
-      "tracked": false,
-      "match": {
-        "type": "tool",
-        "slug": null,
-        "name": "eden nx2",
-        "href": null,
-        "tracked": false
-      },
-      "sample": {
-        "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhgpns/ops_i_did_it_again_sons_of_sparta_ported_to/",
-        "where": "Reddit",
-        "date": "2026-12-10",
-        "score": 44,
-        "comments": 0
-      }
-    },
-    {
       "name": "kaimods",
       "mentions": 3,
       "tracked": false,
@@ -769,6 +754,26 @@
         "where": "Reddit",
         "date": "2026-12-13",
         "score": 26,
+        "comments": 0
+      }
+    },
+    {
+      "name": "eden nx2",
+      "mentions": 3,
+      "tracked": false,
+      "match": {
+        "type": "tool",
+        "slug": null,
+        "name": "eden nx2",
+        "href": null,
+        "tracked": false
+      },
+      "sample": {
+        "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhgpns/ops_i_did_it_again_sons_of_sparta_ported_to/",
+        "where": "Reddit",
+        "date": "2026-12-10",
+        "score": 44,
         "comments": 0
       }
     }
@@ -1700,7 +1705,7 @@
   "blindSpots": [
     {
       "name": "eden nx2",
-      "mentions": 4,
+      "mentions": 3,
       "score": 44,
       "sample": {
         "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
@@ -1732,8 +1737,15 @@
       "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
       "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
       "replies": 0,
-      "lastPostAt": "2026-12-24T19:50:09Z",
+      "lastPostAt": "2026-12-24T21:20:10Z",
       "relevant": true
+    },
+    {
+      "title": "How to install and use NXBT (Switch 1 and Switch 2 supported)",
+      "url": "https://gbatemp.net/threads/how-to-install-and-use-nxbt-switch-1-and-switch-2-supported.676535/",
+      "replies": 0,
+      "lastPostAt": "2026-12-24T20:48:46Z",
+      "relevant": false
     },
     {
       "title": "[Release] NX2Linux – Arch Linux ARM and KDE Plasma on Nintendo Switch 2",
@@ -1762,29 +1774,22 @@
       "replies": 0,
       "lastPostAt": "2026-12-24T16:22:21Z",
       "relevant": true
-    },
-    {
-      "title": "SaveTinker: Universal save editor for Switch, Switch 2, 3DS and PC",
-      "url": "https://gbatemp.net/threads/savetinker-universal-save-editor-for-switch-switch-2-3ds-and-pc.687716/",
-      "replies": 0,
-      "lastPostAt": "2026-12-24T15:35:24Z",
-      "relevant": false
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-24T21:43:52Z",
+    "updatedAt": "2026-12-24T22:14:03Z",
     "servers": 6,
     "members": 337082,
-    "online": 69979,
+    "online": 70058,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276962,
-        "online": 56354,
-        "change7d": 0.0013594325092376332
+        "members": 276964,
+        "online": 56553,
+        "change7d": 0.0013666635332229397
       },
       {
         "name": "r/switch2hacks",
@@ -1792,7 +1797,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19462,
-        "online": 4883,
+        "online": 4831,
         "change7d": 0.0041275410174388604
       },
       {
@@ -1801,7 +1806,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15739,
-        "online": 4408,
+        "online": 4391,
         "change7d": 0.0018459579885423297
       },
       {
@@ -1810,7 +1815,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13466,
-        "online": 2389,
+        "online": 2359,
         "change7d": 0.006653210734843388
       },
       {
@@ -1819,7 +1824,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5912,
-        "online": 1013,
+        "online": 991,
         "change7d": 0.0016943409013893595
       },
       {
@@ -1827,9 +1832,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5541,
-        "online": 932,
-        "change7d": 0.007454545454545454
+        "members": 5539,
+        "online": 933,
+        "change7d": 0.007090909090909091
       }
     ],
     "announcements": []
