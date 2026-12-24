@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T21:13:19Z",
-  "collectedAt": "2026-12-24T21:05:05Z",
+  "updatedAt": "2026-12-24T21:43:19Z",
+  "collectedAt": "2026-12-24T21:35:07Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 843
+      "posts": 840
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 698
+      "posts": 697
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-24T21:27:04Z",
+    "from": "2026-11-24T21:47:40Z",
     "to": "2026-12-24T19:10:31Z",
-    "posts": 1654
+    "posts": 1650
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1654,
+    "posts": 1650,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T19:10:31Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [
         {
           "score": 1,
@@ -59,11 +59,11 @@
         },
         {
           "score": 1,
-          "body": "I don’t have any supernag, I just realized I value a lot of online features on my switch 2. Smash online, Elden ring, cloud saves, etc. My switch 2 has been disconnected from the internet for probably nearly 2 months at this point, but I realized I miss these features and value them over hacking the console. I was waiting for a nand backup to become viable, but it seems that’s something that won’t happen for a while or ever atp 👍"
+          "body": "It’s more likely that you’ll end up with a \"clean\" Switch V2 than something like an \"EmuNAND\" setup; besides, simply having a 256GB copy filling up the SD card is, in many cases, not really practical. And if you’re into Nintendo’s online services... well, there you go."
         },
         {
           "score": 1,
-          "body": "It’s more likely that you’ll end up with a \"clean\" Switch V2 than something like an \"EmuNAND\" setup; besides, simply having a 256GB copy filling up the SD card is, in many cases, not really practical. And if you’re into Nintendo’s online services... well, there you go."
+          "body": "Good reasoning, Keep us updated"
         }
       ],
       "depth": "full"
@@ -77,8 +77,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysrn6s/i_got_kde_plasma_running_at_60_fps_with_gpu/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T18:05:50Z",
-      "score": 21,
-      "comments": 3,
+      "score": 24,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -428,7 +428,20 @@
       "createdAt": "2026-12-23T15:27:40Z",
       "score": 3,
       "comments": 15,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "you can dump and run it through other methods youre asking to bypass the copyright protections on the console if you wanna launch it from the home menu theoretically it may be possible to use a different signature to launch it but i havent explored this method yet and also youd have to do extra work in your case for dumping: https://gitlab.com/rushinz/kaidumpz and you can play it through brerun/nx2-flow or install it to the home screen with seedswap"
+        },
+        {
+          "score": 2,
+          "body": "When you use kaidump to dump the physical, it dumps everything to have the game dump running without the cart. So, it does extract and add the keys in the nup file."
+        },
+        {
+          "score": 1,
+          "body": "You could dump yout own game and start it as game folder using nx2-flow i guess. To dump you can kaidump https://gitlab.com/rushinz/kaidumpz"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -518,12 +531,12 @@
           "body": "there are many Google should lead you to many very easy to get your save and load it to them or wait for some guy cheat engine here"
         },
         {
-          "score": 1,
-          "body": "i saw some game editor, mostly on pc. im looking for direct use on switch."
+          "score": 3,
+          "body": "Look at this, This is what they have developed so far for switch 2https://github.com/DidierSardine/ozMagic"
         },
         {
           "score": 1,
-          "body": "Look at this, This is what they have developed so far for switch 2https://github.com/DidierSardine/ozMagic"
+          "body": "i saw some game editor, mostly on pc. im looking for direct use on switch."
         }
       ],
       "depth": "full"
@@ -560,16 +573,16 @@
       "comments": 28,
       "topReplies": [
         {
-          "score": 5,
+          "score": 12,
           "body": "this is somehow even more complicated."
         },
         {
-          "score": 5,
+          "score": 7,
           "body": "My brain hurts"
         },
         {
-          "score": 1,
-          "body": "yeah, the plan was always to follow a method that already existed but thought the MIG card with Civ Vii would be straightforward. Also had no friends on this switch 2 for bedROP. This is the only way I got it working in 3 days after doing all the straight forward methods and it failing."
+          "score": 2,
+          "body": "Mainstream models still refuse stuff. This was an abliterated version with the refusals removed"
         }
       ],
       "depth": "full"
@@ -634,16 +647,16 @@
       "comments": 16,
       "topReplies": [
         {
+          "score": 3,
+          "body": "I Made the Update via Raspberry Pi this way https://github.com/DialingSpoon527/seedsow-lua-editor/blob/artemis-installer/docs/04-pi-upload.md This needs hours... Copy File by File (Slot 4-9) https://github.com/purple442/seedsow-lua-editor-pro Then start Slot 4, after this i could start the http Server and use https://github.com/Malev0/seedsow-fs-kaihen Then Copy this save for a new User via Checkpoint https://gitlab.com/rushinz/seedsow-semi-untethered It was a Long way, but now i can easy start "
+        },
+        {
           "score": 2,
           "body": "I did use plume input and a hacked switch 1. I had issues at first and had to change the keyboard to the US one for it to work properly. But you would know if it was messed up. Because it would be a garbled mess"
         },
         {
           "score": 2,
           "body": "If you haven't deleted it yet check line 1 for a stray \"I\" if you see one delete it. Compare it to file 1 to confirm it's correct. And save and rerun"
-        },
-        {
-          "score": 2,
-          "body": "I just ran your error picture through Gemini and it said that is what the error says."
         }
       ],
       "depth": "full"
@@ -26570,62 +26583,6 @@
       "createdAt": "2026-11-24T21:47:40Z",
       "score": 0,
       "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4ppw6",
-      "title": "Genuinely - which should I use?",
-      "authorHash": "fc0c8f3fb9f34255",
-      "externalUrl": null,
-      "body": "Fritchii runs very smoothly with default settings and one caveat - it stutters whenever something quick happens, especially an initial enemy attack. Since everything else is so smooth, I'm wondering if this is normal, or if settings changes would help? I've got Longshot, but I'm running a mid-tier MSI laptop and it's labeled me as lower performance in the startup screen. So... worth switching to Longshot or giving Triforce a try or just dealing with the stutters? EDIT - I noticed some of the devs are active here and I just wanna say you guys are amazing ♡♡",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4ppw6/genuinely_which_should_i_use/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-24T21:42:04Z",
-      "score": 0,
-      "comments": 22,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4ppa6",
-      "title": "Any idea on when proper system backup and restore tools will arrive?",
-      "authorHash": "77aa67694490235e",
-      "externalUrl": null,
-      "body": "Hard refraining from doing anything with my console until there's a way to revert fuckups.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y4ppa6/any_idea_on_when_proper_system_backup_and_restore/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-24T21:41:23Z",
-      "score": 2,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4pecw",
-      "title": "Can I backup and restore game saves ?",
-      "authorHash": "c8cf68fd9d7e9cab",
-      "externalUrl": null,
-      "body": "Hey Is there any homebrew app for backup/ restore saves and use them on emulators and Switch 2 ? I would like to backup my OOT save to pc to use save editor then restore it to my switch 2",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y4pecw/can_i_backup_and_restore_game_saves/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-24T21:28:50Z",
-      "score": 1,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4pcs0",
-      "title": "Use Hamachi or any other Fake LAN tool to update to 23.0.1?",
-      "authorHash": "4768514e8047866a",
-      "externalUrl": null,
-      "body": "I've got a 22.5.0 console without supernag and really want to update but don't know anyone close (I'm from Germany) that could help me with the game update exchange tool. Would a fake LAN Tool like Hamachi be an option to have somebody send me the update over the internet, tricking both switches into being in the same LAN? EDIT: For all upvote greeding grifting little c*nts out there trying to farm post by telling me \"lOcAl fIrMwArE eXcHanGe dOeSnT wOrK\" - it does, spare us from your trash, ty https://www.reddit.com/r/switch2hacks/comments/1xxjetk/localtransfer_of_firmware_2301_is_possible/",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y4pcs0/use_hamachi_or_any_other_fake_lan_tool_to_update/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-24T21:27:04Z",
-      "score": 0,
-      "comments": 19,
       "topReplies": [],
       "depth": "full"
     }
