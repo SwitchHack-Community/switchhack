@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-24T13:14:05Z",
+  "updatedAt": "2026-12-24T13:44:09Z",
   "sourceTimes": {
     "community": "2026-12-23T13:05:04Z",
     "gbatemp": "2026-12-24T10:43:46Z",
-    "discords": "2026-12-24T13:13:57Z"
+    "discords": "2026-12-24T13:44:00Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-24T13:22:08Z",
+    "from": "2026-11-24T13:49:52Z",
     "to": "2026-12-23T12:47:54Z"
   },
   "stats": {
-    "posts": 1669,
+    "posts": 1664,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337040,
-    "online": 50303
+    "members": 337045,
+    "online": 51545
   },
   "lead": {
     "name": "Longshot",
@@ -61,31 +61,6 @@
       "theme": false
     },
     {
-      "key": "oot",
-      "name": "OOT",
-      "mentions": 82,
-      "score": 1522,
-      "comments": 1553,
-      "firstSeen": "2026-11-24T13:22:08Z",
-      "lastSeen": "2026-12-23T06:14:26Z",
-      "sample": {
-        "id": "1y5eta3",
-        "title": "Starting OOT remake from bananza with ns2jb",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1y5eta3/starting_oot_remake_from_bananza_with_ns2jb/",
-        "where": "r/switch2hacks",
-        "date": "2026-11-25",
-        "score": 327,
-        "comments": 80
-      },
-      "match": {
-        "type": "game",
-        "slug": "the-legend-of-zelda-ocarina-of-time",
-        "name": "The Legend of Zelda: Ocarina of Time",
-        "href": "/games/the-legend-of-zelda-ocarina-of-time/"
-      },
-      "theme": false
-    },
-    {
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 80,
@@ -107,6 +82,31 @@
         "slug": "kaihen",
         "name": "kaiHEN",
         "href": "/projects/kaihen/"
+      },
+      "theme": false
+    },
+    {
+      "key": "oot",
+      "name": "OOT",
+      "mentions": 80,
+      "score": 1518,
+      "comments": 1534,
+      "firstSeen": "2026-11-24T13:49:52Z",
+      "lastSeen": "2026-12-23T06:14:26Z",
+      "sample": {
+        "id": "1y5eta3",
+        "title": "Starting OOT remake from bananza with ns2jb",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1y5eta3/starting_oot_remake_from_bananza_with_ns2jb/",
+        "where": "r/switch2hacks",
+        "date": "2026-11-25",
+        "score": 327,
+        "comments": 80
+      },
+      "match": {
+        "type": "game",
+        "slug": "the-legend-of-zelda-ocarina-of-time",
+        "name": "The Legend of Zelda: Ocarina of Time",
+        "href": "/games/the-legend-of-zelda-ocarina-of-time/"
       },
       "theme": false
     },
@@ -778,10 +778,10 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 108,
+      "mentions": 106,
       "works": 28,
       "issues": 17,
-      "asks": 75,
+      "asks": 73,
       "samples": [
         {
           "id": "1ybr8c2",
@@ -1772,37 +1772,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-24T13:13:57Z",
+    "updatedAt": "2026-12-24T13:44:00Z",
     "servers": 6,
-    "members": 337040,
-    "online": 50303,
+    "members": 337045,
+    "online": 51545,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276938,
-        "online": 39362,
-        "change7d": 0.0012726602214139543
+        "members": 276939,
+        "online": 40301,
+        "change7d": 0.0012762757334066077
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19450,
-        "online": 3984,
-        "change7d": 0.003508409864823032
+        "members": 19452,
+        "online": 4073,
+        "change7d": 0.0036115983902590032
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15741,
-        "online": 3633,
-        "change7d": 0.0019732654360280076
+        "members": 15742,
+        "online": 3716,
+        "change7d": 0.0020369191597708466
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1810,7 +1810,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13459,
-        "online": 1814,
+        "online": 1891,
         "change7d": 0.006129924497271436
       },
       {
@@ -1819,7 +1819,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5912,
-        "online": 824,
+        "online": 847,
         "change7d": 0.0016943409013893595
       },
       {
@@ -1827,9 +1827,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5540,
-        "online": 686,
-        "change7d": 0.007272727272727273
+        "members": 5541,
+        "online": 717,
+        "change7d": 0.007454545454545454
       }
     ],
     "announcements": []
