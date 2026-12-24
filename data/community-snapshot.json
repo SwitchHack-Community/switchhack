@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T22:13:38Z",
-  "collectedAt": "2026-12-24T22:05:04Z",
+  "updatedAt": "2026-12-24T22:43:57Z",
+  "collectedAt": "2026-12-24T22:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -77,8 +77,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysrn6s/i_got_kde_plasma_running_at_60_fps_with_gpu/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T18:05:50Z",
-      "score": 25,
-      "comments": 6,
+      "score": 26,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -315,7 +315,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysau8i/landfall_alpha_a_compatibility_layer_for_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T02:36:57Z",
-      "score": 20,
+      "score": 21,
       "comments": 11,
       "topReplies": [],
       "depth": "body"
@@ -1648,16 +1648,16 @@
       "comments": 25,
       "topReplies": [
         {
-          "score": 19,
+          "score": 20,
           "body": "I wish I knew this from the start: buy an ESP32-S3 N16R8 use Civ Autoloader No need for Raspberry Pi Pico, no need to wait 20 minutes for the 87 command line exploit on the chat window. As a bonus, with the ESP32 N-Hole network you will be 100% offline from the internet, protected from N servers."
         },
         {
-          "score": 5,
+          "score": 4,
           "body": "https://github.com/SeanHeuc/civ-autoloader"
         },
         {
-          "score": 4,
-          "body": "You can boot a live linux image and then use auto civ loader or linux ldn https://github.com/SeanHeuc/civ-autoloader https://github.com/s8n/CivSwitchFS-kaiHEN (branch slop)"
+          "score": 1,
+          "body": "What exactly does the autoloader do?"
         }
       ],
       "depth": "full"
@@ -2012,15 +2012,15 @@
       "comments": 23,
       "topReplies": [
         {
-          "score": 15,
+          "score": 17,
           "body": "For Switch 1 too? Unbelievable...!"
         },
         {
-          "score": 13,
+          "score": 16,
           "body": "I bought this weird cart at a garage sale, it had no label and just had \"MAJORA\" written on it, not sure what that's all about"
         },
         {
-          "score": 9,
+          "score": 10,
           "body": "Damn this is something I wanna play fr"
         }
       ],
@@ -3453,8 +3453,8 @@
           "body": "Wave 1 maybe, but later DLCs and update are released when 23.0.1 became offline. Don't think these will happen. I could be wrong, i hope someone will find a way via Local version match feature on newer firmware"
         },
         {
-          "score": 3,
-          "body": "Currently it's possible to dump newer updates via local version matching with a homebrew that is tricking an updated switch 2. That only works because 23.5.0 (not sure about 23.6.0) uses the same encryption keys. If and when they start using a new encryption key that method will become impossible. Updates are transferred between consoles as encrypted data and 23.0.1 won't be able to decrypt them."
+          "score": 4,
+          "body": "Some of the recomps already support 1.2.0 so someone out there has their hands on the rom"
         }
       ],
       "depth": "full"
@@ -3748,16 +3748,16 @@
       "comments": 24,
       "topReplies": [
         {
-          "score": 3,
-          "body": "i feel like censoring it if its not disrepectful doesnt make as much sense but alright fair i guess im tired"
+          "score": 1,
+          "body": "How’d you manage that and why can’t you just load an older auto save? Anyhow, I’m not sure updating the game will necessarily get you out of the softlock, you’d still have to load an older save. The only way to update your game without going online would be via local version matching using another Switch 2. The problem is the latest Ocarina update might require you to be on a firmware higher than 23.0.1, in which case it would update your firmware along with the game"
         },
         {
-          "score": 2,
-          "body": "without kaihen you may be able to version match normally if you have a second system you can update the game from but this assumes you can still run that update on 22.5.0 (or 23.0.1 if you update to it)"
+          "score": 1,
+          "body": "Thats my worst case to load an older save. IF that save would be available."
         },
         {
-          "score": 2,
-          "body": "yet youll say that? 😭 my dude.."
+          "score": 1,
+          "body": "The game has autosaves. You won't lose much. There aren't any softlocks as far as I know, though. Why do you think you're softlocked?"
         }
       ],
       "depth": "full"
