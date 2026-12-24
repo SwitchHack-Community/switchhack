@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:13:51Z",
+  "updatedAt": "2026-12-24T14:43:59Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -9,7 +9,7 @@
       "tier": 0,
       "status": 200,
       "rows": 56,
-      "verifiedAt": "2026-12-24T14:13:51Z"
+      "verifiedAt": "2026-12-24T14:43:59Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -18,8 +18,8 @@
       "repo": "https://github.com/superzeldalink/nx2-over-civ7",
       "tier": 0,
       "status": 200,
-      "rows": 9,
-      "verifiedAt": "2026-12-24T14:13:51Z"
+      "rows": 10,
+      "verifiedAt": "2026-12-24T14:43:59Z"
     },
     {
       "id": "kanso",
@@ -29,18 +29,18 @@
       "tier": 0,
       "status": 200,
       "rows": 29,
-      "verifiedAt": "2026-12-24T14:13:51Z"
+      "verifiedAt": "2026-12-24T14:43:59Z"
     }
   ],
   "counts": {
-    "rows": 94,
+    "rows": 95,
     "bySource": {
       "n-launcher": 56,
-      "nx2-over-civ7": 9,
+      "nx2-over-civ7": 10,
       "kanso": 29
     },
     "matched": 0,
-    "yes": 89,
+    "yes": 90,
     "partly": 0,
     "no": 5
   },
@@ -692,6 +692,16 @@
       "status": "Plays, as the Switch 1 version. The NUP tried holds only the Switch 1 program. It runs through the console's own Switch 1 support code (compat), after 2 to 3 minutes of black screen at the start.",
       "version": "",
       "notes": "compat, nowait",
+      "state": "yes",
+      "source": "nx2-over-civ7"
+    },
+    {
+      "title": "Metroid Prime 4: Beyond – Nintendo Switch 2 Edition 1.1.0",
+      "lane": "switch2",
+      "format": "",
+      "status": "Plays with nx2-flow civ7-2026-12-24 or later: over an hour on the console without a crash, mostly at 120 pictures a second. Single late pictures remain where movies open.",
+      "version": "",
+      "notes": "pakheaders, bounce, nowait, nowatch, volume=150 in game.cfg",
       "state": "yes",
       "source": "nx2-over-civ7"
     },
