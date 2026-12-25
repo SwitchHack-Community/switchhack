@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:13:45Z",
+  "updatedAt": "2026-12-25T03:43:43Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -8,8 +8,8 @@
       "repo": "https://github.com/davidkalil10/n-launcher",
       "tier": 0,
       "status": 200,
-      "rows": 56,
-      "verifiedAt": "2026-12-25T03:13:45Z"
+      "rows": 58,
+      "verifiedAt": "2026-12-25T03:43:43Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -19,7 +19,7 @@
       "tier": 0,
       "status": 200,
       "rows": 10,
-      "verifiedAt": "2026-12-25T03:13:45Z"
+      "verifiedAt": "2026-12-25T03:43:43Z"
     },
     {
       "id": "kanso",
@@ -29,18 +29,18 @@
       "tier": 0,
       "status": 200,
       "rows": 29,
-      "verifiedAt": "2026-12-25T03:13:45Z"
+      "verifiedAt": "2026-12-25T03:43:43Z"
     }
   ],
   "counts": {
-    "rows": 95,
+    "rows": 97,
     "bySource": {
-      "n-launcher": 56,
+      "n-launcher": 58,
       "nx2-over-civ7": 10,
       "kanso": 29
     },
     "matched": 0,
-    "yes": 90,
+    "yes": 92,
     "partly": 0,
     "no": 5
   },
@@ -346,6 +346,16 @@
       "source": "n-launcher"
     },
     {
+      "title": "Hollow Knight: Silksong",
+      "lane": "switch2",
+      "format": "NUP",
+      "status": "Working",
+      "version": "0.0.46",
+      "notes": "Validated on console over Split Fiction (and community-validated over Mario Kart World by @chinchila) after hiding HOMEBREW-marked code regions in QueryMemory so Unity / newer SDKs no longer trigger a 2168-0002 data abort during nn::diag::GetAllModuleInfo (PR #39).",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
       "title": "Xenoblade Chronicles: Definitive Edition (Nintendo Switch 2 Edition)",
       "lane": "switch2",
       "format": "Split NUP",
@@ -602,6 +612,16 @@
       "status": "Working",
       "version": "0.0.44",
       "notes": "Community-validated on console (FW 23.0.1, official kaiHEN 20261201.1, FAT32) over The Legend of Zelda: Breath of the Wild with the 9.9 GB X-2 Pack DLC served directly from SD and donor startup logo dismissal (PR #34 by @chinchila).",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "Animal Crossing: New Horizons",
+      "lane": "switch1",
+      "format": "SW1 · NSP (LayeredFS)",
+      "status": "Working",
+      "version": "0.0.46",
+      "notes": "Validated on console with kaiHEN 20261201.1 (Stand-in + SD saves: On) using Pokémon Legends: Arceus as donor host (and community-validated with v3.0.3 + 3 DLCs over Civilization VII by @chinchila) after adding SD-backed device save (lfs-save/device) support to standin.nso (PR #45).",
       "state": "yes",
       "source": "n-launcher"
     },

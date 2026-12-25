@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:13:42Z",
+  "updatedAt": "2026-12-25T03:43:43Z",
   "games": [
     {
       "slug": "mario-kart-world",
@@ -3697,10 +3697,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "nx2-over-civ7 unknown",
-        "summary": "Hollow Knight: Silksong - Nintendo Switch 2 Edition is plays, with sound. no memory table needed. on nx2-over-civ7 unknown.",
+        "method": "N Launcher 0.0.46",
+        "summary": "Hollow Knight: Silksong - Nintendo Switch 2 Edition is working on N Launcher 0.0.46.",
         "banRisk": "unknown",
-        "notes": "two small sound and movie-clock patches made by prepare.py",
+        "notes": "Validated on console over Split Fiction (and community-validated over Mario Kart World by @chinchila) after hiding HOMEBREW-marked code regions in QueryMemory so Unity / newer SDKs no longer trigger a 2168-0002 data abort during nn::diag::GetAllModuleInfo (PR #39).",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -3733,6 +3733,30 @@
             "url": "https://github.com/superzeldalink/nx2-over-civ7/releases",
             "kind": "release",
             "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-25"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-25"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-25"
           }
         ]
       },
@@ -3782,7 +3806,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-16T16:43:45Z"
+      "checkedAt": "2026-12-25T03:43:43Z"
     },
     {
       "slug": "hyrule-warriors-age-of-imprisonment",
