@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T19:43:26Z",
-  "collectedAt": "2026-12-25T19:35:01Z",
+  "updatedAt": "2026-12-25T20:19:34Z",
+  "collectedAt": "2026-12-25T20:07:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 836
+      "posts": 837
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 648
+      "posts": 645
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-25T19:50:40Z",
-    "to": "2026-12-25T18:31:40Z",
-    "posts": 1595
+    "from": "2026-11-25T20:21:53Z",
+    "to": "2026-12-25T19:44:49Z",
+    "posts": 1593
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1595,
+    "posts": 1593,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yti7go",
+      "title": "Can i run gba games on switch 2 yet and does it need one of those express SDs?",
+      "authorHash": "c3309171e5064688",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yti7go/can_i_run_gba_games_on_switch_2_yet_and_does_it/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T19:44:49Z",
+      "score": 1,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytgq1d",
       "title": "Got a express card for Christmas",
@@ -25845,48 +25859,6 @@
       "createdAt": "2026-11-25T20:21:53Z",
       "score": 0,
       "comments": 73,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5hje2",
-      "title": "20-25% more FPS in Ocarina of Time by launching longshot.exe directly instead of the build launcher (ROG Ally X)",
-      "authorHash": "041a5145849d861a",
-      "externalUrl": null,
-      "body": "Quick performance tip for anyone playing Zelda Ocarina of Time (Longshot builds) on handhelds, especially tested on my setup, ROG Ally X. I’ve been testing this a lot on my Ally X (Z1 Extreme) and the difference is pretty consistent. If I skip the build launcher \"play game\" and start the game directly with longshot.exe from the builds folder, I get about 20-25% higher FPS compared to launching through the normal launcher. 42 fps in starting area compared to 34 fps if game is started via the launcher, measuring the lowest point of fps at the exact same spot and view. Same settings (no frame-gen, native 1080p, no upscaler), same build, same everything, just the launch method changes. It’s weird and I have no idea why it happens, but the results have been repeatable across multiple tests. Anyone else noticed this, or is it just my setup? Curious if others can confirm.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5hje2/2025_more_fps_in_ocarina_of_time_by_launching/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T20:14:34Z",
-      "score": 79,
-      "comments": 32,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5h9ln",
-      "title": "is there any fixes to the first loading lag for longshot , when i start the app i get some lags in the begining but after 10 min the game become good and smooth",
-      "authorHash": "90cabe8daf8c851c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5h9ln/is_there_any_fixes_to_the_first_loading_lag_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T20:03:10Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5gxr8",
-      "title": "Does anyone have a seedsow lullaby demo NSP?",
-      "authorHash": "8fa7cbd2f0e130dd",
-      "externalUrl": null,
-      "body": "If anyone does, let me know! Trying to hack one of my switch 2’s to test dummy a project for a buddy of mine, thanks!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5gxr8/does_anyone_have_a_seedsow_lullaby_demo_nsp/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T19:50:40Z",
-      "score": 1,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }

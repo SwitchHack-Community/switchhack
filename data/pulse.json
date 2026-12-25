@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-25T19:44:21Z",
+  "updatedAt": "2026-12-25T20:20:14Z",
   "sourceTimes": {
-    "community": "2026-12-25T19:35:01Z",
-    "gbatemp": "2026-12-25T16:18:29Z",
-    "discords": "2026-12-25T19:44:11Z"
+    "community": "2026-12-25T20:07:06Z",
+    "gbatemp": "2026-12-25T20:19:34Z",
+    "discords": "2026-12-25T20:20:03Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-25T19:50:40Z",
-    "to": "2026-12-25T18:31:40Z"
+    "from": "2026-11-25T20:21:53Z",
+    "to": "2026-12-25T19:44:49Z"
   },
   "stats": {
-    "posts": 1595,
+    "posts": 1593,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337217,
-    "online": 68244
+    "members": 337224,
+    "online": 69577
   },
   "lead": {
     "name": "Longshot",
@@ -26,7 +26,7 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 168,
+    "mentions": 167,
     "score": 18862,
     "weightedScore": 9431,
     "lastSeen": "2026-12-09T16:55:28Z",
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 168,
+      "mentions": 167,
       "score": 18862,
-      "comments": 5142,
-      "firstSeen": "2026-11-25T20:03:10Z",
+      "comments": 5138,
+      "firstSeen": "2026-11-25T23:58:26Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -133,10 +133,10 @@
     {
       "key": "fps",
       "name": "FPS",
-      "mentions": 51,
-      "score": 9464,
-      "comments": 2217,
-      "firstSeen": "2026-11-25T20:14:34Z",
+      "mentions": 50,
+      "score": 9385,
+      "comments": 2185,
+      "firstSeen": "2026-11-26T00:40:12Z",
       "lastSeen": "2026-12-25T18:02:42Z",
       "sample": {
         "id": "1ye3xic",
@@ -611,7 +611,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 59,
+      "mentions": 58,
       "tracked": true,
       "match": {
         "type": "project",
@@ -788,8 +788,8 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 93,
-      "works": 25,
+      "mentions": 92,
+      "works": 24,
       "issues": 14,
       "asks": 64,
       "samples": [
@@ -812,15 +812,6 @@
           "quote": "I tested a lot of different ways of playing Ocarina of Time Remake on PC, joined some project Discord servers, opened issues on Github repos, wandered through most areas, dungeons and quests in Hyrule, and now I finally have a bigger pictur"
         },
         {
-          "id": "1y5hje2",
-          "title": "20-25% more FPS in Ocarina of Time by launching longshot.exe directly instead of the build launcher (ROG Ally X)",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5hje2/2025_more_fps_in_ocarina_of_time_by_launching/",
-          "createdAt": "2026-11-25T20:14:34Z",
-          "score": 79,
-          "verdict": "works",
-          "quote": "Quick performance tip for anyone playing Zelda Ocarina of Time (Longshot builds) on handhelds, especially tested on my setup, ROG Ally X. I’ve been testing this a lot on my Ally X (Z1 Extreme) and the difference is pretty consistent. If I s"
-        },
-        {
           "id": "1y67hgh",
           "title": "RenHDrum 0.6.0 is out: Contextual DualSense adaptive triggers for Longshot (Zelda OoT) + experimental Switch 2 Pro HD rumble",
           "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y67hgh/renhdrum_060_is_out_contextual_dualsense_adaptive/",
@@ -828,6 +819,15 @@
           "score": 71,
           "verdict": "works",
           "quote": "i love these type of details, good work! Not yet, I've only sent it to Hckrman101 to take a look. He'll decide which ones to integrate. Tks Bro"
+        },
+        {
+          "id": "1ygbgse",
+          "title": "Playing OOT LongShot 4.1 At 4k Is incredible",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygbgse/playing_oot_longshot_41_at_4k_is_incredible/",
+          "createdAt": "2026-12-08T23:26:34Z",
+          "score": 38,
+          "verdict": "works",
+          "quote": "Playing OOT LongShot 4.1 At 4k Is incredible"
         }
       ]
     },
@@ -1748,6 +1748,34 @@
   ],
   "threads": [
     {
+      "title": "Civ-Autoloader 1.7.0 beta",
+      "url": "https://gbatemp.net/threads/civ-autoloader-1-7-0-beta.687793/",
+      "replies": 0,
+      "lastPostAt": "2026-12-25T19:39:52Z",
+      "relevant": false
+    },
+    {
+      "title": "melonDS NX2 1.0-beta: melonDS 1.1 port for Switch 2 (kaiHEN)",
+      "url": "https://gbatemp.net/threads/melonds-nx2-1-0-beta-melonds-1-1-port-for-switch-2-kaihen.687036/",
+      "replies": 0,
+      "lastPostAt": "2026-12-25T18:49:18Z",
+      "relevant": true
+    },
+    {
+      "title": "Switch 2 jailbreak",
+      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
+      "replies": 0,
+      "lastPostAt": "2026-12-25T17:32:06Z",
+      "relevant": true
+    },
+    {
+      "title": "Seedsow FS-Kaihen Installer – NRO for Nintendo Switch 2",
+      "url": "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
+      "replies": 0,
+      "lastPostAt": "2026-12-25T16:56:46Z",
+      "relevant": true
+    },
+    {
       "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
       "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
       "replies": 0,
@@ -1760,50 +1788,22 @@
       "replies": 0,
       "lastPostAt": "2026-12-25T16:01:11Z",
       "relevant": false
-    },
-    {
-      "title": "Nintendo Switch 2 Serial Number Database.",
-      "url": "https://gbatemp.net/threads/nintendo-switch-2-serial-number-database.673146/",
-      "replies": 0,
-      "lastPostAt": "2026-12-25T12:03:17Z",
-      "relevant": false
-    },
-    {
-      "title": "A new contender for hacking the switch 2! BedROP!",
-      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
-      "replies": 0,
-      "lastPostAt": "2026-12-25T12:02:14Z",
-      "relevant": true
-    },
-    {
-      "title": "Switch 2 jailbreak",
-      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
-      "replies": 0,
-      "lastPostAt": "2026-12-25T10:24:10Z",
-      "relevant": true
-    },
-    {
-      "title": "How to install and use NXBT (Switch 1 and Switch 2 supported)",
-      "url": "https://gbatemp.net/threads/how-to-install-and-use-nxbt-switch-1-and-switch-2-supported.676535/",
-      "replies": 0,
-      "lastPostAt": "2026-12-24T20:48:46Z",
-      "relevant": false
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-25T19:44:11Z",
+    "updatedAt": "2026-12-25T20:20:03Z",
     "servers": 6,
-    "members": 337217,
-    "online": 68244,
+    "members": 337224,
+    "online": 69577,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277058,
-        "online": 54590,
-        "change7d": 0.001706521660532348
+        "members": 277063,
+        "online": 55830,
+        "change7d": 0.0017245992204956144
       },
       {
         "name": "r/switch2hacks",
@@ -1811,7 +1811,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19475,
-        "online": 4974,
+        "online": 4981,
         "change7d": 0.00433190655458718
       },
       {
@@ -1820,7 +1820,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15748,
-        "online": 4481,
+        "online": 4490,
         "change7d": 0.001908639776052933
       },
       {
@@ -1828,9 +1828,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13473,
-        "online": 2297,
-        "change7d": 0.005973269618457403
+        "members": 13474,
+        "online": 2335,
+        "change7d": 0.00604793548868812
       },
       {
         "name": "SwitchModders",
@@ -1838,7 +1838,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 1013,
+        "online": 1015,
         "change7d": 0.0006769334912844813
       },
       {
@@ -1846,9 +1846,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5550,
-        "online": 889,
-        "change7d": 0.007076755579749592
+        "members": 5551,
+        "online": 926,
+        "change7d": 0.007258210851025223
       }
     ],
     "announcements": []
