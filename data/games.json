@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:43:43Z",
+  "updatedAt": "2026-12-25T07:13:44Z",
   "games": [
     {
       "slug": "mario-kart-world",
@@ -6472,12 +6472,12 @@
       "publisher": "Nintendo",
       "sales": null,
       "switchLane": {
-        "state": "no",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "N Launcher 0.0.35",
-        "summary": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition is not working yet on N Launcher 0.0.35.",
+        "method": "N Launcher 0.0.48",
+        "summary": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition is working on N Launcher 0.0.48.",
         "banRisk": "unknown",
-        "notes": "Hybrid Switch 2 Edition (0400ff500e34a001, v2.0.0) using Switch 1 nvdrv graphics, 96 MB System Resource, and a 20.4 GB add-on content 1 package: nvdrv is refused on Switch 2 hosts, hangs after nv::InitializeGraphics on Switch 1 hosts in direct loader, and closes on launch via LayeredFS over standard Switch 1 donors (16 MB SysRes).",
+        "notes": "Community-validated on console over Mario Kart World by @6am0gus7 (0400ff500e34a001, v2.0.0, Automatic memory; gameplay, audio, rumble, 20.4 GB add-on content 1 upgrade pack, and saving/loading across boots; PR #55) after fixing multi-program NUP layer ordering so Switch 2 Program 1 (04...001, 6 modules, 64 MB Remote Memory / 96 MB System Resource) layers over Program 0 (04...000, 3 Switch 1 nvdrv modules). Host requirement: requires a Switch 2 host title with sufficient System Resource (the game targets 96 MB; lower-SysRes hosts such as Split Fiction with 40 MB boot and render initial frames ",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -6559,7 +6559,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-16T16:43:45Z",
+      "checkedAt": "2026-12-25T07:13:44Z",
       "published": true
     },
     {

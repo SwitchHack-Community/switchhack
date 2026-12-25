@@ -825,7 +825,7 @@
         "https://lichii.zortos.me/games/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-5275887"
       ],
       "pc": "ingame",
-      "console": "no",
+      "console": "yes",
       "conflict": false,
       "pcSource": "https://lichii.zortos.me/games/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-5275887",
       "consoleSources": [
@@ -1019,7 +1019,7 @@
     {
       "id": "console",
       "title": "On the console",
-      "points": 44.75524475524476,
+      "points": 44.98834498834499,
       "parts": [
         {
           "id": "firmware",
@@ -1077,13 +1077,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.9230769230769231,
-              "demonstrated": 36,
+              "credit": 0.9487179487179487,
+              "demonstrated": 37,
               "attempted": 39,
               "eligible": true
             }
           ],
-          "points": 17.482517482517487,
+          "points": 17.715617715617718,
           "weight": 18.181818181818183
         },
         {
@@ -1128,6 +1128,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-25T07:14:09Z",
+      "version": 2,
+      "scores": {
+        "pc": 39.84375,
+        "console": 44.98834498834499
+      },
+      "moves": [
+        {
+          "bar": "console",
+          "part": "games",
+          "id": "breadth",
+          "name": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition · no → yes",
+          "kind": "result",
+          "delta": 0.23310023310023312
+        }
+      ]
+    },
     {
       "at": "2026-12-24T23:14:03Z",
       "version": 2,

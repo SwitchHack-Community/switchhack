@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:43:44Z",
+  "updatedAt": "2026-12-25T07:13:44Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -9,7 +9,7 @@
       "tier": 0,
       "status": 200,
       "rows": 58,
-      "verifiedAt": "2026-12-25T06:43:44Z"
+      "verifiedAt": "2026-12-25T07:13:44Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -19,7 +19,7 @@
       "tier": 0,
       "status": 200,
       "rows": 10,
-      "verifiedAt": "2026-12-25T06:43:44Z"
+      "verifiedAt": "2026-12-25T07:13:44Z"
     },
     {
       "id": "kanso",
@@ -29,7 +29,7 @@
       "tier": 0,
       "status": 200,
       "rows": 29,
-      "verifiedAt": "2026-12-25T06:43:44Z"
+      "verifiedAt": "2026-12-25T07:13:44Z"
     }
   ],
   "counts": {
@@ -39,10 +39,10 @@
       "nx2-over-civ7": 10,
       "kanso": 29
     },
-    "matched": 0,
-    "yes": 92,
+    "matched": 1,
+    "yes": 93,
     "partly": 0,
-    "no": 5
+    "no": 4
   },
   "rows": [
     {
@@ -358,11 +358,11 @@
     {
       "title": "Xenoblade Chronicles: Definitive Edition (Nintendo Switch 2 Edition)",
       "lane": "switch2",
-      "format": "Split NUP",
-      "status": "Not working yet",
-      "version": "0.0.35",
-      "notes": "Hybrid Switch 2 Edition (0400ff500e34a001, v2.0.0) using Switch 1 nvdrv graphics, 96 MB System Resource, and a 20.4 GB add-on content 1 package: nvdrv is refused on Switch 2 hosts, hangs after nv::InitializeGraphics on Switch 1 hosts in direct loader, and closes on launch via LayeredFS over standard Switch 1 donors (16 MB SysRes).",
-      "state": "no",
+      "format": "NUP",
+      "status": "Working",
+      "version": "0.0.48",
+      "notes": "Community-validated on console over Mario Kart World by @6am0gus7 (0400ff500e34a001, v2.0.0, Automatic memory; gameplay, audio, rumble, 20.4 GB add-on content 1 upgrade pack, and saving/loading across boots; PR #55) after fixing multi-program NUP layer ordering so Switch 2 Program 1 (04...001, 6 modules, 64 MB Remote Memory / 96 MB System Resource) layers over Program 0 (04...000, 3 Switch 1 nvdrv modules). Host requirement: requires a Switch 2 host title with sufficient System Resource (the game targets 96 MB; lower-SysRes hosts such as Split Fiction with 40 MB boot and render initial frames ",
+      "state": "yes",
       "source": "n-launcher"
     },
     {
