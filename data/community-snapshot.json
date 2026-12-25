@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T13:35:03Z",
-  "collectedAt": "2026-12-25T13:35:03Z",
+  "updatedAt": "2026-12-25T14:16:20Z",
+  "collectedAt": "2026-12-25T14:16:20Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T13:35:05.484Z",
-      "newPosts": 2,
+      "checkedAt": "2026-12-25T14:16:24.298Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-25T13:07:13.530Z",
       "lastOlderAt": "2026-12-25T13:07:13.530Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 836
+      "posts": 835
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T13:35:06.088Z",
+      "checkedAt": "2026-12-25T14:16:25.191Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 669
+      "posts": 666
     },
     {
       "name": "SwitchHacks",
@@ -40,23 +40,23 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T13:35:06.944Z",
+      "checkedAt": "2026-12-25T14:16:26.127Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:07:14.434Z",
       "lastOlderAt": "2026-12-25T07:07:14.434Z",
       "lastReconciledAt": "2026-12-25T07:07:14.434Z",
-      "posts": 112
+      "posts": 111
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T13:47:34Z",
+    "from": "2026-11-25T14:54:25Z",
     "to": "2026-12-25T13:34:42Z",
-    "posts": 1617
+    "posts": 1612
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1617,
+    "posts": 1612,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -67,13 +67,26 @@
       "title": "Civ7 many failed attempt",
       "authorHash": "881f93c5ad9f1ad0",
       "externalUrl": null,
-      "body": "Civ-Autoloader 1.7.0kaiHEN-20261219.1 When I was on 1.6.1 the exploit was successful many times on the first attempt. Now, on 1.7.0, after installing some games on home with SeedSwap, I am struggling much (nearly 20 fails)This is the error. Am I wrong?",
+      "body": "Civ-Autoloader 1.7.0kaiHEN-20261219.1 When I was on 1.6.1 the exploit was successful many times on the first attempt. Now, on 1.7.0, after installing some games on home with SeedSwap, I am struggling much (nearly 20 fails)This is the error. Am I wrong?Maybe because I have installed my games on internal memory?",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytaxx0/civ7_many_failed_attempt/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T13:34:42Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 5,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "I used version 1.7.0, but it was very buggy, so I went back to 1.6.1 Beta."
+        },
+        {
+          "score": 1,
+          "body": "Use 1.6.1 i got it after the fourth attempt"
+        },
+        {
+          "score": 1,
+          "body": "1.7.0 is for more reliability (safer) vs success"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -85,7 +98,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytakwi/how_to_patch_so_can_launch_with_switch_1_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T13:12:29Z",
-      "score": 1,
+      "score": 0,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -100,7 +113,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T12:55:55Z",
       "score": 1,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -26113,83 +26126,10 @@
       "comments": 45,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y58cv2",
-      "title": "Successfully updated my Switch 2 from 22.0.1 to 23.0.1 completely offline using a modded Switch 1!",
-      "authorHash": "bb67247c6c585070",
-      "sourceLinks": [
-        "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone,I recently came across a really awesome method on GBAtemp that allows you to update your Switch 2 to firmware 23.0.1 completely offline using a modded Switch 1 and Mario Kart 8 Deluxe.I decided to give it a try myself, and I’m happy to report that it worked perfectly on my Switch 2 running firmware 22.0.1, which had never been connected to the internet.The original guide was tested with firmware 22.5.0, so I can now personally confirm that it also works with 22.0.1.This is an absolutely fantastic option for anyone who wants to get their Switch 2 onto exactly 23.0.1 without connecting to Nintendo’s servers or risking an update to a newer firmware.Here’s the original GBAtemp thread with the instructions and necessary files:https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/Huge thanks to the developer for making this possible. Amazing work!Just wanted to share my experience in case it helps anyone else in the same situation. No need for donor Switch 2 anymore! Update: Just to let you know, Civswitch just working fine.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y58cv2/successfully_updated_my_switch_2_from_2201_to/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T14:13:26Z",
-      "score": 163,
-      "comments": 71,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5813b",
-      "title": "Looking for torrent doawnload of OOT remake. I tried BUZZHEAVIER, which doawnloads at 123kb/s. Can anybody help me with that?",
-      "authorHash": "1de617f514088c8d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5813b/looking_for_torrent_doawnload_of_oot_remake_i/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T13:59:56Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y57x0o",
-      "title": "NieR Gestalt port for Switch, 30 fps without overclock",
-      "authorHash": "98e042dfee6b44f5",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y57x0o/nier_gestalt_port_for_switch_30_fps_without/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-25T13:54:49Z",
-      "score": 52,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y57sxd",
-      "title": "Recomplauncher stuck in here with Longshot, any idea to fix it?",
-      "authorHash": "256b3a8ef3827d3e",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y57sxd/recomplauncher_stuck_in_here_with_longshot_any/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T13:49:32Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y57rc5",
-      "title": "Weird rainbow lighting artifacts on AMD RX 6600 after updating to Triforce 0.7.1 (OoT 3D / Switch 2)",
-      "authorHash": "ddd1e314f884ba3b",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y57rc5/weird_rainbow_lighting_artifacts_on_amd_rx_6600/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T13:47:34Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T13:35:09Z",
+    "at": "2026-12-25T14:16:28Z",
     "threads": 30,
     "observations": []
   }
