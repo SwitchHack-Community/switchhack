@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:48:24Z",
+  "updatedAt": "2026-12-25T17:24:37Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -8,8 +8,8 @@
       "repo": "https://github.com/davidkalil10/n-launcher",
       "tier": 0,
       "status": 200,
-      "rows": 59,
-      "verifiedAt": "2026-12-25T16:48:24Z"
+      "rows": 65,
+      "verifiedAt": "2026-12-25T17:24:37Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -19,7 +19,7 @@
       "tier": 0,
       "status": 200,
       "rows": 10,
-      "verifiedAt": "2026-12-25T16:48:24Z"
+      "verifiedAt": "2026-12-25T17:24:37Z"
     },
     {
       "id": "kanso",
@@ -29,18 +29,18 @@
       "tier": 0,
       "status": 200,
       "rows": 29,
-      "verifiedAt": "2026-12-25T16:48:24Z"
+      "verifiedAt": "2026-12-25T17:24:37Z"
     }
   ],
   "counts": {
-    "rows": 98,
+    "rows": 104,
     "bySource": {
-      "n-launcher": 59,
+      "n-launcher": 65,
       "nx2-over-civ7": 10,
       "kanso": 29
     },
     "matched": 0,
-    "yes": 94,
+    "yes": 100,
     "partly": 0,
     "no": 4
   },
@@ -632,6 +632,66 @@
       "status": "Working",
       "version": "0.0.46",
       "notes": "Validated on console with kaiHEN 20261201.1 (Stand-in + SD saves: On) using Pokémon Legends: Arceus as donor host (and community-validated with v3.0.3 + 3 DLCs over Civilization VII by @chinchila) after adding SD-backed device save (lfs-save/device) support to standin.nso (PR #45).",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "Animal Crossing: New Horizons",
+      "lane": "switch1",
+      "format": "SW1 · Direct 64-bit",
+      "status": "Working",
+      "version": "0.0.51",
+      "notes": "Validated on console (opened via hbmenu over Pokémon Legends: Arceus).",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "Donkey Kong",
+      "lane": "switch1",
+      "format": "SW1 · Direct 64-bit",
+      "status": "Working",
+      "version": "0.0.51",
+      "notes": "Validated on console (opened via hbmenu over Pokémon Legends: Arceus).",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "lane": "switch1",
+      "format": "SW1 · Direct 64-bit",
+      "status": "Working",
+      "version": "0.0.51",
+      "notes": "Validated on console (opened via hbmenu over Pokémon Legends: Arceus).",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "Winx Club - Moonlight Quest",
+      "lane": "switch1",
+      "format": "SW1 · Direct 64-bit",
+      "status": "Working",
+      "version": "0.0.51",
+      "notes": "Validated on console (opened via hbmenu over Pokémon Legends: Arceus).",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "It Takes Two",
+      "lane": "switch1",
+      "format": "SW1 · Direct 64-bit",
+      "status": "Working",
+      "version": "0.0.51",
+      "notes": "Validated on console (opened via hbmenu over Pokémon Legends: Arceus).",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "Pokémon Legends: Z-A (Switch 1)",
+      "lane": "switch1",
+      "format": "SW1 · Direct 64-bit",
+      "status": "Working",
+      "version": "0.0.51",
+      "notes": "Validated on console (opened via hbmenu over Pokémon Legends: Arceus).",
       "state": "yes",
       "source": "n-launcher"
     },
