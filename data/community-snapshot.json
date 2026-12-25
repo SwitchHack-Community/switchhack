@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T04:13:16Z",
-  "collectedAt": "2026-12-25T04:05:06Z",
+  "updatedAt": "2026-12-25T04:43:22Z",
+  "collectedAt": "2026-12-25T04:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 685
+      "posts": 684
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-25T04:37:29Z",
+    "from": "2026-11-25T04:49:44Z",
     "to": "2026-12-25T03:22:08Z",
-    "posts": 1633
+    "posts": 1632
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1633,
+    "posts": 1632,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -50,7 +50,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1u2i/warcraft_3_reforged_nx2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T03:22:08Z",
-      "score": 6,
+      "score": 7,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -78,8 +78,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T02:45:49Z",
-      "score": 105,
-      "comments": 23,
+      "score": 132,
+      "comments": 25,
       "topReplies": [],
       "depth": "full"
     },
@@ -26380,33 +26380,6 @@
       "score": 29,
       "comments": 6,
       "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4yd4y",
-      "title": "How to play donkey kong bananza dlc with the recomp?",
-      "authorHash": "2851376216d3df52",
-      "externalUrl": null,
-      "body": "Finished the game but ,i don't think the recomp installs dlc(maybe i am wrong), so how do i play it?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4yd4y/how_to_play_donkey_kong_bananza_dlc_with_the/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T04:37:29Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [
-        {
-          "score": 1,
-          "body": "The Lucas blip dkb recomp, at least since 0.4.0, let's you install the dlc as long as its included in your dump."
-        },
-        {
-          "score": 1,
-          "body": "The game file I downloaded has a base folder that contains exefs and romfs folder. Then there's a separate folder called update, which contains its own exefs and romfs folder. Then theres a DLC folder with a bunch of subfolders. So, in the installer, when it asks you to select your romfs and exefs folder, do I select the one in the update folder?"
-        },
-        {
-          "score": 1,
-          "body": "If you only pointed it to romfs and exefs directories from the base game, what you ran the recomp on is the 1.0 version of the game. I think (though I have not tested it yet), that you need to manually merge those three directories into one master folder containing changes from all of those. That causes some file overrides, and I don't know if update or dlc needs to come last, but that's the only way you can get a full game directory with the update and dlc included for import."
-        }
-      ],
       "depth": "full"
     }
   ]
