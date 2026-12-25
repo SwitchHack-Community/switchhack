@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T08:05:01Z",
-  "collectedAt": "2026-12-25T08:05:01Z",
+  "updatedAt": "2026-12-25T08:35:01Z",
+  "collectedAt": "2026-12-25T08:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T08:05:04.049Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-25T08:35:04.650Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-25T07:05:05.391Z",
       "lastOlderAt": "2026-12-25T07:05:05.391Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 837
+      "posts": 839
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T08:05:04.697Z",
+      "checkedAt": "2026-12-25T08:35:06.075Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T08:05:05.794Z",
+      "checkedAt": "2026-12-25T08:35:07.789Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:07:14.434Z",
       "lastOlderAt": "2026-12-25T07:07:14.434Z",
@@ -51,17 +51,45 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-25T08:45:23Z",
-    "to": "2026-12-25T08:04:04Z",
-    "posts": 1631
+    "to": "2026-12-25T08:26:35Z",
+    "posts": 1633
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1631,
+    "posts": 1633,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yt6evh",
+      "title": "FEAR Port Switch 2",
+      "authorHash": "e8112f80f73c360a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt6evh/fear_port_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T08:26:35Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yt67hx",
+      "title": "Crash before title screen",
+      "authorHash": "881f93c5ad9f1ad0",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt67hx/crash_before_title_screen/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T08:12:22Z",
+      "score": 2,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yt633p",
       "title": "Using game updates nx2-flow, how do we install?",
@@ -71,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt633p/using_game_updates_nx2flow_how_do_we_install/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T08:04:04Z",
-      "score": 1,
-      "comments": 0,
+      "score": 2,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -26414,7 +26442,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T08:05:06Z",
+    "at": "2026-12-25T08:35:08Z",
     "threads": 30,
     "observations": []
   }
