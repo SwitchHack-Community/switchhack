@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T02:35:06Z",
-  "collectedAt": "2026-12-25T02:35:06Z",
+  "updatedAt": "2026-12-25T03:05:04Z",
+  "collectedAt": "2026-12-25T03:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T02:35:08.508Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-25T03:05:06.301Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-25T01:35:05.138Z",
       "lastOlderAt": "2026-12-24T21:05:08.335Z",
       "lastReconciledAt": "2026-12-24T21:05:08.335Z",
-      "posts": 832
+      "posts": 833
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T02:35:09.166Z",
+      "checkedAt": "2026-12-25T03:05:06.915Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-24T21:06:23.700Z",
       "lastOlderAt": "2026-12-24T21:06:23.700Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T02:35:10.000Z",
+      "checkedAt": "2026-12-25T03:05:08.014Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T01:35:11.543Z",
       "lastOlderAt": "2026-12-24T21:07:21.160Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-25T03:39:51Z",
-    "to": "2026-12-25T00:41:11Z",
-    "posts": 1632
+    "to": "2026-12-25T02:45:49Z",
+    "posts": 1633
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1632,
+    "posts": 1633,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yt1a3a",
+      "title": "Apparently, someone has found a kernel exploit",
+      "authorHash": "66b7554ff2851a55",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T02:45:49Z",
+      "score": 30,
+      "comments": 14,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yszciw",
       "title": "Merry Crimis, I’m back!",
@@ -71,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yszciw/merry_crimis_im_back/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:41:11Z",
-      "score": 27,
+      "score": 28,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -85,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysz4ir/escape_from_goshan/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:27:51Z",
-      "score": 9,
+      "score": 10,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -26416,10 +26430,5 @@
       "topReplies": [],
       "depth": "full"
     }
-  ],
-  "forumObservations": {
-    "at": "2026-12-25T02:35:10Z",
-    "threads": 30,
-    "observations": []
-  }
+  ]
 }
