@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-25T19:05:05Z",
-  "collectedAt": "2026-12-25T19:05:05Z",
+  "updatedAt": "2026-12-25T19:35:01Z",
+  "collectedAt": "2026-12-25T19:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-25T19:05:07.383Z",
+      "fresh": 152,
+      "mode": "week",
+      "pages": 7,
+      "checkedAt": "2026-12-25T19:35:03.768Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-25T17:36:13.001Z",
-      "lastOlderAt": "2026-12-25T13:07:13.530Z",
+      "lastRecentAt": "2026-12-25T19:35:03.768Z",
+      "lastOlderAt": "2026-12-25T19:35:03.768Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 837
+      "posts": 836
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T19:05:08.260Z",
+      "checkedAt": "2026-12-25T19:35:18.240Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 652
+      "posts": 648
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T19:05:09.380Z",
+      "checkedAt": "2026-12-25T19:35:19.339Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:07:14.434Z",
       "lastOlderAt": "2026-12-25T07:07:14.434Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T19:15:28Z",
+    "from": "2026-11-25T19:50:40Z",
     "to": "2026-12-25T18:31:40Z",
-    "posts": 1600
+    "posts": 1595
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1600,
+    "posts": 1595,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -85,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytg4o3/i_made_a_native_switch_port_of_freekstyle_the_ps2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T18:02:42Z",
-      "score": 4,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -99,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytewa6/uptodate_info_for_the_holidays/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T17:03:06Z",
-      "score": 1,
+      "score": 0,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -113,20 +113,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:29:08Z",
-      "score": 11,
-      "comments": 41,
+      "score": 13,
+      "comments": 43,
       "topReplies": [
         {
-          "score": 7,
+          "score": 9,
           "body": "Still waiting on persistent jailbreak. The wait is horrible."
         },
         {
           "score": 5,
-          "body": "I'm only playing handheld without dock, I just click the button once to put console on sleep. I've never turned off the console completely to avoid to do the process again (it's the dangerous part that can brick from what I understand). With a dock, you don't even need to think about it since the console never turns off."
+          "body": "I'm waiting on this... the wait isn't so bad since all I have plays on this firmware"
         },
         {
           "score": 5,
-          "body": "Thank you! This is exactly how I use my switch 1, and some people in this sub told me this was risky for the current SW2. I always understood loading kaihen is actually the dangerous part, so using quick sleep/resume made more sense than ever to me. Knowing you put the hours on the console using this approach puts me at ease. Thank you for the quick response! 🫶"
+          "body": "I'm only playing handheld without dock, I just click the button once to put console on sleep. I've never turned off the console completely to avoid to do the process again (it's the dangerous part that can brick from what I understand). With a dock, you don't even need to think about it since the console never turns off."
         }
       ],
       "depth": "full"
@@ -154,16 +154,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytdx6k/question_about_civ_vii_cartridge/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:14:26Z",
-      "score": 1,
-      "comments": 2,
+      "score": 0,
+      "comments": 3,
       "topReplies": [
         {
-          "score": 3,
+          "score": 5,
           "body": "No"
         },
         {
-          "score": 2,
+          "score": 3,
           "body": "No. Carts don't keep any information. Everything is stored including any nags, saves, updates, whatever on each individual console."
+        },
+        {
+          "score": 1,
+          "body": "Data can't be written to cartridges. The only way to get the blacklist update is connecting to the internet."
         }
       ],
       "depth": "full"
@@ -191,7 +195,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytca30/exefs_mods_now_running_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:49:46Z",
-      "score": 40,
+      "score": 56,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -208,8 +212,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytc1ff/nas_game_shelf_keep_your_switch_2_homebrew_games/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:36:11Z",
-      "score": 1,
-      "comments": 0,
+      "score": 3,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -223,11 +227,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:22:54Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "Yes, you can play it offline. The full game is on the cartridge (it’s not a keycard). I’ve tested it myself—I’m on 23.0.1, have never connected my console to the internet, and it runs without any issues. Just keep in mind that since my console came with 20.1.0 out of the box and has never been online, I can't guarantee the game isn't on a blacklist that might prompt a firmware or game update on other consoles before letting you launch it."
+        },
+        {
+          "score": 1,
+          "body": "My console is on firmware 23.0.1, and since my son wanted this game for Christmas, I got it for him. It works fine on this firmware. My console has been offline ever since information about the hack came out."
         }
       ],
       "depth": "full"
@@ -299,7 +307,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt9f6l/super_mario_64_native_switch_2_port_ghostship/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T12:00:07Z",
-      "score": 6,
+      "score": 7,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -355,7 +363,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt4amt/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T06:02:24Z",
-      "score": 30,
+      "score": 31,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -370,7 +378,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T05:49:32Z",
       "score": 10,
-      "comments": 20,
+      "comments": 31,
       "topReplies": [],
       "depth": "full"
     },
@@ -410,7 +418,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1u2i/warcraft_3_reforged_nx2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T03:22:08Z",
-      "score": 23,
+      "score": 24,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -438,8 +446,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T02:45:49Z",
-      "score": 436,
-      "comments": 65,
+      "score": 461,
+      "comments": 68,
       "topReplies": [],
       "depth": "full"
     },
@@ -452,7 +460,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yszciw/merry_crimis_im_back/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:41:11Z",
-      "score": 59,
+      "score": 64,
       "comments": 8,
       "topReplies": [],
       "depth": "full"
@@ -507,7 +515,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysrn6s/i_got_kde_plasma_running_at_60_fps_with_gpu/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T18:05:50Z",
-      "score": 60,
+      "score": 61,
       "comments": 14,
       "topReplies": [],
       "depth": "full"
@@ -590,7 +598,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysm5ap/mk8dx_lan_play_rop_poc_custom_message_on_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T13:51:20Z",
-      "score": 56,
+      "score": 59,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -686,8 +694,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysdflo/driveclub_ps4_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T05:01:47Z",
-      "score": 154,
-      "comments": 13,
+      "score": 157,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -700,7 +708,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysd09y/custom_maps_finally_working_in_oot_remake/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T04:37:41Z",
-      "score": 44,
+      "score": 45,
       "comments": 11,
       "topReplies": [
         {
@@ -980,7 +988,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrksax/switch_2_has_some_more_potential_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T04:52:56Z",
-      "score": 535,
+      "score": 541,
       "comments": 76,
       "topReplies": [],
       "depth": "full"
@@ -1404,7 +1412,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T12:36:26Z",
       "score": 46,
-      "comments": 13,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -1417,7 +1425,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqxzyx/romm2nx_download_games_from_your_romm_server_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T11:23:30Z",
-      "score": 57,
+      "score": 58,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -1750,7 +1758,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -1854,8 +1862,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:48:02Z",
-      "score": 1325,
-      "comments": 47,
+      "score": 1404,
+      "comments": 48,
       "topReplies": [],
       "depth": "full"
     },
@@ -1899,7 +1907,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T13:41:59Z",
       "score": 17,
-      "comments": 6,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -1985,7 +1993,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T09:10:07Z",
       "score": 1,
-      "comments": 18,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -2407,7 +2415,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:41:32Z",
-      "score": 14,
+      "score": 15,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -2607,7 +2615,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 64,
+      "score": 66,
       "comments": 16,
       "topReplies": [],
       "depth": "full"
@@ -2907,7 +2915,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 316,
+      "score": 317,
       "comments": 34,
       "topReplies": [],
       "depth": "full"
@@ -3435,7 +3443,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yo24pd/brought_a_new_switch_2_whats_my_options/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T18:06:56Z",
-      "score": 29,
+      "score": 30,
       "comments": 33,
       "topReplies": [],
       "depth": "full"
@@ -25902,80 +25910,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5gh4h",
-      "title": "[Release] Orbitals PC Recomp v0.1.5 \"Liftoff\" — First public release (Windows/Linux/Steam Deck)",
-      "authorHash": "f744c8e74a8807e0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5gh4h/release_orbitals_pc_recomp_v015_liftoff_first/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T19:32:00Z",
-      "score": 217,
-      "comments": 94,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5g9ns",
-      "title": "Quelqu’un a la roms du dernier Zelda ocarina of Time ou juste un site ?",
-      "authorHash": "d57aefe4713d5118",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5g9ns/quelquun_a_la_roms_du_dernier_zelda_ocarina_of/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T19:23:38Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5g9jw",
-      "title": "Does the browser DNS hack thingie not work anymore?",
-      "authorHash": "32baa0d582bcac1e",
-      "externalUrl": null,
-      "body": "I tried inputing the primary ipv4 DNS (045.055.142.122), I have used it before, but now it just lets me connect to my wifi as usual instead of showing an error screen and booting the browser, did it get patched recently? I'm unmodded on version 23.5.0 btw",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5g9jw/does_the_browser_dns_hack_thingie_not_work_anymore/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T19:23:30Z",
-      "score": 2,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5g3ua",
-      "title": "**Title:** [PSA] Fake \"Switch XCI / NSP Update\" download sites on random .cfd domains are serving password-stealing malware (2 samples analyzed)",
-      "authorHash": "b9fc8b2c7462579f",
-      "externalUrl": null,
-      "body": "**TL;DR:** If a Switch ROM/update download gives you a password-protected archive with a `.exe` inside (`Setup.exe`, `x86__setup_now.exe`), **it is malware, not a game.** Switch games are `.xci`/`.nsp`, never a Windows `.exe`. Don't run it. If you already did, see the bottom of this post. ### How the trap works You search for a Switch game (\"*Game Name* Switch XCI Update\") and land on a \"download\" page on a random-looking `.cfd` domain. Several of them show the page title **\"MoreCloud - Download Archive\"**. The page hands you an archive (directly, or via a MediaFire link). The archive contains **another archive protected by a password**, with the password given in a separate file (`PASS_KEY.docx`) or in the file name itself (`Filez___1824__Use_As_Passwrd.rar`). The password is there so antivirus software and browsers can't scan what's inside. Inside is a Windows program. That's a **loader**: it decrypts a hidden payload in memory. This delivery chain is the same one security vendors (Trend Micro, Zscaler, Malwarebytes, Unit 42, SonicWall) have documented for **infostealers** (Lumma / Vidar / StealC type). Those steal saved browser passwords, cookies (Discord, Steam, Google sessions",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5g3ua/title_psa_fake_switch_xci_nsp_update_download/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T19:17:02Z",
-      "score": 4,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5g2f3",
-      "title": "Most recent Longshot build finally comparable to S2 build",
-      "authorHash": "f7d15ed21d140681",
-      "externalUrl": null,
-      "body": "That’s all. I already beat it on my switch 2 and have it on my PC just to see how far it would go. I would boot up eat build run around castle town and then assess if the port was ready. I can only speak for my high end build since I have a 5090 9800x3d but I can finally say that it has reached a point where I can play in 4k and there’s hardly any stutters or issues for the beginning portion of the game. It finally crossed the point where it feels native. I’d love to hear from people with midrange or lower spec hardware but right now I’d consider Longshot completely playable and will likely work through a second play through on PC to see how it holds up for the game.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5g2f3/most_recent_longshot_build_finally_comparable_to/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T19:15:28Z",
-      "score": 23,
-      "comments": 40,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T19:05:12Z",
+    "at": "2026-12-25T19:35:26Z",
     "threads": 30,
     "observations": []
   }
