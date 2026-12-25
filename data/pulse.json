@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-25T21:44:11Z",
+  "updatedAt": "2026-12-25T22:14:06Z",
   "sourceTimes": {
-    "community": "2026-12-25T21:35:01Z",
+    "community": "2026-12-25T22:05:04Z",
     "gbatemp": "2026-12-25T20:19:34Z",
-    "discords": "2026-12-25T21:44:03Z"
+    "discords": "2026-12-25T22:13:58Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-25T22:01:26Z",
-    "to": "2026-12-25T21:25:34Z"
+    "from": "2026-11-25T22:16:24Z",
+    "to": "2026-12-25T21:39:17Z"
   },
   "stats": {
-    "posts": 1596,
+    "posts": 1595,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337241,
-    "online": 71856
+    "members": 337245,
+    "online": 72440
   },
   "lead": {
     "name": "Longshot",
@@ -114,8 +114,8 @@
       "key": "port",
       "name": "port",
       "mentions": 57,
-      "score": 1488,
-      "comments": 360,
+      "score": 1493,
+      "comments": 362,
       "firstSeen": "2026-11-26T10:36:54Z",
       "lastSeen": "2026-12-25T18:02:42Z",
       "sample": {
@@ -135,7 +135,7 @@
       "name": "FPS",
       "mentions": 51,
       "score": 9386,
-      "comments": 2185,
+      "comments": 2190,
       "firstSeen": "2026-11-26T00:40:12Z",
       "lastSeen": "2026-12-25T18:02:42Z",
       "sample": {
@@ -171,31 +171,6 @@
       "theme": true
     },
     {
-      "key": "civ",
-      "name": "Civ",
-      "mentions": 46,
-      "score": 475,
-      "comments": 681,
-      "firstSeen": "2026-11-25T22:01:26Z",
-      "lastSeen": "2026-12-25T16:14:26Z",
-      "sample": {
-        "id": "1ydecge",
-        "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-05",
-        "score": 66,
-        "comments": 31
-      },
-      "match": {
-        "type": "game",
-        "slug": "civilization-vii",
-        "name": "Sid Meier's Civilization VII",
-        "href": "/games/civilization-vii/"
-      },
-      "theme": false
-    },
-    {
       "key": "native",
       "name": "native",
       "mentions": 45,
@@ -216,11 +191,36 @@
       "theme": true
     },
     {
+      "key": "civ",
+      "name": "Civ",
+      "mentions": 44,
+      "score": 473,
+      "comments": 670,
+      "firstSeen": "2026-11-26T10:44:06Z",
+      "lastSeen": "2026-12-25T16:14:26Z",
+      "sample": {
+        "id": "1ydecge",
+        "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-05",
+        "score": 66,
+        "comments": 31
+      },
+      "match": {
+        "type": "game",
+        "slug": "civilization-vii",
+        "name": "Sid Meier's Civilization VII",
+        "href": "/games/civilization-vii/"
+      },
+      "theme": false
+    },
+    {
       "key": "exploit",
       "name": "exploit",
       "mentions": 35,
-      "score": 1250,
-      "comments": 860,
+      "score": 1280,
+      "comments": 863,
       "firstSeen": "2026-11-26T15:38:37Z",
       "lastSeen": "2026-12-25T02:45:49Z",
       "sample": {
@@ -229,8 +229,8 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
         "where": "r/switch2hacks",
         "date": "2026-12-25",
-        "score": 461,
-        "comments": 68
+        "score": 491,
+        "comments": 71
       },
       "match": null,
       "theme": true
@@ -239,8 +239,8 @@
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 35,
-      "score": 862,
-      "comments": 292,
+      "score": 863,
+      "comments": 293,
       "firstSeen": "2026-11-26T17:33:06Z",
       "lastSeen": "2026-12-25T14:36:11Z",
       "sample": {
@@ -280,7 +280,7 @@
       "name": "Mario",
       "mentions": 30,
       "score": 1478,
-      "comments": 486,
+      "comments": 487,
       "firstSeen": "2026-11-26T05:02:50Z",
       "lastSeen": "2026-12-25T20:53:34Z",
       "sample": {
@@ -1811,19 +1811,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-25T21:44:03Z",
+    "updatedAt": "2026-12-25T22:13:58Z",
     "servers": 6,
-    "members": 337241,
-    "online": 71856,
+    "members": 337245,
+    "online": 72440,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277076,
-        "online": 57848,
-        "change7d": 0.001771600876400107
+        "members": 277080,
+        "online": 58402,
+        "change7d": 0.00178606292437072
       },
       {
         "name": "r/switch2hacks",
@@ -1831,7 +1831,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19477,
-        "online": 5083,
+        "online": 5089,
         "change7d": 0.004435047186839255
       },
       {
@@ -1840,7 +1840,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15749,
-        "online": 4552,
+        "online": 4578,
         "change7d": 0.001972261101921364
       },
       {
@@ -1849,7 +1849,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13473,
-        "online": 2406,
+        "online": 2412,
         "change7d": 0.005973269618457403
       },
       {
@@ -1858,7 +1858,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 1031,
+        "online": 1037,
         "change7d": 0.0006769334912844813
       },
       {
@@ -1867,7 +1867,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5553,
-        "online": 936,
+        "online": 922,
         "change7d": 0.007621121393576484
       }
     ],
