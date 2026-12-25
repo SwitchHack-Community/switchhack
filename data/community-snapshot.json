@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-25T11:22:15Z",
+  "updatedAt": "2026-12-25T11:45:52Z",
   "collectedAt": "2026-12-25T11:05:43Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 835
+      "posts": 834
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 673
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 113
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-25T11:38:27Z",
+    "from": "2026-11-25T11:55:30Z",
     "to": "2026-12-25T08:26:35Z",
-    "posts": 1621
+    "posts": 1620
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1621,
+    "posts": 1620,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -26205,23 +26205,6 @@
       "createdAt": "2026-11-25T11:55:30Z",
       "score": 0,
       "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5587p",
-      "title": "nx2-relink",
-      "authorHash": "de4ed76177480d56",
-      "sourceLinks": [
-        "https://gbatemp.net/threads/nx2-relink.686896"
-      ],
-      "externalUrl": null,
-      "body": "https://gbatemp.net/threads/nx2-relink.686896/ Use your own backups ONLY. I'm not responsible if you brick. If you don't know what you're doing, better don't do it. Not every game will work right now.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5587p/nx2relink/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T11:38:27Z",
-      "score": 156,
-      "comments": 98,
       "topReplies": [],
       "depth": "full"
     }
