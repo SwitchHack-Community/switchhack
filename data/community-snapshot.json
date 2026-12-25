@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T20:35:01Z",
-  "collectedAt": "2026-12-25T20:35:01Z",
+  "updatedAt": "2026-12-25T21:05:06Z",
+  "collectedAt": "2026-12-25T21:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T20:35:04.740Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-25T21:05:08.920Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-25T19:35:03.768Z",
       "lastOlderAt": "2026-12-25T19:35:03.768Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T20:35:06.260Z",
+      "checkedAt": "2026-12-25T21:05:09.558Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 644
+      "posts": 643
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T20:35:08.206Z",
+      "checkedAt": "2026-12-25T21:05:10.407Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:07:14.434Z",
       "lastOlderAt": "2026-12-25T07:07:14.434Z",
@@ -50,18 +50,67 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T20:38:42Z",
-    "to": "2026-12-25T19:44:49Z",
-    "posts": 1592
+    "from": "2026-11-25T21:16:23Z",
+    "to": "2026-12-25T20:53:34Z",
+    "posts": 1591
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1592,
+    "posts": 1591,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytjlaw",
+      "title": "Does updating Super Mario Bros. Wonder also update my Switch 2 firmware (23.0.1)?",
+      "authorHash": "a0e504509c0de907",
+      "externalUrl": null,
+      "body": "When I tried to play Super Mario Bros. Wonder (version 1.0.0) on my Switch 2, I got this message (image 1).After selecting “Start Software Without Updating”, I got a second message asking me to download a software update (image 2).My question is: Will downloading this update update the console’s firmware, or will it only update Super Mario Bros. Wonder itself?My Switch 2 is currently running firmware version 23.0.1, and I really don’t want to update the console.Thanks in advance!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytjlaw/does_updating_super_mario_bros_wonder_also_update/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T20:53:34Z",
+      "score": 0,
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Yes to what exactly? Will it update the console firmware or just the game?"
+        },
+        {
+          "score": 1,
+          "body": "Yes"
+        },
+        {
+          "score": 1,
+          "body": "The whole firmware. Id recommend always having airplane mode on so accidental updates don’t happen"
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1ytjegd",
+      "title": "Quake, Quake II, Blood, Duke3D, Hexen II and RTCW running natively on Switch 2, plus oUnZeDoom 1.0",
+      "authorHash": "8d6208b97730d1ab",
+      "sourceLinks": [
+        "https://github.com/nealcobu-1989/oUnZeDoom",
+        "https://github.com/nealcobu-1989/oUnZe-Raze",
+        "https://github.com/nealcobu-1989/oUnZe-Quake",
+        "https://github.com/nealcobu-1989/oUnZe-Quake2",
+        "https://github.com/nealcobu-1989/oUnZe-Hexen2",
+        "https://github.com/nealcobu-1989/oUnZe-RTCW"
+      ],
+      "externalUrl": null,
+      "body": "A couple of weeks ago I shared oUnZeDoom, my UZDoom port for Switch 2. It got a bit out of hand: there are now six ports. All of them are free and open source, and I've tested all six on my own Switch 2. DOWNLOADS oUnZeDoom 1.0 (UZDoom): Doom, Doom II, Heretic, Hexen, Strife, Doom 64 CE, WADs and mods https://github.com/nealcobu-1989/oUnZeDoom/releases oUnZe Raze (Raze): Blood, Duke Nukem 3D, Shadow Warrior, Redneck Rampage, Exhumed/PowerSlave, NAM, WWII GI https://github.com/nealcobu-1989/oUnZe-Raze/releases oUnZe Quake (vkQuake): Quake, all its expansions and mods https://github.com/nealcobu-1989/oUnZe-Quake/releases oUnZe Quake II (Yamagi Quake II Remaster): Quake II, The Reckoning, Ground Zero, Quake II 64, Call of the Machine https://github.com/nealcobu-1989/oUnZe-Quake2/releases oUnZe Hexen II (Hammer of Thyrion): Hexen II and Portal of Praevus https://github.com/nealcobu-1989/oUnZe-Hexen2/releases oUnZe RTCW (iortcw): Return to Castle Wolfenstein, single player https://github.com/nealcobu-1989/oUnZe-RTCW/releases They all have a launcher in 11 languages, gyro aiming (on by default and it can be turned off in settings), handheld and docked modes, and a choice of frame rate an",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytjegd/quake_quake_ii_blood_duke3d_hexen_ii_and_rtcw/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T20:43:45Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yti7go",
       "title": "Can i run gba games on switch 2 yet and does it need one of those express SDs?",
@@ -864,7 +913,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yrx9gc/controller_toolbox_ctb_is_a_mission_control/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T16:18:15Z",
-      "score": 28,
+      "score": 29,
       "comments": 9,
       "topReplies": [],
       "depth": "body"
@@ -7885,7 +7934,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 151,
+      "score": 152,
       "comments": 219,
       "topReplies": [
         {
@@ -25826,52 +25875,10 @@
         }
       ],
       "depth": "body"
-    },
-    {
-      "id": "1y5igh1",
-      "title": "Hookshot not loading save",
-      "authorHash": "cc89b4218cee315d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5igh1/hookshot_not_loading_save/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T20:52:30Z",
-      "score": 1,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5i637",
-      "title": "Help, I unintentionally overwrote (deleted) my Pokemon save data.",
-      "authorHash": "1be5fa21333be0cd",
-      "externalUrl": null,
-      "body": "I overwrote my Pokemon sword save data from my Switch OLED with my first save file from my original Switch.I need help. On my Switch 2, I had an accidental overwrite.I didn't realize that I had selected pokemon sword as a game to transfer from my original Switch to the Switch 2. I was about to disassemble my Switch 2, but then I thought I should ask here after Nintendo support wasn't much help. I asked if they had any data recovery specialists; Nintendo could work with me to get my save data back, but I don't care about how Nintendo is able to \"support\" if they're not willing to help with data recovery.Give me any tips and tricks on how I can get my Pokémon save data back if it isn't literally overwritten. If I'm able to get my save data off of the NAND, would anyone here be able to get my Pokémon back?Like, does anyone have the encryption keys yet?I want my save data back!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5i637/help_i_unintentionally_overwrote_deleted_my/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T20:40:07Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5i4yu",
-      "title": "MicroSD Card?",
-      "authorHash": "b1ded9cd8fabe175",
-      "externalUrl": null,
-      "body": "Hi everyone, I have a 512 gb SD Card from my Switch 1. After sell Switch, i want to buy a Switch 2 (and Civ7 copy)But looks like a MicroSD Express card need for Switch 2 And for now, can i use my Sd Card for games backup? Should i buy a new Express card? (Sorry if its a basic question)",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5i4yu/microsd_card/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T20:38:42Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T20:35:08Z",
+    "at": "2026-12-25T21:05:13Z",
     "threads": 30,
     "observations": []
   }
