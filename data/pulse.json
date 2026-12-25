@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-25T17:58:04Z",
+  "updatedAt": "2026-12-25T18:14:16Z",
   "sourceTimes": {
-    "community": "2026-12-25T17:36:09Z",
+    "community": "2026-12-25T18:12:56Z",
     "gbatemp": "2026-12-25T16:18:29Z",
-    "discords": "2026-12-25T17:57:55Z"
+    "discords": "2026-12-25T18:14:08Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-25T18:03:49Z",
-    "to": "2026-12-25T17:03:06Z"
+    "from": "2026-11-25T18:26:38Z",
+    "to": "2026-12-25T18:02:42Z"
   },
   "stats": {
     "posts": 1602,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337186,
-    "online": 63469
+    "members": 337192,
+    "online": 64136
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 170,
-    "score": 18915,
-    "weightedScore": 9457.5,
+    "mentions": 169,
+    "score": 18885,
+    "weightedScore": 9442.5,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 170,
-      "score": 18915,
-      "comments": 5207,
-      "firstSeen": "2026-11-25T18:03:49Z",
+      "mentions": 169,
+      "score": 18885,
+      "comments": 5182,
+      "firstSeen": "2026-11-25T19:15:28Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -113,11 +113,11 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 53,
-      "score": 2154,
+      "mentions": 54,
+      "score": 2156,
       "comments": 428,
       "firstSeen": "2026-11-25T21:16:23Z",
-      "lastSeen": "2026-12-25T12:00:07Z",
+      "lastSeen": "2026-12-25T18:02:42Z",
       "sample": {
         "id": "1y5j1hq",
         "title": "The Legend of Zelda: Ocarina of Time Remake - Switch V1 Port",
@@ -126,6 +126,26 @@
         "date": "2026-11-25",
         "score": 680,
         "comments": 66
+      },
+      "match": null,
+      "theme": true
+    },
+    {
+      "key": "fps",
+      "name": "FPS",
+      "mentions": 51,
+      "score": 9460,
+      "comments": 2217,
+      "firstSeen": "2026-11-25T20:14:34Z",
+      "lastSeen": "2026-12-25T18:02:42Z",
+      "sample": {
+        "id": "1ye3xic",
+        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-06",
+        "score": 2544,
+        "comments": 471
       },
       "match": null,
       "theme": true
@@ -146,26 +166,6 @@
         "date": "2026-12-06",
         "score": 809,
         "comments": 55
-      },
-      "match": null,
-      "theme": true
-    },
-    {
-      "key": "fps",
-      "name": "FPS",
-      "mentions": 50,
-      "score": 9458,
-      "comments": 2217,
-      "firstSeen": "2026-11-25T20:14:34Z",
-      "lastSeen": "2026-12-24T18:05:50Z",
-      "sample": {
-        "id": "1ye3xic",
-        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-06",
-        "score": 2544,
-        "comments": 471
       },
       "match": null,
       "theme": true
@@ -198,11 +198,11 @@
     {
       "key": "native",
       "name": "native",
-      "mentions": 43,
-      "score": 2564,
+      "mentions": 44,
+      "score": 2566,
       "comments": 801,
       "firstSeen": "2026-11-26T15:26:47Z",
-      "lastSeen": "2026-12-25T12:00:07Z",
+      "lastSeen": "2026-12-25T18:02:42Z",
       "sample": {
         "id": "1y8mu0f",
         "title": "Rekarina 2.0: ~90-120 fps at native 1440p with no upscaling, Linux and Steam Deck builds, and 40+ new features and fixes",
@@ -910,7 +910,7 @@
           "title": "Landfall (alpha): a compatibility layer for running Switch software under L4T Linux, BOTW is playable",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysau8i/landfall_alpha_a_compatibility_layer_for_running/",
           "createdAt": "2026-12-24T02:36:57Z",
-          "score": 23,
+          "score": 22,
           "verdict": "works",
           "quote": "Landfall (alpha): a compatibility layer for running Switch software under L4T Linux, BOTW is playable"
         },
@@ -1791,37 +1791,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-25T17:57:55Z",
+    "updatedAt": "2026-12-25T18:14:08Z",
     "servers": 6,
-    "members": 337186,
-    "online": 63469,
+    "members": 337192,
+    "online": 64136,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277035,
-        "online": 50637,
-        "change7d": 0.0016233648847013226
+        "members": 277037,
+        "online": 51082,
+        "change7d": 0.001630595908686629
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19472,
-        "online": 4637,
-        "change7d": 0.004177195606209066
+        "members": 19474,
+        "online": 4726,
+        "change7d": 0.0042803362384611415
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15745,
-        "online": 4196,
-        "change7d": 0.0017177757984476395
+        "members": 15746,
+        "online": 4289,
+        "change7d": 0.0017813971243160708
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1829,7 +1829,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13472,
-        "online": 2175,
+        "online": 2187,
         "change7d": 0.005898603748226686
       },
       {
@@ -1837,9 +1837,9 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5912,
-        "online": 961,
-        "change7d": 0.000507700118463361
+        "members": 5913,
+        "online": 991,
+        "change7d": 0.0006769334912844813
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1847,7 +1847,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5550,
-        "online": 863,
+        "online": 861,
         "change7d": 0.007076755579749592
       }
     ],
