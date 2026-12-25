@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T11:45:52Z",
-  "collectedAt": "2026-12-25T11:05:43Z",
+  "updatedAt": "2026-12-25T12:27:18Z",
+  "collectedAt": "2026-12-25T12:10:59Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 834
     },
@@ -14,33 +14,50 @@
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 673
+      "posts": 672
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 113
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-25T11:55:30Z",
-    "to": "2026-12-25T08:26:35Z",
-    "posts": 1620
+    "from": "2026-11-25T13:04:32Z",
+    "to": "2026-12-25T12:00:07Z",
+    "posts": 1619
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1620,
+    "posts": 1619,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yt9f6l",
+      "title": "Super Mario 64 – native Switch 2 port (Ghostship)",
+      "authorHash": "a058c5c2df569e2f",
+      "sourceLinks": [
+        "https://github.com/Pyro1992/ghostship-switch2"
+      ],
+      "externalUrl": null,
+      "body": "The Super Mario 64 PC port as a native Switch 2 homebrew app, no emulator. 1080p at up to 120 FPS Optional 4K on the TV at 60 FPS (experimental) HD texture packs, tested with SM64 Reloaded v2.6.0 in 4K Widescreen, MSAA, unlimited draw distance, mods German language patch (built from your own EU ROM) Install Extract the ZIP to the SD card Create sm64.o2r on a PC with Ghostship 3.0.0 and your own US/JP DUMP Copy it to switch/ghostship-s2/ and start the game Minus opens the settings. Set Settings → Graphics → Current FPS to 120.No game data included, you need your own ROM. Download: https://github.com/Pyro1992/ghostship-switch2/releases Credits: HarbourMasters, Kenix3, Parm-1, Net64DD, GhostlyDark, libounce/OunceVK devs Created with help from AI (Claude) to speed up development.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt9f6l/super_mario_64_native_switch_2_port_ghostship/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T12:00:07Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yt6evh",
       "title": "FEAR Port Switch 2",
@@ -78,7 +95,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt633p/using_game_updates_nx2flow_how_do_we_install/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T08:04:04Z",
-      "score": 4,
+      "score": 5,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -92,8 +109,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt4amt/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T06:02:24Z",
-      "score": 12,
-      "comments": 0,
+      "score": 19,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -106,8 +123,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt43ha/am_i_screwed/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T05:49:32Z",
-      "score": 2,
-      "comments": 9,
+      "score": 5,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -121,18 +138,18 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T04:39:08Z",
       "score": 0,
-      "comments": 9,
+      "comments": 11,
       "topReplies": [
+        {
+          "score": 5,
+          "body": "Why not sell it and buy new one. Hackable switch 2 is quite rare and probably sell more than usual used one"
+        },
         {
           "score": 4,
           "body": "fair enough for the mkw online however as for the gkc: you can use https://github.com/Kupie/game-key-card-placeholder-installer to create a blank icon on the home menu that you can use https://github.com/Kupie/local-update-tool to update using a second system you must have the gkc inserted so you need another title on your console to use this, sw1 or sw2 doesnt matter the fork is required the main build of local-update-tool doesnt work with this method it is normal to get an error during the end"
         },
         {
           "score": 3,
-          "body": "Why not sell it and buy new one. Hackable switch 2 is quite rare and probably sell more than usual used one"
-        },
-        {
-          "score": 2,
           "body": "Why not wait until Metroid is released and then update when it comes out? Is there anything you need online right now? Not in the future, right now."
         }
       ],
@@ -147,7 +164,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1u2i/warcraft_3_reforged_nx2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T03:22:08Z",
-      "score": 16,
+      "score": 22,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -161,7 +178,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1phx/homebrews_for_kaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T03:13:37Z",
-      "score": 5,
+      "score": 8,
       "comments": 17,
       "topReplies": [],
       "depth": "full"
@@ -175,8 +192,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T02:45:49Z",
-      "score": 270,
-      "comments": 40,
+      "score": 339,
+      "comments": 50,
       "topReplies": [],
       "depth": "full"
     },
@@ -189,8 +206,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yszciw/merry_crimis_im_back/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:41:11Z",
-      "score": 43,
-      "comments": 4,
+      "score": 51,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -203,7 +220,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysz4ir/escape_from_goshan/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:27:51Z",
-      "score": 15,
+      "score": 16,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -244,7 +261,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysrn6s/i_got_kde_plasma_running_at_60_fps_with_gpu/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T18:05:50Z",
-      "score": 50,
+      "score": 55,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -273,7 +290,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T17:00:50Z",
       "score": 0,
-      "comments": 26,
+      "comments": 27,
       "topReplies": [
         {
           "score": 22,
@@ -327,7 +344,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysm5ap/mk8dx_lan_play_rop_poc_custom_message_on_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T13:51:20Z",
-      "score": 52,
+      "score": 53,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -369,7 +386,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysi9ks/supernag_on_fw_2250/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T09:59:12Z",
-      "score": 4,
+      "score": 5,
       "comments": 16,
       "topReplies": [
         {
@@ -396,7 +413,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysdgjz/civautoloaderesp32_not_working/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T05:03:10Z",
-      "score": 3,
+      "score": 4,
       "comments": 7,
       "topReplies": [
         {
@@ -423,8 +440,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysdflo/driveclub_ps4_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T05:01:47Z",
-      "score": 143,
-      "comments": 11,
+      "score": 147,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -482,7 +499,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysau8i/landfall_alpha_a_compatibility_layer_for_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T02:36:57Z",
-      "score": 22,
+      "score": 23,
       "comments": 11,
       "topReplies": [],
       "depth": "body"
@@ -579,7 +596,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yrx9gc/controller_toolbox_ctb_is_a_mission_control/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T16:18:15Z",
-      "score": 24,
+      "score": 25,
       "comments": 8,
       "topReplies": [],
       "depth": "body"
@@ -717,8 +734,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrksax/switch_2_has_some_more_potential_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T04:52:56Z",
-      "score": 512,
-      "comments": 73,
+      "score": 518,
+      "comments": 74,
       "topReplies": [],
       "depth": "full"
     },
@@ -908,7 +925,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yraz5n/ozmagic_a_ram_editor_cheat_engine_for_your_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T20:50:28Z",
-      "score": 22,
+      "score": 23,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -26177,34 +26194,6 @@
       "createdAt": "2026-11-25T13:04:32Z",
       "score": 0,
       "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5620y",
-      "title": "Is it finally possible to play through the Game?",
-      "authorHash": "f3c80338f458b3ab",
-      "externalUrl": null,
-      "body": "Are we finally able to fully play through the games story? is there a build for that? i really want to Sorry to everyone i forgot to mention that i meant OOT Remake. My bad",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5620y/is_it_finally_possible_to_play_through_the_game/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T12:23:37Z",
-      "score": 0,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y55ips",
-      "title": "What to do with a brand new switch 2 ?",
-      "authorHash": "897f568a7662044d",
-      "externalUrl": null,
-      "body": "Hi! I recently bought a Switch2 and haven't turned it on yet, what can I do without risking it installing an update ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y55ips/what_to_do_with_a_brand_new_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T11:55:30Z",
-      "score": 0,
-      "comments": 10,
       "topReplies": [],
       "depth": "full"
     }
