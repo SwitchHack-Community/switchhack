@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T20:07:06Z",
-  "collectedAt": "2026-12-25T20:07:06Z",
+  "updatedAt": "2026-12-25T20:35:01Z",
+  "collectedAt": "2026-12-25T20:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T20:07:10.981Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-25T20:35:04.740Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-25T19:35:03.768Z",
       "lastOlderAt": "2026-12-25T19:35:03.768Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T20:07:11.593Z",
+      "checkedAt": "2026-12-25T20:35:06.260Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 646
+      "posts": 644
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T20:07:12.456Z",
+      "checkedAt": "2026-12-25T20:35:08.206Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:07:14.434Z",
       "lastOlderAt": "2026-12-25T07:07:14.434Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T20:14:34Z",
+    "from": "2026-11-25T20:38:42Z",
     "to": "2026-12-25T19:44:49Z",
-    "posts": 1594
+    "posts": 1592
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1594,
+    "posts": 1592,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yti7go/can_i_run_gba_games_on_switch_2_yet_and_does_it/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T19:44:49Z",
-      "score": 1,
-      "comments": 4,
+      "score": 0,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -114,7 +114,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T17:03:06Z",
       "score": 0,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -25868,38 +25868,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5hq91",
-      "title": "DK bananza.nup file rom for bananza recomp",
-      "authorHash": "8a942ec0eb25df15",
-      "externalUrl": null,
-      "body": "Hello, does anyone know where I can find the rom for the recomp? I've looked almost everywhere but I can't find it",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5hq91/dk_bananzanup_file_rom_for_bananza_recomp/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T20:21:53Z",
-      "score": 0,
-      "comments": 73,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5hje2",
-      "title": "20-25% more FPS in Ocarina of Time by launching longshot.exe directly instead of the build launcher (ROG Ally X)",
-      "authorHash": "041a5145849d861a",
-      "externalUrl": null,
-      "body": "Quick performance tip for anyone playing Zelda Ocarina of Time (Longshot builds) on handhelds, especially tested on my setup, ROG Ally X. I’ve been testing this a lot on my Ally X (Z1 Extreme) and the difference is pretty consistent. If I skip the build launcher \"play game\" and start the game directly with longshot.exe from the builds folder, I get about 20-25% higher FPS compared to launching through the normal launcher. 42 fps in starting area compared to 34 fps if game is started via the launcher, measuring the lowest point of fps at the exact same spot and view. Same settings (no frame-gen, native 1080p, no upscaler), same build, same everything, just the launch method changes. It’s weird and I have no idea why it happens, but the results have been repeatable across multiple tests. Anyone else noticed this, or is it just my setup? Curious if others can confirm.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5hje2/2025_more_fps_in_ocarina_of_time_by_launching/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T20:14:34Z",
-      "score": 79,
-      "comments": 32,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T20:07:12Z",
+    "at": "2026-12-25T20:35:08Z",
     "threads": 30,
     "observations": []
   }
