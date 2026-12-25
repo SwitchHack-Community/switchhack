@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T21:13:18Z",
-  "collectedAt": "2026-12-25T21:05:06Z",
+  "updatedAt": "2026-12-25T21:43:30Z",
+  "collectedAt": "2026-12-25T21:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 837
+      "posts": 835
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 643
+      "posts": 639
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,51 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 111
+      "posts": 122
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-25T21:16:23Z",
-    "to": "2026-12-25T20:53:34Z",
-    "posts": 1591
+    "from": "2026-11-25T22:01:26Z",
+    "to": "2026-12-25T21:25:34Z",
+    "posts": 1596
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1591,
-    "gamesTracked": 39,
+    "posts": 1596,
+    "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytk7jm",
+      "title": "SuperNag Nintendo Switch 2",
+      "authorHash": "e62a37647b74b1ee",
+      "externalUrl": null,
+      "body": "In my humble opinion, updating the \"supernag\" blacklist should not be done in the background without the user's knowledge; rather, it should be treated as a formal update that requires the explicit authorization of the console owner. Otherwise, it would violate Directives (EU) 2019/771 and 2019/770.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytk7jm/supernag_nintendo_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T21:25:34Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ytk1ud",
+      "title": "Update me about nsw2 games, are they playable and how?",
+      "authorHash": "08e59ce12f376439",
+      "externalUrl": null,
+      "body": "I guys, I’ve been away from the scene and my question is, if I want to play a switch 2 game on a jailbroken switch, what’s the process? Thanks",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytk1ud/update_me_about_nsw2_games_are_they_playable_and/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T21:17:15Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytjlaw",
       "title": "Does updating Super Mario Bros. Wonder also update my Switch 2 firmware (23.0.1)?",
@@ -51,19 +79,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T20:53:34Z",
       "score": 0,
-      "comments": 4,
+      "comments": 9,
       "topReplies": [
         {
           "score": 2,
+          "body": "Why are you online? Stop getting nagged for nothing :("
+        },
+        {
+          "score": 2,
+          "body": "First of all, you shouldn't be online. Obviously, you’ve already got \"supernag. Civilization 7 is no longer of any use to you. However, you can still access bedrop (Minecraft), if you have a friend added. Turn on airplane mode and never turn it off if you’re interested in a jailbreak."
+        },
+        {
+          "score": 2,
           "body": "Yes to what exactly? Will it update the console firmware or just the game?"
-        },
-        {
-          "score": 1,
-          "body": "Yes"
-        },
-        {
-          "score": 1,
-          "body": "The whole firmware. Id recommend always having airplane mode on so accidental updates don’t happen"
         }
       ],
       "depth": "full"
@@ -355,6 +383,37 @@
       "depth": "full"
     },
     {
+      "id": "1yt9axf",
+      "title": "[WIP / Phase 0] WiiU-nx — Experimental fork of 3ds-nx exploring Wii U static recompilation for Nintendo Switch (looking for contributors)",
+      "authorHash": "e0f54cc235efdc99",
+      "sourceLinks": [
+        "https://github.com/Decompity/WiiU-nx"
+      ],
+      "externalUrl": null,
+      "body": "Hey everyone, I've started an experimental fork of Olmectron's 3ds-nx called WiiU-nx, aiming to explore whether parts of its builder, packaging, and Switch homebrew workflow can be adapted toward static recompilation experiments for legally owned Wii U games: https://github.com/Decompity/WiiU-nx Important upfront notes: This is Phase 0 / research scaffolding. Commercial Wii U games are not playable yet. Right now, the repository inherits the 3ds-nx builder/packaging structure and documentation while we work on the first technical milestones (parsing big-endian .rpx ELF headers/sections and isolated Espresso PowerPC lifting tests before touching Latte GPU / Cafe OS). AI-assisted development: To be completely transparent, this project is being — and will continue to be — developed primarily with AI assistance. If you're only here to drop an \"ai slop\" comment, just move on: you're wasting your time and mine, and it's not going to change how I'm working on this. Why this is a massive jump from 3ds-nx: CPU & endianness: Espresso (PowerPC, big-endian) → Switch ARM64 (little-endian). GPU & shaders: Latte GPU command/shader model → deko3d / OpenGL. OS & memory: Cafe OS (.rpx/.rpl), threadi",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-25T11:52:13Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
+      "id": "1yt77l7",
+      "title": "[Update] ACNH Power Pockets v1.6.0 – put your own designs on the island flag, and edit every resident's pockets, on the console",
+      "authorHash": "451aa8a24875d928",
+      "externalUrl": null,
+      "body": "ACNH Power Pockets is an on-console pocket and Bells editor for Animal Crossing: New Horizons 3.0.x, a fork of ACNH Save Editor by cbreezy210 (his save engine, a new interface). New in 1.6.0: your own designs A Designs panel: the designs on your SD card, next to the island flag and the 100 slots of My Designs. Send a design from your phone over your own Wi-Fi (the console serves a page, with a 4-digit code): draw a 32×32 design with the game's colour sliders, open an .acnh / .nhd / .acnl file, scan the QR code of a New Leaf / NookLink design, or turn a picture into a design. Y puts it on the island flag, A › Put in My Designs… in a slot (it asks before replacing one). Normal designs only, no PRO designs. New in 1.5.0: every resident of your island On Pockets, ZL / ZR shows the other residents' pockets (read-only); X edits them: the app restarts on that resident, with backups of their own. Checked in the game (ACNH 3.0.3): designs in My Designs and on the flag, and tickets in a second resident's pockets, with the first resident's save untouched. The save engine is unchanged; nothing is written before the Review screen. Please: back up your save with JKSV or Checkpoint first. Offline",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt77l7/update_acnh_power_pockets_v160_put_your_own/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-25T09:24:13Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yt6evh",
       "title": "FEAR Port Switch 2",
       "authorHash": "e8112f80f73c360a",
@@ -397,6 +456,20 @@
       "depth": "full"
     },
     {
+      "id": "1yt4b2l",
+      "title": "ff7-recomp-nx - Final Fantasy VII recompilation with 7th Heaven mod support for Switch 1 and 2!",
+      "authorHash": "d41fa27821bb20ea",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-25T06:03:12Z",
+      "score": 6,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yt4amt",
       "title": "ff7-recomp-nx - Final Fantasy VII recompilation with 7th Heaven mod support for Switch 1 and 2!",
       "authorHash": "d41fa27821bb20ea",
@@ -423,6 +496,20 @@
       "comments": 31,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1yt412w",
+      "title": "[Release] Swiscord: a Discord client as a sysmodule, with end-to-end encrypted voice and Go Live from grc:d",
+      "authorHash": "d31d200d5c1c4210",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt412w/release_swiscord_a_discord_client_as_a_sysmodule/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-25T05:44:58Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yt30hb",
@@ -522,6 +609,34 @@
       "depth": "full"
     },
     {
+      "id": "1ysyoa1",
+      "title": "[Release] Forza Horizon 1 port for Nintendo Switch is officially out after 2 months! Online support and more!",
+      "authorHash": "56bfadbe7dde54d6",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysyoa1/release_forza_horizon_1_port_for_nintendo_switch/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-25T00:02:33Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
+      "id": "1ysxf9j",
+      "title": "Stardew Valley PC on Nintendo Switch with SMAPI and Mods! (SVPC-NX)",
+      "authorHash": "a216838752a2c3de",
+      "externalUrl": null,
+      "body": "Hey everyone! I wanted to share an interesting project called SVPC-NX, developed by zxkzxx, which brings the PC version of Stardew Valley to the Nintendo Switch. What's particularly interesting about this project is that it supports SMAPI, allowing us to use PC mods on the Switch! Features Based on Stardew Valley PC 1.6.15. SMAPI support. Content Patcher compatibility. Support for C# and Harmony mods. Compatible with mods such as Stardew Valley Expanded, Automate and Tractor Mod (compatibility may vary). Performance monitoring, including FPS and memory usage. My experience I've been testing the port on my Nintendo Switch Lite, including a Pokémon-themed Stardew Valley mod. The game is definitely playable, but there are some things worth mentioning: The initial loading takes a while, and performance can be unstable during the first few minutes. Once the game settles, it runs more smoothly. Saving can take around 1–2 minutes. Some mods require keyboard inputs, so button mapping may be necessary. Not every mod will necessarily work. The project is still under development, so hopefully we'll see more improvements in future updates. Links GitHub repository (original project):https://git",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysxf9j/stardew_valley_pc_on_nintendo_switch_with_smapi/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-24T22:54:24Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yst1lj",
       "title": "Run Civ7 Exploit but want to reconnect to internet?",
       "authorHash": "9105ee22f92de63b",
@@ -547,6 +662,20 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1yssmoo",
+      "title": "Ultimate Spider-Man native switch port 60fps + skins mod",
+      "authorHash": "b6f1f221574769de",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yssmoo/ultimate_spiderman_native_switch_port_60fps_skins/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-24T18:51:17Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ysrn6s",
@@ -575,6 +704,20 @@
       "comments": 13,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ysqnx0",
+      "title": "8-player split screen for Mario Kart 8 Deluxe on the original Switch (mk8dx-8p)",
+      "authorHash": "3a10fa333a852311",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysqnx0/8player_split_screen_for_mario_kart_8_deluxe_on/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-24T17:21:25Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ysq79q",
@@ -618,6 +761,37 @@
       "depth": "full"
     },
     {
+      "id": "1ysoknr",
+      "title": "[UPDATE] Games are now booting in the jetson nano.",
+      "authorHash": "8b66ef7739cbb3cd",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysoknr/update_games_are_now_booting_in_the_jetson_nano/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-24T15:46:03Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
+      "id": "1ysnspv",
+      "title": "[Release] ProCon2-BT 1.0: use a Switch 2 Pro Controller on a Switch 1 over Bluetooth (sys-con variant)",
+      "authorHash": "ecb5a4e7a8745167",
+      "sourceLinks": [
+        "https://github.com/Walfou046/ProCon2-BT"
+      ],
+      "externalUrl": "https://github.com/Walfou046/ProCon2-BT",
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysnspv/release_procon2bt_10_use_a_switch_2_pro/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-24T15:10:27Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ysnf8d",
       "title": "Nintendo's \"supernag\" update block locks out paid features if you don't have internet — isn't this a violation of EU consumer laws? (Class action / collective complaint?)",
       "authorHash": "e62a37647b74b1ee",
@@ -630,6 +804,20 @@
       "comments": 45,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ysmmoh",
+      "title": "Port Gow Ascension",
+      "authorHash": "e1b497f28f781f0a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysmmoh/port_gow_ascension/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-24T14:14:28Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ysm5ap",
@@ -658,6 +846,20 @@
       "comments": 3,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ysj2sc",
+      "title": "Mortal Kombat:Deadly Alliance (GameCube Port) for Switch Homebrew",
+      "authorHash": "698f8feba760c3ce",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysj2sc/mortal_kombatdeadly_alliance_gamecube_port_for/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-24T10:51:54Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ysicyy",
@@ -1109,7 +1311,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yrfy6d/native_ldn_between_ryubing_and_a_non_moded_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T00:36:45Z",
-      "score": 7,
+      "score": 9,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1560,7 +1762,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-22T03:28:20Z",
       "score": 4,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -2110,7 +2312,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 75,
+      "score": 78,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -2151,8 +2353,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypxv2e/flash_games_run_amazing_on_the_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T04:29:16Z",
-      "score": 9,
-      "comments": 1,
+      "score": 14,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -2729,8 +2931,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoznlu/switchlink_stream_your_pc_games_to_your_nintendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T22:37:13Z",
-      "score": 0,
-      "comments": 11,
+      "score": 3,
+      "comments": 13,
       "topReplies": [],
       "depth": "body"
     },
@@ -3026,7 +3228,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T13:30:07Z",
-      "score": 294,
+      "score": 302,
       "comments": 26,
       "topReplies": [],
       "depth": "body"
@@ -3071,7 +3273,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yomkl0/stw_on_switch_vis_amazon_luna_streaming/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:24:42Z",
-      "score": 5,
+      "score": 6,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -3212,7 +3414,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoi7g7/pepperland_nx_110_drums_vocals_dlc_theater_mode/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T07:38:37Z",
-      "score": 12,
+      "score": 13,
       "comments": 8,
       "topReplies": [],
       "depth": "body"
@@ -3773,7 +3975,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ynobnq/a_free_iptv_app_for_nintendo_switch_with_over_17k/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T06:08:01Z",
-      "score": 71,
+      "score": 72,
       "comments": 9,
       "topReplies": [],
       "depth": "body"
@@ -25699,161 +25901,6 @@
       "comments": 12,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5jkva",
-      "title": "I have a tuff gaming laptop w a 1650, will TLOZ OOT Remake run on it?",
-      "authorHash": "9475376f79e7e170",
-      "externalUrl": null,
-      "body": "I've tried w a couple emulators and recomps but it's still running horrible, i have a 1650 mobile, 16 gbs of ram ddr4, intel core i5 10300 h and the google ai it's telling me it should run between 30 and 45 fps on something like hookshot, I don't really believe in anything ai says but i just want to play it",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5jkva/i_have_a_tuff_gaming_laptop_w_a_1650_will_tloz/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T21:39:55Z",
-      "score": 4,
-      "comments": 34,
-      "topReplies": [
-        {
-          "score": 13,
-          "body": "Don't listen to all the people in the subreddit talk about low end pc, they always take out a graphic card with 8 gb vram and 11th gen processors.Like you, i have a 1650 mobile (4gb vram), 16gb ram, i7 9750H, so all the same except for an older cpu. I tried almost everything, firtchii, lichii, rekarina, relink, hookshot, longshot, n2xnavi, heylisten. Most of them i tried some time ago, but now i'm switching between relink, rekarina, and longshot, and belive that longshot (IF RUN FROM THE .EXE DI"
-        },
-        {
-          "score": 8,
-          "body": "the performance on Rekarina's test build is much better. Once the update is out it will probably end up being the best option for low end GPUs (for context I'm on 4gb vram as well but I have an rtx 3050 laptop) 30- 40 FPS in hyrule field 60 FPS in dungeons 45-50 FPS in hyrule castle town 50-60 FPS in kakariko village"
-        },
-        {
-          "score": 7,
-          "body": "You should feel blessed if this was years ago this wouldn’t run on your machine. With these recomps and native compilers of these games it makes it run that much better for PC. In time it will get better if the people who make these keep updating and optimizing it further. Good luck have fun 🎉"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y5ji9s",
-      "title": "cheeky-nands: my homebrew to dump an encrypted nand copy",
-      "authorHash": "1e60583233cef3ba",
-      "sourceLinks": [
-        "https://github.com/s8n/cheeky-nands"
-      ],
-      "externalUrl": "https://github.com/s8n/cheeky-nands",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5ji9s/cheekynands_my_homebrew_to_dump_an_encrypted_nand/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T21:36:40Z",
-      "score": 55,
-      "comments": 23,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5jhos",
-      "title": "Hotspot offline apps could inject FW or updates as Nintendo?",
-      "authorHash": "4494369a994d9cb7",
-      "externalUrl": null,
-      "body": "Suggestion more then question So many offline hotspots developed to fake internet connection to Switch 2 reporting ok as connected to a fake nintendo. Is it possible developed a local repository where share the FW 23.0.1 or update sd express /exFAT and console think it is the real nintendo connection admitting this upgrade as legacy",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5jhos/hotspot_offline_apps_could_inject_fw_or_updates/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T21:35:57Z",
-      "score": 7,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5jfqy",
-      "title": "Should I wait for The Game Awards before playing Zelda: Ocarina of Time on PC?",
-      "authorHash": "cae47a5bf143de26",
-      "externalUrl": null,
-      "body": "I'm planning to try running Ocarina of Time on my PC again after previously struggling with every emulator and recompilation out there. With how massive OoT is, I'm really hoping we get a Majora's Mask remake eventually. I know it probably won't happen anytime soon, but you never know—maybe they’ll drop a teaser at The Game Awards. If they do, I’ll wait until MM comes out so I can play both back-to-back (and by then, emulation will probably be 100% stable anyway). If not, I'll figure out how to get OoT running on my PC whatever the cost. Do you think it's worth waiting until The Game Awards to see what happens, or should I just jump into OoT now?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5jfqy/should_i_wait_for_the_game_awards_before_playing/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T21:33:30Z",
-      "score": 0,
-      "comments": 58,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5jedf",
-      "title": "Looking for a save file for Ocarina of time Remake",
-      "authorHash": "3f8de0db0531b76f",
-      "externalUrl": null,
-      "body": "Hey guys, I lost my save file. I just finished all 4 temples and was about to take on ganondorf. Could someone please share theirs with me if you are at a similar stage in your playthrough? ❤️",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5jedf/looking_for_a_save_file_for_ocarina_of_time_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T21:31:50Z",
-      "score": 1,
-      "comments": 30,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5jaji",
-      "title": "Trying to extract the Mario Wonder DLC dump but I always get a data error",
-      "authorHash": "a47dc812e5def306",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5jaji/trying_to_extract_the_mario_wonder_dlc_dump_but_i/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T21:27:08Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5j6qe",
-      "title": "Micro SD card express",
-      "authorHash": "9bef5a86b657450c",
-      "externalUrl": null,
-      "body": "I inserted a micro sd express card into my switched 2 and I get the update to use it. I am on 23.0.1. I updated to that firmware. Is there a way to get access to the micro sd express update without updating to the latest firmware? Or Im I screwed?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j6qe/micro_sd_card_express/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T21:22:31Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5j4xn",
-      "title": "Just got my Switch 2. It’s on 21.1.0 Should I update i?",
-      "authorHash": "366e8202e7b26078",
-      "externalUrl": null,
-      "body": "Hey so I’m new to the modding/pirate scene on the nintendo but I look forward to being able to somewhat safely jailbreak my console when a more stable solution arrives. The thing is, I can’t connect the device to a Nintendo account unless I accept the system update. What should I do in this situation ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5j4xn/just_got_my_switch_2_its_on_2110_should_i_update_i/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T21:20:20Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5j1hq",
-      "title": "The Legend of Zelda: Ocarina of Time Remake - Switch V1 Port",
-      "authorHash": "0b1f2ac0ce646772",
-      "externalUrl": null,
-      "body": "Development is still a work in progress. Here's the current state of the Ocarina of Time Remake port running on the original Nintendo Switch (V1). Current progress: - The game runs for over 300 seconds without crashing. - The entire title screen runs in the background without any crashes. - Kokiri Forest successfully renders the first half of the intro sequence, but currently crashes afterward. - Initial graphics are already being rendered, including the title logo shown in the picture. - Textures have already been downscaled to a reasonable size to help with performance and memory limitations. There's still a lot of work ahead, especially when it comes to graphics rendering, stability, and overall compatibility. But seeing the game run on original Switch hardware is already a promising milestone! This is an ongoing development project, so expect bugs, glitches, and plenty of missing or broken graphics for now. Follow development updates and join the discussion on Discord: https://discord.gg/Q8X7xQwe2M",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y5j1hq/the_legend_of_zelda_ocarina_of_time_remake_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-25T21:16:23Z",
-      "score": 680,
-      "comments": 66,
-      "topReplies": [
-        {
-          "score": 88,
-          "body": "i’m naming my firstborn after you and i love you, this is amazing"
-        },
-        {
-          "score": 58,
-          "body": "If you somehow get this running at even 30fps while still looking decent I'll eat my green pointy hat"
-        },
-        {
-          "score": 50,
-          "body": "So, Mr. Claude Salamander?"
-        }
-      ],
-      "depth": "body"
     }
   ]
 }

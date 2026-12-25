@@ -1,13 +1,53 @@
 {
-  "updatedAt": "2026-12-25T21:14:02Z",
+  "updatedAt": "2026-12-25T21:44:05Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 147,
-    "newThisRun": 6,
-    "stored": 143
+    "seen": 148,
+    "newThisRun": 2,
+    "stored": 145
   },
   "items": [
+    {
+      "host": "github",
+      "repo": "Decompity/WiiU-nx",
+      "url": "https://github.com/Decompity/WiiU-nx",
+      "description": "Wii U games you own, recompiled for Nintendo Switch",
+      "stars": 0,
+      "pushedAt": "2026-12-24",
+      "pushedAtIso": "2026-12-24T21:35:34Z",
+      "archived": false,
+      "fork": true,
+      "mentions": 2,
+      "firstSeen": "2026-12-25T21:44:05Z",
+      "lastSeen": "2026-12-25T21:44:05Z",
+      "sample": {
+        "title": "[WIP / Phase 0] WiiU-nx — Experimental fork of 3ds-nx exploring Wii U static recompilation for Nintendo Switch (looking for contributors)",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
+        "where": "r/SwitchHacks"
+      },
+      "reason": "fork"
+    },
+    {
+      "host": "github",
+      "repo": "Walfou046/ProCon2-BT",
+      "url": "https://github.com/Walfou046/ProCon2-BT",
+      "description": "Unofficial variant of sys-con: use a Switch 2 Pro Controller on a Switch 1 over Bluetooth, no cable or dongle, no noticeable input lag",
+      "stars": 0,
+      "pushedAt": "2026-12-24",
+      "pushedAtIso": "2026-12-24T16:54:20Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 2,
+      "firstSeen": "2026-12-25T21:44:05Z",
+      "lastSeen": "2026-12-25T21:44:05Z",
+      "sample": {
+        "title": "[Release] ProCon2-BT 1.0: use a Switch 2 Pro Controller on a Switch 1 over Bluetooth (sys-con variant)",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysnspv/release_procon2bt_10_use_a_switch_2_pro/",
+        "where": "r/SwitchHacks"
+      },
+      "reason": "candidate"
+    },
     {
       "host": "github",
       "repo": "nealcobu-1989/oUnZeDoom",
