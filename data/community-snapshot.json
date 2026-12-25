@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T16:18:29Z",
-  "collectedAt": "2026-12-25T16:18:04Z",
+  "updatedAt": "2026-12-25T16:48:02Z",
+  "collectedAt": "2026-12-25T16:35:09Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 836
+      "posts": 838
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 662
+      "posts": 660
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-25T16:34:44Z",
-    "to": "2026-12-25T16:14:26Z",
+    "from": "2026-11-25T16:49:10Z",
+    "to": "2026-12-25T16:29:08Z",
     "posts": 1609
   },
   "windowDays": 30,
@@ -42,6 +42,39 @@
   },
   "posts": [
     {
+      "id": "1yte7pb",
+      "title": "Jailbroke my Switch 2 — what's your experience been like?",
+      "authorHash": "f21ba75697530cde",
+      "externalUrl": null,
+      "body": "I successfully jailbroke my Switch 2 (kept it offline on the last compatible firmware). The experience has been amazing so far. The process was straightforward, I used the Civ7 exploit with an ESP32. Just a few Python scripts to run and some files to copy to the SD card. Nothing too intimidating. A lot of games run flawlessly. I've put hundreds of hours into a dump of my Elden Ring copy with zero crashes. Discord integration works too thanks to a rich presence plugin, so friends can see what I'm playing. The homebrew scene is growing fast. New apps and tools are popping up every day. Really impressed with how quickly the community is moving. What about you guys? How's your experience been so far?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T16:29:08Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Still waiting on persistent jailbreak. The wait is horrible."
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1yte4i4",
+      "title": "Just Got a Switch 2",
+      "authorHash": "721bc4179a1fdf15",
+      "externalUrl": null,
+      "body": "Just got a switch 2 on firmware 22.1.0 what should I do homebrew/jailbreak wise? I have heard that we are early in the process still and don’t want to go online to accidentally update it past a viable firmware. Do we think it’s worth doing it now or waiting?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yte4i4/just_got_a_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T16:24:39Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1ytdx6k",
       "title": "Question about civ vii cartridge",
       "authorHash": "0ae6de8d22e578aa",
@@ -51,8 +84,17 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:14:26Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 3,
+          "body": "No"
+        },
+        {
+          "score": 2,
+          "body": "No. Carts don't keep any information. Everything is stored including any nags, saves, updates, whatever on each individual console."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -26039,34 +26081,6 @@
           "body": "aHR0cHM6Ly9nb2ZpbGUuaW8vZC9rRmpRZ1N6cg=="
         }
       ],
-      "depth": "full"
-    },
-    {
-      "id": "1y5c6hl",
-      "title": "Orbitals 2",
-      "authorHash": "ccb6c3171fcefc92",
-      "externalUrl": null,
-      "body": "Has anyone here tried to play Orbitals 2 on PC? Have you tried it with online play through parsec? I haven't tried any switch 2 emulation and I'm hoping this game gets a recompile for PC.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5c6hl/orbitals_2/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T16:46:27Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5bvjp",
-      "title": "RenHDrum update preview: PS5-style DualSense triggers, LEDs, and touchpad in Longshot (Zelda OoT)",
-      "authorHash": "0dd1c6c4a5fa6f72",
-      "externalUrl": null,
-      "body": "I have been testing the next batch of DualSense upgrades in RenHDrum, focusing on deeper, context-aware features for The Legend of Zelda: Ocarina of Time on Longshot: Adaptive Triggers: Custom resistance profiles for specific actions like pulling the bow, slingshot, and using the Hookshot. Lightbar / LEDs: Dynamic LED feedback reflecting Link's current status. Touchpad: Expanded touchpad interactions modeled after standard PS5 game layouts. While researching references, I came across a project called Pulse of Time that runs as an external app, reading game memory to drive similar controller effects. The neat part with Longshot is that RenHDrum does not need to run as a separate external process. Since it already runs in-process, it can tap directly into Longshot's game data to handle everything natively. Because of how tightly this ties into game state, I am only prototyping these features on Longshot for now. If everything goes smoothly, I should have it wrapped up before the weekend. Every time I finish a feature, I tell myself I am finally going to sit down and finish Ocarina of Time, and every single time I end up finding something else fun to tinker with instead. On a side not",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5bvjp/renhdrum_update_preview_ps5style_dualsense/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T16:34:44Z",
-      "score": 15,
-      "comments": 8,
-      "topReplies": [],
       "depth": "full"
     }
   ]
