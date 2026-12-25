@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-25T00:13:54Z",
+  "updatedAt": "2026-12-25T00:44:20Z",
   "sourceTimes": {
-    "community": "2026-12-25T00:05:05Z",
+    "community": "2026-12-25T00:35:05Z",
     "gbatemp": "2026-12-24T22:13:38Z",
-    "discords": "2026-12-25T00:13:46Z"
+    "discords": "2026-12-25T00:44:11Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-25T00:17:03Z",
-    "to": "2026-12-24T19:10:31Z"
+    "from": "2026-11-25T00:43:58Z",
+    "to": "2026-12-25T00:27:51Z"
   },
   "stats": {
-    "posts": 1641,
+    "posts": 1639,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337092,
-    "online": 67958
+    "members": 337096,
+    "online": 66796
   },
   "lead": {
     "name": "Longshot",
@@ -154,7 +154,7 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 51,
-      "score": 9482,
+      "score": 9486,
       "comments": 2218,
       "firstSeen": "2026-11-25T13:54:49Z",
       "lastSeen": "2026-12-24T18:05:50Z",
@@ -905,7 +905,7 @@
           "title": "Landfall (alpha): a compatibility layer for running Switch software under L4T Linux, BOTW is playable",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysau8i/landfall_alpha_a_compatibility_layer_for_running/",
           "createdAt": "2026-12-24T02:36:57Z",
-          "score": 21,
+          "score": 22,
           "verdict": "works",
           "quote": "Landfall (alpha): a compatibility layer for running Switch software under L4T Linux, BOTW is playable"
         },
@@ -917,53 +917,6 @@
           "score": 0,
           "verdict": "mixed",
           "quote": "So im currently trying to run Zelda BOTW natively on my computer, but i dont have the roms. Does anyone know how I could get them? I didnt choose to do emulation because I have a potato Laptop, that doesnt even have a dedicated GP"
-        }
-      ]
-    },
-    {
-      "slug": "pokemon-pokopia",
-      "name": "Pokémon Pokopia",
-      "signal": "works",
-      "mentions": 9,
-      "works": 4,
-      "issues": 2,
-      "asks": 5,
-      "samples": [
-        {
-          "id": "1yj4zjh",
-          "title": "Pokopia Save editor - Switch2 NRO",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yj4zjh/pokopia_save_editor_switch2_nro/",
-          "createdAt": "2026-12-12T14:25:29Z",
-          "score": 11,
-          "verdict": "works",
-          "quote": "Hi everyone, I released PokoEdit, a native NRO save editor for Pokémon Pokopia on Switch 2. It runs from hbmenu (libnx/libounce + SDL2) and edits the save directly on the SD card. The game must be closed while editing. The app "
-        },
-        {
-          "id": "1ygt58f",
-          "title": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygt58f/where_do_i_get_pokopia_part_1_bubbly_basin_dlc/",
-          "createdAt": "2026-12-09T15:47:13Z",
-          "score": 2,
-          "verdict": "asked",
-          "quote": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?"
-        },
-        {
-          "id": "1yemwlj",
-          "title": "How Low Can You Go (Specs)",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yemwlj/how_low_can_you_go_specs/",
-          "createdAt": "2026-12-06T22:42:07Z",
-          "score": 2,
-          "verdict": "mixed",
-          "quote": "For science, for shits and giggles, for whatever, what's the lowest end machine that you have tested Switch emulation or a recomp on? I'll go first: I managed to get a respectable 25 FPS at near 480p internal res with Pokopia on a Intel HD "
-        },
-        {
-          "id": "1y4t8tn",
-          "title": "Can someone help me with Pokopia on Lichii? I have the files downloaded but i cant gey yher game to work at all.",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4t8tn/can_someone_help_me_with_pokopia_on_lichii_i_have/",
-          "createdAt": "2026-11-25T00:17:03Z",
-          "score": 2,
-          "verdict": "mixed",
-          "quote": "Can someone help me with Pokopia on Lichii? I have the files downloaded but i cant gey yher game to work at all."
         }
       ]
     },
@@ -1156,6 +1109,53 @@
       ]
     },
     {
+      "slug": "pokemon-pokopia",
+      "name": "Pokémon Pokopia",
+      "signal": "works",
+      "mentions": 8,
+      "works": 3,
+      "issues": 1,
+      "asks": 5,
+      "samples": [
+        {
+          "id": "1yj4zjh",
+          "title": "Pokopia Save editor - Switch2 NRO",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yj4zjh/pokopia_save_editor_switch2_nro/",
+          "createdAt": "2026-12-12T14:25:29Z",
+          "score": 11,
+          "verdict": "works",
+          "quote": "Hi everyone, I released PokoEdit, a native NRO save editor for Pokémon Pokopia on Switch 2. It runs from hbmenu (libnx/libounce + SDL2) and edits the save directly on the SD card. The game must be closed while editing. The app "
+        },
+        {
+          "id": "1ygt58f",
+          "title": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygt58f/where_do_i_get_pokopia_part_1_bubbly_basin_dlc/",
+          "createdAt": "2026-12-09T15:47:13Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?"
+        },
+        {
+          "id": "1yemwlj",
+          "title": "How Low Can You Go (Specs)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yemwlj/how_low_can_you_go_specs/",
+          "createdAt": "2026-12-06T22:42:07Z",
+          "score": 2,
+          "verdict": "mixed",
+          "quote": "For science, for shits and giggles, for whatever, what's the lowest end machine that you have tested Switch emulation or a recomp on? I'll go first: I managed to get a respectable 25 FPS at near 480p internal res with Pokopia on a Intel HD "
+        },
+        {
+          "id": "1yceqgn",
+          "title": "Pokopia port download",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yceqgn/pokopia_port_download/",
+          "createdAt": "2026-12-04T04:14:25Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "You don't run ports in Lichii. Lichii is an emulator and it runs ROMs. Why is this down voted aren't you right Who knows. This guy is way ouy of his depth though."
+        }
+      ]
+    },
+    {
       "slug": "fire-emblem-fortunes-weave",
       "name": "Fire Emblem: Fortune's Weave",
       "signal": "works",
@@ -1236,7 +1236,7 @@
           "createdAt": "2026-12-07T05:21:43Z",
           "score": 3,
           "verdict": "asked",
-          "quote": "I tried switch 2 version it runs grate with unlocked fps and dlss im thinking of switching all my xenoblade games to the switch 2 recomps. They seems to run better and have less glitches trying to force 60 fps. Just waiting for a xenoblade "
+          "quote": "Bro, WHERE are you guys finding the NUP for Xenoblade 2? does the reduced tedium mod work with this? I dunno about the original one, but I ported it over and it works if you want it. aHR0cHM6Ly9nb2ZpbGUuaW8vZC9HREF4aVZpTA=="
         }
       ]
     },
@@ -1786,37 +1786,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-25T00:13:46Z",
+    "updatedAt": "2026-12-25T00:44:11Z",
     "servers": 6,
-    "members": 337092,
-    "online": 67958,
+    "members": 337096,
+    "online": 66796,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276969,
-        "online": 54935,
-        "change7d": 0.001384741093186206
+        "members": 276970,
+        "online": 54063,
+        "change7d": 0.0013883566051788594
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19465,
-        "online": 4690,
-        "change7d": 0.003816203393326801
+        "members": 19464,
+        "online": 4562,
+        "change7d": 0.0037646330772007634
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15741,
-        "online": 4202,
-        "change7d": 0.0014632904949739153
+        "members": 15742,
+        "online": 4136,
+        "change7d": 0.0015269118208423463
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1824,7 +1824,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13465,
-        "online": 2258,
+        "online": 2179,
         "change7d": 0.0053759426566116625
       },
       {
@@ -1832,18 +1832,18 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5912,
-        "online": 998,
-        "change7d": 0.000507700118463361
+        "members": 5913,
+        "online": 986,
+        "change7d": 0.0006769334912844813
       },
       {
         "name": "r/NintendoSwitch2",
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5540,
-        "online": 875,
-        "change7d": 0.005262202866993286
+        "members": 5542,
+        "online": 870,
+        "change7d": 0.005625113409544547
       }
     ],
     "announcements": []
