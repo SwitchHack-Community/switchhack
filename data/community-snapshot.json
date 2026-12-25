@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-25T22:05:04Z",
-  "collectedAt": "2026-12-25T22:05:04Z",
+  "updatedAt": "2026-12-25T22:35:01Z",
+  "collectedAt": "2026-12-25T22:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-25T22:05:06.574Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-25T22:35:04.047Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-25T22:05:06.574Z",
       "lastOlderAt": "2026-12-25T19:35:03.768Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 835
+      "posts": 834
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T22:05:12.102Z",
+      "checkedAt": "2026-12-25T22:35:04.648Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T22:05:13.272Z",
+      "checkedAt": "2026-12-25T22:35:05.745Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T21:35:05.647Z",
       "lastOlderAt": "2026-12-25T21:35:05.647Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T22:16:24Z",
-    "to": "2026-12-25T21:39:17Z",
-    "posts": 1595
+    "from": "2026-11-25T22:39:13Z",
+    "to": "2026-12-25T22:10:54Z",
+    "posts": 1594
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1595,
+    "posts": 1594,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytl2ru",
+      "title": "Local network",
+      "authorHash": "464a0c46eadda5d7",
+      "externalUrl": null,
+      "body": "I have seen that most people use 90DNS for “safe” network setup. But why not just create a new network that does not allow internet connection (no WAN).I have set up a network using unifi app and created a network that has “Allow Internet Connection” unchecked. Then i created a new wifi which uses that network.Set up done and local communication works, which is all i need.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytl2ru/local_network/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T22:10:54Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytkh0a",
       "title": "23.0.1 airplane mode + wifi not saved. Games asking to update",
@@ -508,7 +522,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 9,
+      "score": 13,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -25889,38 +25903,10 @@
       "comments": 17,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5knt8",
-      "title": "Autoloader errors every time, any ideas?",
-      "authorHash": "03363dfb729478b3",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5knt8/autoloader_errors_every_time_any_ideas/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T22:27:02Z",
-      "score": 2,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5kfdd",
-      "title": "Loading a backup without NRO or NX2-link has been achieved",
-      "authorHash": "ebf0acd6c864ba63",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5kfdd/loading_a_backup_without_nro_or_nx2link_has_been/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T22:16:24Z",
-      "score": 295,
-      "comments": 63,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T22:05:21Z",
+    "at": "2026-12-25T22:35:06Z",
     "threads": 30,
     "observations": []
   }
