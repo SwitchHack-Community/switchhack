@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-25T13:43:51Z",
+  "updatedAt": "2026-12-25T14:17:21Z",
   "sourceTimes": {
-    "community": "2026-12-25T13:35:03Z",
+    "community": "2026-12-25T14:16:20Z",
     "gbatemp": "2026-12-25T10:45:07Z",
-    "discords": "2026-12-25T13:43:43Z"
+    "discords": "2026-12-25T14:17:12Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-25T13:47:34Z",
+    "from": "2026-11-25T14:54:25Z",
     "to": "2026-12-25T13:34:42Z"
   },
   "stats": {
-    "posts": 1617,
+    "posts": 1612,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337130,
-    "online": 49505
+    "members": 337133,
+    "online": 50946
   },
   "lead": {
     "name": "Longshot",
@@ -26,7 +26,7 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 174,
+    "mentions": 173,
     "score": 19091,
     "weightedScore": 9545.5,
     "lastSeen": "2026-12-09T16:55:28Z",
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 174,
+      "mentions": 173,
       "score": 19091,
-      "comments": 5254,
-      "firstSeen": "2026-11-25T13:49:32Z",
+      "comments": 5248,
+      "firstSeen": "2026-11-25T15:44:03Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -88,10 +88,10 @@
     {
       "key": "oot",
       "name": "OOT",
-      "mentions": 74,
+      "mentions": 72,
       "score": 1533,
-      "comments": 1355,
-      "firstSeen": "2026-11-25T13:47:34Z",
+      "comments": 1343,
+      "firstSeen": "2026-11-25T16:34:44Z",
       "lastSeen": "2026-12-24T04:37:41Z",
       "sample": {
         "id": "1y5eta3",
@@ -113,10 +113,10 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 56,
-      "score": 2202,
-      "comments": 430,
-      "firstSeen": "2026-11-25T13:54:49Z",
+      "mentions": 55,
+      "score": 2150,
+      "comments": 425,
+      "firstSeen": "2026-11-25T15:35:45Z",
       "lastSeen": "2026-12-25T12:00:07Z",
       "sample": {
         "id": "1y5j1hq",
@@ -126,26 +126,6 @@
         "date": "2026-11-25",
         "score": 680,
         "comments": 66
-      },
-      "match": null,
-      "theme": true
-    },
-    {
-      "key": "fps",
-      "name": "FPS",
-      "mentions": 51,
-      "score": 9505,
-      "comments": 2220,
-      "firstSeen": "2026-11-25T13:54:49Z",
-      "lastSeen": "2026-12-24T18:05:50Z",
-      "sample": {
-        "id": "1ye3xic",
-        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-06",
-        "score": 2544,
-        "comments": 471
       },
       "match": null,
       "theme": true
@@ -166,6 +146,26 @@
         "date": "2026-12-06",
         "score": 809,
         "comments": 55
+      },
+      "match": null,
+      "theme": true
+    },
+    {
+      "key": "fps",
+      "name": "FPS",
+      "mentions": 50,
+      "score": 9453,
+      "comments": 2215,
+      "firstSeen": "2026-11-25T20:14:34Z",
+      "lastSeen": "2026-12-24T18:05:50Z",
+      "sample": {
+        "id": "1ye3xic",
+        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-06",
+        "score": 2544,
+        "comments": 471
       },
       "match": null,
       "theme": true
@@ -1786,19 +1786,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-25T13:43:43Z",
+    "updatedAt": "2026-12-25T14:17:12Z",
     "servers": 6,
-    "members": 337130,
-    "online": 49505,
+    "members": 337133,
+    "online": 50946,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276989,
-        "online": 38795,
-        "change7d": 0.0014570513330392717
+        "members": 276991,
+        "online": 40014,
+        "change7d": 0.0014642823570245782
       },
       {
         "name": "r/switch2hacks",
@@ -1806,7 +1806,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19471,
-        "online": 3870,
+        "online": 3926,
         "change7d": 0.004125625290083028
       },
       {
@@ -1814,18 +1814,18 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15744,
-        "online": 3574,
-        "change7d": 0.0016541544725792085
+        "members": 15743,
+        "online": 3617,
+        "change7d": 0.0015905331467107775
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13467,
-        "online": 1778,
-        "change7d": 0.005525274397073098
+        "members": 13468,
+        "online": 1847,
+        "change7d": 0.005599940267303816
       },
       {
         "name": "SwitchModders",
@@ -1833,7 +1833,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 811,
+        "online": 853,
         "change7d": 0.0006769334912844813
       },
       {
@@ -1841,9 +1841,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5546,
-        "online": 677,
-        "change7d": 0.00635093449464707
+        "members": 5547,
+        "online": 689,
+        "change7d": 0.0065323897659227
       }
     ],
     "announcements": []
