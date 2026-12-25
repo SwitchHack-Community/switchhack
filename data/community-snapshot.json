@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T00:35:05Z",
-  "collectedAt": "2026-12-25T00:35:05Z",
+  "updatedAt": "2026-12-25T01:05:03Z",
+  "collectedAt": "2026-12-25T01:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T00:35:08.227Z",
+      "checkedAt": "2026-12-25T01:05:05.804Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-24T23:05:08.352Z",
       "lastOlderAt": "2026-12-24T21:05:08.335Z",
       "lastReconciledAt": "2026-12-24T21:05:08.335Z",
-      "posts": 836
+      "posts": 835
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T00:35:08.836Z",
+      "checkedAt": "2026-12-25T01:05:06.402Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-24T21:06:23.700Z",
       "lastOlderAt": "2026-12-24T21:06:23.700Z",
       "lastReconciledAt": "2026-12-24T21:06:23.700Z",
-      "posts": 691
+      "posts": 689
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T00:35:10.194Z",
+      "checkedAt": "2026-12-25T01:05:07.542Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-24T23:35:05.969Z",
       "lastOlderAt": "2026-12-24T21:07:21.160Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T00:40:14Z",
-    "to": "2026-12-25T00:27:51Z",
-    "posts": 1640
+    "from": "2026-11-25T01:31:21Z",
+    "to": "2026-12-25T00:41:11Z",
+    "posts": 1637
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1640,
+    "posts": 1637,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yszciw",
+      "title": "Merry Crimis, I’m back!",
+      "authorHash": "34977a756f9057a3",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yszciw/merry_crimis_im_back/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T00:41:11Z",
+      "score": 14,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ysz4ir",
       "title": "Escape from Goshan",
@@ -71,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysz4ir/escape_from_goshan/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:27:51Z",
-      "score": 1,
+      "score": 7,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -447,7 +461,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yrx9gc/controller_toolbox_ctb_is_a_mission_control/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T16:18:15Z",
-      "score": 21,
+      "score": 22,
       "comments": 8,
       "topReplies": [],
       "depth": "body"
@@ -19209,13 +19223,26 @@
       "title": "[Release] dkb-ps5-recomp v0.1.0 — Native Donkey Kong Bananza Static Recomp Port for PS5 (1080p/1440p, FSR 3.1 2x FrameGen, Open-Source Builder AppImage)",
       "authorHash": "5901c702614bf028",
       "externalUrl": null,
-      "body": "",
+      "body": "Legal Notice: This repository and AppImage contain ZERO copyrighted Nintendo files (no ROMs, no ExeFS/RomFS, no precompiled eboot.bin, no shaders, no prod.keys, and no third-party artwork). You must supply your own legally obtained copy of Donkey Kong Bananza (and prod.keys if using encrypted .xci/.nsp). Hi again everyone! I'm releasing dkb-ps5-recomp v0.1.0, an open-source (GPL-3.0-or-later) static recompilation port and Linux x64 PS5DkbBuilder AppImage that builds a native PlayStation 5 (PPSA99200) FSELF port of Donkey Kong Bananza running directly on PS5 Mesa RADV (NAVI21 + VK_KHR_display) — no Linux install or Switch emulator needed on the console. Key Features Native PS5 Execution on Mesa RADV (NAVI21): Built on dkb-pc-recomp (v0.5.2) with zero-copy UMA (DKB_SHADOW=0), demand-commit DMEM memory management, and offline pre-translated shaders (0 offline shader misses). Verified on real PS5 hardware at 1080p (54.4–57.9 FPS) and 1440p (50.5–56.0 FPS). AMD FSR 3.1 2x Frame Generation over FIFO: Unlocks 2x interpolation over PS5's VK_PRESENT_MODE_FIFO_KHR (30 → 60 FPS @ 60 Hz or up to 60 → 120 FPS @ 120 Hz HDMI). Native DualSense (1P/2P) + SixAxis + Audio + VP9 Video: Native libSceP",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y93qu9/release_dkbps5recomp_v010_native_donkey_kong/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-11-30T09:18:33Z",
       "score": 129,
       "comments": 47,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 16,
+          "body": "Nintendo games on PS5. What a time to be alive"
+        },
+        {
+          "score": 15,
+          "body": "I wish there was a way to get these burned on to a disc"
+        },
+        {
+          "score": 9,
+          "body": "And? We're still using physical media in 2026, fortunately"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -26458,66 +26485,10 @@
       "comments": 210,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y4u3sq",
-      "title": "Thank you Longshot team",
-      "authorHash": "121ac89e8f2380b0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4u3sq/thank_you_longshot_team/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T00:58:29Z",
-      "score": 977,
-      "comments": 47,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4txtw",
-      "title": "Download from eShop without updating?",
-      "authorHash": "1b9c2d785dd50bf7",
-      "externalUrl": null,
-      "body": "Hello. So I purchased Seedsow from the eShop on my PC. Before it will allow me to install it or even open the eShop on my switch anymore, it is asking me to update to the latest firmware. Is there any way to bypass this?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y4txtw/download_from_eshop_without_updating/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T00:50:07Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4tt0w",
-      "title": "Stuck on 23.5.0 — What games are worth keeping installed as potential future entrypoints, and is there active research on this FW?",
-      "authorHash": "ca713de41dfdf971",
-      "externalUrl": null,
-      "body": "Hey everyone, Since 23.5.0 patched the OS/FS escape used by ns2jb and kaiHEN, I have two quick questions for anyone looking into the latest firmware: What currently available eShop games, demos, or Switch 2 titles have the highest potential as future userland entrypoints (Lua engines, scriptable games, hidden browsers, etc.)? Are devs actively hunting for a new system/kernel vulnerability on 23.5.0 right now, or is the focus still mostly on older firmwares? Thanks in advance!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y4tt0w/stuck_on_2350_what_games_are_worth_keeping/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T00:43:58Z",
-      "score": 6,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4tqbb",
-      "title": "Anyone willing to help me find some stuff?",
-      "authorHash": "62b1afdf59ac0c00",
-      "externalUrl": null,
-      "body": "I am looking for the red hat racer, and the HD remake of holding the sword upward (green hat style) I don’t mean to make this post sound like a crap-post, I am being legit, I’m very new to all this, and when I went to download the files, I could not figure out how to extract them, Ang make them work. I did however get green hat kid of time to work through a link, but that’s because it was just an NUP, and I didn’t have to unzip anything. Anyway, any help would be greatly appreciated.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4tqbb/anyone_willing_to_help_me_find_some_stuff/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T00:40:14Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T00:35:22Z",
+    "at": "2026-12-25T01:05:15Z",
     "threads": 30,
     "observations": []
   }
