@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-25T21:35:01Z",
-  "collectedAt": "2026-12-25T21:35:01Z",
+  "updatedAt": "2026-12-25T22:05:04Z",
+  "collectedAt": "2026-12-25T22:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-25T21:35:03.693Z",
-      "newPosts": 2,
-      "lastRecentAt": "2026-12-25T19:35:03.768Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-25T22:05:06.574Z",
+      "newPosts": 1,
+      "lastRecentAt": "2026-12-25T22:05:06.574Z",
       "lastOlderAt": "2026-12-25T19:35:03.768Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 837
+      "posts": 835
     },
     {
       "name": "SwitchPirates2",
@@ -25,23 +25,23 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T21:35:04.301Z",
+      "checkedAt": "2026-12-25T22:05:12.102Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 640
+      "posts": 638
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "week",
-      "pages": 3,
-      "checkedAt": "2026-12-25T21:35:05.647Z",
-      "newPosts": 12,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-25T22:05:13.272Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-25T21:35:05.647Z",
       "lastOlderAt": "2026-12-25T21:35:05.647Z",
       "lastReconciledAt": "2026-12-25T07:07:14.434Z",
@@ -50,18 +50,41 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T21:35:57Z",
-    "to": "2026-12-25T21:25:34Z",
-    "posts": 1599
+    "from": "2026-11-25T22:16:24Z",
+    "to": "2026-12-25T21:39:17Z",
+    "posts": 1595
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1599,
+    "posts": 1595,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytkh0a",
+      "title": "23.0.1 airplane mode + wifi not saved. Games asking to update",
+      "authorHash": "d4741c40b165e831",
+      "externalUrl": null,
+      "body": "I have had my Switch completely offline since 23.0.1 and turned off for months I turned it on and games like Civ 7 and Mario Kart World are saying there’s an update. They still let me play but I am hearing that updating the game might also update the firmware. How could that be true? What happens if I click ‘update’ to the game (obviously not the system)? Just wondering what happens if the kids hit update on the game, and rather I should just not let them play on it at all",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytkh0a/2301_airplane_mode_wifi_not_saved_games_asking_to/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T21:39:17Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Versionforge and blacklist tool will make it mostly kid proof, you can remove the update prompt and remove the potential blacklists on games."
+        },
+        {
+          "score": 1,
+          "body": "You can’t update them without connecting to the eShop, and you can’t do that without a system update. That said, what happens when you press the update button really depends on your setup. If you have Airplane mode on, you’ll likely be asked to turn it off first. If you have no registered networks saved, the update simply fails because…no internet connection duh… But if you DO have a registered network saved and is not in airplane mode, it WILL connect to nintendo’s servers and likely start a sy"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ytk7jm",
       "title": "SuperNag Nintendo Switch 2",
@@ -71,8 +94,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytk7jm/supernag_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T21:25:34Z",
-      "score": 1,
-      "comments": 1,
+      "score": 0,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,7 +109,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T21:17:15Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -100,19 +123,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T20:53:34Z",
       "score": 0,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
+          "body": "First of all, you shouldn't be online. Obviously, you’ve already got \"supernag. Civilization 7 is no longer of any use to you. However, you can still access bedrop (Minecraft), if you have a friend added. Turn on airplane mode and never turn it off if you’re interested in a jailbreak."
+        },
+        {
+          "score": 3,
           "body": "Why are you online? Stop getting nagged for nothing :("
         },
         {
           "score": 2,
-          "body": "First of all, you shouldn't be online. Obviously, you’ve already got \"supernag. Civilization 7 is no longer of any use to you. However, you can still access bedrop (Minecraft), if you have a friend added. Turn on airplane mode and never turn it off if you’re interested in a jailbreak."
-        },
-        {
-          "score": 2,
-          "body": "Yes to what exactly? Will it update the console firmware or just the game?"
+          "body": "But I’ve never accepted or installed any updates… Is it really over for me if I still want to jailbreak my Switch 2?"
         }
       ],
       "depth": "full"
@@ -200,24 +223,24 @@
       "title": "Jailbroke my Switch 2 — what's your experience been like?",
       "authorHash": "f21ba75697530cde",
       "externalUrl": null,
-      "body": "I successfully jailbroke my Switch 2 (kept it offline on the last compatible firmware). The experience has been amazing so far. The process was straightforward, I used the Civ7 exploit with an ESP32. Just a few Python scripts to run and some files to copy to the SD card. Nothing too intimidating. A lot of games run flawlessly. I've put hundreds of hours into a dump of my Elden Ring copy with zero crashes. Discord integration works too thanks to a rich presence plugin, so friends can see what I'm playing. The homebrew scene is growing fast. New apps and tools are popping up every day. Really impressed with how quickly the community is moving. What about you guys? How's your experience been so far?",
+      "body": "I successfully jailbroke my Switch 2 (kept it offline on the last compatible firmware). The experience has been amazing so far. The process was straightforward, I used the Civ7 exploit with an ESP32. Just a few Python scripts to run and some files to copy to the SD card. Nothing too intimidating. A lot of games run flawlessly. I've put hundreds of hours into a dump of my Elden Ring copy with zero crashes. Discord integration works too thanks to a rich presence plugin, so friends can see what I'm playing. The homebrew scene is growing fast. New apps and tools are popping up every day. Really impressed with how quickly the community is moving. What about you guys? How's your experience been so far? Edit: The current exploit has a low brick risk. The exact percentage isn't known, so don't jailbreak if you're not comfortable with that possibility. All I can say is the risk is low and the reward is great!",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:29:08Z",
-      "score": 13,
-      "comments": 43,
+      "score": 18,
+      "comments": 49,
       "topReplies": [
         {
-          "score": 9,
+          "score": 13,
           "body": "Still waiting on persistent jailbreak. The wait is horrible."
         },
         {
-          "score": 5,
-          "body": "I'm waiting on this... the wait isn't so bad since all I have plays on this firmware"
+          "score": 9,
+          "body": "My concern is you may not be able to play newer games that going to be released in the future. Since newer games will need the latest firmware to run, and the latest firmware doesn't support jailbreak"
         },
         {
-          "score": 5,
-          "body": "I'm only playing handheld without dock, I just click the button once to put console on sleep. I've never turned off the console completely to avoid to do the process again (it's the dangerous part that can brick from what I understand). With a dock, you don't even need to think about it since the console never turns off."
+          "score": 6,
+          "body": "I had SB4 and Seedsow Lullaby demo on my Sw2 with SD Express activated before Nintendo put them down from the store. After JB with mac2jb (success on first try to switch to Seedsow Lua jb), I had been using Seedswap to install nup files on Home and fill my 512gb Sandisk with Sw2 games, 60fps mods for Sw1 games, it just feels like an upgraded jailbroken Switch 1 :) So far its a pretty nice experience for me, I will keep this one for Sw1 games and Sw2 games up to this fw verion."
         }
       ],
       "depth": "full"
@@ -246,7 +269,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:14:26Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [
         {
           "score": 5,
@@ -257,7 +280,7 @@
           "body": "No. Carts don't keep any information. Everything is stored including any nags, saves, updates, whatever on each individual console."
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "Data can't be written to cartridges. The only way to get the blacklist update is connecting to the internet."
         }
       ],
@@ -273,7 +296,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T15:27:26Z",
       "score": 12,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -286,8 +309,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytca30/exefs_mods_now_running_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:49:46Z",
-      "score": 56,
-      "comments": 2,
+      "score": 77,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -303,8 +326,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytc1ff/nas_game_shelf_keep_your_switch_2_homebrew_games/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:36:11Z",
-      "score": 3,
-      "comments": 1,
+      "score": 4,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -367,8 +390,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytakwi/how_to_patch_so_can_launch_with_switch_1_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T13:12:29Z",
-      "score": 2,
-      "comments": 0,
+      "score": 1,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -382,7 +405,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T12:55:55Z",
       "score": 0,
-      "comments": 5,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -415,7 +438,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -485,7 +508,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 6,
+      "score": 9,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -499,7 +522,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt4amt/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T06:02:24Z",
-      "score": 31,
+      "score": 33,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -514,7 +537,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T05:49:32Z",
       "score": 10,
-      "comments": 31,
+      "comments": 36,
       "topReplies": [],
       "depth": "full"
     },
@@ -568,8 +591,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1u2i/warcraft_3_reforged_nx2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T03:22:08Z",
-      "score": 24,
-      "comments": 2,
+      "score": 29,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -596,8 +619,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T02:45:49Z",
-      "score": 461,
-      "comments": 68,
+      "score": 491,
+      "comments": 71,
       "topReplies": [],
       "depth": "full"
     },
@@ -610,8 +633,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yszciw/merry_crimis_im_back/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:41:11Z",
-      "score": 64,
-      "comments": 8,
+      "score": 66,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -708,7 +731,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T18:05:50Z",
       "score": 61,
-      "comments": 14,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -777,7 +800,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T16:35:25Z",
       "score": 0,
-      "comments": 17,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -959,8 +982,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysdflo/driveclub_ps4_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T05:01:47Z",
-      "score": 157,
-      "comments": 14,
+      "score": 159,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -1253,7 +1276,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrksax/switch_2_has_some_more_potential_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T04:52:56Z",
-      "score": 541,
+      "score": 547,
       "comments": 76,
       "topReplies": [],
       "depth": "full"
@@ -5738,7 +5761,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -25894,96 +25917,10 @@
       "comments": 63,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5k32d",
-      "title": "On 23.01, getting a Civ vii 1.0 in a couple of days",
-      "authorHash": "d0d5d4c1eb3e0cd0",
-      "externalUrl": null,
-      "body": "My NS2 is on 23.01 and offline since 5th of November. Am getting a used Civilization VII 1.0 in a couple of days. What else do I need for jailbreaking it? Pico 2 Do I need a microsd card or sd card. Would any card work or do I need a specific one? Would raspberry pi work instead of a pico 2? Civilization VII 1.0 cartridge is a used one. Is there a guarantee that it would work? I am asking because, i won't be able to return it. Thanks",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5k32d/on_2301_getting_a_civ_vii_10_in_a_couple_of_days/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T22:01:55Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5k2p5",
-      "title": "On 23.01, getting a Civ vii 1.0 in a couple of days",
-      "authorHash": "d0d5d4c1eb3e0cd0",
-      "externalUrl": null,
-      "body": "My NS2 is on 23.01 and offline since 5th of November. Am getting a used Civilization VII 1.0 in a couple of days. What else do I need for jailbreaking it? Pico 2 Do I need a microsd card or sd card. Would any card work or do I need a specific one? Would raspberry pi work instead of a pico 2? Civilization VII 1.0 cartridge is a used one. Is there a guarantee that it would work? I am asking because, i won't be able to return it. Thanks",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5k2p5/on_2301_getting_a_civ_vii_10_in_a_couple_of_days/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T22:01:26Z",
-      "score": 1,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5jkva",
-      "title": "I have a tuff gaming laptop w a 1650, will TLOZ OOT Remake run on it?",
-      "authorHash": "9475376f79e7e170",
-      "externalUrl": null,
-      "body": "I've tried w a couple emulators and recomps but it's still running horrible, i have a 1650 mobile, 16 gbs of ram ddr4, intel core i5 10300 h and the google ai it's telling me it should run between 30 and 45 fps on something like hookshot, I don't really believe in anything ai says but i just want to play it",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5jkva/i_have_a_tuff_gaming_laptop_w_a_1650_will_tloz/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T21:39:55Z",
-      "score": 4,
-      "comments": 34,
-      "topReplies": [
-        {
-          "score": 13,
-          "body": "Don't listen to all the people in the subreddit talk about low end pc, they always take out a graphic card with 8 gb vram and 11th gen processors.Like you, i have a 1650 mobile (4gb vram), 16gb ram, i7 9750H, so all the same except for an older cpu. I tried almost everything, firtchii, lichii, rekarina, relink, hookshot, longshot, n2xnavi, heylisten. Most of them i tried some time ago, but now i'm switching between relink, rekarina, and longshot, and belive that longshot (IF RUN FROM THE .EXE DI"
-        },
-        {
-          "score": 8,
-          "body": "the performance on Rekarina's test build is much better. Once the update is out it will probably end up being the best option for low end GPUs (for context I'm on 4gb vram as well but I have an rtx 3050 laptop) 30- 40 FPS in hyrule field 60 FPS in dungeons 45-50 FPS in hyrule castle town 50-60 FPS in kakariko village"
-        },
-        {
-          "score": 7,
-          "body": "You should feel blessed if this was years ago this wouldn’t run on your machine. With these recomps and native compilers of these games it makes it run that much better for PC. In time it will get better if the people who make these keep updating and optimizing it further. Good luck have fun 🎉"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y5ji9s",
-      "title": "cheeky-nands: my homebrew to dump an encrypted nand copy",
-      "authorHash": "1e60583233cef3ba",
-      "sourceLinks": [
-        "https://github.com/s8n/cheeky-nands"
-      ],
-      "externalUrl": "https://github.com/s8n/cheeky-nands",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5ji9s/cheekynands_my_homebrew_to_dump_an_encrypted_nand/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T21:36:40Z",
-      "score": 55,
-      "comments": 23,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5jhos",
-      "title": "Hotspot offline apps could inject FW or updates as Nintendo?",
-      "authorHash": "4494369a994d9cb7",
-      "externalUrl": null,
-      "body": "Suggestion more then question So many offline hotspots developed to fake internet connection to Switch 2 reporting ok as connected to a fake nintendo. Is it possible developed a local repository where share the FW 23.0.1 or update sd express /exFAT and console think it is the real nintendo connection admitting this upgrade as legacy",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5jhos/hotspot_offline_apps_could_inject_fw_or_updates/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T21:35:57Z",
-      "score": 7,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T21:35:16Z",
+    "at": "2026-12-25T22:05:21Z",
     "threads": 30,
     "observations": []
   }
