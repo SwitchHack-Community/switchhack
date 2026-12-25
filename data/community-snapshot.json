@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-25T03:05:04Z",
-  "collectedAt": "2026-12-25T03:05:04Z",
+  "updatedAt": "2026-12-25T03:35:05Z",
+  "collectedAt": "2026-12-25T03:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-25T03:05:06.301Z",
-      "newPosts": 1,
-      "lastRecentAt": "2026-12-25T01:35:05.138Z",
-      "lastOlderAt": "2026-12-24T21:05:08.335Z",
+      "fresh": 152,
+      "mode": "week",
+      "pages": 7,
+      "checkedAt": "2026-12-25T03:35:07.952Z",
+      "newPosts": 2,
+      "lastRecentAt": "2026-12-25T03:35:07.952Z",
+      "lastOlderAt": "2026-12-25T03:35:07.952Z",
       "lastReconciledAt": "2026-12-24T21:05:08.335Z",
-      "posts": 833
+      "posts": 835
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T03:05:06.915Z",
+      "checkedAt": "2026-12-25T03:35:22.061Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-24T21:06:23.700Z",
       "lastOlderAt": "2026-12-24T21:06:23.700Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T03:05:08.014Z",
+      "checkedAt": "2026-12-25T03:35:22.924Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T01:35:11.543Z",
       "lastOlderAt": "2026-12-24T21:07:21.160Z",
@@ -51,17 +51,45 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-25T03:39:51Z",
-    "to": "2026-12-25T02:45:49Z",
-    "posts": 1633
+    "to": "2026-12-25T03:22:08Z",
+    "posts": 1635
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1633,
+    "posts": 1635,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yt1u2i",
+      "title": "Warcraft 3 Reforged NX2 Port",
+      "authorHash": "c26bffaeca36f6ae",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1u2i/warcraft_3_reforged_nx2_port/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T03:22:08Z",
+      "score": 4,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yt1phx",
+      "title": "Homebrews for kaiHEN?",
+      "authorHash": "4f0eef7deed62745",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1phx/homebrews_for_kaihen/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T03:13:37Z",
+      "score": 2,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yt1a3a",
       "title": "Apparently, someone has found a kernel exploit",
@@ -71,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T02:45:49Z",
-      "score": 30,
-      "comments": 14,
+      "score": 72,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,7 +113,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yszciw/merry_crimis_im_back/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:41:11Z",
-      "score": 28,
+      "score": 32,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -99,7 +127,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysz4ir/escape_from_goshan/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:27:51Z",
-      "score": 10,
+      "score": 11,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -140,8 +168,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysrn6s/i_got_kde_plasma_running_at_60_fps_with_gpu/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T18:05:50Z",
-      "score": 38,
-      "comments": 10,
+      "score": 45,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -169,10 +197,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T17:00:50Z",
       "score": 0,
-      "comments": 23,
+      "comments": 25,
       "topReplies": [
         {
-          "score": 18,
+          "score": 21,
           "body": "To avoid supernag"
         },
         {
@@ -196,7 +224,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T16:35:25Z",
       "score": 0,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -209,8 +237,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysnf8d/nintendos_supernag_update_block_locks_out_paid/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T14:53:07Z",
-      "score": 97,
-      "comments": 41,
+      "score": 100,
+      "comments": 43,
       "topReplies": [],
       "depth": "full"
     },
@@ -223,7 +251,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysm5ap/mk8dx_lan_play_rop_poc_custom_message_on_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T13:51:20Z",
-      "score": 47,
+      "score": 48,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -266,7 +294,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T09:59:12Z",
       "score": 4,
-      "comments": 15,
+      "comments": 16,
       "topReplies": [
         {
           "score": 11,
@@ -288,11 +316,11 @@
       "title": "Civ-Autoloader-esp32 not working",
       "authorHash": "c03d4b0541ff1d3d",
       "externalUrl": null,
-      "body": "Heyo , could I get some help? I've been trying to get this working for a few days now and I'm stuck. The Issue: The firmware flash completes fine and gives me this output: Flash complete. The board resets into its N-Hole hotspot. Next: A full erase removes the old save; the BOOT step reinstalls it. When I create the Civ VII wireless lobby, I press the Boot button on the board the ESP32 connects, but nothing launches (no code/payload triggers), and after a little while it just disconnects. Has anyone run into this or know what I might be missing? Any help would be appreciated please; if you have any ideas driving me a bit bonkers tbh. My Setup: Console: Switch 2 on FW 23.0.1 Game: Civ VII 1.0.0 Board: ESP32-S3 (flashed with Civ-Autoloader-esp32-1.7.0-beta) Connected to ESP32-S3 on COM5: Chip type: ESP32-S3 (QFN56) (revision v0.2) Features: Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3) Crystal frequency: 40MHz USB mode: USB-Serial/JTAG Storage: microSD Express card (replaced the standard SD card) used Rufus to flash to fat32 Files on SD: kaiHEN-20261219.1, cheeky-nands-switch2, and Civ-Autoloader-S2 Create the Civ VII wireless lobby. Press BOOT once on th",
+      "body": "SOLVED : Thank you so much so making a new user profile solved the issue then doing the steps again credit to @fussballole ORGINAL POST: Heyo , could I get some help? I've been trying to get this working for a few days now and I'm stuck. The Issue: The firmware flash completes fine and gives me this output: Flash complete. The board resets into its N-Hole hotspot. Next: A full erase removes the old save; the BOOT step reinstalls it. When I create the Civ VII wireless lobby, I press the Boot button on the board the ESP32 connects, but nothing launches (no code/payload triggers), and after a little while it just disconnects. Has anyone run into this or know what I might be missing? Any help would be appreciated please; if you have any ideas driving me a bit bonkers tbh. My Setup: Console: Switch 2 on FW 23.0.1 Game: Civ VII 1.0.0 Board: ESP32-S3 (flashed with Civ-Autoloader-esp32-1.7.0-beta) Connected to ESP32-S3 on COM5: Chip type: ESP32-S3 (QFN56) (revision v0.2) Features: Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3) Crystal frequency: 40MHz USB mode: USB-Serial/JTAG Storage: microSD Express card (replaced the standard SD card) used Rufus to flash to f",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysdgjz/civautoloaderesp32_not_working/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T05:03:10Z",
-      "score": 2,
+      "score": 3,
       "comments": 7,
       "topReplies": [
         {
@@ -319,8 +347,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysdflo/driveclub_ps4_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T05:01:47Z",
-      "score": 131,
-      "comments": 9,
+      "score": 136,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -333,7 +361,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ysd09y/custom_maps_finally_working_in_oot_remake/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-24T04:37:41Z",
-      "score": 36,
+      "score": 39,
       "comments": 9,
       "topReplies": [
         {
@@ -613,7 +641,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrksax/switch_2_has_some_more_potential_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T04:52:56Z",
-      "score": 496,
+      "score": 502,
       "comments": 72,
       "topReplies": [],
       "depth": "full"
@@ -659,7 +687,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrjm5a/smile_basic_4_2301_jb_switch_1_what_is_the_safest/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-23T03:47:11Z",
-      "score": 8,
+      "score": 9,
       "comments": 26,
       "topReplies": [],
       "depth": "full"
@@ -733,7 +761,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yrej0n/minecraft_bedrop/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T23:32:01Z",
-      "score": 11,
+      "score": 12,
       "comments": 21,
       "topReplies": [
         {
@@ -977,7 +1005,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yr3mcb/dekinaicheat_an_onconsole_cheat_engine_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T15:52:48Z",
-      "score": 47,
+      "score": 48,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -1036,7 +1064,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqz9vv/why_an_unlocked_switch_2_with_arm64_linux_could/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T12:36:26Z",
-      "score": 43,
+      "score": 44,
       "comments": 13,
       "topReplies": [],
       "depth": "full"
@@ -1383,7 +1411,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -1487,7 +1515,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:48:02Z",
-      "score": 1219,
+      "score": 1277,
       "comments": 46,
       "topReplies": [],
       "depth": "full"
@@ -1634,7 +1662,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq0t1v/release_kaidockperf_fork_v103oc_unlocked_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T07:21:31Z",
-      "score": 27,
+      "score": 28,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -1649,7 +1677,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T06:51:26Z",
       "score": 17,
-      "comments": 37,
+      "comments": 38,
       "topReplies": [],
       "depth": "full"
     },
@@ -1901,7 +1929,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T22:51:24Z",
       "score": 36,
-      "comments": 29,
+      "comments": 31,
       "topReplies": [],
       "depth": "full"
     },
@@ -2023,7 +2051,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ypm001/brick_risksmd/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T18:52:45Z",
-      "score": 33,
+      "score": 34,
       "comments": 39,
       "topReplies": [],
       "depth": "full"
@@ -2240,7 +2268,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp35a1/ps5_remote_play_by_local_network_safe_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T01:36:53Z",
-      "score": 63,
+      "score": 64,
       "comments": 16,
       "topReplies": [],
       "depth": "full"
@@ -2285,7 +2313,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-20T00:52:57Z",
-      "score": 10,
+      "score": 11,
       "comments": 22,
       "topReplies": [
         {
@@ -2540,7 +2568,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-19T14:41:49Z",
-      "score": 307,
+      "score": 310,
       "comments": 34,
       "topReplies": [],
       "depth": "full"
@@ -3314,8 +3342,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 272,
-      "comments": 48,
+      "score": 281,
+      "comments": 49,
       "topReplies": [],
       "depth": "full"
     },
@@ -26430,5 +26458,10 @@
       "topReplies": [],
       "depth": "full"
     }
-  ]
+  ],
+  "forumObservations": {
+    "at": "2026-12-25T03:35:27Z",
+    "threads": 30,
+    "observations": []
+  }
 }
