@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T20:43:15Z",
-  "collectedAt": "2026-12-25T20:35:01Z",
+  "updatedAt": "2026-12-25T21:13:18Z",
+  "collectedAt": "2026-12-25T21:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 835
+      "posts": 837
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 644
+      "posts": 643
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,67 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-25T20:52:30Z",
-    "to": "2026-12-25T19:44:49Z",
-    "posts": 1590
+    "from": "2026-11-25T21:16:23Z",
+    "to": "2026-12-25T20:53:34Z",
+    "posts": 1591
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1590,
+    "posts": 1591,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytjlaw",
+      "title": "Does updating Super Mario Bros. Wonder also update my Switch 2 firmware (23.0.1)?",
+      "authorHash": "a0e504509c0de907",
+      "externalUrl": null,
+      "body": "When I tried to play Super Mario Bros. Wonder (version 1.0.0) on my Switch 2, I got this message (image 1).After selecting “Start Software Without Updating”, I got a second message asking me to download a software update (image 2).My question is: Will downloading this update update the console’s firmware, or will it only update Super Mario Bros. Wonder itself?My Switch 2 is currently running firmware version 23.0.1, and I really don’t want to update the console.Thanks in advance!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytjlaw/does_updating_super_mario_bros_wonder_also_update/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T20:53:34Z",
+      "score": 0,
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Yes to what exactly? Will it update the console firmware or just the game?"
+        },
+        {
+          "score": 1,
+          "body": "Yes"
+        },
+        {
+          "score": 1,
+          "body": "The whole firmware. Id recommend always having airplane mode on so accidental updates don’t happen"
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1ytjegd",
+      "title": "Quake, Quake II, Blood, Duke3D, Hexen II and RTCW running natively on Switch 2, plus oUnZeDoom 1.0",
+      "authorHash": "8d6208b97730d1ab",
+      "sourceLinks": [
+        "https://github.com/nealcobu-1989/oUnZeDoom",
+        "https://github.com/nealcobu-1989/oUnZe-Raze",
+        "https://github.com/nealcobu-1989/oUnZe-Quake",
+        "https://github.com/nealcobu-1989/oUnZe-Quake2",
+        "https://github.com/nealcobu-1989/oUnZe-Hexen2",
+        "https://github.com/nealcobu-1989/oUnZe-RTCW"
+      ],
+      "externalUrl": null,
+      "body": "A couple of weeks ago I shared oUnZeDoom, my UZDoom port for Switch 2. It got a bit out of hand: there are now six ports. All of them are free and open source, and I've tested all six on my own Switch 2. DOWNLOADS oUnZeDoom 1.0 (UZDoom): Doom, Doom II, Heretic, Hexen, Strife, Doom 64 CE, WADs and mods https://github.com/nealcobu-1989/oUnZeDoom/releases oUnZe Raze (Raze): Blood, Duke Nukem 3D, Shadow Warrior, Redneck Rampage, Exhumed/PowerSlave, NAM, WWII GI https://github.com/nealcobu-1989/oUnZe-Raze/releases oUnZe Quake (vkQuake): Quake, all its expansions and mods https://github.com/nealcobu-1989/oUnZe-Quake/releases oUnZe Quake II (Yamagi Quake II Remaster): Quake II, The Reckoning, Ground Zero, Quake II 64, Call of the Machine https://github.com/nealcobu-1989/oUnZe-Quake2/releases oUnZe Hexen II (Hammer of Thyrion): Hexen II and Portal of Praevus https://github.com/nealcobu-1989/oUnZe-Hexen2/releases oUnZe RTCW (iortcw): Return to Castle Wolfenstein, single player https://github.com/nealcobu-1989/oUnZe-RTCW/releases They all have a launcher in 11 languages, gyro aiming (on by default and it can be turned off in settings), handheld and docked modes, and a choice of frame rate an",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytjegd/quake_quake_ii_blood_duke3d_hexen_ii_and_rtcw/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T20:43:45Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yti7go",
       "title": "Can i run gba games on switch 2 yet and does it need one of those express SDs?",
@@ -843,7 +892,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yrx9gc/controller_toolbox_ctb_is_a_mission_control/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T16:18:15Z",
-      "score": 28,
+      "score": 29,
       "comments": 9,
       "topReplies": [],
       "depth": "body"
@@ -7864,7 +7913,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 151,
+      "score": 152,
       "comments": 219,
       "topReplies": [
         {
@@ -25805,20 +25854,6 @@
         }
       ],
       "depth": "body"
-    },
-    {
-      "id": "1y5igh1",
-      "title": "Hookshot not loading save",
-      "authorHash": "cc89b4218cee315d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5igh1/hookshot_not_loading_save/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T20:52:30Z",
-      "score": 1,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
