@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T18:35:03Z",
-  "collectedAt": "2026-12-25T18:35:03Z",
+  "updatedAt": "2026-12-25T19:05:05Z",
+  "collectedAt": "2026-12-25T19:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T18:35:05.926Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-25T19:05:07.383Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-25T17:36:13.001Z",
       "lastOlderAt": "2026-12-25T13:07:13.530Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 838
+      "posts": 837
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T18:35:06.525Z",
+      "checkedAt": "2026-12-25T19:05:08.260Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T18:35:07.392Z",
+      "checkedAt": "2026-12-25T19:05:09.380Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:07:14.434Z",
       "lastOlderAt": "2026-12-25T07:07:14.434Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T18:50:10Z",
+    "from": "2026-11-25T19:15:28Z",
     "to": "2026-12-25T18:31:40Z",
-    "posts": 1601
+    "posts": 1600
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1601,
+    "posts": 1600,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -113,20 +113,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:29:08Z",
-      "score": 9,
-      "comments": 34,
+      "score": 11,
+      "comments": 41,
       "topReplies": [
         {
-          "score": 5,
+          "score": 7,
           "body": "Still waiting on persistent jailbreak. The wait is horrible."
         },
         {
-          "score": 4,
-          "body": "I'm waiting on this... the wait isn't so bad since all I have plays on this firmware"
+          "score": 5,
+          "body": "I'm only playing handheld without dock, I just click the button once to put console on sleep. I've never turned off the console completely to avoid to do the process again (it's the dangerous part that can brick from what I understand). With a dock, you don't even need to think about it since the console never turns off."
         },
         {
-          "score": 4,
-          "body": "I'm only playing handheld without dock, I just click the button once to put console on sleep. I've never turned off the console completely to avoid to do the process again (it's the dangerous part that can brick from what I understand). With a dock, you don't even need to think about it since the console never turns off."
+          "score": 5,
+          "body": "Thank you! This is exactly how I use my switch 1, and some people in this sub told me this was risky for the current SW2. I always understood loading kaihen is actually the dangerous part, so using quick sleep/resume made more sense than ever to me. Knowing you put the hours on the console using this approach puts me at ease. Thank you for the quick response! 🫶"
         }
       ],
       "depth": "full"
@@ -25972,27 +25972,10 @@
       "comments": 40,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5fewn",
-      "title": "NXSPOOF: an offline Switch hotspot for the Mac",
-      "authorHash": "aa9c5ff4b7b9d8a8",
-      "sourceLinks": [
-        "https://github.com/Whaaooo42/nxspoof"
-      ],
-      "externalUrl": null,
-      "body": "Nintendo's test page answers with one word: ok. That's the only \"yes\" NXSPOOF ever says. You know the trick: a hotspot that answers the Switch's connection test and blocks the rest. There are good ones for Windows, Linux, routers and the Steam Deck. NXSPOOF is the Mac one, ready-made: Double-click and go. It sets up macOS's own Internet Sharing for you; nothing to type on the console (no manual DNS). More than DNS. Only the two test names get an answer, and a firewall drops everything else, including connections straight to an IP address. A live dashboard in your browser: each console, what it tries to reach, its FTP server (one click opens FileZilla), past runs. Your Mac stays online on Ethernet; the consoles still get nothing. Free, MIT, the Python that comes with macOS: no install, no Homebrew. Heads-up: no internet for your consoles, yet. Real internet, only where you choose, is next on the list. Tested on macOS 15 (Apple Silicon) with a Switch and a Switch 2. If it misbehaves on your Mac, the dashboard's 🐞 Report makes a ready-to-paste report (names and addresses replaced). I'm not a Mac developer: I built it over about two weeks with an AI coding assistant (Claude Code), dec",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5fewn/nxspoof_an_offline_switch_hotspot_for_the_mac/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T18:50:10Z",
-      "score": 9,
-      "comments": 23,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T18:35:07Z",
+    "at": "2026-12-25T19:05:12Z",
     "threads": 30,
     "observations": []
   }
