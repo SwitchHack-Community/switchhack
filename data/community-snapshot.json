@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T22:13:24Z",
-  "collectedAt": "2026-12-25T22:05:04Z",
+  "updatedAt": "2026-12-25T22:43:21Z",
+  "collectedAt": "2026-12-25T22:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 835
+      "posts": 833
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-25T22:16:24Z",
-    "to": "2026-12-25T21:39:17Z",
-    "posts": 1595
+    "from": "2026-11-25T23:07:00Z",
+    "to": "2026-12-25T22:10:54Z",
+    "posts": 1593
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1595,
+    "posts": 1593,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytl2ru",
+      "title": "Local network",
+      "authorHash": "464a0c46eadda5d7",
+      "externalUrl": null,
+      "body": "I have seen that most people use 90DNS for “safe” network setup. But why not just create a new network that does not allow internet connection (no WAN).I have set up a network using unifi app and created a network that has “Allow Internet Connection” unchecked. Then i created a new wifi which uses that network.Set up done and local communication works, which is all i need.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytl2ru/local_network/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T22:10:54Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytkh0a",
       "title": "23.0.1 airplane mode + wifi not saved. Games asking to update",
@@ -487,7 +501,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 9,
+      "score": 13,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -25852,48 +25866,6 @@
       "createdAt": "2026-11-25T23:07:00Z",
       "score": 4,
       "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5kx85",
-      "title": "Forgot to get/update SD-card, any cope left?",
-      "authorHash": "e30f222a6e8d29c3",
-      "externalUrl": null,
-      "body": "I recently got a switch 2 and kept it offline after scene developments on 23.0.1. Just now I read about SD-cards needing an internet connection/update before it gets accepted. Assuming an SD-card is pretty integral to the entire hack/homebrew scene, how much did I goof? Is there a way to prep an SD-card on another switch?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5kx85/forgot_to_getupdate_sdcard_any_cope_left/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T22:39:13Z",
-      "score": 0,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5knt8",
-      "title": "Autoloader errors every time, any ideas?",
-      "authorHash": "03363dfb729478b3",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5knt8/autoloader_errors_every_time_any_ideas/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T22:27:02Z",
-      "score": 2,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5kfdd",
-      "title": "Loading a backup without NRO or NX2-link has been achieved",
-      "authorHash": "ebf0acd6c864ba63",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5kfdd/loading_a_backup_without_nro_or_nx2link_has_been/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T22:16:24Z",
-      "score": 295,
-      "comments": 63,
       "topReplies": [],
       "depth": "full"
     }

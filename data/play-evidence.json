@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-25T22:13:44Z",
+    "verifiedAt": "2026-12-25T22:43:46Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -69,7 +69,8 @@
     ],
     "racing": true,
     "offline": true,
-    "amd": true
+    "amd": true,
+    "failed": true
   },
   "samples": {
     "the-legend-of-zelda-ocarina-of-time": {
@@ -505,9 +506,16 @@
       ]
     },
     "kirby-air-riders": {
-      "verifiedAt": "2026-12-25T21:44:11Z",
-      "stamp": "https://lichii.zortos.me/games/kirby-air-riders-5483963|2026-12-19T04:19:21.468Z|48|Unplayable|Runs",
+      "verifiedAt": "2026-12-25T22:44:06Z",
+      "stamp": "https://lichii.zortos.me/games/kirby-air-riders-5483963|2026-12-25T22:29:00.614Z|49|Runs|Runs",
       "rows": [
+        {
+          "id": "cef70d67-f040-42e8-b22a-9287cf7d4284",
+          "status": "Runs",
+          "build": "817",
+          "date": "2026-12-25",
+          "caution": "stability"
+        },
         {
           "id": "b30f66e1-bcc4-4944-a7c7-8d01310250c6",
           "status": "Unplayable",
@@ -710,13 +718,6 @@
           "build": "316",
           "date": "2026-11-17",
           "caution": null
-        },
-        {
-          "id": "d2cba461-7241-4f70-bc45-ae1f3f21db1a",
-          "status": "Runs",
-          "build": "228",
-          "date": "2026-11-16",
-          "caution": "performance"
         }
       ]
     },
@@ -2168,7 +2169,7 @@
       ]
     },
     "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition": {
-      "verifiedAt": "2026-12-25T10:16:08Z",
+      "verifiedAt": "2026-12-25T22:44:06Z",
       "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-5275887|2026-12-18T07:04:24.121Z|10|Playable|Runs",
       "rows": [
         {
@@ -2499,12 +2500,13 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-25T22:05:04Z",
-    "forum": "2026-12-25T22:05:21.000Z",
+    "reddit": "2026-12-25T22:35:01Z",
+    "forum": "2026-12-25T22:35:06.000Z",
     "forumViaCollector": true,
     "discord": false,
     "degraded": [
-      "gbatempRss"
+      "gbatempRss",
+      "compat"
     ]
   }
 }
