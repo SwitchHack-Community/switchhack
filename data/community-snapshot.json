@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T03:35:05Z",
-  "collectedAt": "2026-12-25T03:35:05Z",
+  "updatedAt": "2026-12-25T04:05:06Z",
+  "collectedAt": "2026-12-25T04:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-25T03:35:07.952Z",
-      "newPosts": 2,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-25T04:05:16.165Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-25T03:35:07.952Z",
       "lastOlderAt": "2026-12-25T03:35:07.952Z",
       "lastReconciledAt": "2026-12-24T21:05:08.335Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T03:35:22.061Z",
+      "checkedAt": "2026-12-25T04:05:18.849Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-24T21:06:23.700Z",
       "lastOlderAt": "2026-12-24T21:06:23.700Z",
       "lastReconciledAt": "2026-12-24T21:06:23.700Z",
-      "posts": 687
+      "posts": 685
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T03:35:22.924Z",
+      "checkedAt": "2026-12-25T04:05:23.428Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T01:35:11.543Z",
       "lastOlderAt": "2026-12-24T21:07:21.160Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T03:39:51Z",
+    "from": "2026-11-25T04:37:29Z",
     "to": "2026-12-25T03:22:08Z",
-    "posts": 1635
+    "posts": 1633
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1635,
+    "posts": 1633,
     "gamesTracked": 39,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -71,7 +71,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1u2i/warcraft_3_reforged_nx2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T03:22:08Z",
-      "score": 4,
+      "score": 6,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -99,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T02:45:49Z",
-      "score": 72,
-      "comments": 16,
+      "score": 105,
+      "comments": 23,
       "topReplies": [],
       "depth": "full"
     },
@@ -434,7 +434,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ys8o8v/update_on_my_latest_works/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T00:40:06Z",
-      "score": 7,
+      "score": 8,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -1411,7 +1411,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -26429,38 +26429,10 @@
         }
       ],
       "depth": "full"
-    },
-    {
-      "id": "1y4xq1o",
-      "title": "Huge day for RenHDrum: Eglantine, mkw-recomp, and dkb-pc-recomp all merged upstream HD Rumble support (+ Longshot fix)",
-      "authorHash": "0dd1c6c4a5fa6f72",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4xq1o/huge_day_for_renhdrum_eglantine_mkwrecomp_and/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T04:02:11Z",
-      "score": 95,
-      "comments": 37,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y4xatg",
-      "title": "Mods or completed saves for Recompia?",
-      "authorHash": "7a0a216fc652fbd0",
-      "externalUrl": null,
-      "body": "I've 100% Pokopia on Switch and I'm working on a VR mod for it now using Recompia. Is anyone aware of any mods or saves I can use to unlock all moves so I can test them without playing the whole game over? Here is a link to the VR mod demo if interested. https://youtu.be/WBWBWmYohtM?is=92mZqTlqn8JhRgQs",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4xatg/mods_or_completed_saves_for_recompia/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T03:39:51Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T03:35:27Z",
+    "at": "2026-12-25T04:05:25Z",
     "threads": 30,
     "observations": []
   }
