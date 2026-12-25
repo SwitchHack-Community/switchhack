@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-25T17:36:09Z",
-  "collectedAt": "2026-12-25T17:36:09Z",
+  "updatedAt": "2026-12-25T18:12:56Z",
+  "collectedAt": "2026-12-25T18:12:56Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-25T17:36:13.001Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-25T18:13:00.011Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-25T17:36:13.001Z",
       "lastOlderAt": "2026-12-25T13:07:13.530Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 838
+      "posts": 839
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T17:36:18.245Z",
+      "checkedAt": "2026-12-25T18:13:26.512Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 656
+      "posts": 652
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T17:36:19.142Z",
+      "checkedAt": "2026-12-25T18:13:28.141Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:07:14.434Z",
       "lastOlderAt": "2026-12-25T07:07:14.434Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T17:46:43Z",
-    "to": "2026-12-25T17:03:06Z",
-    "posts": 1605
+    "from": "2026-11-25T18:26:38Z",
+    "to": "2026-12-25T18:02:42Z",
+    "posts": 1602
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1605,
+    "posts": 1602,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytg4o3",
+      "title": "I made a native Switch port of Freekstyle, the PS2 motocross game (50 fps in handheld, bring your own PAL disc)",
+      "authorHash": "3144da1ff9d172d6",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytg4o3/i_made_a_native_switch_port_of_freekstyle_the_ps2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T18:02:42Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytewa6",
       "title": "Up-to-date info for the holidays🎄?",
@@ -71,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytewa6/uptodate_info_for_the_holidays/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T17:03:06Z",
-      "score": 2,
-      "comments": 1,
+      "score": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,11 +99,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:29:08Z",
-      "score": 6,
-      "comments": 25,
+      "score": 9,
+      "comments": 34,
       "topReplies": [
         {
-          "score": 4,
+          "score": 5,
           "body": "Still waiting on persistent jailbreak. The wait is horrible."
         },
         {
@@ -97,8 +111,8 @@
           "body": "I'm waiting on this... the wait isn't so bad since all I have plays on this firmware"
         },
         {
-          "score": 3,
-          "body": "yes, of course"
+          "score": 4,
+          "body": "I'm only playing handheld without dock, I just click the button once to put console on sleep. I've never turned off the console completely to avoid to do the process again (it's the dangerous part that can brick from what I understand). With a dock, you don't even need to think about it since the console never turns off."
         }
       ],
       "depth": "full"
@@ -717,7 +731,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysau8i/landfall_alpha_a_compatibility_layer_for_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T02:36:57Z",
-      "score": 23,
+      "score": 22,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -815,7 +829,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T16:18:15Z",
       "score": 28,
-      "comments": 8,
+      "comments": 9,
       "topReplies": [],
       "depth": "body"
     },
@@ -25989,66 +26003,10 @@
       "comments": 80,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5e86g",
-      "title": "Longshot ryzen 7",
-      "authorHash": "2b8fb21c44461f82",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5e86g/longshot_ryzen_7/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T18:03:49Z",
-      "score": 30,
-      "comments": 25,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5dum1",
-      "title": "A HUGE THANK YOU to the Longshot & Hookshot teams",
-      "authorHash": "7951f9d68e00ccd8",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5dum1/a_huge_thank_you_to_the_longshot_hookshot_teams/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T17:49:36Z",
-      "score": 161,
-      "comments": 29,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5dt1r",
-      "title": "Any 100% playable recomps for Donkey Kong Bananza and Star Fox?",
-      "authorHash": "2c5818d5b9886e30",
-      "externalUrl": null,
-      "body": "I'd really like to play both of these games from start to finish on my PC. Has any project been confirmed to have accomplished this yet?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5dt1r/any_100_playable_recomps_for_donkey_kong_bananza/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T17:47:52Z",
-      "score": 0,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5ds0h",
-      "title": "Best option to rog ally z1 non extreme",
-      "authorHash": "651acd909fc941bf",
-      "externalUrl": null,
-      "body": "What's my best option for playing Zelda Ocarina of Time Remake on my ROG Ally Z1 (not Extreme)? I've tried Hookshot and Longshot, but I haven't been able to get out of the plains or the castle without crashing. Any suggestions? I'd really like to be able to finish the game.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5ds0h/best_option_to_rog_ally_z1_non_extreme/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T17:46:43Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T17:36:25Z",
+    "at": "2026-12-25T18:13:31Z",
     "threads": 30,
     "observations": []
   }
