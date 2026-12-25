@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:53:30Z",
+  "updatedAt": "2026-12-25T15:27:55Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -8,8 +8,8 @@
       "repo": "https://github.com/davidkalil10/n-launcher",
       "tier": 0,
       "status": 200,
-      "rows": 58,
-      "verifiedAt": "2026-12-25T14:53:30Z"
+      "rows": 59,
+      "verifiedAt": "2026-12-25T15:27:55Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -19,7 +19,7 @@
       "tier": 0,
       "status": 200,
       "rows": 10,
-      "verifiedAt": "2026-12-25T14:53:30Z"
+      "verifiedAt": "2026-12-25T15:27:55Z"
     },
     {
       "id": "kanso",
@@ -29,18 +29,18 @@
       "tier": 0,
       "status": 200,
       "rows": 29,
-      "verifiedAt": "2026-12-25T14:53:30Z"
+      "verifiedAt": "2026-12-25T15:27:55Z"
     }
   ],
   "counts": {
-    "rows": 97,
+    "rows": 98,
     "bySource": {
-      "n-launcher": 58,
+      "n-launcher": 59,
       "nx2-over-civ7": 10,
       "kanso": 29
     },
     "matched": 0,
-    "yes": 93,
+    "yes": 94,
     "partly": 0,
     "no": 4
   },
@@ -342,6 +342,16 @@
       "status": "Working",
       "version": "0.0.45",
       "notes": "Validated on console over Split Fiction.",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "Devil May Cry 5",
+      "lane": "switch2",
+      "format": "NUP",
+      "status": "Working",
+      "version": "0.0.50",
+      "notes": "Validated on console over Split Fiction (with the +62–94 MiB extra RAM and runtime fixes).",
       "state": "yes",
       "source": "n-launcher"
     },

@@ -45,6 +45,19 @@
       ]
     },
     {
+      "id": "devil may cry 5",
+      "slug": null,
+      "name": "Devil May Cry 5",
+      "attempts": [],
+      "pc": "unknown",
+      "console": "yes",
+      "conflict": false,
+      "pcSource": null,
+      "consoleSources": [
+        "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md"
+      ]
+    },
+    {
       "id": "devil may cry 5 devil hunter edition",
       "slug": null,
       "name": "Devil May Cry 5 Devil Hunter Edition",
@@ -1019,7 +1032,7 @@
     {
       "id": "console",
       "title": "On the console",
-      "points": 44.98834498834499,
+      "points": 45,
       "parts": [
         {
           "id": "firmware",
@@ -1077,13 +1090,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.9487179487179487,
-              "demonstrated": 37,
-              "attempted": 39,
+              "credit": 0.95,
+              "demonstrated": 38,
+              "attempted": 40,
               "eligible": true
             }
           ],
-          "points": 17.715617715617718,
+          "points": 17.727272727272727,
           "weight": 18.181818181818183
         },
         {
@@ -1128,6 +1141,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-25T15:28:29Z",
+      "version": 2,
+      "scores": {
+        "pc": 39.84375,
+        "console": 45
+      },
+      "moves": [
+        {
+          "bar": "console",
+          "part": "games",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": 0.011655011655011614
+        }
+      ]
+    },
     {
       "at": "2026-12-25T07:14:09Z",
       "version": 2,
