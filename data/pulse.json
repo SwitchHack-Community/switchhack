@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-25T00:44:20Z",
+  "updatedAt": "2026-12-25T01:14:19Z",
   "sourceTimes": {
-    "community": "2026-12-25T00:35:05Z",
-    "gbatemp": "2026-12-24T22:13:38Z",
-    "discords": "2026-12-25T00:44:11Z"
+    "community": "2026-12-25T01:05:03Z",
+    "gbatemp": "2026-12-25T01:13:42Z",
+    "discords": "2026-12-25T01:14:10Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-25T00:43:58Z",
-    "to": "2026-12-25T00:27:51Z"
+    "from": "2026-11-25T01:31:21Z",
+    "to": "2026-12-25T00:41:11Z"
   },
   "stats": {
-    "posts": 1639,
+    "posts": 1637,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337096,
-    "online": 66796
+    "members": 337098,
+    "online": 65592
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 179,
-    "score": 20264,
-    "weightedScore": 10132,
+    "mentions": 178,
+    "score": 19287,
+    "weightedScore": 9643.5,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 179,
-      "score": 20264,
-      "comments": 5462,
-      "firstSeen": "2026-11-25T00:58:29Z",
+      "mentions": 178,
+      "score": 19287,
+      "comments": 5415,
+      "firstSeen": "2026-11-25T04:02:11Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -400,23 +400,6 @@
       "match": null
     },
     {
-      "id": "1y4u3sq",
-      "title": "Thank you Longshot team",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y4u3sq/thank_you_longshot_team/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-11-25",
-      "score": 977,
-      "comments": 47,
-      "topic": "Longshot",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
-    },
-    {
       "id": "1ybu9za",
       "title": "I'm so happy that I can finally play this game at a comfortable frame rate. Gratitude for the Devs of Longshot for their amazing work!",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybu9za/im_so_happy_that_i_can_finally_play_this_game_at/",
@@ -601,12 +584,29 @@
         "name": "SmileBASIC 4.4.9",
         "href": "/games/smilebasic-4-4-9/"
       }
+    },
+    {
+      "id": "1ygjj80",
+      "title": "Thank you, Longshot Team",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygjj80/thank_you_longshot_team/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-09",
+      "score": 550,
+      "comments": 131,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 61,
+      "mentions": 60,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1244,10 +1244,10 @@
       "slug": "seedsow-lullaby",
       "name": "Seedsow Lullaby",
       "signal": "works",
-      "mentions": 8,
+      "mentions": 7,
       "works": 1,
       "issues": 0,
-      "asks": 7,
+      "asks": 6,
       "samples": [
         {
           "id": "1yqek6z",
@@ -1743,6 +1743,13 @@
   ],
   "threads": [
     {
+      "title": "A new contender for hacking the switch 2! BedROP!",
+      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
+      "replies": 0,
+      "lastPostAt": "2026-12-25T00:44:23Z",
+      "relevant": true
+    },
+    {
       "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
       "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
       "replies": 0,
@@ -1776,29 +1783,22 @@
       "replies": 0,
       "lastPostAt": "2026-12-24T16:51:32Z",
       "relevant": true
-    },
-    {
-      "title": "A new contender for hacking the switch 2! BedROP!",
-      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
-      "replies": 0,
-      "lastPostAt": "2026-12-24T16:22:21Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-25T00:44:11Z",
+    "updatedAt": "2026-12-25T01:14:10Z",
     "servers": 6,
-    "members": 337096,
-    "online": 66796,
+    "members": 337098,
+    "online": 65592,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 276970,
-        "online": 54063,
-        "change7d": 0.0013883566051788594
+        "members": 276973,
+        "online": 53071,
+        "change7d": 0.0013992031411568192
       },
       {
         "name": "r/switch2hacks",
@@ -1806,7 +1806,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19464,
-        "online": 4562,
+        "online": 4469,
         "change7d": 0.0037646330772007634
       },
       {
@@ -1814,9 +1814,9 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15742,
-        "online": 4136,
-        "change7d": 0.0015269118208423463
+        "members": 15741,
+        "online": 4088,
+        "change7d": 0.0014632904949739153
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1824,7 +1824,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13465,
-        "online": 2179,
+        "online": 2137,
         "change7d": 0.0053759426566116625
       },
       {
@@ -1833,7 +1833,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 986,
+        "online": 971,
         "change7d": 0.0006769334912844813
       },
       {
@@ -1842,7 +1842,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5542,
-        "online": 870,
+        "online": 856,
         "change7d": 0.005625113409544547
       }
     ],
