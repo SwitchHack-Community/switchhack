@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-25T07:14:09Z",
+  "updatedAt": "2026-12-25T07:43:59Z",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "type": "project",
+      "title": "N Launcher v0.0.49",
+      "diff": "Latest release v0.0.48 → v0.0.49.",
+      "touches": [
+        {
+          "label": "N Launcher",
+          "href": "/projects/n-launcher/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "n-launcher-release",
+          "tier": 0,
+          "name": "N Launcher releases",
+          "url": "https://github.com/davidkalil10/n-launcher/releases",
+          "kind": "release",
+          "observedOn": "2026-12-25"
+        }
+      ],
+      "eventId": "n-launcher:4"
+    },
     {
       "date": "2026-12-25",
       "type": "project",
@@ -2435,9 +2458,9 @@
       "upstream": true
     },
     "n-launcher": {
-      "version": "v0.0.48",
+      "version": "v0.0.49",
       "publishedOn": "2026-12-25",
-      "seq": 3,
+      "seq": 4,
       "upstream": true
     }
   },
