@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-25T19:35:01Z",
-  "collectedAt": "2026-12-25T19:35:01Z",
+  "updatedAt": "2026-12-25T20:07:06Z",
+  "collectedAt": "2026-12-25T20:07:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-25T19:35:03.768Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-25T20:07:10.981Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-25T19:35:03.768Z",
       "lastOlderAt": "2026-12-25T19:35:03.768Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 836
+      "posts": 837
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T19:35:18.240Z",
+      "checkedAt": "2026-12-25T20:07:11.593Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 648
+      "posts": 646
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T19:35:19.339Z",
+      "checkedAt": "2026-12-25T20:07:12.456Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:07:14.434Z",
       "lastOlderAt": "2026-12-25T07:07:14.434Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T19:50:40Z",
-    "to": "2026-12-25T18:31:40Z",
-    "posts": 1595
+    "from": "2026-11-25T20:14:34Z",
+    "to": "2026-12-25T19:44:49Z",
+    "posts": 1594
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1595,
+    "posts": 1594,
     "gamesTracked": 39,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yti7go",
+      "title": "Can i run gba games on switch 2 yet and does it need one of those express SDs?",
+      "authorHash": "c3309171e5064688",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yti7go/can_i_run_gba_games_on_switch_2_yet_and_does_it/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-25T19:44:49Z",
+      "score": 1,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytgq1d",
       "title": "Got a express card for Christmas",
@@ -1758,7 +1772,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -25882,38 +25896,10 @@
       "comments": 32,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5h9ln",
-      "title": "is there any fixes to the first loading lag for longshot , when i start the app i get some lags in the begining but after 10 min the game become good and smooth",
-      "authorHash": "90cabe8daf8c851c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5h9ln/is_there_any_fixes_to_the_first_loading_lag_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T20:03:10Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5gxr8",
-      "title": "Does anyone have a seedsow lullaby demo NSP?",
-      "authorHash": "8fa7cbd2f0e130dd",
-      "externalUrl": null,
-      "body": "If anyone does, let me know! Trying to hack one of my switch 2’s to test dummy a project for a buddy of mine, thanks!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5gxr8/does_anyone_have_a_seedsow_lullaby_demo_nsp/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T19:50:40Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T19:35:26Z",
+    "at": "2026-12-25T20:07:12Z",
     "threads": 30,
     "observations": []
   }
