@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-26T17:35:05Z",
-  "collectedAt": "2026-12-26T17:35:05Z",
+  "updatedAt": "2026-12-26T18:05:02Z",
+  "collectedAt": "2026-12-26T18:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-26T17:35:08.146Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-26T18:05:04.149Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-26T17:35:08.146Z",
       "lastOlderAt": "2026-12-26T13:05:08.819Z",
       "lastReconciledAt": "2026-12-26T07:05:08.533Z",
-      "posts": 809
+      "posts": 810
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T17:35:14.316Z",
+      "checkedAt": "2026-12-26T18:05:04.769Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
       "lastReconciledAt": "2026-12-26T07:06:22.916Z",
-      "posts": 597
+      "posts": 595
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T17:35:15.433Z",
+      "checkedAt": "2026-12-26T18:05:05.614Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T17:57:15Z",
-    "to": "2026-12-26T16:32:14Z",
-    "posts": 1527
+    "from": "2026-11-26T18:13:02Z",
+    "to": "2026-12-26T17:45:26Z",
+    "posts": 1526
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1527,
+    "posts": 1526,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yu5zjf",
+      "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
+      "authorHash": "c86bb9c8076d0356",
+      "externalUrl": null,
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T17:45:26Z",
+      "score": 6,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yu4b4j",
       "title": "GTA6 online NX2",
@@ -86,7 +100,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T15:54:42Z",
       "score": 0,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -24956,51 +24970,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y67ko7",
-      "title": "Whats the best recomp to play OOT remake currently?",
-      "authorHash": "2cdfc628fb1fdf03",
-      "externalUrl": null,
-      "body": "My rig:- Ryzen 7 7735hs Rtx 4060 16gb ddr5 ram",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y67ko7/whats_the_best_recomp_to_play_oot_remake_currently/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T18:00:49Z",
-      "score": 0,
-      "comments": 24,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y67hgh",
-      "title": "RenHDrum 0.6.0 is out: Contextual DualSense adaptive triggers for Longshot (Zelda OoT) + experimental Switch 2 Pro HD rumble",
-      "authorHash": "0dd1c6c4a5fa6f72",
-      "externalUrl": null,
-      "body": "In case you haven't seen my posts before, I make RenHDrum, an open-source HD rumble core for PC ports and emulators. RenHDrum 0.6.0 is out now. Here is what's new in this update: Contextual DualSense Adaptive Triggers in Longshot (Zelda: OoT) In v0.5.0, I upgraded DualSense HD haptics by pairing the two grip voice coils with the controller's built-in speaker for sharper, more varied textures, along with trigger vibration on L2/R2. That three-part setup (grips + speaker + triggers) is the same combination PS5 first-party games use to get that extra layer of detail. This update focuses on the adaptive triggers themselves. I took familiar trigger patterns from PS5 games and brought them into Ocarina of Time: Hookshot / Longshot: R2 now has two distinct resistance stages. Pulling to the first stop puts Link into aiming mode; pulling past it fires the Hookshot with a quick kickback sequence on the trigger designed to feel like launching a grapple chain. Bow & Slingshot: Drawing now builds progressive tension on R2 (similar to Ghost of Tsushima) with a light snap when you release. If you run out of arrows or Deku Seeds, R2 goes completely slack to let you know you're empty (like Horizon",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y67hgh/renhdrum_060_is_out_contextual_dualsense_adaptive/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T17:57:15Z",
-      "score": 71,
-      "comments": 31,
-      "topReplies": [
-        {
-          "score": 6,
-          "body": "i love these type of details, good work!"
-        },
-        {
-          "score": 6,
-          "body": "Not yet, I've only sent it to Hckrman101 to take a look. He'll decide which ones to integrate."
-        },
-        {
-          "score": 5,
-          "body": "Tks Bro"
-        }
-      ],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T17:35:17Z",
+    "at": "2026-12-26T18:05:06Z",
     "threads": 30,
     "observations": []
   }
