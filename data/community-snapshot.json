@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T04:13:19Z",
-  "collectedAt": "2026-12-26T04:05:04Z",
+  "updatedAt": "2026-12-26T04:43:18Z",
+  "collectedAt": "2026-12-26T04:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 825
+      "posts": 827
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 625
+      "posts": 624
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,49 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-26T04:41:11Z",
-    "to": "2026-12-26T02:51:58Z",
-    "posts": 1572
+    "from": "2026-11-26T04:59:00Z",
+    "to": "2026-12-26T04:34:28Z",
+    "posts": 1573
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1572,
+    "posts": 1573,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytrzuo",
+      "title": "The Karnel Exploit might just be real!!",
+      "authorHash": "19193aae1adbdeb7",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T04:34:28Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ytrmbj",
+      "title": "A steam client for Nintendo Switch 2",
+      "authorHash": "66ea3bae12ea1684",
+      "sourceLinks": [
+        "https://github.com/marcussacana/Steamgrator-Switch"
+      ],
+      "externalUrl": "https://github.com/marcussacana/Steamgrator-Switch",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T04:12:34Z",
+      "score": 6,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytq85s",
       "title": "Switch 2 on firmware 21.2.0 – should I update or wait?",
@@ -25567,20 +25598,6 @@
       "createdAt": "2026-11-26T04:59:00Z",
       "score": 57,
       "comments": 59,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5s441",
-      "title": "websites to download nsp files?",
-      "authorHash": "621ab6e07584ccb7",
-      "externalUrl": null,
-      "body": "my old website i used for switch one games doesn’t seem to work anymore and i trying to recomp some games formobile i can do on this tool im using",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5s441/websites_to_download_nsp_files/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T04:41:11Z",
-      "score": 0,
-      "comments": 14,
       "topReplies": [],
       "depth": "full"
     }
