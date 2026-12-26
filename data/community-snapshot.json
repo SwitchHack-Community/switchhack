@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T14:05:06Z",
-  "collectedAt": "2026-12-26T14:05:06Z",
+  "updatedAt": "2026-12-26T14:35:06Z",
+  "collectedAt": "2026-12-26T14:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T14:05:08.313Z",
+      "checkedAt": "2026-12-26T14:35:11.140Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T13:05:08.819Z",
       "lastOlderAt": "2026-12-26T13:05:08.819Z",
       "lastReconciledAt": "2026-12-26T07:05:08.533Z",
-      "posts": 816
+      "posts": 814
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T14:05:08.927Z",
+      "checkedAt": "2026-12-26T14:35:12.885Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T14:05:10.057Z",
+      "checkedAt": "2026-12-26T14:35:15.305Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T14:09:55Z",
+    "from": "2026-11-26T14:44:26Z",
     "to": "2026-12-26T10:59:05Z",
-    "posts": 1544
+    "posts": 1542
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1544,
+    "posts": 1542,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -86,18 +86,18 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T06:53:27Z",
       "score": 6,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 5,
+          "score": 8,
           "body": "Hi,To save time for anyone still struggling to get Kirby and the Forgotten Land – Switch 2 Edition + Star-Crossed World working properly, I put together a small open-source Windows GUI tool that automates all the fixes mentioned above in one click.What it does automatically:• Repairs the broken base RomFS child count (0 -> 14) and updates the TOC SHA-256 hash.• Extracts both base and addon packages, maps the DLC to 04004D300C5AF001, and automatically injects the missing MeteorArea.bfres.cmp file"
         },
         {
-          "score": 2,
+          "score": 3,
           "body": "hey ! Tried this with pre-release nx2-flow and it works great, thank you so much."
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "Use the latest pre-release; it supports more games. The bug in the Kirby game is known and has not yet been fixed."
         }
       ],
@@ -658,7 +658,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
       "score": 3,
-      "comments": 0,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -25210,38 +25210,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y62ls3",
-      "title": "Civ7 / KaiHen won't load – \"Heap baseline Error\" (Switch 2, FW 21.0.1)",
-      "authorHash": "3b90094d6ae78a76",
-      "externalUrl": null,
-      "body": "Hi everyone, I'm stuck with my setup and hoping someone recognizes this error. My setup: Console: Switch 2 Firmware: 21.0.1 civswitch + kaihen (both latest version) What worked: The civswitch payload ran through without any issues. The initial upload of kaihen (latest version) also worked fine. The problem:When loading into Civ7 afterwards, it aborts with the message: Heap baseline Error – counter5=0x3c5b40 – Attempt My question:What's causing this? Is it a version/compatibility issue between kaihen and FW 21.0.1, or am I doing something wrong in the process? Is there a known working version combination? Thanks in advance for any tips!Hi everyone,I'm stuck with my setup and hoping someone recognizes this error.My setup:Console: Switch 2Firmware: 21.0.1civswitch + kaihen (both latest version)What worked:The civswitch payload ran through without any issues.The initial upload of kaihen (latest version) also worked fine.The problem: When loading into Civ7 afterwards, it aborts with the message: Heap baseline Error – counter5=0x3c5b40 – Attempt My question: What's causing this? Is it a version/compatibility issue between kaihen and FW 21.0.1, or am I doing something wrong in the process",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y62ls3/civ7_kaihen_wont_load_heap_baseline_error_switch/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T14:32:07Z",
-      "score": 3,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y623x6",
-      "title": "Nx2-flow + FAT32 Split Files",
-      "authorHash": "687653221e14f162",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y623x6/nx2flow_fat32_split_files/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T14:09:55Z",
-      "score": 107,
-      "comments": 18,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T14:05:10Z",
+    "at": "2026-12-26T14:35:20Z",
     "threads": 30,
     "observations": []
   }
