@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:05:02Z",
-  "collectedAt": "2026-12-26T18:05:02Z",
+  "updatedAt": "2026-12-26T18:35:03Z",
+  "collectedAt": "2026-12-26T18:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,7 +10,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T18:05:04.149Z",
+      "checkedAt": "2026-12-26T18:35:06.847Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-26T17:35:08.146Z",
       "lastOlderAt": "2026-12-26T13:05:08.819Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T18:05:04.769Z",
+      "checkedAt": "2026-12-26T18:35:12.023Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
       "lastReconciledAt": "2026-12-26T07:06:22.916Z",
-      "posts": 595
+      "posts": 594
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T18:05:05.614Z",
+      "checkedAt": "2026-12-26T18:35:12.917Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
@@ -50,18 +50,37 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T18:13:02Z",
-    "to": "2026-12-26T17:45:26Z",
-    "posts": 1526
+    "from": "2026-11-26T18:52:24Z",
+    "to": "2026-12-26T18:20:06Z",
+    "posts": 1525
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1526,
+    "posts": 1525,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yu6stc",
+      "title": "Just Got Civilization 7 Switch 1 Version To Use The CivSwitch Exploit",
+      "authorHash": "ceddb80e9bb3eeb9",
+      "externalUrl": null,
+      "body": "With that I have a switch 2 on firmware version 23.0.1 have not been online and was not online after November 12th 2026, a 512gb micro SD xc Express SD card (did not put the files on yet because I have no computer I am posting this on an Android tablet) last thing I need is a raspberry pi pico or any USBC to USBC keyboard to type in the script and launch the exploit on my console.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yu6stc/just_got_civilization_7_switch_1_version_to_use/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T18:20:06Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "November 11th already has Supernag/blacklist, and November 10th in some countries. But if he wasn't online, that doesn't matter."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yu5zjf",
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
@@ -71,9 +90,22 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
-      "score": 6,
-      "comments": 0,
-      "topReplies": [],
+      "score": 8,
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "why that forked version and not official?"
+        },
+        {
+          "score": 1,
+          "body": "forked version"
+        },
+        {
+          "score": 1,
+          "body": "Could this be way to be able to start civ7 even after supernag by modifying something In the game?"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -86,7 +118,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T16:32:14Z",
       "score": 0,
-      "comments": 12,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -8463,19 +8495,19 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 154,
-      "comments": 224,
+      "comments": 225,
       "topReplies": [
         {
           "score": 45,
           "body": "Download from here. Base64-decode.aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
         },
         {
-          "score": 17,
-          "body": "we are all looking right now hope someone finds it"
+          "score": 4,
+          "body": "Yes, I am currently playing Part 2 Dazzling Decorations."
         },
         {
-          "score": 11,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "score": 4,
+          "body": "I generally don't post links because I saw someone get bombed by mods on one subreddit. So if you have a link, you can encode it using any online base64 encoder, or you can give it to ChatGPT."
         }
       ],
       "depth": "full"
@@ -24942,38 +24974,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y67x84",
-      "title": "Bricked Switch 2 after running Seedsow-FS off exFAT sd card",
-      "authorHash": "733e88a6cded6eb7",
-      "externalUrl": null,
-      "body": "Hello, I have been using seedsow-fs as my entry point for the last 3 days as my civ vii save file has been corrupted and would crash before showing the screen that loads the exploit, everything worked well while using a FAT32 SD card, after the release of NX2-link I decided to buy a 1TB microSD card and formatted it as exFAT, moved everything from the previous card to the new one, decided to give a run, it failed after 10 attempts, did the mentioned reboot by holding power for 12 seconds then, when booting again, after the Nintendo logo the Nintendo Switch 2 logo never shows up. Whenever i try to enter recovery mode both recovery methods(keep the save data/ full system wipe) hang indefinitely, I gave one try 2 hours to no avail. If i select System Update it refuses to connect to the servers throwing an error. Is there any way to revert this in any way beside service? Thank you in advance!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y67x84/bricked_switch_2_after_running_seedsowfs_off/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T18:15:27Z",
-      "score": 31,
-      "comments": 56,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y67v95",
-      "title": "Any Intel GPU users playing an OOT remake recomp?",
-      "authorHash": "e2259fc886b947c2",
-      "externalUrl": null,
-      "body": "Cause they do not seem to work well for me, B750, and I'd love to try one that actually works.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y67v95/any_intel_gpu_users_playing_an_oot_remake_recomp/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T18:13:02Z",
-      "score": 2,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T18:05:06Z",
+    "at": "2026-12-26T18:35:19Z",
     "threads": 30,
     "observations": []
   }
