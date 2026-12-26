@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:43:42Z",
+  "updatedAt": "2026-12-26T07:13:42Z",
   "games": [
     {
       "slug": "mario-kart-world",
@@ -13,8 +13,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "Kanso 0.2.33",
-        "summary": "Mario Kart World is playable on Kanso 0.2.33.",
+        "method": "N Launcher 0.0.41",
+        "summary": "Mario Kart World is working on N Launcher 0.0.41.",
         "banRisk": "medium",
         "notes": "Community-reported working at 60 FPS (v1.9.0, Automatic memory, thanks to Phillyrider807 & ExpertPiano2503) over Final Fantasy VII Rebirth (256 MB Remote Memory / 80 MB System Resource) and The Legend of Zelda: Ocarina of Time; requires a host title with at least 192 MB Remote Memory and 64 MB System Resource (crashes on lower-resource hosts like FF7 Remake or 48–64 MB hosts).",
         "evidence": [
@@ -146,7 +146,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-26T06:43:42Z",
+      "checkedAt": "2026-12-26T07:13:42Z",
       "published": true
     },
     {
@@ -161,8 +161,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "Kanso 0.2.33",
-        "summary": "Donkey Kong Bananza is playable on Kanso 0.2.33.",
+        "method": "N Launcher 0.0.17",
+        "summary": "Donkey Kong Bananza is working on N Launcher 0.0.17.",
         "banRisk": "medium",
         "notes": "Validated on console after 0-byte NUP entry fix.",
         "evidence": [
@@ -318,7 +318,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-26T06:43:42Z",
+      "checkedAt": "2026-12-26T07:13:42Z",
       "published": true
     },
     {
@@ -573,10 +573,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "23.0.1",
-        "method": "Kanso 0.2.33",
-        "summary": "Kirby Air Riders is playable on Kanso 0.2.33.",
+        "method": "N Launcher 0.0.39",
+        "summary": "Kirby Air Riders is working on N Launcher 0.0.39.",
         "banRisk": "medium",
-        "notes": "60 fps.",
+        "notes": "Validated on console over Split Fiction (also community-reported working over Hollow Knight: Silksong – Switch 2 Edition); save creation and reload across boots fixed in 0.0.39 (GetSaveDataSize >= 256 MB data/journal for NUPs without control.nacp, fixes #12 / #19).",
         "evidence": [
           {
             "id": "nx2-relink-releases",
@@ -698,7 +698,7 @@
         "switch": "Switch recipe being verified.",
         "pc": "PC recipe being verified."
       },
-      "checkedAt": "2026-12-26T06:43:42Z",
+      "checkedAt": "2026-12-26T07:13:42Z",
       "published": true
     },
     {
@@ -1666,10 +1666,10 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.33",
-        "summary": "The Legend of Zelda: Ocarina of Time is playable on Kanso 0.2.33.",
+        "method": "N Launcher 0.0.16",
+        "summary": "The Legend of Zelda: Ocarina of Time is working on N Launcher 0.0.16.",
         "banRisk": "unknown",
-        "notes": "60 fps.",
+        "notes": "Opening cutscene, loading screens, gameplay, audio, saving and loading validated on console (no glitches observed; ZBIC NSO, Split Fiction host, Automatic memory).",
         "evidence": [
           {
             "id": "list-of-best-selling-nintendo-switch-2-games",
@@ -1831,7 +1831,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-26T06:43:42Z",
+      "checkedAt": "2026-12-26T07:13:42Z",
       "published": true
     },
     {
@@ -2225,8 +2225,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.33",
-        "summary": "Super Mario Bros. Wonder is playable on Kanso 0.2.33.",
+        "method": "N Launcher 0.0.17",
+        "summary": "Super Mario Bros. Wonder is working on N Launcher 0.0.17.",
         "banRisk": "unknown",
         "notes": "Validated on console.",
         "evidence": [
@@ -2342,7 +2342,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-26T06:43:42Z",
+      "checkedAt": "2026-12-26T07:13:42Z",
       "published": true
     },
     {
@@ -3267,8 +3267,8 @@
       "switchLane": {
         "state": "yes",
         "firmware": "unknown",
-        "method": "Kanso 0.2.33",
-        "summary": "Fire Emblem: Fortune's Weave is playable on Kanso 0.2.33.",
+        "method": "N Launcher 0.0.43",
+        "summary": "Fire Emblem: Fortune's Weave is working on N Launcher 0.0.43.",
         "banRisk": "unknown",
         "notes": "Community-reported working on console over Final Fantasy VII Remake (thanks to Phillyrider807).",
         "evidence": [
@@ -3392,7 +3392,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-26T06:43:42Z",
+      "checkedAt": "2026-12-26T07:13:42Z",
       "published": true
     },
     {
