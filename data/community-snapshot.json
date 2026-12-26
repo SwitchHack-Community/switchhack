@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T18:35:03Z",
-  "collectedAt": "2026-12-26T18:35:03Z",
+  "updatedAt": "2026-12-26T19:05:03Z",
+  "collectedAt": "2026-12-26T19:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T18:35:06.847Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-26T19:05:05.932Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-26T17:35:08.146Z",
       "lastOlderAt": "2026-12-26T13:05:08.819Z",
       "lastReconciledAt": "2026-12-26T07:05:08.533Z",
-      "posts": 810
+      "posts": 811
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T18:35:12.023Z",
+      "checkedAt": "2026-12-26T19:05:06.540Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T18:35:12.917Z",
+      "checkedAt": "2026-12-26T19:05:07.645Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
@@ -50,18 +50,46 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T18:52:24Z",
-    "to": "2026-12-26T18:20:06Z",
-    "posts": 1525
+    "from": "2026-11-26T19:15:34Z",
+    "to": "2026-12-26T18:54:10Z",
+    "posts": 1526
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1525,
+    "posts": 1526,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yu7kp2",
+      "title": "God of War Collection (I & II) – Recompiled for the Nintendo Switch 2",
+      "authorHash": "bff394c6f156b569",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yu7kp2/god_of_war_collection_i_ii_recompiled_for_the/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T18:54:10Z",
+      "score": 7,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yu7csc",
+      "title": "God of War III Remastered – Recompiled for the Nintendo Switch 2",
+      "authorHash": "bff394c6f156b569",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yu7csc/god_of_war_iii_remastered_recompiled_for_the/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T18:44:23Z",
+      "score": 11,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yu6stc",
       "title": "Just Got Civilization 7 Switch 1 Version To Use The CivSwitch Exploit",
@@ -72,11 +100,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T18:20:06Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "November 11th already has Supernag/blacklist, and November 10th in some countries. But if he wasn't online, that doesn't matter."
+        },
+        {
+          "score": 1,
+          "body": "haven't been online since November 1st"
         }
       ],
       "depth": "full"
@@ -86,7 +118,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -24960,24 +24992,10 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y68stm",
-      "title": "Making sure I understand the steps",
-      "authorHash": "5ba23faaf2c6e0a3",
-      "externalUrl": null,
-      "body": "Alright, so ive got a switch 2 already but its on latest firmware, so looking to pick up another one either on supported firmware or to update to it. I have a retail switch 1 and a switch 1 on atmosphere, so out of the box, since the switch 2 might already be on the supported firmware (like the black friday bundles) So I need, if im correct: A micro SD express card Civ 7 switch 1 retail cart And then the steps would be...what, exactly, after I get a brand new switch 2- just so im clear. I dont need to run backups on it, my \"clean\" switch 2 already has a vast majority of the 1st party nintendo stuff- this is more for switch 1 stuff that has never received a patch, as im sure community patches will abound for simple frame rate unlocks, and using it as a media player.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y68stm/making_sure_i_understand_the_steps/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T18:52:24Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T18:35:19Z",
+    "at": "2026-12-26T19:05:10Z",
     "threads": 30,
     "observations": []
   }
