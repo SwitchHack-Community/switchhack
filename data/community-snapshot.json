@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T02:13:37Z",
-  "collectedAt": "2026-12-26T02:05:01Z",
+  "updatedAt": "2026-12-26T02:43:20Z",
+  "collectedAt": "2026-12-26T02:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 830
+      "posts": 829
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,37 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-26T02:28:53Z",
-    "to": "2026-12-26T01:26:02Z",
-    "posts": 1579
+    "from": "2026-11-26T02:45:45Z",
+    "to": "2026-12-26T02:06:52Z",
+    "posts": 1578
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1579,
+    "posts": 1578,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytpg23",
+      "title": "Is bedropFS-kaihen compatible with SeanHeuc's improved version of Kaihen?",
+      "authorHash": "989b31e84f476087",
+      "sourceLinks": [
+        "https://github.com/kayvzXD/bedropFS-kaihen",
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/SeanHeuc/kaihen"
+      ],
+      "externalUrl": null,
+      "body": "Hey everyone! I recently used bedropFS-kaihen and successfully installed Kaihen from ouncebrew's repository. However, I recently discovered another version of Kaihen maintained by SeanHeuc, which seems to be more polished. My question is: Is bedropFS-kaihen compatible with SeanHeuc's version of Kaihen? Has anyone successfully tried this combination? Can I switch to this version without changing my current setup, or are there any compatibility issues? Thanks in advance for your help!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytpg23/is_bedropfskaihen_compatible_with_seanheucs/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T02:06:52Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytoqhe",
       "title": "Current state of Switch 2 Jailbreakimg",
@@ -51,7 +70,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T01:26:02Z",
       "score": 0,
-      "comments": 12,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -574,7 +593,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 13,
+      "score": 15,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -25636,41 +25655,6 @@
       "createdAt": "2026-11-26T02:45:45Z",
       "score": 0,
       "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5pnbo",
-      "title": "Title: Switch 2 Offline Update to 23.0.1 — exFAT Compatibility Research and Fixes",
-      "authorHash": "70e86061b2e2b2dd",
-      "sourceLinks": [
-        "https://github.com/AlbertDev1/switch2-local-update-23.0.1-exfat",
-        "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone! I've been working on extending the original Switch 2 offline firmware update project by JmpCallPoo, particularly to investigate compatibility with earlier firmware versions and exFAT-enabled consoles. After extensive debugging, recompilation, and hardware testing, I identified and addressed two issues: Native exFAT attribute suppression. Firmware metadata filename incompatibility causing error 0x202 (PathNotFound). My testing environment: Switch 1: 23.0.1 Atmosphère: 1.12.1 Hekate: 6.5.4 Mario Kart 8 Deluxe: 4.0.1 Switch 2 starting firmware: 20.1.5 Target firmware: 23.0.1 I've published my modifications and technical findings on GitHub for anyone interested in continuing this research. GitHub:https://github.com/AlbertDev1/switch2-local-update-23.0.1-exfat A massive thank you to JmpCallPoo, the original creator. None of this would have been possible without their incredible work, documentation, and willingness to share their discoveries with the community. Original project:https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/ This is a continuation of the original research, not a replacement for it. Please keep in mind that this remai",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5pnbo/title_switch_2_offline_update_to_2301_exfat/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T02:28:57Z",
-      "score": 35,
-      "comments": 29,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5pnaf",
-      "title": "SSH Server for Switch 2",
-      "authorHash": "6ceb41d90cdae95e",
-      "sourceLinks": [
-        "https://github.com/shubshub/sshd-switch2"
-      ],
-      "externalUrl": null,
-      "body": "I've managed to port the Open Source wolfSSH over to the Switch 2 https://github.com/shubshub/sshd-switch2 This should aid some of you further in probing the system and doing Homebrew Development, Personally its better than just a strict FTP Server Feel free to submit code changes as well and I'll review Ported with the assistance of Claude Opus 5.5",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5pnaf/ssh_server_for_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T02:28:53Z",
-      "score": 14,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }
