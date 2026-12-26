@@ -29,6 +29,19 @@
       "consoleSources": []
     },
     {
+      "id": "cronos the new dawn",
+      "slug": null,
+      "name": "Cronos: The New Dawn",
+      "attempts": [
+        "https://lichii.zortos.me/games/cronos-the-new-dawn-5467939"
+      ],
+      "pc": "unknown",
+      "console": "unverified",
+      "conflict": false,
+      "pcSource": null,
+      "consoleSources": []
+    },
+    {
       "id": "cyberpunk 2077 ultimate edition",
       "slug": "cyberpunk-2077-ultimate",
       "name": "Cyberpunk 2077: Ultimate Edition",
@@ -932,8 +945,8 @@
     }
   ],
   "attention": {
-    "titles": 44,
-    "reports": 1007,
+    "titles": 45,
+    "reports": 1009,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
       "count": 573,
@@ -946,7 +959,7 @@
     {
       "id": "pc",
       "title": "On PC",
-      "points": 39.84375,
+      "points": 39.79591836734694,
       "parts": [
         {
           "id": "setup",
@@ -999,13 +1012,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.1875,
+              "credit": 0.1836734693877551,
               "demonstrated": 9,
-              "attempted": 48,
+              "attempted": 49,
               "eligible": true
             }
           ],
-          "points": 14.84375,
+          "points": 14.795918367346939,
           "weight": 25
         },
         {
@@ -1141,6 +1154,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-26T14:14:08Z",
+      "version": 2,
+      "scores": {
+        "pc": 39.79591836734694,
+        "console": 45
+      },
+      "moves": [
+        {
+          "bar": "pc",
+          "part": "play",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": -0.047831632653061104
+        }
+      ]
+    },
     {
       "at": "2026-12-25T15:28:29Z",
       "version": 2,
