@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-26T04:05:04Z",
-  "collectedAt": "2026-12-26T04:05:04Z",
+  "updatedAt": "2026-12-26T04:35:04Z",
+  "collectedAt": "2026-12-26T04:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-26T04:05:06.173Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-26T04:35:07.028Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-26T04:05:06.173Z",
       "lastOlderAt": "2026-12-26T01:35:08.000Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 826
+      "posts": 827
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T04:05:11.428Z",
+      "checkedAt": "2026-12-26T04:35:07.631Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 626
+      "posts": 625
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T04:05:12.521Z",
+      "checkedAt": "2026-12-26T04:35:08.529Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T03:35:08.907Z",
       "lastOlderAt": "2026-12-26T03:35:08.907Z",
@@ -50,8 +50,8 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T04:09:15Z",
-    "to": "2026-12-26T02:51:58Z",
+    "from": "2026-11-26T04:41:11Z",
+    "to": "2026-12-26T04:34:28Z",
     "posts": 1574
   },
   "windowDays": 30,
@@ -62,6 +62,37 @@
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1ytrzuo",
+      "title": "The Karnel Exploit might just be real!!",
+      "authorHash": "19193aae1adbdeb7",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T04:34:28Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ytrmbj",
+      "title": "A steam client for Nintendo Switch 2",
+      "authorHash": "66ea3bae12ea1684",
+      "sourceLinks": [
+        "https://github.com/marcussacana/Steamgrator-Switch"
+      ],
+      "externalUrl": "https://github.com/marcussacana/Steamgrator-Switch",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T04:12:34Z",
+      "score": 6,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytq85s",
       "title": "Switch 2 on firmware 21.2.0 – should I update or wait?",
@@ -25604,38 +25635,10 @@
       "comments": 14,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5rjt9",
-      "title": "ACNH ROM?",
-      "authorHash": "4c7c1e8330d66e4b",
-      "externalUrl": null,
-      "body": "I am looking for a ACNH rom to use for the pc recomp but all the sites I have checked keep setting off my antivirus does anyone know where I can get one safely? Thanks",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5rjt9/acnh_rom/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T04:10:21Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5rj3t",
-      "title": "23.0.1 KaiHEN install success without sd express activation?",
-      "authorHash": "41a233fe68082ee5",
-      "externalUrl": null,
-      "body": "Hey all, picked up a new switch 2 a couple weeks ago and was able to successfully upgrade the FW to 23.0.1 with my orignal supernag 23.0.1 unit. I've been attempting to get kaiHEN running via civ7 1.0.0. Between picos/esp32s/switch1 injection I can get to the js payload save without sweating, however I havent been able to get a successful kaiHEN install. I've tried standard sd card in FAT32/exfat as well as sd express cards formatted in FAT32/exfat (no sd express activation on the console). Is it just a game of repeating the whole attempt, if failure, delete the save, start over again until it hits or am I missing something?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5rj3t/2301_kaihen_install_success_without_sd_express/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T04:09:15Z",
-      "score": 2,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T04:05:23Z",
+    "at": "2026-12-26T04:35:09Z",
     "threads": 30,
     "observations": []
   }
