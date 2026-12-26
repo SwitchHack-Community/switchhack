@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T07:43:16Z",
-  "collectedAt": "2026-12-26T07:35:06Z",
+  "updatedAt": "2026-12-26T08:13:22Z",
+  "collectedAt": "2026-12-26T08:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 618
+      "posts": 616
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-26T07:44:29Z",
+    "from": "2026-11-26T08:36:23Z",
     "to": "2026-12-26T06:53:27Z",
-    "posts": 1562
+    "posts": 1560
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1562,
+    "posts": 1560,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -51,8 +51,12 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T06:53:27Z",
       "score": 3,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [
+        {
+          "score": 2,
+          "body": "Hi,To save time for anyone still struggling to get Kirby and the Forgotten Land – Switch 2 Edition + Star-Crossed World working properly, I put together a small open-source Windows GUI tool that automates all the fixes mentioned above in one click.What it does automatically:• Repairs the broken base RomFS child count (0 -> 14) and updates the TOC SHA-256 hash.• Extracts both base and addon packages, maps the DLC to 04004D300C5AF001, and automatically injects the missing MeteorArea.bfres.cmp file"
+        },
         {
           "score": 1,
           "body": "Use the latest pre-release; it supports more games. The bug in the Kirby game is known and has not yet been fixed."
@@ -73,7 +77,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytsqre/project_cars_switch_2_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T05:17:49Z",
-      "score": 16,
+      "score": 19,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -87,8 +91,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T04:34:28Z",
-      "score": 98,
-      "comments": 56,
+      "score": 108,
+      "comments": 59,
       "topReplies": [],
       "depth": "full"
     },
@@ -25435,34 +25439,6 @@
       "createdAt": "2026-11-26T08:36:23Z",
       "score": 0,
       "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5vf5r",
-      "title": "When will the Switch 2 version of TOTK be cracked?",
-      "authorHash": "812d1c5fea9c69ea",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5vf5r/when_will_the_switch_2_version_of_totk_be_cracked/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T07:48:28Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5vcvh",
-      "title": "When will the Switch 2 version of TOTK be cracked?",
-      "authorHash": "812d1c5fea9c69ea",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5vcvh/when_will_the_switch_2_version_of_totk_be_cracked/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T07:44:29Z",
-      "score": 0,
-      "comments": 13,
       "topReplies": [],
       "depth": "full"
     }
