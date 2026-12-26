@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T14:43:27Z",
-  "collectedAt": "2026-12-26T14:35:06Z",
+  "updatedAt": "2026-12-26T15:13:23Z",
+  "collectedAt": "2026-12-26T15:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 814
+      "posts": 815
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 606
+      "posts": 604
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-26T14:44:26Z",
-    "to": "2026-12-26T10:59:05Z",
-    "posts": 1542
+    "from": "2026-11-26T15:26:04Z",
+    "to": "2026-12-26T15:04:04Z",
+    "posts": 1541
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1542,
+    "posts": 1541,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yu2dlf",
+      "title": "nx2-stremio: native stremio port for switch 2",
+      "authorHash": "960551563b84775a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yu2dlf/nx2stremio_native_stremio_port_for_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-26T15:04:04Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ytxzxq",
       "title": "Has anyone able to Run ZTOTK at 60fps? I have a switch 1 copy runing on nlauncher probably capped at 30fps i wonder if there's any way to go up to 60fps",
@@ -25159,34 +25173,6 @@
       "createdAt": "2026-11-26T15:26:04Z",
       "score": 74,
       "comments": 39,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y63crf",
-      "title": "Need help understanding why FPS drops so much",
-      "authorHash": "dd24c3f59ff852a0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y63crf/need_help_understanding_why_fps_drops_so_much/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T15:05:10Z",
-      "score": 10,
-      "comments": 57,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y62vfa",
-      "title": "How do I transfer my save file from project relink to Fritchii?",
-      "authorHash": "671a4db441aec818",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y62vfa/how_do_i_transfer_my_save_file_from_project/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T14:44:26Z",
-      "score": 0,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }

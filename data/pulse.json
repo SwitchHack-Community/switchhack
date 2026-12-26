@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-26T14:44:02Z",
+  "updatedAt": "2026-12-26T15:14:10Z",
   "sourceTimes": {
-    "community": "2026-12-26T14:35:06Z",
+    "community": "2026-12-26T15:05:02Z",
     "gbatemp": "2026-12-26T13:43:33Z",
-    "discords": "2026-12-26T14:43:52Z"
+    "discords": "2026-12-26T15:14:00Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-26T14:44:26Z",
-    "to": "2026-12-26T10:59:05Z"
+    "from": "2026-11-26T15:26:04Z",
+    "to": "2026-12-26T15:04:04Z"
   },
   "stats": {
-    "posts": 1542,
+    "posts": 1541,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337344,
-    "online": 53172
+    "members": 337348,
+    "online": 54689
   },
   "lead": {
     "name": "Longshot",
@@ -113,11 +113,11 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 56,
-      "score": 1603,
+      "mentions": 57,
+      "score": 1604,
       "comments": 347,
       "firstSeen": "2026-11-26T15:26:47Z",
-      "lastSeen": "2026-12-25T18:02:42Z",
+      "lastSeen": "2026-12-26T15:04:04Z",
       "sample": {
         "id": "1ykygt4",
         "title": "Twilight Princess (Dusklight) Switch 2 port",
@@ -126,26 +126,6 @@
         "date": "2026-12-14",
         "score": 199,
         "comments": 8
-      },
-      "match": null,
-      "theme": true
-    },
-    {
-      "key": "fps",
-      "name": "FPS",
-      "mentions": 48,
-      "score": 8498,
-      "comments": 1990,
-      "firstSeen": "2026-11-26T15:05:10Z",
-      "lastSeen": "2026-12-26T10:59:05Z",
-      "sample": {
-        "id": "1ye3xic",
-        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-06",
-        "score": 2544,
-        "comments": 471
       },
       "match": null,
       "theme": true
@@ -171,13 +151,33 @@
       "theme": true
     },
     {
+      "key": "fps",
+      "name": "FPS",
+      "mentions": 47,
+      "score": 8488,
+      "comments": 1933,
+      "firstSeen": "2026-11-27T10:00:13Z",
+      "lastSeen": "2026-12-26T10:59:05Z",
+      "sample": {
+        "id": "1ye3xic",
+        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-06",
+        "score": 2544,
+        "comments": 471
+      },
+      "match": null,
+      "theme": true
+    },
+    {
       "key": "native",
       "name": "native",
-      "mentions": 45,
-      "score": 2628,
+      "mentions": 46,
+      "score": 2629,
       "comments": 803,
       "firstSeen": "2026-11-26T15:26:47Z",
-      "lastSeen": "2026-12-25T18:02:42Z",
+      "lastSeen": "2026-12-26T15:04:04Z",
       "sample": {
         "id": "1y8mu0f",
         "title": "Rekarina 2.0: ~90-120 fps at native 1440p with no upscaling, Linux and Steam Deck builds, and 40+ new features and fixes",
@@ -1777,28 +1777,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-26T14:43:52Z",
+    "updatedAt": "2026-12-26T15:14:00Z",
     "servers": 6,
-    "members": 337344,
-    "online": 53172,
+    "members": 337348,
+    "online": 54689,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277158,
-        "online": 41615,
-        "change7d": 0.001865226538269677
+        "members": 277160,
+        "online": 42935,
+        "change7d": 0.0018724560984955286
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19482,
-        "online": 4227,
-        "change7d": 0.0037094281298299847
+        "members": 19483,
+        "online": 4278,
+        "change7d": 0.0037609479649665122
       },
       {
         "name": "ReSwitched",
@@ -1806,7 +1806,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15760,
-        "online": 3800,
+        "online": 3864,
         "change7d": 0.0026083084165659394
       },
       {
@@ -1814,9 +1814,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13477,
-        "online": 1906,
-        "change7d": 0.004996271439224459
+        "members": 13479,
+        "online": 1962,
+        "change7d": 0.005145413870246085
       },
       {
         "name": "SwitchModders",
@@ -1824,7 +1824,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5912,
-        "online": 916,
+        "online": 918,
         "change7d": -0.00016911889058007779
       },
       {
@@ -1832,9 +1832,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5555,
-        "online": 708,
-        "change7d": 0.007070340826686004
+        "members": 5554,
+        "online": 732,
+        "change7d": 0.006889050036258158
       }
     ],
     "announcements": []
