@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-26T13:05:05Z",
-  "collectedAt": "2026-12-26T13:05:05Z",
+  "updatedAt": "2026-12-26T13:35:06Z",
+  "collectedAt": "2026-12-26T13:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-26T13:05:08.819Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-26T13:35:09.230Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T13:05:08.819Z",
       "lastOlderAt": "2026-12-26T13:05:08.819Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T13:05:23.574Z",
+      "checkedAt": "2026-12-26T13:35:09.832Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
       "lastReconciledAt": "2026-12-26T07:06:22.916Z",
-      "posts": 609
+      "posts": 606
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T13:05:24.671Z",
+      "checkedAt": "2026-12-26T13:35:11.198Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T13:12:27Z",
+    "from": "2026-11-26T13:38:12Z",
     "to": "2026-12-26T10:59:05Z",
-    "posts": 1549
+    "posts": 1546
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1549,
+    "posts": 1546,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -85,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytub4y/nx2flow_082_help/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T06:53:27Z",
-      "score": 5,
+      "score": 6,
       "comments": 7,
       "topReplies": [
         {
@@ -112,7 +112,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytsqre/project_cars_switch_2_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T05:17:49Z",
-      "score": 27,
+      "score": 28,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -727,7 +727,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 26,
+      "score": 27,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -2265,7 +2265,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -25266,52 +25266,10 @@
       "comments": 18,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y61ayd",
-      "title": "PSA: Avoid longshotrecomp[.]com — I found evidence of a backdoor after downloading its Longshot launcher (17 evidence screenshots)",
-      "authorHash": "f5aa391e8dd0d500",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y61ayd/psa_avoid_longshotrecompcom_i_found_evidence_of_a/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T13:32:41Z",
-      "score": 589,
-      "comments": 362,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y60xk5",
-      "title": "A newbie question after trying longshot",
-      "authorHash": "39cf791672c3757a",
-      "externalUrl": null,
-      "body": "I tried longshot today for the first time with ocarina and it runs very well and the process is quite easy. I got a couple questions. First is the storage tab, when it offers to remove everything it means all the installation it did in my c drive? (I usually don't use it for games, it's my dedicated win drive but i didn't want to mess with the default folders) The second question is can you use longshot with the other zelda games, breath of the wild and tears? Or do you need another type of recompilator? And if so, where do i get the nup files? Apologies for the very newbie questions it's literally my first attempt at switch pirating.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y60xk5/a_newbie_question_after_trying_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T13:14:52Z",
-      "score": 2,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y60vvv",
-      "title": "OOT REMAKE: Anyone getting stable base 60FPS without FG?",
-      "authorHash": "7da3df59fb2b47dc",
-      "externalUrl": null,
-      "body": "I’ve tested pretty much everything for the Ocarina of Time remake at this point—Longshot, Project ReLink, Fritchii, and Lichii—and honestly Triforce has been working the best for me out of all of them, especially with its built-in frame generation. My specs: GPU: RTX 4060 (8GB Laptop) CPU: i7-12700H RAM: 16GB DDR4 What I’ve noticed across every single port and emulator is that my base FPS always hovers around 40–48 FPS in open areas like Hyrule Field and Lon Lon Ranch. Triforce's FG makes it way more playable than the rest, though I still get occasional dips when roaming around. Is there any specific setting, config tweak, or external software (like Lossless Scaling, NVIDIA Smooth Motion, pagefile tweaks for 16GB RAM, etc.) that actually gives a constant, smooth 55–60+ FPS experience on similar hardware? Appreciate any tips!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y60vvv/oot_remake_anyone_getting_stable_base_60fps/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T13:12:27Z",
-      "score": 8,
-      "comments": 49,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T13:05:32Z",
+    "at": "2026-12-26T13:35:12Z",
     "threads": 30,
     "observations": []
   }
