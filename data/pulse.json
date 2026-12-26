@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-26T11:13:56Z",
+  "updatedAt": "2026-12-26T11:43:50Z",
   "sourceTimes": {
-    "community": "2026-12-26T11:05:04Z",
+    "community": "2026-12-26T11:35:05Z",
     "gbatemp": "2026-12-26T09:13:37Z",
-    "discords": "2026-12-26T11:13:48Z"
+    "discords": "2026-12-26T11:43:42Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-26T11:16:08Z",
+    "from": "2026-11-26T11:44:31Z",
     "to": "2026-12-26T10:59:05Z"
   },
   "stats": {
-    "posts": 1556,
+    "posts": 1554,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337320,
-    "online": 45970
+    "members": 337319,
+    "online": 46388
   },
   "lead": {
     "name": "Longshot",
@@ -65,7 +65,7 @@
       "name": "kaihen",
       "mentions": 81,
       "score": 1722,
-      "comments": 1121,
+      "comments": 1124,
       "firstSeen": "2026-11-26T13:38:12Z",
       "lastSeen": "2026-12-26T02:06:52Z",
       "sample": {
@@ -114,8 +114,8 @@
       "key": "port",
       "name": "port",
       "mentions": 56,
-      "score": 1597,
-      "comments": 346,
+      "score": 1603,
+      "comments": 347,
       "firstSeen": "2026-11-26T15:26:47Z",
       "lastSeen": "2026-12-25T18:02:42Z",
       "sample": {
@@ -134,8 +134,8 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 49,
-      "score": 8502,
-      "comments": 2035,
+      "score": 8505,
+      "comments": 2037,
       "firstSeen": "2026-11-26T13:12:27Z",
       "lastSeen": "2026-12-26T10:59:05Z",
       "sample": {
@@ -174,8 +174,8 @@
       "key": "native",
       "name": "native",
       "mentions": 45,
-      "score": 2624,
-      "comments": 802,
+      "score": 2627,
+      "comments": 803,
       "firstSeen": "2026-11-26T15:26:47Z",
       "lastSeen": "2026-12-25T18:02:42Z",
       "sample": {
@@ -194,7 +194,7 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 43,
-      "score": 462,
+      "score": 463,
       "comments": 653,
       "firstSeen": "2026-11-26T16:04:00Z",
       "lastSeen": "2026-12-25T16:14:26Z",
@@ -219,8 +219,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 36,
-      "score": 1499,
-      "comments": 946,
+      "score": 1518,
+      "comments": 950,
       "firstSeen": "2026-11-26T15:38:37Z",
       "lastSeen": "2026-12-26T04:34:28Z",
       "sample": {
@@ -229,7 +229,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
         "where": "r/switch2hacks",
         "date": "2026-12-25",
-        "score": 558,
+        "score": 565,
         "comments": 73
       },
       "match": null,
@@ -256,31 +256,6 @@
       "theme": true
     },
     {
-      "key": "mario",
-      "name": "Mario",
-      "mentions": 29,
-      "score": 1249,
-      "comments": 450,
-      "firstSeen": "2026-11-26T11:39:55Z",
-      "lastSeen": "2026-12-25T20:53:34Z",
-      "sample": {
-        "id": "1yayf6l",
-        "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/sooo_apparently_the_mario_kart_190_version_has/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-02",
-        "score": 655,
-        "comments": 160
-      },
-      "match": {
-        "type": "game",
-        "slug": "mario-kart-world",
-        "name": "Mario Kart World",
-        "href": "/games/mario-kart-world/"
-      },
-      "theme": false
-    },
-    {
       "key": "nup",
       "name": "nup",
       "mentions": 29,
@@ -299,6 +274,31 @@
       },
       "match": null,
       "theme": true
+    },
+    {
+      "key": "mario",
+      "name": "Mario",
+      "mentions": 28,
+      "score": 1253,
+      "comments": 444,
+      "firstSeen": "2026-11-26T11:51:33Z",
+      "lastSeen": "2026-12-25T20:53:34Z",
+      "sample": {
+        "id": "1yayf6l",
+        "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/sooo_apparently_the_mario_kart_190_version_has/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-02",
+        "score": 655,
+        "comments": 160
+      },
+      "match": {
+        "type": "game",
+        "slug": "mario-kart-world",
+        "name": "Mario Kart World",
+        "href": "/games/mario-kart-world/"
+      },
+      "theme": false
     }
   ],
   "hot": [
@@ -567,7 +567,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "where": "r/switch2hacks",
       "date": "2026-12-25",
-      "score": 558,
+      "score": 565,
       "comments": 73,
       "topic": "exploit",
       "theme": true,
@@ -1782,19 +1782,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-26T11:13:48Z",
+    "updatedAt": "2026-12-26T11:43:42Z",
     "servers": 6,
-    "members": 337320,
-    "online": 45970,
+    "members": 337319,
+    "online": 46388,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277141,
-        "online": 35973,
-        "change7d": 0.0018037752763499395
+        "members": 277142,
+        "online": 36231,
+        "change7d": 0.0018073900564628653
       },
       {
         "name": "r/switch2hacks",
@@ -1802,7 +1802,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19482,
-        "online": 3610,
+        "online": 3681,
         "change7d": 0.0037094281298299847
       },
       {
@@ -1811,7 +1811,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15753,
-        "online": 3345,
+        "online": 3370,
         "change7d": 0.0021629874673961447
       },
       {
@@ -1819,18 +1819,18 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13477,
-        "online": 1645,
-        "change7d": 0.004996271439224459
+        "members": 13476,
+        "online": 1686,
+        "change7d": 0.004921700223713647
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5913,
-        "online": 794,
-        "change7d": 0
+        "members": 5912,
+        "online": 800,
+        "change7d": -0.00016911889058007779
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1838,7 +1838,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5554,
-        "online": 603,
+        "online": 620,
         "change7d": 0.006889050036258158
       }
     ],
