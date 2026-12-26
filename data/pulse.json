@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T09:14:10Z",
+  "updatedAt": "2026-12-26T09:44:02Z",
   "sourceTimes": {
-    "community": "2026-12-26T09:05:06Z",
+    "community": "2026-12-26T09:35:03Z",
     "gbatemp": "2026-12-26T09:13:37Z",
-    "discords": "2026-12-26T09:14:02Z"
+    "discords": "2026-12-26T09:43:53Z"
   },
   "window": {
     "days": 30,
@@ -15,8 +15,8 @@
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337313,
-    "online": 47377
+    "members": 337314,
+    "online": 46174
   },
   "lead": {
     "name": "Longshot",
@@ -64,7 +64,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 81,
-      "score": 1720,
+      "score": 1722,
       "comments": 1121,
       "firstSeen": "2026-11-26T13:38:12Z",
       "lastSeen": "2026-12-26T02:06:52Z",
@@ -90,7 +90,7 @@
       "name": "OOT",
       "mentions": 69,
       "score": 1196,
-      "comments": 1224,
+      "comments": 1225,
       "firstSeen": "2026-11-26T13:12:27Z",
       "lastSeen": "2026-12-24T04:37:41Z",
       "sample": {
@@ -114,7 +114,7 @@
       "key": "port",
       "name": "port",
       "mentions": 57,
-      "score": 1590,
+      "score": 1597,
       "comments": 366,
       "firstSeen": "2026-11-26T10:36:54Z",
       "lastSeen": "2026-12-25T18:02:42Z",
@@ -134,7 +134,7 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 48,
-      "score": 8497,
+      "score": 8501,
       "comments": 2035,
       "firstSeen": "2026-11-26T13:12:27Z",
       "lastSeen": "2026-12-25T18:02:42Z",
@@ -174,7 +174,7 @@
       "key": "native",
       "name": "native",
       "mentions": 45,
-      "score": 2620,
+      "score": 2624,
       "comments": 802,
       "firstSeen": "2026-11-26T15:26:47Z",
       "lastSeen": "2026-12-25T18:02:42Z",
@@ -219,8 +219,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 36,
-      "score": 1458,
-      "comments": 934,
+      "score": 1484,
+      "comments": 937,
       "firstSeen": "2026-11-26T15:38:37Z",
       "lastSeen": "2026-12-26T04:34:28Z",
       "sample": {
@@ -229,7 +229,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
         "where": "r/switch2hacks",
         "date": "2026-12-25",
-        "score": 542,
+        "score": 558,
         "comments": 73
       },
       "match": null,
@@ -239,7 +239,7 @@
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 35,
-      "score": 871,
+      "score": 874,
       "comments": 294,
       "firstSeen": "2026-11-26T17:33:06Z",
       "lastSeen": "2026-12-25T14:36:11Z",
@@ -259,7 +259,7 @@
       "key": "mario",
       "name": "Mario",
       "mentions": 29,
-      "score": 1242,
+      "score": 1249,
       "comments": 450,
       "firstSeen": "2026-11-26T11:39:55Z",
       "lastSeen": "2026-12-25T20:53:34Z",
@@ -562,6 +562,18 @@
       }
     },
     {
+      "id": "1yt1a3a",
+      "title": "Apparently, someone has found a kernel exploit",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-25",
+      "score": 558,
+      "comments": 73,
+      "topic": "exploit",
+      "theme": true,
+      "match": null
+    },
+    {
       "id": "1ygjj80",
       "title": "Thank you, Longshot Team",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygjj80/thank_you_longshot_team/",
@@ -577,18 +589,6 @@
         "name": "Longshot",
         "href": "/projects/longshot/"
       }
-    },
-    {
-      "id": "1yt1a3a",
-      "title": "Apparently, someone has found a kernel exploit",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-25",
-      "score": 542,
-      "comments": 73,
-      "topic": "exploit",
-      "theme": true,
-      "match": null
     },
     {
       "id": "1ybzk3w",
@@ -1791,19 +1791,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-26T09:14:02Z",
+    "updatedAt": "2026-12-26T09:43:53Z",
     "servers": 6,
-    "members": 337313,
-    "online": 47377,
+    "members": 337314,
+    "online": 46174,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277135,
-        "online": 37549,
-        "change7d": 0.0017820865956723853
+        "members": 277136,
+        "online": 36428,
+        "change7d": 0.001785701375785311
       },
       {
         "name": "r/switch2hacks",
@@ -1811,7 +1811,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19481,
-        "online": 3443,
+        "online": 3462,
         "change7d": 0.0036579082946934568
       },
       {
@@ -1820,7 +1820,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15753,
-        "online": 3266,
+        "online": 3224,
         "change7d": 0.0021629874673961447
       },
       {
@@ -1829,7 +1829,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13477,
-        "online": 1686,
+        "online": 1651,
         "change7d": 0.004996271439224459
       },
       {
@@ -1838,7 +1838,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 836,
+        "online": 811,
         "change7d": 0
       },
       {
@@ -1847,7 +1847,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5554,
-        "online": 597,
+        "online": 598,
         "change7d": 0.006889050036258158
       }
     ],
