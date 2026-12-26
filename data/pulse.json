@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-26T03:13:49Z",
+  "updatedAt": "2026-12-26T03:44:00Z",
   "sourceTimes": {
-    "community": "2026-12-26T03:05:01Z",
+    "community": "2026-12-26T03:35:03Z",
     "gbatemp": "2026-12-26T02:13:38Z",
-    "discords": "2026-12-26T03:13:42Z"
+    "discords": "2026-12-26T03:43:51Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-26T03:21:06Z",
+    "from": "2026-11-26T03:59:49Z",
     "to": "2026-12-26T02:51:58Z"
   },
   "stats": {
-    "posts": 1578,
+    "posts": 1575,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337293,
-    "online": 67601
+    "members": 337297,
+    "online": 66999
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 163,
-    "score": 18346,
-    "weightedScore": 9173,
+    "mentions": 162,
+    "score": 18344,
+    "weightedScore": 9172,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 163,
-      "score": 18346,
-      "comments": 5033,
-      "firstSeen": "2026-11-26T03:40:42Z",
+      "mentions": 162,
+      "score": 18344,
+      "comments": 5027,
+      "firstSeen": "2026-11-26T04:59:00Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -64,7 +64,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 82,
-      "score": 1719,
+      "score": 1720,
       "comments": 1128,
       "firstSeen": "2026-11-26T04:09:15Z",
       "lastSeen": "2026-12-26T02:06:52Z",
@@ -114,7 +114,7 @@
       "key": "port",
       "name": "port",
       "mentions": 57,
-      "score": 1553,
+      "score": 1567,
       "comments": 365,
       "firstSeen": "2026-11-26T10:36:54Z",
       "lastSeen": "2026-12-25T18:02:42Z",
@@ -134,7 +134,7 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 49,
-      "score": 8769,
+      "score": 8776,
       "comments": 2081,
       "firstSeen": "2026-11-26T05:02:50Z",
       "lastSeen": "2026-12-25T18:02:42Z",
@@ -174,7 +174,7 @@
       "key": "native",
       "name": "native",
       "mentions": 45,
-      "score": 2596,
+      "score": 2603,
       "comments": 801,
       "firstSeen": "2026-11-26T15:26:47Z",
       "lastSeen": "2026-12-25T18:02:42Z",
@@ -256,31 +256,11 @@
       "theme": true
     },
     {
-      "key": "nup",
-      "name": "nup",
-      "mentions": 31,
-      "score": 1331,
-      "comments": 725,
-      "firstSeen": "2026-11-26T03:21:06Z",
-      "lastSeen": "2026-12-13T07:49:10Z",
-      "sample": {
-        "id": "1y5qn7f",
-        "title": "Launching NUP Directly From SD Card...",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1y5qn7f/launching_nup_directly_from_sd_card/",
-        "where": "r/switch2hacks",
-        "date": "2026-11-26",
-        "score": 474,
-        "comments": 83
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "mario",
       "name": "Mario",
       "mentions": 30,
-      "score": 1505,
-      "comments": 492,
+      "score": 1517,
+      "comments": 493,
       "firstSeen": "2026-11-26T05:02:50Z",
       "lastSeen": "2026-12-25T20:53:34Z",
       "sample": {
@@ -299,6 +279,26 @@
         "href": "/games/mario-kart-world/"
       },
       "theme": false
+    },
+    {
+      "key": "nup",
+      "name": "nup",
+      "mentions": 30,
+      "score": 857,
+      "comments": 642,
+      "firstSeen": "2026-11-26T06:13:14Z",
+      "lastSeen": "2026-12-13T07:49:10Z",
+      "sample": {
+        "id": "1y6luky",
+        "title": "N Launcher - Play your Switch 2 nup games (files and split in folders)",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1y6luky/n_launcher_play_your_switch_2_nup_games_files_and/",
+        "where": "r/switch2hacks",
+        "date": "2026-11-27",
+        "score": 277,
+        "comments": 118
+      },
+      "match": null,
+      "theme": true
     }
   ],
   "hot": [
@@ -630,7 +630,7 @@
     },
     {
       "name": "nx2-flow",
-      "mentions": 34,
+      "mentions": 33,
       "tracked": true,
       "match": {
         "type": "project",
@@ -910,7 +910,7 @@
           "title": "Landfall (alpha): a compatibility layer for running Switch software under L4T Linux, BOTW is playable",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysau8i/landfall_alpha_a_compatibility_layer_for_running/",
           "createdAt": "2026-12-24T02:36:57Z",
-          "score": 22,
+          "score": 23,
           "verdict": "works",
           "quote": "Landfall (alpha): a compatibility layer for running Switch software under L4T Linux, BOTW is playable"
         },
@@ -1811,19 +1811,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-26T03:13:42Z",
+    "updatedAt": "2026-12-26T03:43:51Z",
     "servers": 6,
-    "members": 337293,
-    "online": 67601,
+    "members": 337297,
+    "online": 66999,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277120,
-        "online": 55099,
-        "change7d": 0.0017278648939784993
+        "members": 277122,
+        "online": 54643,
+        "change7d": 0.0017350944542043507
       },
       {
         "name": "r/switch2hacks",
@@ -1831,7 +1831,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19478,
-        "online": 4406,
+        "online": 4324,
         "change7d": 0.0035033487892838742
       },
       {
@@ -1840,7 +1840,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15751,
-        "online": 4021,
+        "online": 4018,
         "change7d": 0.002035752910490489
       },
       {
@@ -1848,9 +1848,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13477,
-        "online": 2193,
-        "change7d": 0.004996271439224459
+        "members": 13478,
+        "online": 2157,
+        "change7d": 0.005070842654735272
       },
       {
         "name": "SwitchModders",
@@ -1858,7 +1858,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 1001,
+        "online": 1000,
         "change7d": 0
       },
       {
@@ -1866,9 +1866,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5554,
-        "online": 881,
-        "change7d": 0.006889050036258158
+        "members": 5555,
+        "online": 857,
+        "change7d": 0.007070340826686004
       }
     ],
     "announcements": []
