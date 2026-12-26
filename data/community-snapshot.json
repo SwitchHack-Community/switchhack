@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-26T22:05:05Z",
-  "collectedAt": "2026-12-26T22:05:05Z",
+  "updatedAt": "2026-12-26T22:35:04Z",
+  "collectedAt": "2026-12-26T22:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-26T22:05:07.955Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-26T22:35:06.838Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-26T22:05:07.955Z",
       "lastOlderAt": "2026-12-26T19:35:10.904Z",
       "lastReconciledAt": "2026-12-26T07:05:08.533Z",
-      "posts": 804
+      "posts": 802
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T22:05:13.219Z",
+      "checkedAt": "2026-12-26T22:35:07.430Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T22:05:14.062Z",
+      "checkedAt": "2026-12-26T22:35:08.596Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T22:15:10Z",
+    "from": "2026-11-26T22:51:11Z",
     "to": "2026-12-26T21:38:52Z",
-    "posts": 1512
+    "posts": 1510
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1512,
+    "posts": 1510,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yub8gn/kaihen_thanks_and_some_early_troubleshooting/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T21:38:52Z",
-      "score": 7,
-      "comments": 0,
+      "score": 17,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -160,7 +160,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -8569,7 +8569,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 154,
-      "comments": 227,
+      "comments": 229,
       "topReplies": [
         {
           "score": 45,
@@ -24765,38 +24765,10 @@
       "comments": 23,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y6dlhx",
-      "title": "How do i dump hmac key?",
-      "authorHash": "1323f548c91e846c",
-      "externalUrl": null,
-      "body": "Hi, what the title says i wanna use the ldn linux switch 2 updater but i can figure out from where do i dump my hmac keys thank you",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6dlhx/how_do_i_dump_hmac_key/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T22:34:24Z",
-      "score": 4,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6d7jh",
-      "title": "[Beta Release] KaiVesper (Switch 2 hbmenu .nro) + KaiVesper Prep (Native Windows, Zero WSL) — On-console Switch 2 & Switch 1 ExeFS/RomFS manager with zero-reboot Hot-Swap & Save Isolation",
-      "authorHash": "eae5bd535bcd0885",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6d7jh/beta_release_kaivesper_switch_2_hbmenu_nro/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T22:15:10Z",
-      "score": 124,
-      "comments": 92,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T22:05:18Z",
+    "at": "2026-12-26T22:35:10Z",
     "threads": 30,
     "observations": []
   }
