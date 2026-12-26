@@ -559,7 +559,9 @@
       "id": "resident evil requiem",
       "slug": null,
       "name": "Resident Evil Requiem",
-      "attempts": [],
+      "attempts": [
+        "https://lichii.zortos.me/games/resident-evil-requiem-5491566"
+      ],
       "pc": "unknown",
       "console": "yes",
       "conflict": false,
@@ -945,8 +947,8 @@
     }
   ],
   "attention": {
-    "titles": 45,
-    "reports": 1010,
+    "titles": 46,
+    "reports": 1011,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
       "count": 573,
@@ -959,7 +961,7 @@
     {
       "id": "pc",
       "title": "On PC",
-      "points": 39.79591836734694,
+      "points": 39.75,
       "parts": [
         {
           "id": "setup",
@@ -1012,13 +1014,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.1836734693877551,
+              "credit": 0.18,
               "demonstrated": 9,
-              "attempted": 49,
+              "attempted": 50,
               "eligible": true
             }
           ],
-          "points": 14.795918367346939,
+          "points": 14.75,
           "weight": 25
         },
         {
@@ -1154,6 +1156,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-26T22:44:14Z",
+      "version": 2,
+      "scores": {
+        "pc": 39.75,
+        "console": 45
+      },
+      "moves": [
+        {
+          "bar": "pc",
+          "part": "play",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": -0.04591836734693898
+        }
+      ]
+    },
     {
       "at": "2026-12-26T14:14:08Z",
       "version": 2,

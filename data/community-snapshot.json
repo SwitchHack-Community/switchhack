@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T22:13:27Z",
-  "collectedAt": "2026-12-26T22:05:05Z",
+  "updatedAt": "2026-12-26T22:43:19Z",
+  "collectedAt": "2026-12-26T22:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 804
+      "posts": 802
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-26T22:15:10Z",
+    "from": "2026-11-26T22:51:11Z",
     "to": "2026-12-26T21:38:52Z",
-    "posts": 1512
+    "posts": 1510
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1512,
+    "posts": 1510,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -50,8 +50,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yub8gn/kaihen_thanks_and_some_early_troubleshooting/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T21:38:52Z",
-      "score": 7,
-      "comments": 0,
+      "score": 17,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -8548,7 +8548,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 154,
-      "comments": 227,
+      "comments": 229,
       "topReplies": [
         {
           "score": 45,
@@ -24742,34 +24742,6 @@
       "createdAt": "2026-11-26T22:51:11Z",
       "score": 14,
       "comments": 23,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6dlhx",
-      "title": "How do i dump hmac key?",
-      "authorHash": "1323f548c91e846c",
-      "externalUrl": null,
-      "body": "Hi, what the title says i wanna use the ldn linux switch 2 updater but i can figure out from where do i dump my hmac keys thank you",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6dlhx/how_do_i_dump_hmac_key/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T22:34:24Z",
-      "score": 4,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6d7jh",
-      "title": "[Beta Release] KaiVesper (Switch 2 hbmenu .nro) + KaiVesper Prep (Native Windows, Zero WSL) — On-console Switch 2 & Switch 1 ExeFS/RomFS manager with zero-reboot Hot-Swap & Save Isolation",
-      "authorHash": "eae5bd535bcd0885",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6d7jh/beta_release_kaivesper_switch_2_hbmenu_nro/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T22:15:10Z",
-      "score": 124,
-      "comments": 92,
       "topReplies": [],
       "depth": "full"
     }
