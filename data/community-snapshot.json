@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T03:05:01Z",
-  "collectedAt": "2026-12-26T03:05:01Z",
+  "updatedAt": "2026-12-26T03:35:03Z",
+  "collectedAt": "2026-12-26T03:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T03:05:04.046Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-26T03:35:06.444Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-26T01:35:08.000Z",
       "lastOlderAt": "2026-12-26T01:35:08.000Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 829
+      "posts": 827
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T03:05:04.647Z",
+      "checkedAt": "2026-12-26T03:35:07.797Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
@@ -37,26 +37,26 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-26T03:05:05.747Z",
+      "fresh": 52,
+      "mode": "week",
+      "pages": 3,
+      "checkedAt": "2026-12-26T03:35:08.907Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-26T01:35:24.072Z",
-      "lastOlderAt": "2026-12-25T21:35:05.647Z",
+      "lastRecentAt": "2026-12-26T03:35:08.907Z",
+      "lastOlderAt": "2026-12-26T03:35:08.907Z",
       "lastReconciledAt": "2026-12-25T07:07:14.434Z",
       "posts": 122
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T03:21:06Z",
+    "from": "2026-11-26T03:40:42Z",
     "to": "2026-12-26T02:51:58Z",
-    "posts": 1578
+    "posts": 1576
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1578,
+    "posts": 1576,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -72,8 +72,12 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T02:51:58Z",
       "score": 2,
-      "comments": 3,
+      "comments": 5,
       "topReplies": [
+        {
+          "score": 1,
+          "body": "I'd recommend waiting for a confirmation about a game cart that ships with 23.0.1. There was speculation last month about what set of games they might likely be: https://www.reddit.com/r/switch2hacks/comments/1xw3wwo/switch_2_cartridge_firmware_correlation_metric/"
+        },
         {
           "score": 1,
           "body": "The chances of bricking it are so high... I would recommend getting a second switch to uodate and play with while a real cfw comes out (needs kernel bug still) ( i have already bricked 2 switches....)"
@@ -81,10 +85,6 @@
         {
           "score": 1,
           "body": "Have you tried returning the console to Nintendo claiming the console is faulty?"
-        },
-        {
-          "score": 1,
-          "body": "the first one I bought internationally, so no luck, and the second one i bought locally (3rd party reseller) and I did manage to get that one under warranty, Im picking it up tomorrow, I had it for 20days before bricking it lol, I think Im done with the switch 2 scene. Ill buy a \"tablet only\" and keep it in a drawer until a real cfw comes out, and Ill update this one and just enjoy it"
         }
       ],
       "depth": "full"
@@ -103,7 +103,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytpg23/is_bedropfskaihen_compatible_with_seanheucs/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T02:06:52Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -118,7 +118,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T01:26:02Z",
       "score": 0,
-      "comments": 15,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -571,7 +571,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -641,7 +641,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 16,
+      "score": 17,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -683,8 +683,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt412w/release_swiscord_a_discord_client_as_a_sysmodule/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T05:44:58Z",
-      "score": 15,
-      "comments": 1,
+      "score": 20,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -794,7 +794,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysyoa1/release_forza_horizon_1_port_for_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T00:02:33Z",
-      "score": 32,
+      "score": 37,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -849,7 +849,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yssmoo/ultimate_spiderman_native_switch_port_60fps_skins/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T18:51:17Z",
-      "score": 21,
+      "score": 28,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -891,8 +891,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysqnx0/8player_split_screen_for_mario_kart_8_deluxe_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T17:21:25Z",
-      "score": 27,
-      "comments": 2,
+      "score": 39,
+      "comments": 3,
       "topReplies": [],
       "depth": "body"
     },
@@ -946,8 +946,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysoknr/update_games_are_now_booting_in_the_jetson_nano/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T15:46:03Z",
-      "score": 43,
-      "comments": 4,
+      "score": 52,
+      "comments": 7,
       "topReplies": [],
       "depth": "body"
     },
@@ -991,7 +991,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysmmoh/port_gow_ascension/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T14:14:28Z",
-      "score": 5,
+      "score": 7,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1174,7 +1174,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysau8i/landfall_alpha_a_compatibility_layer_for_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T02:36:57Z",
-      "score": 22,
+      "score": 23,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -3108,8 +3108,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoznlu/switchlink_stream_your_pc_games_to_your_nintendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T22:37:13Z",
-      "score": 3,
-      "comments": 13,
+      "score": 4,
+      "comments": 16,
       "topReplies": [],
       "depth": "body"
     },
@@ -5894,7 +5894,7 @@
         "https://github.com/dukeflywalker/h2nx"
       ],
       "externalUrl": null,
-      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version,",
+      "body": "Hi everyone, I've been working on h2nx, an unofficial fan port of Halo 2 (original Xbox) to Switch. v1.0.0 is out today. It's a native port that runs as Switch homebrew, not an emulator. You build it yourself from your own Halo 2 disc, and the repo contains no game files. That will never change. **What works**- Campaign at the game's native 30 fps, handheld and docked- 720p handheld, up to 1080p docked, 16:9- Experimental 60 fps docked mode (can be turned off)- Precomputed graphics, so there's no shader stutter and startup is fast- Split-screen multiplayer, original sound effects, saves and checkpoints **Known issues**- Online play and System Link don't work yet- Levels after The Arbiter are untested on Switch- Some sounds are slightly off- I've only tested on one Switch and one Windows PC, over Wi-Fi **Please don't ask for or share a built .nro.** It contains code from the game, and I won't be able to help with that. Build it from your own disc. I'd really like testers, especially on other Switch setups (OLED, Lite, different CFW and Atmosphere versions) and on later campaign levels. If something breaks, open a GitHub issue with your Switch model, firmware and Atmosphere version, ",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ykclxr/release_h2nx_v100_halo_2_original_xbox_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-14T03:10:35Z",
@@ -25660,41 +25660,10 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5qq5h",
-      "title": "nx2-flow",
-      "authorHash": "de4ed76177480d56",
-      "sourceLinks": [
-        "https://gbatemp.net/threads/nx2-flow.686916"
-      ],
-      "externalUrl": null,
-      "body": "https://gbatemp.net/threads/nx2-flow.686916 Third post in the day of \"Load NUP directly on console without python scripts or relink, etc\" Also, it loads mods.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5qq5h/nx2flow/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T03:25:24Z",
-      "score": 21,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5qn7f",
-      "title": "Launching NUP Directly From SD Card...",
-      "authorHash": "d23ec30311fbbd65",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5qn7f/launching_nup_directly_from_sd_card/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T03:21:06Z",
-      "score": 474,
-      "comments": 83,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T03:05:08Z",
+    "at": "2026-12-26T03:35:16Z",
     "threads": 30,
     "observations": []
   }
