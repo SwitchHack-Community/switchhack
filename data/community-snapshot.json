@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-26T01:35:05Z",
-  "collectedAt": "2026-12-26T01:35:05Z",
+  "updatedAt": "2026-12-26T02:05:01Z",
+  "collectedAt": "2026-12-26T02:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-26T01:35:08.000Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-26T02:05:04.063Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-26T01:35:08.000Z",
       "lastOlderAt": "2026-12-26T01:35:08.000Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 831
+      "posts": 830
     },
     {
       "name": "SwitchPirates2",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T01:35:22.722Z",
+      "checkedAt": "2026-12-26T02:05:04.662Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 630
+      "posts": 628
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-26T01:35:24.072Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-26T02:05:05.517Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T01:35:24.072Z",
       "lastOlderAt": "2026-12-25T21:35:05.647Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T01:37:14Z",
+    "from": "2026-11-26T02:13:04Z",
     "to": "2026-12-26T01:26:02Z",
-    "posts": 1583
+    "posts": 1580
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1583,
+    "posts": 1580,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -72,7 +72,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T01:26:02Z",
       "score": 0,
-      "comments": 5,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,19 +86,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T23:34:12Z",
       "score": 0,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 3,
+          "score": 5,
           "body": "You should have skipped connecting to the internet during setup to avoid the firmware update, you would have been on a jailbreakable firmware if you did. Being on 23.6.0, there’s nothing you can do but wait now."
         },
         {
           "score": 1,
-          "body": "If you're on 23.6.0 already, just download smilebasic 4 and the lua demo games. Do you have modded switch 1, if so you can transfer modded save files for these entry points. These userland exploit still works. Download all your games, updates and dlcs and get yourself an express sd card too. Once you believe you've everything, from this moment delete wifi and unplug cable from your dock. Consider it offline. It doesn't leave home and don't lend it to \"cousins\". I know this is a lot. To be honest"
+          "body": "To actually do stuff you need 23.0.1, if you are connected to the internet you can't use the civ7 or smilebasic entrypoints and must use either minecraft or anything new that's found."
         },
         {
           "score": 1,
-          "body": "To actually do stuff you need 23.0.1, if you are connected to the internet you can't use the civ7 or smilebasic entrypoints and must use either minecraft or anything new that's found."
+          "body": "If you're on 23.6.0 already, just download smilebasic 4 and the lua demo games. Do you have modded switch 1, if so you can transfer modded save files for these entry points. These userland exploit still works. Download all your games, updates and dlcs and get yourself an express sd card too. Once you believe you've everything, from this moment delete wifi and unplug cable from your dock. Consider it offline. It doesn't leave home and don't lend it to \"cousins\". I know this is a lot. To be honest"
         }
       ],
       "depth": "full"
@@ -596,7 +596,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
       "score": 13,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -2133,7 +2133,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -8246,7 +8246,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 153,
+      "score": 154,
       "comments": 219,
       "topReplies": [
         {
@@ -25708,52 +25708,10 @@
       "comments": 18,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5p0om",
-      "title": "When was the first reported civ7 nag?",
-      "authorHash": "1ad637046d581afc",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5p0om/when_was_the_first_reported_civ7_nag/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T01:55:47Z",
-      "score": 2,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5orvs",
-      "title": "[Linux - Longshot 3.2.0] Stable and above 60fps",
-      "authorHash": "2fb498daa69d209d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5orvs/linux_longshot_320_stable_and_above_60fps/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T01:42:58Z",
-      "score": 465,
-      "comments": 76,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5onw7",
-      "title": "Longshot keeps crashing",
-      "authorHash": "6f830b70b248e90e",
-      "externalUrl": null,
-      "body": "I have a 16gb RAM, 4070 8GB, Ryzen 7 7845HS Laptop and Longshot keeps crashing and telling me the driver failed. I've tried everything I could think of, I've updated and reinstalled my drivers multiple times, I've tried compiling different versions including cold recompiles, tweaked the graphics a ton and I've looked up support tickets online but there is no solution out there. The crashing is particularly bad when trying to enter/exit Hyrule and it sometimes crashes in the open world too. The only hint it gives me is that the drivers crashed but I've already updated and reinstalled them multiple times.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5onw7/longshot_keeps_crashing/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T01:37:14Z",
-      "score": 1,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T01:35:34Z",
+    "at": "2026-12-26T02:05:08Z",
     "threads": 30,
     "observations": []
   }
