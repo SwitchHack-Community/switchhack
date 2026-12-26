@@ -58,7 +58,8 @@
         "date": "2026-11-04",
         "notes": "Upgrade Tanks menu freezes the game (#174); garbled graphics on AMD with OpenGL (#255)"
       }
-    ]
+    ],
+    "failed": true
   },
   "native": {
     "verifiedAt": "2026-12-26T06:14:31Z",
@@ -69,7 +70,8 @@
     ],
     "racing": true,
     "offline": true,
-    "amd": true
+    "amd": true,
+    "failed": true
   },
   "samples": {
     "the-legend-of-zelda-ocarina-of-time": {
@@ -2499,12 +2501,13 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-26T06:05:05Z",
-    "forum": "2026-12-26T06:05:19.000Z",
+    "reddit": "2026-12-26T06:35:05Z",
+    "forum": "2026-12-26T06:35:10.000Z",
     "forumViaCollector": true,
     "discord": false,
     "degraded": [
-      "gbatempRss"
+      "gbatempRss",
+      "compat"
     ]
   }
 }
