@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T07:13:22Z",
-  "collectedAt": "2026-12-26T07:05:05Z",
+  "updatedAt": "2026-12-26T07:43:16Z",
+  "collectedAt": "2026-12-26T07:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 825
+      "posts": 822
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 619
+      "posts": 618
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-26T07:14:10Z",
+    "from": "2026-11-26T07:44:29Z",
     "to": "2026-12-26T06:53:27Z",
-    "posts": 1566
+    "posts": 1562
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1566,
+    "posts": 1562,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -50,9 +50,18 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytub4y/nx2flow_082_help/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T06:53:27Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
+      "score": 3,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Use the latest pre-release; it supports more games. The bug in the Kirby game is known and has not yet been fixed."
+        },
+        {
+          "score": 1,
+          "body": "Where do I find which game is not supported yet or already supported ? I see people say they run most switch 2 already so i thought nx2-flow was supposed to run all games just fine."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -64,7 +73,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytsqre/project_cars_switch_2_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T05:17:49Z",
-      "score": 13,
+      "score": 16,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -78,8 +87,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T04:34:28Z",
-      "score": 89,
-      "comments": 53,
+      "score": 98,
+      "comments": 56,
       "topReplies": [],
       "depth": "full"
     },
@@ -679,7 +688,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 22,
+      "score": 23,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -15874,7 +15883,20 @@
       "createdAt": "2026-12-03T19:11:23Z",
       "score": 149,
       "comments": 29,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 16,
+          "body": "Is this some kind of mod for the pc recomps? It looks super cool!"
+        },
+        {
+          "score": 15,
+          "body": "atp we're gonna get majoras mask before we get majoras mask"
+        },
+        {
+          "score": 14,
+          "body": "Imagine what the mods (and ports) for this game are gonna look like in a year. Kind of exciting to think about."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -16524,16 +16546,16 @@
       "comments": 34,
       "topReplies": [
         {
-          "score": 9,
+          "score": 10,
           "body": "here bro https://buzzheavier.com/fc5eba9vrlxm"
         },
         {
-          "score": 9,
-          "body": "Xenoblade 3 doesn't require a newer firmware."
+          "score": 2,
+          "body": "Not sure if broken but lichii doesn't boot it too. Here's the thread for lichii https://github.com/zortos293/Lichii/issues/3125"
         },
         {
-          "score": 4,
-          "body": "Yeah, actually there is a delay of approximately 90 days between firmware releases and said firmwares to be on cartridges. Xenoblade 3 is going to be dumpable, the real question is, Metroid Ravenous. That one will either be 23.0.1 or later, so 50-50."
+          "score": 2,
+          "body": "the files seem to be all present but the folder structure is wrong. havent been able to figure this out yet"
         }
       ],
       "depth": "full"
@@ -25441,62 +25463,6 @@
       "createdAt": "2026-11-26T07:44:29Z",
       "score": 0,
       "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5vbqx",
-      "title": "Bought a second Switch 2 due to SuperNag. Sell the nagged one?",
-      "authorHash": "6ad39c849207865f",
-      "externalUrl": null,
-      "body": "Hey everyone! I recently picked up a second Switch 2 on eBay that came on firmware 23.0.1 without the SuperNAG. My original Switch 2 is also on 23.0.1 but unfortunately has the SuperNAG.I’m planning on jailbreaking my new console and debating whether I should sell my original one. I don’t play any games online, so I’m leaning toward selling it.The only thing holding me back is that I own four digital Switch 2 games that I won’t be able to download on my jailbroken console. However, I’m struggling to justify keeping a $500 console that’s most likely going to sit around collecting dust.What would you guys do in my situation? Is it worth keeping both consoles, or should I just sell the SuperNAGged one?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5vbqx/bought_a_second_switch_2_due_to_supernag_sell_the/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T07:42:29Z",
-      "score": 0,
-      "comments": 21,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5v2y1",
-      "title": "Interesting discovery on account X,,S/he can bypass/ hijack nintendo server? For download the data game OTA but s/he still on old FW at 20.1.1... how can S/he did that??? S/he did it 4 hours ago...",
-      "authorHash": "ab42eebab72b5f16",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5v2y1/interesting_discovery_on_account_xshe_can_bypass/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T07:27:18Z",
-      "score": 0,
-      "comments": 33,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5uykk",
-      "title": "Can someone explain to me how the exFat driver works?",
-      "authorHash": "ef5a11f94ba136b1",
-      "externalUrl": null,
-      "body": "I bought a switch 2 that came with firmware 20.x.x I don't remember well, by inserting mario kart world has updated to 22.5, I have never connected it to the internet, now I have seen that there is a way to update to 23.01 via modified switch 1, but I still hear online about the exFat driver and since I don't understand it so much I would like someone to explain to me in plain language what this story of the exFat driver is, thanks in advance",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5uykk/can_someone_explain_to_me_how_the_exfat_driver/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T07:19:55Z",
-      "score": 7,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5uuw7",
-      "title": "recompia error",
-      "authorHash": "e990668db4b5450f",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5uuw7/recompia_error/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T07:14:10Z",
-      "score": 0,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
