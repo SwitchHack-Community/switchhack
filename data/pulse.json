@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-26T10:14:10Z",
+  "updatedAt": "2026-12-26T10:44:09Z",
   "sourceTimes": {
-    "community": "2026-12-26T10:05:05Z",
+    "community": "2026-12-26T10:35:05Z",
     "gbatemp": "2026-12-26T09:13:37Z",
-    "discords": "2026-12-26T10:14:01Z"
+    "discords": "2026-12-26T10:43:59Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-26T10:36:54Z",
+    "from": "2026-11-26T10:44:06Z",
     "to": "2026-12-26T06:53:27Z"
   },
   "stats": {
-    "posts": 1559,
+    "posts": 1557,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337315,
-    "online": 45775
+    "members": 337318,
+    "online": 45846
   },
   "lead": {
     "name": "Longshot",
@@ -113,10 +113,10 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 57,
+      "mentions": 56,
       "score": 1597,
-      "comments": 366,
-      "firstSeen": "2026-11-26T10:36:54Z",
+      "comments": 346,
+      "firstSeen": "2026-11-26T15:26:47Z",
       "lastSeen": "2026-12-25T18:02:42Z",
       "sample": {
         "id": "1ykygt4",
@@ -193,10 +193,10 @@
     {
       "key": "civ",
       "name": "Civ",
-      "mentions": 44,
-      "score": 476,
-      "comments": 671,
-      "firstSeen": "2026-11-26T10:44:06Z",
+      "mentions": 43,
+      "score": 462,
+      "comments": 653,
+      "firstSeen": "2026-11-26T16:04:00Z",
       "lastSeen": "2026-12-25T16:14:26Z",
       "sample": {
         "id": "1ydecge",
@@ -219,8 +219,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 36,
-      "score": 1491,
-      "comments": 942,
+      "score": 1499,
+      "comments": 946,
       "firstSeen": "2026-11-26T15:38:37Z",
       "lastSeen": "2026-12-26T04:34:28Z",
       "sample": {
@@ -1161,53 +1161,6 @@
       ]
     },
     {
-      "slug": "fire-emblem-fortunes-weave",
-      "name": "Fire Emblem: Fortune's Weave",
-      "signal": "works",
-      "mentions": 4,
-      "works": 2,
-      "issues": 0,
-      "asks": 2,
-      "samples": [
-        {
-          "id": "1y6nm06",
-          "title": "[Release] Dark Emblem v1.0 — Native Windows PC Recompiler for Fire Emblem: Fortune's Weave",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nm06/release_dark_emblem_v10_native_windows_pc/",
-          "createdAt": "2026-11-27T07:51:57Z",
-          "score": 22,
-          "verdict": "works",
-          "quote": "Dark Emblem v1.0 is out now — a native Windows x86-64 static recompilation runtime, Vulkan 1.3 shader compiler, and desktop launcher for Fire Emblem: Fortune's Weave (v1.2.0 / 131072). Instead of running through an emulator or JIT, Dark Emb"
-        },
-        {
-          "id": "1ynf4cf",
-          "title": "With the current exploits available, is it possible to dump the new Fire Emblem Fortune's Weave DLC and update?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
-          "createdAt": "2026-12-17T22:10:39Z",
-          "score": 17,
-          "verdict": "asked",
-          "quote": "I hope so. We got the Pokopia 3.0 update + dlc dumped but thats running on 23.5.0 which dropped a literal day before 23.6.0 came out. All i can say is to play the waiting game. Wave 1 maybe, but later DLCs and update are released when 23.0."
-        },
-        {
-          "id": "1ye3nrm",
-          "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3nrm/does_anyone_know_where_to_get_the_111v_update_for/",
-          "createdAt": "2026-12-06T06:56:25Z",
-          "score": 3,
-          "verdict": "asked",
-          "quote": "only have version 1.0.0 and need it to help with downloading mods and making the game run better"
-        },
-        {
-          "id": "1y5y5b5",
-          "title": "Fire Emblem Fortune's Weave on GTX 1650",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5y5b5/fire_emblem_fortunes_weave_on_gtx_1650/",
-          "createdAt": "2026-11-26T10:38:00Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "Hi, iam running a GTX 1650 4gb with 16gb ram laptop, can you share your experience with the game on similar devices, and what is better and more stable during gameplay the emulated or compiled version?"
-        }
-      ]
-    },
-    {
       "slug": "xenoblade-chronicles-2",
       "name": "Xenoblade Chronicles 2",
       "signal": "works",
@@ -1300,6 +1253,44 @@
           "score": 0,
           "verdict": "asked",
           "quote": "I’m on 23.0.1 and got both Civ 7 and SmileBASIC 4 blocked because I didn’t go into airplane mode in time. I sold Civ 7 but still have SmileBASIC 4 and the Seedsow Lullaby demo, which still launches.I just saw someone on here saying they man"
+        }
+      ]
+    },
+    {
+      "slug": "fire-emblem-fortunes-weave",
+      "name": "Fire Emblem: Fortune's Weave",
+      "signal": "works",
+      "mentions": 3,
+      "works": 1,
+      "issues": 0,
+      "asks": 2,
+      "samples": [
+        {
+          "id": "1y6nm06",
+          "title": "[Release] Dark Emblem v1.0 — Native Windows PC Recompiler for Fire Emblem: Fortune's Weave",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nm06/release_dark_emblem_v10_native_windows_pc/",
+          "createdAt": "2026-11-27T07:51:57Z",
+          "score": 22,
+          "verdict": "works",
+          "quote": "Dark Emblem v1.0 is out now — a native Windows x86-64 static recompilation runtime, Vulkan 1.3 shader compiler, and desktop launcher for Fire Emblem: Fortune's Weave (v1.2.0 / 131072). Instead of running through an emulator or JIT, Dark Emb"
+        },
+        {
+          "id": "1ynf4cf",
+          "title": "With the current exploits available, is it possible to dump the new Fire Emblem Fortune's Weave DLC and update?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
+          "createdAt": "2026-12-17T22:10:39Z",
+          "score": 17,
+          "verdict": "asked",
+          "quote": "I hope so. We got the Pokopia 3.0 update + dlc dumped but thats running on 23.5.0 which dropped a literal day before 23.6.0 came out. All i can say is to play the waiting game. Wave 1 maybe, but later DLCs and update are released when 23.0."
+        },
+        {
+          "id": "1ye3nrm",
+          "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3nrm/does_anyone_know_where_to_get_the_111v_update_for/",
+          "createdAt": "2026-12-06T06:56:25Z",
+          "score": 3,
+          "verdict": "asked",
+          "quote": "only have version 1.0.0 and need it to help with downloading mods and making the game run better"
         }
       ]
     },
@@ -1791,28 +1782,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-26T10:14:01Z",
+    "updatedAt": "2026-12-26T10:43:59Z",
     "servers": 6,
-    "members": 337315,
-    "online": 45775,
+    "members": 337318,
+    "online": 45846,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277138,
-        "online": 36024,
-        "change7d": 0.0017929309360111625
+        "members": 277140,
+        "online": 35954,
+        "change7d": 0.0018001604962370138
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19481,
-        "online": 3476,
-        "change7d": 0.0036579082946934568
+        "members": 19482,
+        "online": 3547,
+        "change7d": 0.0037094281298299847
       },
       {
         "name": "ReSwitched",
@@ -1820,7 +1811,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15753,
-        "online": 3234,
+        "online": 3293,
         "change7d": 0.0021629874673961447
       },
       {
@@ -1829,7 +1820,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13477,
-        "online": 1646,
+        "online": 1654,
         "change7d": 0.004996271439224459
       },
       {
@@ -1838,7 +1829,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5913,
-        "online": 797,
+        "online": 796,
         "change7d": 0
       },
       {
@@ -1847,7 +1838,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5553,
-        "online": 598,
+        "online": 602,
         "change7d": 0.006707759245830312
       }
     ],
