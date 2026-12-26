@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T23:35:01Z",
-  "collectedAt": "2026-12-25T23:35:01Z",
+  "updatedAt": "2026-12-26T00:05:03Z",
+  "collectedAt": "2026-12-26T00:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T23:35:04.976Z",
-      "newPosts": 2,
+      "checkedAt": "2026-12-26T00:05:06.190Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-25T22:05:06.574Z",
       "lastOlderAt": "2026-12-25T19:35:03.768Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 835
+      "posts": 834
     },
     {
       "name": "SwitchPirates2",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-25T23:35:05.853Z",
+      "checkedAt": "2026-12-26T00:05:06.808Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 638
+      "posts": 637
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-25T23:35:06.939Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-26T00:05:07.651Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T23:35:06.939Z",
       "lastOlderAt": "2026-12-25T21:35:05.647Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-25T23:47:49Z",
+    "from": "2026-11-26T00:07:53Z",
     "to": "2026-12-25T23:34:12Z",
-    "posts": 1595
+    "posts": 1593
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1595,
+    "posts": 1593,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -71,9 +71,22 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytmm6d/new_switch_2_questions/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T23:34:12Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "score": 0,
+      "comments": 4,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "To actually do stuff you need 23.0.1, if you are connected to the internet you can't use the civ7 or smilebasic entrypoints and must use either minecraft or anything new that's found."
+        },
+        {
+          "score": 1,
+          "body": "You should have skipped connecting to the internet during setup to avoid the firmware update, you would have been on a jailbreakable firmware if you did. Being on 23.6.0, there’s nothing you can do but wait now."
+        },
+        {
+          "score": 1,
+          "body": "If you're on 23.6.0 already, just download smilebasic 4 and the lua demo games. Do you have modded switch 1, if so you can transfer modded save files for these entry points. These userland exploit still works. Download all your games, updates and dlcs and get yourself an express sd card too. Once you believe you've everything, from this moment delete wifi and unplug cable from your dock. Consider it offline. It doesn't leave home and don't lend it to \"cousins\". I know this is a lot. To be honest"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -568,7 +581,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 13,
+      "score": 14,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -25893,38 +25906,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5mltv",
-      "title": "Longshot - Ryzen 3800X, RTX 2070, 32gb RAM (DDR4)",
-      "authorHash": "99b880183833ccb6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5mltv/longshot_ryzen_3800x_rtx_2070_32gb_ram_ddr4/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-25T23:58:26Z",
-      "score": 49,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5meej",
-      "title": "Is there a current method to upload files larger than 4gb to a fat32?",
-      "authorHash": "1b0970c015bab654",
-      "externalUrl": null,
-      "body": "Yes yes I know, another stupid question. I'm curious if there is a current way to transfer large files to a fat32 sd card much like DBI or any other MTP responder for switch 1. I've tried ounceMTP with no luck (the transfer fails if it is larger than the fat32 limit, could just be user error ngl). I've also tried splitting files with no luck. Please grace me with any knowledge on the subject as I've hit a road block.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5meej/is_there_a_current_method_to_upload_files_larger/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-25T23:47:49Z",
-      "score": 2,
-      "comments": 24,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-25T23:35:09Z",
+    "at": "2026-12-26T00:05:10Z",
     "threads": 30,
     "observations": []
   }
