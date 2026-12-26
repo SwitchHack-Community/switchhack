@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-26T06:05:05Z",
-  "collectedAt": "2026-12-26T06:05:05Z",
+  "updatedAt": "2026-12-26T06:35:05Z",
+  "collectedAt": "2026-12-26T06:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-26T06:05:08.323Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-26T06:35:08.179Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T06:05:08.323Z",
       "lastOlderAt": "2026-12-26T01:35:08.000Z",
       "lastReconciledAt": "2026-12-25T07:05:05.391Z",
-      "posts": 827
+      "posts": 825
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T06:05:13.608Z",
+      "checkedAt": "2026-12-26T06:35:09.035Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-25T07:06:19.035Z",
       "lastOlderAt": "2026-12-25T07:06:19.035Z",
       "lastReconciledAt": "2026-12-25T07:06:19.035Z",
-      "posts": 620
+      "posts": 619
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-26T06:05:15.064Z",
+      "checkedAt": "2026-12-26T06:35:09.869Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T05:35:13.333Z",
       "lastOlderAt": "2026-12-26T03:35:08.907Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-26T06:13:14Z",
+    "from": "2026-11-26T07:12:40Z",
     "to": "2026-12-26T05:17:49Z",
-    "posts": 1569
+    "posts": 1566
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1569,
+    "posts": 1566,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -85,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T04:34:28Z",
-      "score": 60,
-      "comments": 46,
+      "score": 74,
+      "comments": 50,
       "topReplies": [],
       "depth": "full"
     },
@@ -102,8 +102,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T04:12:34Z",
-      "score": 21,
-      "comments": 0,
+      "score": 23,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -686,7 +686,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 21,
+      "score": 22,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -25520,52 +25520,10 @@
       "comments": 11,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y5u4yc",
-      "title": "Can I?",
-      "authorHash": "3c3f18f9842dc224",
-      "externalUrl": null,
-      "body": "I have a switch2 but no games cardridges. Can I hack it?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5u4yc/can_i/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T06:33:18Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5u1ar",
-      "title": "RPC Session using Seedsow",
-      "authorHash": "216b40418edcf665",
-      "externalUrl": null,
-      "body": "Hi all, I've got alula's save file installed on my Seedsow Demo and can launch KaiHEN untethered. However, what I really want to use is ns2jb-modloader and OunceCake, both of which require an active RPC session which KaiHEN doesn't offer. Is there any way to pull that off with Seedsow?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y5u1ar/rpc_session_using_seedsow/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-26T06:27:16Z",
-      "score": 5,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y5tska",
-      "title": "Convert .NUP file to exefs/ and romfs/",
-      "authorHash": "ccb6c3171fcefc92",
-      "externalUrl": null,
-      "body": "How do we convert the .nup file into exefs/ and romfs/? I'm trying to do a recomp of orbitals and it wants those two folders and not the nup file.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y5tska/convert_nup_file_to_exefs_and_romfs/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-26T06:13:14Z",
-      "score": 5,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-26T06:05:19Z",
+    "at": "2026-12-26T06:35:10Z",
     "threads": 30,
     "observations": []
   }
