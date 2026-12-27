@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-27T07:44:10Z",
+  "updatedAt": "2026-12-27T08:14:00Z",
   "sourceTimes": {
-    "community": "2026-12-27T07:35:01Z",
+    "community": "2026-12-27T08:05:05Z",
     "gbatemp": "2026-12-27T04:43:43Z",
-    "discords": "2026-12-27T07:44:02Z"
+    "discords": "2026-12-27T08:13:51Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-27T07:51:57Z",
+    "from": "2026-11-27T08:16:51Z",
     "to": "2026-12-27T05:52:22Z"
   },
   "stats": {
-    "posts": 1492,
+    "posts": 1489,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337512,
-    "online": 53954
+    "members": 337515,
+    "online": 51667
   },
   "lead": {
     "name": "Longshot",
@@ -171,26 +171,6 @@
       "theme": true
     },
     {
-      "key": "native",
-      "name": "native",
-      "mentions": 42,
-      "score": 2216,
-      "comments": 672,
-      "firstSeen": "2026-11-27T07:51:57Z",
-      "lastSeen": "2026-12-26T15:04:04Z",
-      "sample": {
-        "id": "1y8mu0f",
-        "title": "Rekarina 2.0: ~90-120 fps at native 1440p with no upscaling, Linux and Steam Deck builds, and 40+ new features and fixes",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8mu0f/rekarina_20_90120_fps_at_native_1440p_with_no/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-11-29",
-        "score": 669,
-        "comments": 214
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "civ",
       "name": "Civ",
       "mentions": 42,
@@ -214,6 +194,26 @@
         "href": "/games/civilization-vii/"
       },
       "theme": false
+    },
+    {
+      "key": "native",
+      "name": "native",
+      "mentions": 41,
+      "score": 2194,
+      "comments": 647,
+      "firstSeen": "2026-11-27T13:39:31Z",
+      "lastSeen": "2026-12-26T15:04:04Z",
+      "sample": {
+        "id": "1y8mu0f",
+        "title": "Rekarina 2.0: ~90-120 fps at native 1440p with no upscaling, Linux and Steam Deck builds, and 40+ new features and fixes",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8mu0f/rekarina_20_90120_fps_at_native_1440p_with_no/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-11-29",
+        "score": 669,
+        "comments": 214
+      },
+      "match": null,
+      "theme": true
     },
     {
       "key": "exploit",
@@ -1252,44 +1252,6 @@
       ]
     },
     {
-      "slug": "fire-emblem-fortunes-weave",
-      "name": "Fire Emblem: Fortune's Weave",
-      "signal": "works",
-      "mentions": 3,
-      "works": 1,
-      "issues": 0,
-      "asks": 2,
-      "samples": [
-        {
-          "id": "1y6nm06",
-          "title": "[Release] Dark Emblem v1.0 — Native Windows PC Recompiler for Fire Emblem: Fortune's Weave",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nm06/release_dark_emblem_v10_native_windows_pc/",
-          "createdAt": "2026-11-27T07:51:57Z",
-          "score": 22,
-          "verdict": "works",
-          "quote": "Dark Emblem v1.0 is out now — a native Windows x86-64 static recompilation runtime, Vulkan 1.3 shader compiler, and desktop launcher for Fire Emblem: Fortune's Weave (v1.2.0 / 131072). Instead of running through an emulator or JIT, Dark Emb"
-        },
-        {
-          "id": "1ynf4cf",
-          "title": "With the current exploits available, is it possible to dump the new Fire Emblem Fortune's Weave DLC and update?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
-          "createdAt": "2026-12-17T22:10:39Z",
-          "score": 17,
-          "verdict": "asked",
-          "quote": "I hope so. We got the Pokopia 3.0 update + dlc dumped but thats running on 23.5.0 which dropped a literal day before 23.6.0 came out. All i can say is to play the waiting game. Wave 1 maybe, but later DLCs and update are released when 23.0."
-        },
-        {
-          "id": "1ye3nrm",
-          "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3nrm/does_anyone_know_where_to_get_the_111v_update_for/",
-          "createdAt": "2026-12-06T06:56:25Z",
-          "score": 3,
-          "verdict": "asked",
-          "quote": "only have version 1.0.0 and need it to help with downloading mods and making the game run better"
-        }
-      ]
-    },
-    {
       "slug": "metroid-prime-4-beyond",
       "name": "Metroid Prime 4: Beyond",
       "signal": "works",
@@ -1511,6 +1473,35 @@
           "score": 14,
           "verdict": "asked",
           "quote": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)"
+        }
+      ]
+    },
+    {
+      "slug": "fire-emblem-fortunes-weave",
+      "name": "Fire Emblem: Fortune's Weave",
+      "signal": "asked",
+      "mentions": 2,
+      "works": 0,
+      "issues": 0,
+      "asks": 2,
+      "samples": [
+        {
+          "id": "1ynf4cf",
+          "title": "With the current exploits available, is it possible to dump the new Fire Emblem Fortune's Weave DLC and update?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
+          "createdAt": "2026-12-17T22:10:39Z",
+          "score": 17,
+          "verdict": "asked",
+          "quote": "I hope so. We got the Pokopia 3.0 update + dlc dumped but thats running on 23.5.0 which dropped a literal day before 23.6.0 came out. All i can say is to play the waiting game. Wave 1 maybe, but later DLCs and update are released when 23.0."
+        },
+        {
+          "id": "1ye3nrm",
+          "title": "does anyone know where to get the 1.1.1v update for Fire Emblem Fortune's Weave?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3nrm/does_anyone_know_where_to_get_the_111v_update_for/",
+          "createdAt": "2026-12-06T06:56:25Z",
+          "score": 3,
+          "verdict": "asked",
+          "quote": "only have version 1.0.0 and need it to help with downloading mods and making the game run better"
         }
       ]
     },
@@ -1777,28 +1768,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-27T07:44:02Z",
+    "updatedAt": "2026-12-27T08:13:51Z",
     "servers": 6,
-    "members": 337512,
-    "online": 53954,
+    "members": 337515,
+    "online": 51667,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277280,
-        "online": 43467,
-        "change7d": 0.0021214848225289402
+        "members": 277282,
+        "online": 41380,
+        "change7d": 0.0021287130502036554
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19491,
-        "online": 3659,
-        "change7d": 0.004276586974443528
+        "members": 19492,
+        "online": 3616,
+        "change7d": 0.004328112118713932
       },
       {
         "name": "ReSwitched",
@@ -1806,7 +1797,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15768,
-        "online": 3425,
+        "online": 3402,
         "change7d": 0.0032448940637526246
       },
       {
@@ -1815,7 +1806,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13485,
-        "online": 1845,
+        "online": 1775,
         "change7d": 0.004843517138599106
       },
       {
@@ -1824,7 +1815,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5918,
-        "online": 861,
+        "online": 837,
         "change7d": 0.0006763611768684477
       },
       {
@@ -1833,7 +1824,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5570,
-        "online": 697,
+        "online": 657,
         "change7d": 0.006869125090383225
       }
     ],

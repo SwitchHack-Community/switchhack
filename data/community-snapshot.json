@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:43:18Z",
-  "collectedAt": "2026-12-27T07:35:01Z",
+  "updatedAt": "2026-12-27T08:13:19Z",
+  "collectedAt": "2026-12-27T08:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 571
+      "posts": 568
     },
     {
       "name": "SwitchHacks",
@@ -29,15 +29,15 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T07:51:57Z",
+    "from": "2026-11-27T08:16:51Z",
     "to": "2026-12-27T05:52:22Z",
-    "posts": 1492
+    "posts": 1489
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1492,
+    "posts": 1489,
     "gamesTracked": 40,
-    "gamingWorks": 19,
+    "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
@@ -67,7 +67,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yukdvy/project_cars_switch_2_progress_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T05:24:50Z",
-      "score": 14,
+      "score": 16,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -24488,54 +24488,6 @@
       "createdAt": "2026-11-27T08:16:51Z",
       "score": 0,
       "comments": 20,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6nxv4",
-      "title": "My downloads from YuumiJungle/Nxbrew keep on failing - seems like Bitdefender is cutting them off when they complete. Are the sites safe?",
-      "authorHash": "a658a8ea4d85e9e0",
-      "externalUrl": null,
-      "body": "Lost like 200Gb of data downloaded today haha. I tried with the Jdownloader extension, doesn't work. It just shows Network Error - failed. On almost every part. Are the sites safe? Can I just whitelist them?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nxv4/my_downloads_from_yuumijunglenxbrew_keep_on/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T08:12:48Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6nnp8",
-      "title": "Orbitals Together 0.3.0: Orbitals Deluxe Edition recompiled for PC, with Steam Remote Play Together",
-      "authorHash": "b779d341a000c595",
-      "sourceLinks": [
-        "https://github.com/sinedgiveaways/Orbitals-Together"
-      ],
-      "externalUrl": null,
-      "body": "I've been working on Orbitals Together, a static recompilation of Orbitals Deluxe Edition for Windows only . The game's code is recompiled to run natively on PC, and the graphics go through Vulkan. It is not an emulator. What works in 0.3.0 The game runs from boot to its levels in split screen at 30 fps. 2 players locally, with two controllers. Online play through Steam Remote Play Together: the game's Online play opens Steam's invite list, and your friend joins by streaming as player 2. They don't need the game, only Steam (or Steam Link, or a browser). A launcher that recompiles the game for you, and a settings menu (F1 or Start + Select) in 20 languages. What you need Windows 10/11 64-bit, a Vulkan 1.3 GPU and about 30 GB free. Your own copy of Orbitals Deluxe Edition 1.0.5, dumped from your Switch 2. No game files are included, and none will be. Download and step-by-step guide (English and French): https://github.com/sinedgiveaways/Orbitals-Together It's free software (GPL-3.0). The full source is in the repo, and anyone can fork it to make it better UPDATE (Dec 23): 0.7.3 is out. https://github.com/sinedgiveaways/Orbitals-Together/releases/tag/v0.7.3. LAN co-op: two PCs on the",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nnp8/orbitals_together_030_orbitals_deluxe_edition/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T07:55:07Z",
-      "score": 57,
-      "comments": 21,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6nm06",
-      "title": "[Release] Dark Emblem v1.0 — Native Windows PC Recompiler for Fire Emblem: Fortune's Weave",
-      "authorHash": "9600a72f6174a0d1",
-      "sourceLinks": [
-        "https://github.com/chivien99999/Dark-Emblem"
-      ],
-      "externalUrl": null,
-      "body": "Dark Emblem v1.0 is out now — a native Windows x86-64 static recompilation runtime, Vulkan 1.3 shader compiler, and desktop launcher for Fire Emblem: Fortune's Weave (v1.2.0 / 131072). Instead of running through an emulator or JIT, Dark Emblem translates your own unencrypted Switch 2 backup locally into a standalone native Windows x86-64 build that runs directly on your CPU and GPU. Links GitHub & Download: https://github.com/chivien99999/Dark-Emblem Latest Release (v1.0.0): https://github.com/chivien99999/Dark-Emblem/releases/latest Discord (Support & Help): https://discord.gg/NXnZFBS83Z Features Native x86-64 Recompilation: Compiles Fire Emblem: Fortune's Weave locally into native AVX2/FMA x86-64 machine code (bin/game.dll) — zero JIT overhead. One-Click Setup (No Visual Studio / SDK Required): Drop your .nup backup (raw or Zstd) or decrypted exefs/ + romfs/ folder onto Launcher.exe and click Install & Recompile. It automatically fetches a slim portable LLVM toolchain (~62 MB, SHA-256 verified), builds everything locally, and deletes temporary build files. Native Vulkan 1.3 Renderer: Offline SPIR-V translation + GPU-specific binary shader packs (shobjpack), uncapped framerate wit",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nm06/release_dark_emblem_v10_native_windows_pc/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T07:51:57Z",
-      "score": 22,
-      "comments": 25,
       "topReplies": [],
       "depth": "full"
     }
