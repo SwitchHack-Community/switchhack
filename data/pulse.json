@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-27T11:44:10Z",
+  "updatedAt": "2026-12-27T12:13:49Z",
   "sourceTimes": {
-    "community": "2026-12-27T11:35:01Z",
+    "community": "2026-12-27T12:05:05Z",
     "gbatemp": "2026-12-27T04:43:43Z",
-    "discords": "2026-12-27T11:44:02Z"
+    "discords": "2026-12-27T12:13:42Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-27T11:43:56Z",
+    "from": "2026-11-27T12:28:55Z",
     "to": "2026-12-27T11:22:16Z"
   },
   "stats": {
-    "posts": 1485,
+    "posts": 1483,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337520,
-    "online": 47525
+    "members": 337521,
+    "online": 48148
   },
   "lead": {
     "name": "Longshot",
@@ -1165,6 +1165,15 @@
       "asks": 3,
       "samples": [
         {
+          "id": "1yuq8g2",
+          "title": "RPC STOP 32896",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yuq8g2/rpc_stop_32896/",
+          "createdAt": "2026-12-27T11:22:16Z",
+          "score": 3,
+          "verdict": "mixed",
+          "quote": "everytime it's failing at 2/4. My PC shows this Error: FS acquisition did not complete. restart the console before another launch. Error: Process exited before RO frontend verified: 1 While the console shows RPC STOP 32896. Using Smilebasic"
+        },
+        {
           "id": "1ydrk7c",
           "title": "SmileBASIC error BOOT FAILED 58",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ydrk7c/smilebasic_error_boot_failed_58/",
@@ -1172,15 +1181,6 @@
           "score": 2,
           "verdict": "works",
           "quote": "SmileBASIC error BOOT FAILED 58"
-        },
-        {
-          "id": "1yuq8g2",
-          "title": "RPC STOP 32896",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yuq8g2/rpc_stop_32896/",
-          "createdAt": "2026-12-27T11:22:16Z",
-          "score": 1,
-          "verdict": "mixed",
-          "quote": "everytime it's failing at 2/4. My PC shows this Error: FS acquisition did not complete. restart the console before another launch. Error: Process exited before RO frontend verified: 1 While the console shows RPC STOP 32896. Using Smilebasic"
         },
         {
           "id": "1yo1yg5",
@@ -1777,19 +1777,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-27T11:44:02Z",
+    "updatedAt": "2026-12-27T12:13:42Z",
     "servers": 6,
-    "members": 337520,
-    "online": 47525,
+    "members": 337521,
+    "online": 48148,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277282,
-        "online": 37139,
-        "change7d": 0.0021287130502036554
+        "members": 277283,
+        "online": 37631,
+        "change7d": 0.002132327164041013
       },
       {
         "name": "r/switch2hacks",
@@ -1797,7 +1797,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19497,
-        "online": 3740,
+        "online": 3796,
         "change7d": 0.004585737840065952
       },
       {
@@ -1806,7 +1806,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15767,
-        "online": 3460,
+        "online": 3509,
         "change7d": 0.0031812686899535536
       },
       {
@@ -1814,18 +1814,18 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13485,
-        "online": 1759,
-        "change7d": 0.004843517138599106
+        "members": 13484,
+        "online": 1795,
+        "change7d": 0.004769001490312966
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5917,
-        "online": 801,
-        "change7d": 0.0005072708826513358
+        "members": 5918,
+        "online": 791,
+        "change7d": 0.0006763611768684477
       },
       {
         "name": "r/NintendoSwitch2",
