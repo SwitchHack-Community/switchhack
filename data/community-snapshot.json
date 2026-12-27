@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T15:05:02Z",
-  "collectedAt": "2026-12-27T15:05:02Z",
+  "updatedAt": "2026-12-27T15:35:04Z",
+  "collectedAt": "2026-12-27T15:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2026-12-27T15:05:06.066Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-27T15:35:07.734Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-27T15:05:06.066Z",
       "lastOlderAt": "2026-12-27T13:05:05.295Z",
       "lastReconciledAt": "2026-12-27T07:05:03.285Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T15:05:13.530Z",
+      "checkedAt": "2026-12-27T15:35:08.328Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:06:16.521Z",
       "lastOlderAt": "2026-12-27T07:06:16.521Z",
       "lastReconciledAt": "2026-12-27T07:06:16.521Z",
-      "posts": 555
+      "posts": 554
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T15:05:14.625Z",
+      "checkedAt": "2026-12-27T15:35:09.186Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:07:02.868Z",
       "lastOlderAt": "2026-12-27T07:07:02.868Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-27T15:05:13Z",
-    "to": "2026-12-27T14:20:10Z",
-    "posts": 1478
+    "from": "2026-11-27T15:46:47Z",
+    "to": "2026-12-27T15:06:59Z",
+    "posts": 1477
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1478,
+    "posts": 1477,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yuuiu5",
+      "title": "Tips for 23.6.0",
+      "authorHash": "a8ca2fb002b3fea6",
+      "externalUrl": null,
+      "body": "recently i bought used ns2 and i want to try to hack iti already have hacked ns1 and not know enough about switch 2 hacking so can you please give me some tips about what can i do for now",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yuuiu5/tips_for_2360/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T15:06:59Z",
+      "score": 1,
+      "comments": 8,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yuthvk",
       "title": "Launch homebrew without card?",
@@ -71,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yuthvk/launch_homebrew_without_card/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T14:20:10Z",
-      "score": 1,
-      "comments": 2,
+      "score": 0,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -536,7 +550,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -24377,38 +24391,10 @@
       "comments": 18,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y6vrgj",
-      "title": "PSA post - only download Fritchi from the Github. \"Official\" page seems to be malware.",
-      "authorHash": "a658a8ea4d85e9e0",
-      "externalUrl": null,
-      "body": "I got suckered by this earlier today because the page looked so real, and the exe launched with the frontend and anything. Got very suspicous when no games loaded at all, found a Reddit post with someone saying he got hacked. Got SUPER worried and disconnected my wifi and ran full scans - but it looks like my Bitdefender caught it in time. Posting here so people are aware.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6vrgj/psa_post_only_download_fritchi_from_the_github/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T15:18:56Z",
-      "score": 29,
-      "comments": 20,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6vfqs",
-      "title": "I see nup dumps online now. See people running switch 1 and 2 games, see emulators running. I got the civilization 7 game not even opened, got the seed demo. Is it time to try this or wait?",
-      "authorHash": "58891d87f33e36dd",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6vfqs/i_see_nup_dumps_online_now_see_people_running/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T15:05:13Z",
-      "score": 4,
-      "comments": 28,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T15:05:22Z",
+    "at": "2026-12-27T15:35:09Z",
     "threads": 30,
     "observations": []
   }
