@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T11:13:19Z",
-  "collectedAt": "2026-12-27T11:05:03Z",
+  "updatedAt": "2026-12-27T11:43:22Z",
+  "collectedAt": "2026-12-27T11:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 561
+      "posts": 560
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,37 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T11:28:19Z",
-    "to": "2026-12-27T10:50:48Z",
-    "posts": 1486
+    "from": "2026-11-27T11:43:56Z",
+    "to": "2026-12-27T11:22:16Z",
+    "posts": 1485
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1486,
+    "posts": 1485,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yuq8g2",
+      "title": "RPC STOP 32896",
+      "authorHash": "a7b0145a7d42e001",
+      "externalUrl": null,
+      "body": "Hi everyone was looking some help. I did the jailbreak a few days ago everything was running fine. Went to restart my switch as I wanted to add some plugins. But now everytime it's failing at 2/4. My PC shows this Error: FS acquisition did not complete. restart the console before another launch. Error: Process exited before RO frontend verified: 1 While the console shows RPC STOP 32896. Using Smilebasic 4 full game. Any help is appreciated",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yuq8g2/rpc_stop_32896/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T11:22:16Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Hey use the bootstrap and files from So1anum s repository, it fixes your issue.Also use Ethernet, not wireless."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yupq32",
       "title": "Whats everyone working on?",
@@ -50,8 +69,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yupq32/whats_everyone_working_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T10:50:48Z",
-      "score": 1,
-      "comments": 0,
+      "score": 0,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,8 +83,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yupkxz/peeps_help_me_out_just_a_question_is_it_really/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T10:41:51Z",
-      "score": 1,
-      "comments": 6,
+      "score": 0,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -1060,7 +1079,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
       "score": 6,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "body"
     },
@@ -24424,37 +24443,6 @@
       "createdAt": "2026-11-27T11:43:56Z",
       "score": 10,
       "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6r5ur",
-      "title": "[Release] NS2xSNES9x v1.0.0-Stable",
-      "authorHash": "792140264da08834",
-      "sourceLinks": [
-        "https://github.com/blueshockz47/NS2xSNES9x"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone!After several days of development, testing and improvements, I’m happy to finally share the first stable release of NS2xSNES9x, a fork of Rodpad’s SW2SNES.My goal was to create a cleaner, more modern and user-friendly experience for the Switch 2 homebrew community.Comment and tell me your favorite Theme.😆 What’s new?Fullscreen Grid and List viewsTouchscreen navigationROM search with native keyboardEight customizable themesSmart Cover Matching 3.0PNG, JPG and JPEG artwork supportCover Art Manager with automatic scanningFavorites, recently played games and playtime trackingPerformance and stability improvementsFully offline functionalityThe project is free for non-commercial use, with source code available on GitHub. Download & installation:https://github.com/blueshockz47/NS2xSNES9x Someone find a way to Remap that damn C button pls!😆Huge thanks to Rodpad for the original SW2SNES project, the Snes9x developers and the entire homebrew community for making projects like this possible.Feel free to give it a try. Feedback, suggestions and bug reports are always appreciated!Happy gaming! 🎮 Edit:Yes A.I. is involved in this project like everyone else is using it now(or are",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6r5ur/release_ns2xsnes9x_v100stable/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T11:36:33Z",
-      "score": 27,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6r0y1",
-      "title": "Need to update a rom I dumped",
-      "authorHash": "967d1607a68c75ee",
-      "externalUrl": null,
-      "body": "I dumped oot remake from my switch, but I need the 1.11 version to play the recomps. Is there any way to update the files to get the patch?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6r0y1/need_to_update_a_rom_i_dumped/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T11:28:19Z",
-      "score": 2,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }
