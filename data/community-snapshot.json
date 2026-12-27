@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T03:35:05Z",
-  "collectedAt": "2026-12-27T03:35:05Z",
+  "updatedAt": "2026-12-27T04:05:04Z",
+  "collectedAt": "2026-12-27T04:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-27T03:35:08.517Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-27T04:05:07.271Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-27T02:05:05.466Z",
+      "lastRecentAt": "2026-12-27T04:05:07.271Z",
       "lastOlderAt": "2026-12-27T02:05:05.466Z",
       "lastReconciledAt": "2026-12-26T07:05:08.533Z",
-      "posts": 802
+      "posts": 801
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T03:35:09.121Z",
+      "checkedAt": "2026-12-27T04:05:13.001Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T03:35:10.008Z",
+      "checkedAt": "2026-12-27T04:05:14.104Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-27T03:38:36Z",
+    "from": "2026-11-27T05:23:22Z",
     "to": "2026-12-27T02:09:48Z",
-    "posts": 1499
+    "posts": 1498
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1499,
+    "posts": 1498,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -101,7 +101,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yufezq/forza_motorsport_4_port_to_switch2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T00:59:26Z",
-      "score": 6,
+      "score": 7,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -116,7 +116,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T21:38:52Z",
       "score": 39,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -157,8 +157,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu7kp2/god_of_war_collection_i_ii_recompiled_for_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T18:54:10Z",
-      "score": 45,
-      "comments": 2,
+      "score": 46,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -171,8 +171,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu7csc/god_of_war_iii_remastered_recompiled_for_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T18:44:23Z",
-      "score": 86,
-      "comments": 10,
+      "score": 107,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -186,14 +186,14 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T18:20:06Z",
       "score": 0,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "November 11th already has Supernag/blacklist, and November 10th in some countries. But if he wasn't online, that doesn't matter."
         },
         {
-          "score": 2,
+          "score": 3,
           "body": "haven't been online since November 1st"
         },
         {
@@ -208,11 +208,11 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
-      "score": 16,
+      "score": 15,
       "comments": 20,
       "topReplies": [
         {
@@ -254,7 +254,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T15:54:42Z",
       "score": 0,
-      "comments": 14,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -267,7 +267,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu33fk/24_kaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T15:37:59Z",
-      "score": 3,
+      "score": 2,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -295,8 +295,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu2dlf/nx2stremio_native_stremio_port_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T15:04:04Z",
-      "score": 48,
-      "comments": 4,
+      "score": 49,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -323,7 +323,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytub4y/nx2flow_082_help/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T06:53:27Z",
-      "score": 6,
+      "score": 7,
       "comments": 10,
       "topReplies": [
         {
@@ -351,7 +351,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T05:17:49Z",
       "score": 39,
-      "comments": 8,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -364,8 +364,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T04:34:28Z",
-      "score": 363,
-      "comments": 143,
+      "score": 370,
+      "comments": 151,
       "topReplies": [],
       "depth": "full"
     },
@@ -381,7 +381,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T04:12:34Z",
-      "score": 82,
+      "score": 84,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -396,7 +396,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T02:51:58Z",
       "score": 0,
-      "comments": 14,
+      "comments": 15,
       "topReplies": [
         {
           "score": 4,
@@ -483,7 +483,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T23:34:06Z",
       "score": 7,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -684,7 +684,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:29:08Z",
-      "score": 42,
+      "score": 43,
       "comments": 82,
       "topReplies": [
         {
@@ -752,7 +752,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytczwc/switch_2_old_vs_switch_2_new/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T15:27:26Z",
-      "score": 22,
+      "score": 23,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -766,7 +766,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytca30/exefs_mods_now_running_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:49:46Z",
-      "score": 131,
+      "score": 134,
       "comments": 19,
       "topReplies": [],
       "depth": "full"
@@ -784,7 +784,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:36:11Z",
       "score": 6,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -965,7 +965,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 32,
+      "score": 33,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -979,7 +979,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt4amt/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T06:02:24Z",
-      "score": 45,
+      "score": 46,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -994,7 +994,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T05:49:32Z",
       "score": 14,
-      "comments": 41,
+      "comments": 42,
       "topReplies": [],
       "depth": "full"
     },
@@ -1076,7 +1076,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T02:45:49Z",
-      "score": 613,
+      "score": 618,
       "comments": 74,
       "topReplies": [],
       "depth": "full"
@@ -1090,7 +1090,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yszciw/merry_crimis_im_back/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T00:41:11Z",
-      "score": 71,
+      "score": 72,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -24617,24 +24617,10 @@
       "comments": 22,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y6j9gx",
-      "title": "Loading save file from checkpoint leads to a black screen NX2-Flow",
-      "authorHash": "fbd0b931de4ec0e6",
-      "externalUrl": null,
-      "body": "So I wanted to transfer my save file from my oot cartridge to the one that's in NX2-Flow using checkpoint and it shows the save file that I transferred in the game that I can select but when I try to load any of the save files, it just leads to a black screen that stay black.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6j9gx/loading_save_file_from_checkpoint_leads_to_a/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T03:38:36Z",
-      "score": 3,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T03:35:10Z",
+    "at": "2026-12-27T04:05:18Z",
     "threads": 30,
     "observations": []
   }
