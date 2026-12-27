@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T22:05:01Z",
-  "collectedAt": "2026-12-27T22:05:01Z",
+  "updatedAt": "2026-12-27T22:35:02Z",
+  "collectedAt": "2026-12-27T22:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-27T22:05:04.583Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-27T22:35:04.969Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-27T22:05:04.583Z",
       "lastOlderAt": "2026-12-27T19:35:07.403Z",
       "lastReconciledAt": "2026-12-27T07:05:03.285Z",
-      "posts": 795
+      "posts": 797
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T22:05:09.735Z",
+      "checkedAt": "2026-12-27T22:35:05.576Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:06:16.521Z",
       "lastOlderAt": "2026-12-27T07:06:16.521Z",
       "lastReconciledAt": "2026-12-27T07:06:16.521Z",
-      "posts": 540
+      "posts": 539
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T22:05:10.565Z",
+      "checkedAt": "2026-12-27T22:35:06.425Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:07:02.868Z",
       "lastOlderAt": "2026-12-27T07:07:02.868Z",
@@ -50,18 +50,46 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-27T22:25:49Z",
-    "to": "2026-12-27T22:03:50Z",
-    "posts": 1450
+    "from": "2026-11-27T22:52:48Z",
+    "to": "2026-12-27T22:14:08Z",
+    "posts": 1451
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1450,
+    "posts": 1451,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yv4hnk",
+      "title": "Champion of norrath 1 and 2 ps2",
+      "authorHash": "55e2037b87dfee0d",
+      "externalUrl": null,
+      "body": "Peut-on porter des roms ps2 sur switch 1 et 2 j'aimerais me refaire un champion of norrath 1 surtout ?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yv4hnk/champion_of_norrath_1_and_2_ps2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T22:14:08Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yv4hg5",
+      "title": "About SD Card",
+      "authorHash": "731d590deafb3bc5",
+      "externalUrl": null,
+      "body": "Hey community.Currently on 23.0.1, I've put my Switch aside since the Smile Basic announcement + airplane mode while waiting to see what the scene comes up with. The issue is I've never had an Express SD card, so I couldn't install the drivers. Do you think I'm potentially screwed for future exploits and games (dump)?🙏",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yv4hg5/about_sd_card/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T22:13:52Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yv49ga",
       "title": "Android running natively on S2",
@@ -71,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv49ga/android_running_natively_on_s2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:03:50Z",
-      "score": 2,
-      "comments": 0,
+      "score": 25,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -655,7 +683,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -1412,7 +1440,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 35,
+      "score": 36,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -9064,19 +9092,19 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 155,
-      "comments": 237,
+      "comments": 240,
       "topReplies": [
         {
           "score": 48,
           "body": "Download from here. Base64-decode.aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
         },
         {
-          "score": 4,
-          "body": "Yes, I am currently playing Part 2 Dazzling Decorations."
+          "score": 11,
+          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
         },
         {
-          "score": 4,
-          "body": "I generally don't post links because I saw someone get bombed by mods on one subreddit. So if you have a link, you can encode it using any online base64 encoder, or you can give it to ChatGPT."
+          "score": 11,
+          "body": "someone got FEFW DLC 2 and Update 1.2.0? I also coulndt find DLC 1. I guess people thought its not significant enough to upload it."
         }
       ],
       "depth": "full"
@@ -23978,24 +24006,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y75uz3",
-      "title": "Zelda ocarina of time remake. Continuous crashes on longshot plus PS5",
-      "authorHash": "0ffc0188c867e3e4",
-      "externalUrl": null,
-      "body": "Hi. I'm on the last boss of the game Zelda Ocarina of Time remake and I can't go forward because the game crashes during the final fight cutscenes. Does anyone have the same problem as me? Or has anyone managed to fix this problem? I use the latest version of Longshot Plus for PS5",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y75uz3/zelda_ocarina_of_time_remake_continuous_crashes/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T22:25:49Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T22:05:17Z",
+    "at": "2026-12-27T22:35:09Z",
     "threads": 30,
     "observations": []
   }
