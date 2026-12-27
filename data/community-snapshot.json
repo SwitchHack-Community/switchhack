@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T17:43:41Z",
-  "collectedAt": "2026-12-27T17:35:04Z",
+  "updatedAt": "2026-12-27T18:13:19Z",
+  "collectedAt": "2026-12-27T18:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 548
+      "posts": 546
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T17:47:07Z",
-    "to": "2026-12-27T16:37:12Z",
-    "posts": 1466
+    "from": "2026-11-27T18:13:40Z",
+    "to": "2026-12-27T18:01:42Z",
+    "posts": 1464
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1466,
+    "posts": 1464,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yuym33",
+      "title": "Definitive Best Homebrew apps right now",
+      "authorHash": "ee299e81f798f9f6",
+      "externalUrl": null,
+      "body": "So I have successfully modded my Switch 2 and loaded several homebrews but some of them dont seem to work well or consistently. Are there some apps/updates that you recommend above all else? Im looking for a proper game dumper and a better/more reliable launcher. I currently have N Launcher, nx2 flow, and NX2 BreRun. I have 1 and 2 games and tried loading in different folders for each but it seems only my FEFW and Pikmin work in N, and Kirby only loaded once in NX2 BreRun. If anyone knows the most seamless way to create .nsps/nups, and load them from a single app, that'd be amazing :) Side note; is there any reason why we cant launch them from the switch home page like we have on 1? I def prefer to have my games split up then have to go back into the homebrew every time between games",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yuym33/definitive_best_homebrew_apps_right_now/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T18:01:42Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yuwl9a",
       "title": "Is Detroit Become Human being ported to Switch 2? If now would you like to play in on your Swich?",
@@ -51,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T16:37:12Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -1248,7 +1262,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt77l7/update_acnh_power_pockets_v160_put_your_own/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T09:24:13Z",
-      "score": 7,
+      "score": 8,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -24160,51 +24174,6 @@
       "createdAt": "2026-11-27T18:13:40Z",
       "score": 0,
       "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6zux6",
-      "title": "Rec settings for splatoon raiders on steamdeck",
-      "authorHash": "ba668f72e411cd58",
-      "externalUrl": null,
-      "body": "title, but basically im using eglantine fork pokedinner, is there any recommended settings in my case, looking through the emulation settings and it seems like gibberish and i really don't understand the terminology",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6zux6/rec_settings_for_splatoon_raiders_on_steamdeck/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T18:07:07Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6zsah",
-      "title": "Dark Link Mod - Longshot (3.2.0)",
-      "authorHash": "7acf8838eb6b637d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6zsah/dark_link_mod_longshot_320/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T18:04:02Z",
-      "score": 479,
-      "comments": 44,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6zdks",
-      "title": "Enabling exFAT Support on a (already) 23.0.1 Switch 2 - Fully OFFLINE",
-      "authorHash": "4768514e8047866a",
-      "sourceLinks": [
-        "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892"
-      ],
-      "externalUrl": null,
-      "body": "DISCLAIMER: THIS IS NOT MY WORK, ALL THE FABULOUS APPLAUSE AND THANKS GOES TO MR. JmpCallPoo For everyone who has not been able to enable exFAT yet AND / OR was not able to update to 23.0.1, there finally is a solution to make anyone happy! If this has been posted already, please delete this post So the possibility of updating your switch locally with a modded switch 1 and Mario Kart 8 Deluxe offline to 23.0.1 has been already posted here, sadly the original approach did not include exFAT, which has been fixed already and also posted here AFAIK. The really cool and new feature though that (AFAIK) nobody has mentioned in this sub already yet, is the way to enable exFAT on a system that ALREADY IS on 23.0.1. I tested it myself and it really works like a charm and made my homebrew usage incredibly more fun since splitting files is just annoying and many homebrews do not even support FAT32 split files yet. What this approach essentially does is it fakes nintendos update server and the Switch 2 treats it like its getting the exFAT update directly from Nintendo, You NEED: A Modded Switch 1 with Atmosphere ALL SD Card files that would be necessary for the initial Firmware exFAT local upda",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6zdks/enabling_exfat_support_on_a_already_2301_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T17:47:07Z",
-      "score": 93,
-      "comments": 47,
       "topReplies": [],
       "depth": "full"
     }

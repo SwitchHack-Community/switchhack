@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-27T17:44:15Z",
+  "updatedAt": "2026-12-27T18:13:55Z",
   "sourceTimes": {
-    "community": "2026-12-27T17:35:04Z",
+    "community": "2026-12-27T18:05:01Z",
     "gbatemp": "2026-12-27T17:43:42Z",
-    "discords": "2026-12-27T17:44:07Z"
+    "discords": "2026-12-27T18:13:47Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-27T17:47:07Z",
-    "to": "2026-12-27T16:37:12Z"
+    "from": "2026-11-27T18:13:40Z",
+    "to": "2026-12-27T18:01:42Z"
   },
   "stats": {
-    "posts": 1466,
+    "posts": 1464,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337577,
-    "online": 65687
+    "members": 337574,
+    "online": 67901
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 148,
-    "score": 17496,
-    "weightedScore": 8748,
+    "mentions": 147,
+    "score": 17017,
+    "weightedScore": 8508.5,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 148,
-      "score": 17496,
-      "comments": 4411,
-      "firstSeen": "2026-11-27T18:04:02Z",
+      "mentions": 147,
+      "score": 17017,
+      "comments": 4367,
+      "firstSeen": "2026-11-27T22:25:49Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1y7q3db",
@@ -238,11 +238,11 @@
     {
       "key": "homebrew",
       "name": "homebrew",
-      "mentions": 33,
-      "score": 841,
-      "comments": 267,
+      "mentions": 34,
+      "score": 842,
+      "comments": 268,
       "firstSeen": "2026-11-27T19:58:45Z",
-      "lastSeen": "2026-12-27T14:20:10Z",
+      "lastSeen": "2026-12-27T18:01:42Z",
       "sample": {
         "id": "1yhrbzv",
         "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
@@ -281,24 +281,29 @@
       "theme": false
     },
     {
-      "key": "mod",
-      "name": "mod",
+      "key": "bedrop",
+      "name": "bedrop",
       "mentions": 24,
-      "score": 1170,
-      "comments": 349,
-      "firstSeen": "2026-11-27T18:04:02Z",
-      "lastSeen": "2026-12-25T06:03:12Z",
+      "score": 968,
+      "comments": 622,
+      "firstSeen": "2026-12-09T17:10:37Z",
+      "lastSeen": "2026-12-23T04:14:17Z",
       "sample": {
-        "id": "1y6zsah",
-        "title": "Dark Link Mod - Longshot (3.2.0)",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6zsah/dark_link_mod_longshot_320/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-11-27",
-        "score": 479,
-        "comments": 44
+        "id": "1ygv7ht",
+        "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/bedrop_a_minecraft_bedrock_switch_1_edition/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-09",
+        "score": 313,
+        "comments": 160
       },
-      "match": null,
-      "theme": true
+      "match": {
+        "type": "project",
+        "slug": "bedrop",
+        "name": "BedROP",
+        "href": "/projects/bedrop/"
+      },
+      "theme": false
     }
   ],
   "hot": [
@@ -625,7 +630,7 @@
     },
     {
       "name": "nx2-flow",
-      "mentions": 32,
+      "mentions": 33,
       "tracked": true,
       "match": {
         "type": "project",
@@ -663,7 +668,7 @@
     },
     {
       "name": "n launcher",
-      "mentions": 11,
+      "mentions": 12,
       "tracked": true,
       "match": {
         "type": "project",
@@ -682,7 +687,7 @@
     },
     {
       "name": "brerun",
-      "mentions": 10,
+      "mentions": 11,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1653,26 +1658,6 @@
       ]
     },
     {
-      "slug": "splatoon-raiders",
-      "name": "Splatoon Raiders",
-      "signal": "asked",
-      "mentions": 1,
-      "works": 0,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1y6zux6",
-          "title": "Rec settings for splatoon raiders on steamdeck",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6zux6/rec_settings_for_splatoon_raiders_on_steamdeck/",
-          "createdAt": "2026-11-27T18:07:07Z",
-          "score": 1,
-          "verdict": "asked",
-          "quote": "Rec settings for splatoon raiders on steamdeck"
-        }
-      ]
-    },
-    {
       "slug": "stardew-valley-nintendo-switch-2-edition",
       "name": "Stardew Valley - Nintendo Switch 2 Edition",
       "signal": "asked",
@@ -1788,19 +1773,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-27T17:44:07Z",
+    "updatedAt": "2026-12-27T18:13:47Z",
     "servers": 6,
-    "members": 337577,
-    "online": 65687,
+    "members": 337574,
+    "online": 67901,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277311,
-        "online": 52173,
-        "change7d": 0.002233522351487027
+        "members": 277309,
+        "online": 54106,
+        "change7d": 0.0022262941238123117
       },
       {
         "name": "r/switch2hacks",
@@ -1808,7 +1793,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19512,
-        "online": 4927,
+        "online": 5002,
         "change7d": 0.0053586150041220115
       },
       {
@@ -1816,18 +1801,18 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15772,
-        "online": 4372,
-        "change7d": 0.0034993955589489086
+        "members": 15773,
+        "online": 4470,
+        "change7d": 0.00356302093274798
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13486,
-        "online": 2332,
-        "change7d": 0.004918032786885246
+        "members": 13485,
+        "online": 2409,
+        "change7d": 0.004843517138599106
       },
       {
         "name": "SwitchModders",
@@ -1835,7 +1820,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5919,
-        "online": 967,
+        "online": 990,
         "change7d": 0.0008454514710855597
       },
       {
@@ -1843,9 +1828,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5577,
-        "online": 916,
-        "change7d": 0.008134490238611713
+        "members": 5576,
+        "online": 924,
+        "change7d": 0.007953723788864787
       }
     ],
     "announcements": []
