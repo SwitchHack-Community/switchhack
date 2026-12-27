@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T10:13:20Z",
-  "collectedAt": "2026-12-27T10:05:05Z",
+  "updatedAt": "2026-12-27T10:43:20Z",
+  "collectedAt": "2026-12-27T10:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 563
+      "posts": 562
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T10:27:38Z",
+    "from": "2026-11-27T11:04:10Z",
     "to": "2026-12-27T09:58:40Z",
-    "posts": 1486
+    "posts": 1485
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1486,
+    "posts": 1485,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 1
@@ -50,8 +50,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yuovo1/got_a_switch_2_for_christmas_updated_to_new/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T09:58:40Z",
-      "score": 1,
-      "comments": 2,
+      "score": 0,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -79,8 +79,13 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T09:56:06Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Both and likely all upcoming entry points we’ll see in the near future rely on same exploit, they are just applied through different games. Civ7 is likely safer and more stable due to it being more mature. But essentially if you follow instructions correctly, currently you have 99.98% chance of not bricking the console by doing the exploit, and the only time it’s possible to brick it is when you load up the exploit and some other process intervenes (always use airplane mode as less processes are"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -1026,8 +1031,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
-      "score": 5,
-      "comments": 12,
+      "score": 6,
+      "comments": 13,
       "topReplies": [],
       "depth": "body"
     },
@@ -8747,7 +8752,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 154,
+      "score": 155,
       "comments": 232,
       "topReplies": [
         {
@@ -24436,20 +24441,6 @@
       "createdAt": "2026-11-27T11:04:10Z",
       "score": 1,
       "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6q24g",
-      "title": "Any advice to fix this?",
-      "authorHash": "87f131969dcfaea7",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6q24g/any_advice_to_fix_this/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T10:27:38Z",
-      "score": 6,
-      "comments": 32,
       "topReplies": [],
       "depth": "full"
     }
