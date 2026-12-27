@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T05:05:05Z",
-  "collectedAt": "2026-12-27T05:05:05Z",
+  "updatedAt": "2026-12-27T05:35:02Z",
+  "collectedAt": "2026-12-27T05:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T05:05:07.830Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-27T05:35:05.410Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-27T04:05:07.271Z",
       "lastOlderAt": "2026-12-27T02:05:05.466Z",
       "lastReconciledAt": "2026-12-26T07:05:08.533Z",
-      "posts": 802
+      "posts": 804
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T05:05:08.465Z",
+      "checkedAt": "2026-12-27T05:35:06.026Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
       "lastReconciledAt": "2026-12-26T07:06:22.916Z",
-      "posts": 576
+      "posts": 575
     },
     {
       "name": "SwitchHacks",
@@ -40,18 +40,18 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T05:05:09.336Z",
+      "checkedAt": "2026-12-27T05:35:07.284Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
       "lastReconciledAt": "2026-12-26T07:07:12.981Z",
-      "posts": 121
+      "posts": 120
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-27T05:23:22Z",
-    "to": "2026-12-27T04:31:53Z",
+    "from": "2026-11-27T05:42:56Z",
+    "to": "2026-12-27T05:24:50Z",
     "posts": 1499
   },
   "windowDays": 30,
@@ -63,6 +63,39 @@
   },
   "posts": [
     {
+      "id": "1yukdvy",
+      "title": "Project Cars Switch 2, progress update",
+      "authorHash": "e8112f80f73c360a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yukdvy/project_cars_switch_2_progress_update/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T05:24:50Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yuk66b",
+      "title": "New to Switch 2 hacking and I have everything I need",
+      "authorHash": "89fd3ec647f47919",
+      "externalUrl": null,
+      "body": "Hi everyone. I've bought a Switch 2 that came with version 22.5 and I have a Civ 7 cartridge on version 1.0. I also have a modded Switch 1. I would like to play switch 1 and 2 backups on the switch 2 but not sure if its possible or safe at this state. I'm a total newby regarding hacking experience and would like to know if: 1- Should I wait for everything to be more developed and secure to do 2- Is there a tutorial for newbies for using the civ7 exploit and installing homebrew for playing games at this point. Thanks in advance",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yuk66b/new_to_switch_2_hacking_and_i_have_everything_i/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T05:12:49Z",
+      "score": 3,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Just did it myself, look into nx flow and the title takeover system. It’s weird. Not sure what will and won’t work and it’s not consistent. Nx2 local updater and civ autoloader go on the S1 and that’s about it. Should get you to the “hb menu”"
+        }
+      ],
+      "depth": "full"
+    },
+    {
       "id": "1yujfn9",
       "title": "Nintendo switch modded CFW booting issue - Running picofly",
       "authorHash": "840ed796a0be38dd",
@@ -71,7 +104,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yujfn9/nintendo_switch_modded_cfw_booting_issue_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T04:31:53Z",
-      "score": 1,
+      "score": 0,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -24603,38 +24636,10 @@
       "comments": 5,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y6l8e9",
-      "title": "[Release] NX Title Editor - Change your game icons, names and more from your phone or PC",
-      "authorHash": "e2625d6b6a18ff36",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y6l8e9/release_nx_title_editor_change_your_game_icons/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-27T05:29:41Z",
-      "score": 37,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y6l4an",
-      "title": "Is the Switch 2 patched now? No more game dumps or dlc dumps?",
-      "authorHash": "a1a9729fcbd1f514",
-      "externalUrl": null,
-      "body": "Hi! I'm not entirely too updated on the switch 2 emulation scene and all that, but I did hear that the switch 2 had supposedly been patched now. Does that mean its no longer possible for switch 2 games to be dumped? Or dlc files? I'm asking as I'm excitedly waiting for the wave 2 of the DLC of Pokopia and I'm afraid it might not be possible to play it now if the switch 2 is patched.. thanks! and please be nice I'm not the smartest with these things lol.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6l4an/is_the_switch_2_patched_now_no_more_game_dumps_or/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T05:23:22Z",
-      "score": 15,
-      "comments": 22,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T05:05:09Z",
+    "at": "2026-12-27T05:35:10Z",
     "threads": 30,
     "observations": []
   }
