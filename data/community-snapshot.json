@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T05:13:17Z",
-  "collectedAt": "2026-12-27T05:05:05Z",
+  "updatedAt": "2026-12-27T05:43:16Z",
+  "collectedAt": "2026-12-27T05:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 802
+      "posts": 803
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 576
+      "posts": 575
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,56 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 121
+      "posts": 120
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T05:23:22Z",
-    "to": "2026-12-27T04:31:53Z",
-    "posts": 1499
+    "from": "2026-11-27T06:05:04Z",
+    "to": "2026-12-27T05:24:50Z",
+    "posts": 1498
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1499,
+    "posts": 1498,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yukdvy",
+      "title": "Project Cars Switch 2, progress update",
+      "authorHash": "e8112f80f73c360a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yukdvy/project_cars_switch_2_progress_update/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T05:24:50Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yuk66b",
+      "title": "New to Switch 2 hacking and I have everything I need",
+      "authorHash": "89fd3ec647f47919",
+      "externalUrl": null,
+      "body": "Hi everyone. I've bought a Switch 2 that came with version 22.5 and I have a Civ 7 cartridge on version 1.0. I also have a modded Switch 1. I would like to play switch 1 and 2 backups on the switch 2 but not sure if its possible or safe at this state. I'm a total newby regarding hacking experience and would like to know if: 1- Should I wait for everything to be more developed and secure to do 2- Is there a tutorial for newbies for using the civ7 exploit and installing homebrew for playing games at this point. Thanks in advance",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yuk66b/new_to_switch_2_hacking_and_i_have_everything_i/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T05:12:49Z",
+      "score": 3,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Just did it myself, look into nx flow and the title takeover system. It’s weird. Not sure what will and won’t work and it’s not consistent. Nx2 local updater and civ autoloader go on the S1 and that’s about it. Should get you to the “hb menu”"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yujfn9",
       "title": "Nintendo switch modded CFW booting issue - Running picofly",
@@ -50,7 +83,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yujfn9/nintendo_switch_modded_cfw_booting_issue_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T04:31:53Z",
-      "score": 1,
+      "score": 0,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -24562,52 +24595,6 @@
       "createdAt": "2026-11-27T06:05:04Z",
       "score": 277,
       "comments": 118,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6lgkd",
-      "title": "Mandatory update to v23.0.1?",
-      "authorHash": "0bf00afd8f3f85c8",
-      "sourceLinks": [
-        "https://github.com/s8n/civ7-fs-kaihen",
-        "https://github.com/Gezine/CivSwitch"
-      ],
-      "externalUrl": null,
-      "body": "As title, currently waiting for my switch2 to arrive, reading online the fw will be probably <=22 Reading here, https://github.com/s8n/civ7-fs-kaihen, the only supported version is 23.0.1, as also mentioned in https://switch2.cfw.guide/updating-to-23.0.1 , however the original Gezine release mentions that the CivSwitch exploit works also for lower firmwares: https://github.com/Gezine/CivSwitch My question comes from the fact that probably (maybe?) older firmwares have more attack surfaces, thus I genuinely want to know why the update is recommended / necessary, thx.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6lgkd/mandatory_update_to_v2301/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T05:42:56Z",
-      "score": 6,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6l8e9",
-      "title": "[Release] NX Title Editor - Change your game icons, names and more from your phone or PC",
-      "authorHash": "e2625d6b6a18ff36",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y6l8e9/release_nx_title_editor_change_your_game_icons/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-27T05:29:41Z",
-      "score": 37,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y6l4an",
-      "title": "Is the Switch 2 patched now? No more game dumps or dlc dumps?",
-      "authorHash": "a1a9729fcbd1f514",
-      "externalUrl": null,
-      "body": "Hi! I'm not entirely too updated on the switch 2 emulation scene and all that, but I did hear that the switch 2 had supposedly been patched now. Does that mean its no longer possible for switch 2 games to be dumped? Or dlc files? I'm asking as I'm excitedly waiting for the wave 2 of the DLC of Pokopia and I'm afraid it might not be possible to play it now if the switch 2 is patched.. thanks! and please be nice I'm not the smartest with these things lol.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6l4an/is_the_switch_2_patched_now_no_more_game_dumps_or/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T05:23:22Z",
-      "score": 15,
-      "comments": 22,
       "topReplies": [],
       "depth": "full"
     }
