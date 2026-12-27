@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-27T04:13:43Z",
+    "verifiedAt": "2026-12-27T04:44:03Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2026-12-27T04:13:58Z",
+    "verifiedAt": "2026-12-27T04:44:16Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -1153,9 +1153,16 @@
       ]
     },
     "pokemon-pokopia": {
-      "verifiedAt": "2026-12-26T17:44:13Z",
-      "stamp": "https://lichii.zortos.me/games/pokemon-pokopia-5503567|2026-12-17T12:32:54.328Z|30|Playable|Playable",
+      "verifiedAt": "2026-12-27T04:44:16Z",
+      "stamp": "https://lichii.zortos.me/games/pokemon-pokopia-5503567|2026-12-27T04:41:04.032Z|31|Perfect|Perfect",
       "rows": [
+        {
+          "id": "a4537f54-dbf3-44e3-8d9a-2f5d8acf554f",
+          "status": "Perfect",
+          "build": null,
+          "date": "2026-12-27",
+          "caution": null
+        },
         {
           "id": "d755f18b-76d7-4b68-8c22-b4c3f77cc21b",
           "status": "Playable",
@@ -1358,13 +1365,6 @@
           "build": "93",
           "date": "2026-11-07",
           "caution": "performance"
-        },
-        {
-          "id": "334b4a9e-f704-4dd1-aab7-da98548c04c6",
-          "status": "Perfect",
-          "build": "88",
-          "date": "2026-11-06",
-          "caution": null
         }
       ]
     },
@@ -2506,12 +2506,10 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-27T04:05:04Z",
-    "forum": "2026-12-27T04:05:18.000Z",
-    "forumViaCollector": true,
+    "reddit": "2026-12-27T04:35:03Z",
+    "forum": "2026-12-27T04:43:43Z",
+    "forumViaCollector": false,
     "discord": false,
-    "degraded": [
-      "gbatempRss"
-    ]
+    "degraded": []
   }
 }

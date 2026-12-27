@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T04:13:20Z",
-  "collectedAt": "2026-12-27T04:05:04Z",
+  "updatedAt": "2026-12-27T04:43:43Z",
+  "collectedAt": "2026-12-27T04:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 801
+      "posts": 802
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,31 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-27T05:23:22Z",
-    "to": "2026-12-27T02:09:48Z",
-    "posts": 1498
+    "to": "2026-12-27T04:31:53Z",
+    "posts": 1499
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1498,
+    "posts": 1499,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yujfn9",
+      "title": "Nintendo switch modded CFW booting issue - Running picofly",
+      "authorHash": "840ed796a0be38dd",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yujfn9/nintendo_switch_modded_cfw_booting_issue_running/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T04:31:53Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yugsa4",
       "title": "What is the point of Civ7 hack now ?",
@@ -51,19 +65,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T02:09:48Z",
       "score": 0,
-      "comments": 17,
+      "comments": 16,
       "topReplies": [
         {
-          "score": 5,
+          "score": 7,
           "body": "I’ve been a part of the PS5 JB scene for a long time and trust me, something always comes up. You don’t need CFW to take advantage of new games, there are always backports and JB that come out. Patience is the key. JB and full kernel exploit <2 years of a console release is unprecedented so we are way ahead of schedule"
         },
         {
           "score": 2,
-          "body": "This is totally subjective. If you wanna go online you might as well. If you wanna hold on for the chance of deeper jailbreak, go for it. If you got some extra extra money you might buy a second console that you keep offline for the future. Really depends on what you care about in a mod (backups, piracy, homebrew, emulation, …) etc. and even then there is no clear answer."
+          "body": "Yet. The thing that annoys me is how many people talk definitively with regards to where things are going and it's been happening since before the Switch 2 was even released. Timelines that make no sense. Advice that was piss poor such as telling people to not bother with Smilebasic when it was first announced. There's a lot of creative people working on this stuff with obviously new tools. We haven't even hit the stage where there's much worth being dumped and who knows what anyone is working o"
         },
         {
-          "score": 2,
-          "body": "Yet. The thing that annoys me is how many people talk definitively with regards to where things are going and it's been happening since before the Switch 2 was even released. Timelines that make no sense. Advice that was piss poor such as telling people to not bother with Smilebasic when it was first announced. There's a lot of creative people working on this stuff with obviously new tools. We haven't even hit the stage where there's much worth being dumped and who knows what anyone is working o"
+          "score": 1,
+          "body": "For games you own and already have installed on your Switch 2, if you have access to another, non-jailbroken Switch 2, you can match the versions locally and update the games on the jailbroken console. For Silksong specifically, you also have the option of running the Switch 1 version through something like Nx2-flow. I did both on my jailbroken Switch, and both worked perfectly fine. Regarding the Switch 1 version running through Nx2-flow, I honestly noticed zero difference compared to the Switc"
         }
       ],
       "depth": "full"
