@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T16:43:18Z",
-  "collectedAt": "2026-12-27T16:35:03Z",
+  "updatedAt": "2026-12-27T17:13:18Z",
+  "collectedAt": "2026-12-27T17:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 804
+      "posts": 803
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T17:05:30Z",
-    "to": "2026-12-27T15:06:59Z",
-    "posts": 1470
+    "from": "2026-11-27T17:21:21Z",
+    "to": "2026-12-27T16:37:12Z",
+    "posts": 1469
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1470,
+    "posts": 1469,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yuwl9a",
+      "title": "Is Detroit Become Human being ported to Switch 2? If now would you like to play in on your Swich?",
+      "authorHash": "bbd1b7154009dcd6",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yuwl9a/is_detroit_become_human_being_ported_to_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T16:37:12Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yuuiu5",
       "title": "Tips for 23.6.0",
@@ -24247,34 +24261,6 @@
           "body": "Yeah why get your games from a reputable source when you could download it from a random gofile url!"
         }
       ],
-      "depth": "full"
-    },
-    {
-      "id": "1y6yfzc",
-      "title": "JmpCallPoo's local update method works on a Japan-only Switch 2 from 21.2.0, with Civ VII as the carrier",
-      "authorHash": "f2d8ca742ffcfcc0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6yfzc/jmpcallpoos_local_update_method_works_on_a/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T17:09:27Z",
-      "score": 26,
-      "comments": 18,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6ycg2",
-      "title": "My own homebrew launcher",
-      "authorHash": "c98606859ef597b9",
-      "externalUrl": null,
-      "body": "Hello, in October, the Switch was hacked using SmileBASIC 4 (SB4) through the Homebrew Launcher. SB4 was removed and then returned in November with the exploit patched. I'm building a new Homebrew Launcher, but SB4 has now been completely patched. I wanted to know if it's possible to bypass the system's security and launch homebrew thats the beta S=0 WHILE 1 CLS ?\"GECKOMENU LITE\" ?\"ADD\" ?\"EXIT\" LOCATE 0,S+1:?\">\" REPEAT WAIT 1 B=BUTTON(0) UNTIL B!=0 IF (B AND #B_LUP)!=0 THEN S=(S+1)MOD 2 IF (B AND #B_LDOWN)!=0 THEN S=(S+1)MOD 2 IF (B AND #B_RRIGHT)!=0 THEN CLS IF S==0 THEN ?\"ADD DEMO\":WAIT 120 IF S==1 THEN BREAK ENDIF WEND",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6ycg2/my_own_homebrew_launcher/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T17:05:30Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
       "depth": "full"
     }
   ]
