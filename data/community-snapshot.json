@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T22:43:19Z",
-  "collectedAt": "2026-12-27T22:35:02Z",
+  "updatedAt": "2026-12-27T23:13:21Z",
+  "collectedAt": "2026-12-27T23:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 797
+      "posts": 799
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 539
+      "posts": 538
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,54 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 115
+      "posts": 126
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T22:52:48Z",
-    "to": "2026-12-27T22:14:08Z",
-    "posts": 1451
+    "from": "2026-11-27T23:17:54Z",
+    "to": "2026-12-27T23:01:41Z",
+    "posts": 1463
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1451,
+    "posts": 1463,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yv5j8b",
+      "title": "Modding a Nintendo Switch in Germany – Legal risks and ISP monitoring?",
+      "authorHash": "c50f167f10e998b3",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5j8b/modding_a_nintendo_switch_in_germany_legal_risks/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T23:01:41Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yv57xk",
+      "title": "PORT-OPENPOD to SWITCH2",
+      "authorHash": "029813f6af80f69d",
+      "sourceLinks": [
+        "https://github.com/Paskale84/port-openpod-switch2"
+      ],
+      "externalUrl": "https://github.com/Paskale84/port-openpod-switch2",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yv57xk/portopenpod_to_switch2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T22:47:31Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yv4hnk",
       "title": "Champion of norrath 1 and 2 ps2",
@@ -50,7 +81,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv4hnk/champion_of_norrath_1_and_2_ps2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:14:08Z",
-      "score": 1,
+      "score": 0,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -112,6 +143,20 @@
       "depth": "full"
     },
     {
+      "id": "1yv0knj",
+      "title": "[Update] Swiscord 1.2.0: private calls, pictures and GIFs in a Discord client that runs as a sysmodule",
+      "authorHash": "d31d200d5c1c4210",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv0knj/update_swiscord_120_private_calls_pictures_and/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-27T19:22:56Z",
+      "score": 5,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yuz2uj",
       "title": "Are TOTK and Super Mario Wonder fully playable with the cartridge without the need to connect online?",
       "authorHash": "9f5a3e4c0ebae306",
@@ -151,6 +196,23 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1yux3hv",
+      "title": "Prime Trilogy recomp/port",
+      "authorHash": "65ea56b865330051",
+      "sourceLinks": [
+        "https://github.com/jrigdon1/PrimeTrilogyNX"
+      ],
+      "externalUrl": null,
+      "body": "I have finished (for now) getting the prime trilogy ported to the switch. Prime 1 and 2 are based off of another users decomp project and have been ported natively to the switch as much as possible. I have added the WII motion controls from my MP3nx build and they are listed within both games option menus. The prime trilogy launcher works with this and will load all three games and return when you go to options and quit all 3. The only problems with this currently is that prime 1 and 2 save data is not compatible with the launcher so for now it doesn't properly represent where you are in your games but, when you launch the games the saves are represented and function normally. This also means that the difficulty options from the launcher do not carry over either. Prime 1 and 2 aim for 60fps with potential dips when in heavy combat or shader building and prime 3 got some improvements based on some decomp info from the other games so a stable 30 is closer to the mark. For the full notes check the repo and enjoy https://github.com/jrigdon1/PrimeTrilogyNX",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-27T16:58:25Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yuwl9a",
@@ -575,6 +637,24 @@
       "depth": "full"
     },
     {
+      "id": "1yub2tp",
+      "title": "[Release] familyguy-nx v0.1.0: a native Switch port of Family Guy: Back to the Multiverse, plus a vote on what's next",
+      "authorHash": "c7afcb47c756749d",
+      "sourceLinks": [
+        "https://github.com/16bryxn/familyguy-nx",
+        "https://github.com/16bryxn/legobatman3-nx"
+      ],
+      "externalUrl": null,
+      "body": "Hey all! I just released familyguy-nx v0.1.0, a native Switch port of the Xbox 360 version of Family Guy: Back to the Multiverse. It's a static recompilation, not an emulator: the PowerPC code is translated ahead of time to native ARM, with a deko3d renderer. Download | Source (GPL-3.0) Performance Stock: about 29 fps mostly, dips to about 24 in the heaviest scenes CPU 1428 / memory 1600 MHz (sys-clk): steady 30 You'll need Atmosphere, launched with full memory (Sphaira forwarder or title takeover) Your own Xbox 360 disc, extracted. No game files are included. A Windows PC for the shader tool: two short runs, with a 30-second game start in between Known issues Subtitles can lag at stock clocks One voice line was silent once Brief hitches when a shader is first drawn Thanks to ReXGlue SDK (Tom Clay), Xenia, reNut (masterspike52), XenosRecomp (hedge-dev), renut_nx_ultimate_base (ChanseyIsTheBest) and nfsmw-nx (StevensND). I've also ported The LEGO Movie Videogame, LEGO Batman 3 and NCAA Football 14, all on my GitHub. What should I look at next? Comment below or vote in the GitHub Poll: LEGO Marvel's Avengers LEGO Star Wars: The Force Awakens Something else",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-26T21:31:36Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yu9cf3",
       "title": "Theoretical question Switch 2 + Meta quest 3",
       "authorHash": "a98fc3dea58366d0",
@@ -601,6 +681,34 @@
       "comments": 4,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1yu7uaq",
+      "title": "Steamgrator: a homebrew Steam client for Switch 2 that runs Windows games through Wine",
+      "authorHash": "8e951014eb06ef87",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7uaq/steamgrator_a_homebrew_steam_client_for_switch_2/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-26T19:05:32Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
+      "id": "1yu7p90",
+      "title": "Chrysalis-NX — a custom Switch HOME menu with built-in YouTube Music, Discord, RetroAchievements, Tico ROMs, Chromium NX support & OTA updates",
+      "authorHash": "be61dce0653532b4",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-26T18:59:51Z",
+      "score": 12,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yu7kp2",
@@ -755,6 +863,20 @@
       "depth": "full"
     },
     {
+      "id": "1ytz8h6",
+      "title": "fableNX - Fable: Lost Chapters port for Nintendo Switch",
+      "authorHash": "0b1f2ac0ce646772",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytz8h6/fablenx_fable_lost_chapters_port_for_nintendo/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-26T12:17:53Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ytxzxq",
       "title": "Has anyone able to Run ZTOTK at 60fps? I have a switch 1 copy runing on nlauncher probably capped at 30fps i wonder if there's any way to go up to 60fps",
       "authorHash": "0d62a19913b81e83",
@@ -767,6 +889,20 @@
       "comments": 5,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ytvxhb",
+      "title": "[Release] Bakugan: Defenders of the Core (Xbox 360) native Switch port",
+      "authorHash": "ac15b39c69da4bfa",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytvxhb/release_bakugan_defenders_of_the_core_xbox_360/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-26T08:38:27Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ytub4y",
@@ -868,6 +1004,20 @@
       "depth": "full"
     },
     {
+      "id": "1ytq76k",
+      "title": "Compendium 0.0.6, the Persona 5 Royal mod manager for Switch: English mods now keep your language, and mods that change the same text work together",
+      "authorHash": "3ef0a65f2cd7f78f",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytq76k/compendium_006_the_persona_5_royal_mod_manager/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-26T02:50:25Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ytpg23",
       "title": "Is bedropFS-kaihen compatible with SeanHeuc's improved version of Kaihen?",
       "authorHash": "989b31e84f476087",
@@ -885,6 +1035,23 @@
       "comments": 9,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ytp1gv",
+      "title": "Aliens vs Predator Gold Edition Nintendo Switch",
+      "authorHash": "64dee59e1ca1c2d9",
+      "sourceLinks": [
+        "https://github.com/nonoloki2/Aliens-vs-Predator"
+      ],
+      "externalUrl": "https://github.com/nonoloki2/Aliens-vs-Predator",
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytp1gv/aliens_vs_predator_gold_edition_nintendo_switch/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-26T01:43:49Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ytoqhe",
@@ -942,6 +1109,20 @@
       "depth": "full"
     },
     {
+      "id": "1ytlpsp",
+      "title": "Silver & Blaze are coming to Riders Rebuilt! New Running Gear abilities, Doom Wings, optional turbulence and more!",
+      "authorHash": "75064ac1f33fc5f0",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytlpsp/silver_blaze_are_coming_to_riders_rebuilt_new/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-25T22:45:42Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1ytlovo",
       "title": "Silver & Blaze are coming to Riders Rebuilt! New Running Gear abilities, Doom Wings, optional turbulence and more!",
       "authorHash": "75064ac1f33fc5f0",
@@ -954,6 +1135,23 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1ytligl",
+      "title": "[Release] NX Gage – Native Nokia N-Gage emulator for Nintendo Switch",
+      "authorHash": "aa94123c97793c14",
+      "sourceLinks": [
+        "https://github.com/dimadibil1337-a11y/NX-Gage"
+      ],
+      "externalUrl": null,
+      "body": "Hey everyone! I've just released NX Gage, an open-source port of EKA2L1 running natively on Nintendo Switch. I've tested it on my Switch Lite, including Sonic N, with working controls and sound. Features: Frutiger Aero-inspired interface with four themes Resolution scaling up to 10x in supported rendering paths Multiple graphics filters and optional HD texture packs Native gamepad support and SIS homebrew installation It's an early release, so not every game has been tested yet. Compatibility reports and feedback are welcome! GitHub: https://github.com/dimadibil1337-a11y/NX-Gage The emulator is GPL-3.0 licensed. No firmware or games are included",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytligl/release_nx_gage_native_nokia_ngage_emulator_for/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-25T22:34:43Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1ytl2ru",
@@ -1461,7 +1659,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt412w/release_swiscord_a_discord_client_as_a_sysmodule/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T05:44:58Z",
-      "score": 69,
+      "score": 74,
       "comments": 13,
       "topReplies": [],
       "depth": "body"
@@ -1572,8 +1770,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysyoa1/release_forza_horizon_1_port_for_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T00:02:33Z",
-      "score": 65,
-      "comments": 1,
+      "score": 80,
+      "comments": 5,
       "topReplies": [],
       "depth": "body"
     },
@@ -1586,8 +1784,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysxf9j/stardew_valley_pc_on_nintendo_switch_with_smapi/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T22:54:24Z",
-      "score": 0,
-      "comments": 1,
+      "score": 1,
+      "comments": 6,
       "topReplies": [],
       "depth": "body"
     },
@@ -1627,7 +1825,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yssmoo/ultimate_spiderman_native_switch_port_60fps_skins/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T18:51:17Z",
-      "score": 53,
+      "score": 59,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1669,8 +1867,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysqnx0/8player_split_screen_for_mario_kart_8_deluxe_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T17:21:25Z",
-      "score": 103,
-      "comments": 4,
+      "score": 123,
+      "comments": 5,
       "topReplies": [],
       "depth": "body"
     },
@@ -1724,8 +1922,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysoknr/update_games_are_now_booting_in_the_jetson_nano/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T15:46:03Z",
-      "score": 95,
-      "comments": 8,
+      "score": 105,
+      "comments": 9,
       "topReplies": [],
       "depth": "body"
     },
@@ -1741,8 +1939,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysnspv/release_procon2bt_10_use_a_switch_2_pro/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T15:10:27Z",
-      "score": 9,
-      "comments": 1,
+      "score": 16,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -1769,8 +1967,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysmmoh/port_gow_ascension/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T14:14:28Z",
-      "score": 13,
-      "comments": 4,
+      "score": 19,
+      "comments": 5,
       "topReplies": [],
       "depth": "body"
     },
@@ -1811,8 +2009,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysj2sc/mortal_kombatdeadly_alliance_gamecube_port_for/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T10:51:54Z",
-      "score": 10,
-      "comments": 0,
+      "score": 11,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -1952,7 +2150,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysau8i/landfall_alpha_a_compatibility_layer_for_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T02:36:57Z",
-      "score": 23,
+      "score": 24,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -1980,7 +2178,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ys8o8v/update_on_my_latest_works/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T00:40:06Z",
-      "score": 11,
+      "score": 12,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -2049,8 +2247,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yrx9gc/controller_toolbox_ctb_is_a_mission_control/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T16:18:15Z",
-      "score": 31,
-      "comments": 9,
+      "score": 32,
+      "comments": 10,
       "topReplies": [],
       "depth": "body"
     },
@@ -2266,7 +2464,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yrfy6d/native_ldn_between_ryubing_and_a_non_moded_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T00:36:45Z",
-      "score": 10,
+      "score": 11,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2716,7 +2914,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yqq1e8/terrordrome_rise_of_the_boogeymen_a_cult_classic/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-22T03:28:20Z",
-      "score": 7,
+      "score": 8,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -3267,7 +3465,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 84,
+      "score": 85,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -3308,7 +3506,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypxv2e/flash_games_run_amazing_on_the_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T04:29:16Z",
-      "score": 18,
+      "score": 19,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -3886,8 +4084,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoznlu/switchlink_stream_your_pc_games_to_your_nintendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T22:37:13Z",
-      "score": 9,
-      "comments": 21,
+      "score": 10,
+      "comments": 25,
       "topReplies": [],
       "depth": "body"
     },
@@ -4183,7 +4381,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T13:30:07Z",
-      "score": 304,
+      "score": 305,
       "comments": 26,
       "topReplies": [],
       "depth": "body"
@@ -9071,11 +9269,11 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 155,
-      "comments": 240,
+      "comments": 241,
       "topReplies": [
         {
           "score": 48,
-          "body": "Download from here. Base64-decode.aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ=="
+          "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
           "score": 11,
@@ -23969,20 +24167,6 @@
       "createdAt": "2026-11-27T23:17:54Z",
       "score": 0,
       "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y76g3h",
-      "title": "Nx2apple building breath of the wild error PLS HELP.",
-      "authorHash": "e2d708dd96e634e2",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y76g3h/nx2apple_building_breath_of_the_wild_error_pls/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T22:52:48Z",
-      "score": 1,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }
