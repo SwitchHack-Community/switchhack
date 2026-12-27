@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T16:05:01Z",
-  "collectedAt": "2026-12-27T16:05:01Z",
+  "updatedAt": "2026-12-27T16:35:03Z",
+  "collectedAt": "2026-12-27T16:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T16:05:04.957Z",
+      "checkedAt": "2026-12-27T16:35:06.208Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T15:05:06.066Z",
       "lastOlderAt": "2026-12-27T13:05:05.295Z",
       "lastReconciledAt": "2026-12-27T07:05:03.285Z",
-      "posts": 807
+      "posts": 805
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T16:05:05.590Z",
+      "checkedAt": "2026-12-27T16:35:07.066Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:06:16.521Z",
       "lastOlderAt": "2026-12-27T07:06:16.521Z",
       "lastReconciledAt": "2026-12-27T07:06:16.521Z",
-      "posts": 553
+      "posts": 551
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T16:05:06.671Z",
+      "checkedAt": "2026-12-27T16:35:08.152Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:07:02.868Z",
       "lastOlderAt": "2026-12-27T07:07:02.868Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-27T16:13:31Z",
+    "from": "2026-11-27T16:36:26Z",
     "to": "2026-12-27T15:06:59Z",
-    "posts": 1476
+    "posts": 1472
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1476,
+    "posts": 1472,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -127,11 +127,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T14:14:41Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
-          "score": 1,
+          "score": 3,
           "body": "I still havent touch the switch. Waiting for that alleged kernel hack that one guy achieved and wont release, and another is trying to replicate."
+        },
+        {
+          "score": 1,
+          "body": "Check the pins, it's super subjective either way. If your main concern is piracy (which I assume since you explicitly mention playing other peoples' dumps) then a) this is the wrong sub and b) a desktop PC will pretty much always offer better/more options than what a Switched 2 could offer to you (except for the game running on native Switch2 code I guess)"
         }
       ],
       "depth": "full"
@@ -24321,66 +24325,10 @@
       "comments": 10,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y6xixs",
-      "title": "Fritchii v6.5 crashing post credits",
-      "authorHash": "10cedc085bf27dea",
-      "externalUrl": null,
-      "body": "Has anyone else experienced this crash post the final boss fight? I've redone it 3 times now and it crashes very soon after the credits. Any fixes for this? (3070, i7-11700, 16GB RAM, if that matters)",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6xixs/fritchii_v65_crashing_post_credits/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T16:32:18Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6x48v",
-      "title": "Should I buy a Civilization VII?",
-      "authorHash": "366a872b3de7c93d",
-      "externalUrl": null,
-      "body": "Getting my Switch 2 on Sunday and keeping it completely offline out of the box, hoping it's on 23.0.1 or lower. ​Civ 7 physical copies are already going for ~70€ here where I live. Since I don't have a modded Switch 1 is it actually worth buying Civ 7 right now for kaiHEN or is it still way too early and better to just wait for another entrypoint / proper CFW? Thanks!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6x48v/should_i_buy_a_civilization_vii/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T16:15:42Z",
-      "score": 0,
-      "comments": 16,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6x2ik",
-      "title": "Willow Woods v0.1.8: a randomizer for the Ocarina of Time remake on PC, with an in-game Tracker and map",
-      "authorHash": "0a4503ed41a900a0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6x2ik/willow_woods_v018_a_randomizer_for_the_ocarina_of/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T16:13:45Z",
-      "score": 115,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6x2a9",
-      "title": "Any reason to stay on 23.0.1 FW if I have the Supernag or should I just update?",
-      "authorHash": "c03df85719f3238d",
-      "externalUrl": null,
-      "body": "Topic. I didn't follow closely the scene with the Switch 2 hacking, and I got hit with the Supernag. Is there a reason to hold out hoping for something or should I just give up and update?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6x2a9/any_reason_to_stay_on_2301_fw_if_i_have_the/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T16:13:31Z",
-      "score": 1,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T16:05:07Z",
+    "at": "2026-12-27T16:35:10Z",
     "threads": 30,
     "observations": []
   }
