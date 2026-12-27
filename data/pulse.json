@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T03:43:56Z",
+  "updatedAt": "2026-12-27T04:13:58Z",
   "sourceTimes": {
-    "community": "2026-12-27T03:35:05Z",
+    "community": "2026-12-27T04:05:04Z",
     "gbatemp": "2026-12-27T02:43:28Z",
-    "discords": "2026-12-27T03:43:48Z"
+    "discords": "2026-12-27T04:13:50Z"
   },
   "window": {
     "days": 30,
@@ -15,8 +15,8 @@
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337482,
-    "online": 68789
+    "members": 337488,
+    "online": 67749
   },
   "lead": {
     "name": "Longshot",
@@ -64,8 +64,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 82,
-      "score": 1775,
-      "comments": 1126,
+      "score": 1773,
+      "comments": 1127,
       "firstSeen": "2026-11-27T14:58:35Z",
       "lastSeen": "2026-12-26T21:38:52Z",
       "sample": {
@@ -114,8 +114,8 @@
       "key": "port",
       "name": "port",
       "mentions": 56,
-      "score": 1610,
-      "comments": 341,
+      "score": 1612,
+      "comments": 342,
       "firstSeen": "2026-11-27T06:55:59Z",
       "lastSeen": "2026-12-27T00:59:26Z",
       "sample": {
@@ -174,8 +174,8 @@
       "key": "native",
       "name": "native",
       "mentions": 44,
-      "score": 2502,
-      "comments": 713,
+      "score": 2503,
+      "comments": 714,
       "firstSeen": "2026-11-27T06:51:09Z",
       "lastSeen": "2026-12-26T15:04:04Z",
       "sample": {
@@ -219,8 +219,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 36,
-      "score": 1762,
-      "comments": 1008,
+      "score": 1774,
+      "comments": 1017,
       "firstSeen": "2026-11-28T05:37:53Z",
       "lastSeen": "2026-12-26T18:20:06Z",
       "sample": {
@@ -229,7 +229,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
         "where": "r/switch2hacks",
         "date": "2026-12-25",
-        "score": 613,
+        "score": 618,
         "comments": 74
       },
       "match": null,
@@ -240,7 +240,7 @@
       "name": "homebrew",
       "mentions": 34,
       "score": 872,
-      "comments": 283,
+      "comments": 284,
       "firstSeen": "2026-11-27T06:13:27Z",
       "lastSeen": "2026-12-25T14:36:11Z",
       "sample": {
@@ -511,6 +511,18 @@
       }
     },
     {
+      "id": "1yt1a3a",
+      "title": "Apparently, someone has found a kernel exploit",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-25",
+      "score": 618,
+      "comments": 74,
+      "topic": "exploit",
+      "theme": true,
+      "match": null
+    },
+    {
       "id": "1yephy5",
       "title": "Longshot 4.0, with RAYTRAYCING",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yephy5/longshot_40_with_raytraycing/",
@@ -526,18 +538,6 @@
         "name": "Longshot",
         "href": "/projects/longshot/"
       }
-    },
-    {
-      "id": "1yt1a3a",
-      "title": "Apparently, someone has found a kernel exploit",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-25",
-      "score": 613,
-      "comments": 74,
-      "topic": "exploit",
-      "theme": true,
-      "match": null
     },
     {
       "id": "1yk33q3",
@@ -1777,37 +1777,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-27T03:43:48Z",
+    "updatedAt": "2026-12-27T04:13:50Z",
     "servers": 6,
-    "members": 337482,
-    "online": 68789,
+    "members": 337488,
+    "online": 67749,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277258,
-        "online": 56196,
-        "change7d": 0.0020419743181070717
+        "members": 277263,
+        "online": 55339,
+        "change7d": 0.00206004488729386
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19491,
-        "online": 4405,
-        "change7d": 0.004276586974443528
+        "members": 19490,
+        "online": 4329,
+        "change7d": 0.004225061830173124
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15763,
-        "online": 4012,
-        "change7d": 0.002926767194757269
+        "members": 15764,
+        "online": 3941,
+        "change7d": 0.00299039256855634
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1815,7 +1815,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13487,
-        "online": 2213,
+        "online": 2202,
         "change7d": 0.004992548435171386
       },
       {
@@ -1824,7 +1824,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5917,
-        "online": 1025,
+        "online": 1021,
         "change7d": 0.0005072708826513358
       },
       {
@@ -1832,9 +1832,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5566,
-        "online": 938,
-        "change7d": 0.006146059291395517
+        "members": 5567,
+        "online": 917,
+        "change7d": 0.006326825741142444
       }
     ],
     "announcements": []
