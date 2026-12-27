@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T08:05:05Z",
-  "collectedAt": "2026-12-27T08:05:05Z",
+  "updatedAt": "2026-12-27T08:35:04Z",
+  "collectedAt": "2026-12-27T08:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T08:05:07.350Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-27T08:35:06.408Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-27T07:05:03.285Z",
       "lastOlderAt": "2026-12-27T07:05:03.285Z",
       "lastReconciledAt": "2026-12-27T07:05:03.285Z",
-      "posts": 803
+      "posts": 804
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T08:05:07.949Z",
+      "checkedAt": "2026-12-27T08:35:07.254Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:06:16.521Z",
       "lastOlderAt": "2026-12-27T07:06:16.521Z",
       "lastReconciledAt": "2026-12-27T07:06:16.521Z",
-      "posts": 569
+      "posts": 566
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T08:05:08.847Z",
+      "checkedAt": "2026-12-27T08:35:08.100Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:07:02.868Z",
       "lastOlderAt": "2026-12-27T07:07:02.868Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-27T08:12:48Z",
-    "to": "2026-12-27T05:52:22Z",
-    "posts": 1490
+    "from": "2026-11-27T08:48:33Z",
+    "to": "2026-12-27T08:16:43Z",
+    "posts": 1488
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1490,
+    "posts": 1488,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yun9xe",
+      "title": "Switch 1 cfw datatransfer switch 2 ofw",
+      "authorHash": "9d92b1c4e65da771",
+      "externalUrl": null,
+      "body": "Hey everyone, I have a Switch 1 running CFW, and I would like to link it to my new Switch 2 once, mainly to transfer my eShop purchases. My Switch 1 has DNS blocking enabled in CFW to prevent connections to Nintendo's servers, which is why it has never been banned. However: I'm not 100% sure whether everything was always installed on my SD card or whether some things may also have been installed directly on the console. I once booted my Switch 1 into OFW (stock SysNAND) while offline, with a flash cartridge inserted. The console did recognize and read the game, although I never actually launched or played it. Now, my questions are: Is there any way to check what I have installed on my SysNAND (OFW)? Is it possible to selectively edit the logs to remove a specific game? I don't want to remove all logs, since the Switch was online before I installed CFW. I assume Nintendo would notice if all the logs were missing. Is there anything else I should be aware of? Is there an existing tool that could help me with this?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yun9xe/switch_1_cfw_datatransfer_switch_2_ofw/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T08:16:43Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yukuuo",
       "title": "sshd-switch2 (SSH Server for Switch 2) v1.0.1",
@@ -88,7 +102,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yukdvy/project_cars_switch_2_progress_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T05:24:50Z",
-      "score": 16,
+      "score": 17,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -24483,52 +24497,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y6o1ga",
-      "title": "Fake Fritchii site (fritchii[.]io): what the malware took from my PC, minute by minute, and how I found out when Defender saw nothing",
-      "authorHash": "eb42be01721bff78",
-      "externalUrl": null,
-      "body": "I downloaded Fritchii from fritchii[.]io instead of the official GitHub. It is a fake site. The emulator works, and it installs an infostealer, a remote access tool and a miner along with it. I am posting the timeline and the methods that told me what actually left my machine, because the antivirus detected nothing and most reports stop at \"reinstall Windows\". The only official source is github.com/Frizti/Fritchii. I ended up on fritchii[.]io through a Google search. I downloaded the archive manually, then had Claude Code install and set up the emulator. It ran the executable without checking the source or the signature. An agent with access to a terminal runs whatever you hand it: the source has to be checked beforehand, and by you. What happened (local time) 20:14:41: fritchii.exe is launched (archive Fritchii-v6.2-Windows-x64.zip, unsigned executable). 20:14:42: DNS query to luxurjet[.]com, then a script named ak<16 hex chars>.mjs shows up in %TEMP% and runs with the Node.js already installed on the machine. 20:15:43: %LOCALAPPDATA%\\Programs\\Python\\Python399\\python3\\ is created, along with a Run key named \"Microsoft Display Driver Manager\" that starts pythonw.exe exec.py. 20:15:",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6o1ga/fake_fritchii_site_fritchiiio_what_the_malware/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T08:19:13Z",
-      "score": 0,
-      "comments": 25,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6o043",
-      "title": "Triforce decomp. Discord",
-      "authorHash": "331ac046ba7b80a2",
-      "externalUrl": null,
-      "body": "They don't discuss they just kick you for no reason for voicing concerns. I voiced my concern on evil taking donations, NOT CHARGING! Because some of our best emulators were taken down over such a loophole by Nintendo. Instead of hearing me or explaining why I'm wrong I get a notification I've been kicked from the room for saying evil is charging, when I said no such thing. I simply don't want to see this project get shut down it's doing so well. But these moderators are brutal for no reason.....",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6o043/triforce_decomp_discord/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T08:16:51Z",
-      "score": 0,
-      "comments": 20,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6nxv4",
-      "title": "My downloads from YuumiJungle/Nxbrew keep on failing - seems like Bitdefender is cutting them off when they complete. Are the sites safe?",
-      "authorHash": "a658a8ea4d85e9e0",
-      "externalUrl": null,
-      "body": "Lost like 200Gb of data downloaded today haha. I tried with the Jdownloader extension, doesn't work. It just shows Network Error - failed. On almost every part. Are the sites safe? Can I just whitelist them?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6nxv4/my_downloads_from_yuumijunglenxbrew_keep_on/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T08:12:48Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T08:05:09Z",
+    "at": "2026-12-27T08:35:08Z",
     "threads": 30,
     "observations": []
   }
