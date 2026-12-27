@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T11:35:01Z",
-  "collectedAt": "2026-12-27T11:35:01Z",
+  "updatedAt": "2026-12-27T12:05:05Z",
+  "collectedAt": "2026-12-27T12:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T11:35:03.176Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-27T12:05:07.322Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-27T11:05:05.607Z",
       "lastOlderAt": "2026-12-27T07:05:03.285Z",
       "lastReconciledAt": "2026-12-27T07:05:03.285Z",
-      "posts": 808
+      "posts": 807
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T11:35:04.034Z",
+      "checkedAt": "2026-12-27T12:05:07.912Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:06:16.521Z",
       "lastOlderAt": "2026-12-27T07:06:16.521Z",
       "lastReconciledAt": "2026-12-27T07:06:16.521Z",
-      "posts": 560
+      "posts": 559
     },
     {
       "name": "SwitchHacks",
@@ -40,23 +40,23 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T11:35:04.904Z",
+      "checkedAt": "2026-12-27T12:05:08.995Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:07:02.868Z",
       "lastOlderAt": "2026-12-27T07:07:02.868Z",
       "lastReconciledAt": "2026-12-27T07:07:02.868Z",
-      "posts": 118
+      "posts": 117
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-27T11:36:33Z",
+    "from": "2026-11-27T12:28:55Z",
     "to": "2026-12-27T11:22:16Z",
-    "posts": 1486
+    "posts": 1483
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1486,
+    "posts": 1483,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 1
@@ -67,16 +67,24 @@
       "title": "RPC STOP 32896",
       "authorHash": "a7b0145a7d42e001",
       "externalUrl": null,
-      "body": "Hi everyone was looking some help. I did the jailbreak a few days ago everything was running fine. Went to restart my switch as I wanted to add some plugins. But now everytime it's failing at 2/4. My PC shows this Error: FS acquisition did not complete. restart the console before another launch. Error: Process exited before RO frontend verified: 1 While the console shows RPC STOP 32896. Using Smilebasic 4 full game. Any help is appreciated",
+      "body": "Hi everyone was looking some help. I did the jailbreak a few days ago everything was running fine. Went to restart my switch as I wanted to add some plugins. But now everytime it's failing at 2/4. My PC shows this Error: FS acquisition did not complete. restart the console before another launch. Error: Process exited before RO frontend verified: 1 While the console shows RPC STOP 32896. Using Smilebasic 4 full game. Any help is appreciated EDIT: Thank you to u/Broad_Big_1846 using the So1anum fork worked first try!",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yuq8g2/rpc_stop_32896/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T11:22:16Z",
-      "score": 1,
-      "comments": 1,
+      "score": 3,
+      "comments": 3,
       "topReplies": [
         {
           "score": 2,
           "body": "Hey use the bootstrap and files from So1anum s repository, it fixes your issue.Also use Ethernet, not wireless."
+        },
+        {
+          "score": 2,
+          "body": "Thank you so much got back in first try!"
+        },
+        {
+          "score": 1,
+          "body": "Beast"
         }
       ],
       "depth": "full"
@@ -91,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T10:50:48Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -1099,7 +1107,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
-      "score": 6,
+      "score": 5,
       "comments": 14,
       "topReplies": [],
       "depth": "body"
@@ -1169,7 +1177,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 33,
+      "score": 34,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -24435,58 +24443,10 @@
       "comments": 22,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y6rask",
-      "title": "JoyLauncher, a Simple Frontend for Modded Switch!",
-      "authorHash": "3296c9f2bf7e21b9",
-      "sourceLinks": [
-        "https://github.com/JyJyLab/JoyLauncher"
-      ],
-      "externalUrl": null,
-      "body": "https://github.com/JyJyLab/JoyLauncher/blob/main/README.en.md Hi there. I would like to introduce JoyLauncher, a simple ForntEnd launcher for Modded Switch. I like modded switch1, not only for switch games, but also retro games. Although RetroArch Switch runs most games quite well, to be honest, I'm not a fan of its built-in playlist feature. I wanted to create a frontend launcher that could directly recognize Pegasus's metadata.txt files, and the link above is the result. I released this launcher to the Korean community, and several great-looking themes were contributed by users. You can download five themes by default. It also supports custom background music (BGM). Videos are recognized, but playback has been disabled on the Switch. I wanted to keep things simple. Instead, the launcher includes a feature that automatically extracts screenshots from videos. If you're simply adding ROMs, another launcher with a built-in scraper would be a better choice. However, if you already have a ROM set organized for Android (such as Pegasus or ES-DE collections with properly organized images, titles, videos, and descriptions), this launcher lets you use that collection as-is and provides a c",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y6rask/joylauncher_a_simple_frontend_for_modded_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-27T11:44:59Z",
-      "score": 8,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y6ra5c",
-      "title": "Performance Report",
-      "authorHash": "ae0173bdd5a93c32",
-      "externalUrl": null,
-      "body": "For those on the fence about choosing a recomp. Using the new stable build of Longshot, I've been locked at 60fps (120 with 2x frame gen) at 1440p with the following hardware: Ryzen 5700X3D 32 GB RAM @ 3200mhz RTX 3080 I've made it all the way to Goron City and see occasional drops when the game is loading something, but otherwise it's been flawless. What an incredible time we live in.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6ra5c/performance_report/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T11:43:56Z",
-      "score": 10,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6r5ur",
-      "title": "[Release] NS2xSNES9x v1.0.0-Stable",
-      "authorHash": "792140264da08834",
-      "sourceLinks": [
-        "https://github.com/blueshockz47/NS2xSNES9x"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone!After several days of development, testing and improvements, I’m happy to finally share the first stable release of NS2xSNES9x, a fork of Rodpad’s SW2SNES.My goal was to create a cleaner, more modern and user-friendly experience for the Switch 2 homebrew community.Comment and tell me your favorite Theme.😆 What’s new?Fullscreen Grid and List viewsTouchscreen navigationROM search with native keyboardEight customizable themesSmart Cover Matching 3.0PNG, JPG and JPEG artwork supportCover Art Manager with automatic scanningFavorites, recently played games and playtime trackingPerformance and stability improvementsFully offline functionalityThe project is free for non-commercial use, with source code available on GitHub. Download & installation:https://github.com/blueshockz47/NS2xSNES9x Someone find a way to Remap that damn C button pls!😆Huge thanks to Rodpad for the original SW2SNES project, the Snes9x developers and the entire homebrew community for making projects like this possible.Feel free to give it a try. Feedback, suggestions and bug reports are always appreciated!Happy gaming! 🎮 Edit:Yes A.I. is involved in this project like everyone else is using it now(or are",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6r5ur/release_ns2xsnes9x_v100stable/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T11:36:33Z",
-      "score": 27,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T11:35:07Z",
+    "at": "2026-12-27T12:05:11Z",
     "threads": 30,
     "observations": []
   }
