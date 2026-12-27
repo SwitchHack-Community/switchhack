@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T15:13:21Z",
-  "collectedAt": "2026-12-27T15:05:02Z",
+  "updatedAt": "2026-12-27T15:43:32Z",
+  "collectedAt": "2026-12-27T15:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 806
+      "posts": 807
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 555
+      "posts": 554
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T15:18:56Z",
-    "to": "2026-12-27T14:20:10Z",
+    "from": "2026-11-27T15:46:47Z",
+    "to": "2026-12-27T15:06:59Z",
     "posts": 1477
   },
   "windowDays": 30,
@@ -42,6 +42,20 @@
   },
   "posts": [
     {
+      "id": "1yuuiu5",
+      "title": "Tips for 23.6.0",
+      "authorHash": "a8ca2fb002b3fea6",
+      "externalUrl": null,
+      "body": "recently i bought used ns2 and i want to try to hack iti already have hacked ns1 and not know enough about switch 2 hacking so can you please give me some tips about what can i do for now",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yuuiu5/tips_for_2360/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T15:06:59Z",
+      "score": 1,
+      "comments": 8,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yuthvk",
       "title": "Launch homebrew without card?",
       "authorHash": "1c34ee65e7e2c9a5",
@@ -50,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yuthvk/launch_homebrew_without_card/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T14:20:10Z",
-      "score": 1,
-      "comments": 2,
+      "score": 0,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -24354,20 +24368,6 @@
       "createdAt": "2026-11-27T15:46:47Z",
       "score": 97,
       "comments": 18,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y6vrgj",
-      "title": "PSA post - only download Fritchi from the Github. \"Official\" page seems to be malware.",
-      "authorHash": "a658a8ea4d85e9e0",
-      "externalUrl": null,
-      "body": "I got suckered by this earlier today because the page looked so real, and the exe launched with the frontend and anything. Got very suspicous when no games loaded at all, found a Reddit post with someone saying he got hacked. Got SUPER worried and disconnected my wifi and ran full scans - but it looks like my Bitdefender caught it in time. Posting here so people are aware.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y6vrgj/psa_post_only_download_fritchi_from_the_github/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T15:18:56Z",
-      "score": 29,
-      "comments": 20,
       "topReplies": [],
       "depth": "full"
     }
