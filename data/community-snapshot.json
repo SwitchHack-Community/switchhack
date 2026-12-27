@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T19:43:21Z",
-  "collectedAt": "2026-12-27T19:35:05Z",
+  "updatedAt": "2026-12-27T20:13:23Z",
+  "collectedAt": "2026-12-27T20:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 796
+      "posts": 795
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 544
+      "posts": 543
     },
     {
       "name": "SwitchHacks",
@@ -24,18 +24,18 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 116
+      "posts": 115
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T19:58:45Z",
+    "from": "2026-11-27T20:22:25Z",
     "to": "2026-12-27T18:20:38Z",
-    "posts": 1456
+    "posts": 1453
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1456,
+    "posts": 1453,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -78,7 +78,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T18:01:42Z",
       "score": 5,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -92,7 +92,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T16:37:12Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -1279,7 +1279,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
-      "score": 5,
+      "score": 6,
       "comments": 14,
       "topReplies": [],
       "depth": "body"
@@ -24039,48 +24039,6 @@
         }
       ],
       "depth": "full"
-    },
-    {
-      "id": "1y72tgg",
-      "title": "Is my pc more powerful than a Steam Deck?",
-      "authorHash": "23a35197c6245a6c",
-      "externalUrl": null,
-      "body": "RTX 3070, 32 GB ram, Ryzen 5 3600x. It's the CPU that I'm worried about. Please, give me a clear answer if you're wiilling, saying \"It's fine.\" doesn't actually teach me anything. THis is meant as a request, not a demand. Edit: If it helps, I play almost everything in a window at 720p.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y72tgg/is_my_pc_more_powerful_than_a_steam_deck/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-27T20:11:20Z",
-      "score": 0,
-      "comments": 21,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y72t49",
-      "title": "When do u think it’ll be safe and easy to mod like the original switch?",
-      "authorHash": "3e09fafd3a60223d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y72t49/when_do_u_think_itll_be_safe_and_easy_to_mod_like/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T20:10:54Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y72if2",
-      "title": "[development update] bounxy: bringing modern HTML, CSS and JavaScript to homebrew",
-      "authorHash": "52973b90f5e4ed42",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y72if2/development_update_bounxy_bringing_modern_html/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-27T19:58:45Z",
-      "score": 74,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
