@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-27T20:13:57Z",
+  "updatedAt": "2026-12-27T20:44:09Z",
   "sourceTimes": {
-    "community": "2026-12-27T20:05:04Z",
-    "gbatemp": "2026-12-27T17:43:42Z",
-    "discords": "2026-12-27T20:13:49Z"
+    "community": "2026-12-27T20:35:04Z",
+    "gbatemp": "2026-12-27T20:43:30Z",
+    "discords": "2026-12-27T20:44:00Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-27T20:22:25Z",
+    "from": "2026-11-27T20:57:47Z",
     "to": "2026-12-27T18:20:38Z"
   },
   "stats": {
-    "posts": 1453,
+    "posts": 1450,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337585,
-    "online": 74599
+    "members": 337586,
+    "online": 75743
   },
   "lead": {
     "name": "Longshot",
@@ -1730,10 +1730,24 @@
   ],
   "threads": [
     {
+      "title": "Firmware updates on cartridges",
+      "url": "https://gbatemp.net/threads/firmware-updates-on-cartridges.686025/",
+      "replies": 0,
+      "lastPostAt": "2026-12-27T19:15:57Z",
+      "relevant": true
+    },
+    {
       "title": "Switch 2 jailbreak",
       "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
       "replies": 0,
-      "lastPostAt": "2026-12-27T17:13:42Z",
+      "lastPostAt": "2026-12-27T18:02:36Z",
+      "relevant": true
+    },
+    {
+      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
+      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
+      "replies": 0,
+      "lastPostAt": "2026-12-27T17:56:10Z",
       "relevant": true
     },
     {
@@ -1756,81 +1770,67 @@
       "replies": 0,
       "lastPostAt": "2026-12-26T11:53:21Z",
       "relevant": false
-    },
-    {
-      "title": "Firmware updates on cartridges",
-      "url": "https://gbatemp.net/threads/firmware-updates-on-cartridges.686025/",
-      "replies": 0,
-      "lastPostAt": "2026-12-26T10:21:41Z",
-      "relevant": true
-    },
-    {
-      "title": "nx2-flow",
-      "url": "https://gbatemp.net/threads/nx2-flow.686916/",
-      "replies": 0,
-      "lastPostAt": "2026-12-26T10:04:36Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-27T20:13:49Z",
+    "updatedAt": "2026-12-27T20:44:00Z",
     "servers": 6,
-    "members": 337585,
-    "online": 74599,
+    "members": 337586,
+    "online": 75743,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277320,
-        "online": 59899,
-        "change7d": 0.002266049376023246
+        "members": 277318,
+        "online": 60917,
+        "change7d": 0.0022588211483485308
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19510,
-        "online": 5306,
-        "change7d": 0.0052555647155812036
+        "members": 19513,
+        "online": 5327,
+        "change7d": 0.0054101401483924155
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15774,
-        "online": 4763,
-        "change7d": 0.003626646306547051
+        "members": 15775,
+        "online": 4828,
+        "change7d": 0.003690271680346122
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13483,
-        "online": 2568,
-        "change7d": 0.004694485842026826
+        "members": 13482,
+        "online": 2606,
+        "change7d": 0.004619970193740686
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5920,
-        "online": 1061,
-        "change7d": 0.0010145417653026716
+        "members": 5919,
+        "online": 1050,
+        "change7d": 0.0008454514710855597
       },
       {
         "name": "r/NintendoSwitch2",
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5578,
-        "online": 1002,
-        "change7d": 0.008315256688358641
+        "members": 5579,
+        "online": 1015,
+        "change7d": 0.008496023138105567
       }
     ],
     "announcements": []
