@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T04:05:04Z",
-  "collectedAt": "2026-12-27T04:05:04Z",
+  "updatedAt": "2026-12-27T04:35:03Z",
+  "collectedAt": "2026-12-27T04:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-27T04:05:07.271Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-27T04:35:06.070Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-27T04:05:07.271Z",
       "lastOlderAt": "2026-12-27T02:05:05.466Z",
       "lastReconciledAt": "2026-12-26T07:05:08.533Z",
-      "posts": 801
+      "posts": 802
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T04:05:13.001Z",
+      "checkedAt": "2026-12-27T04:35:06.701Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T07:06:22.916Z",
       "lastOlderAt": "2026-12-26T07:06:22.916Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T04:05:14.104Z",
+      "checkedAt": "2026-12-27T04:35:07.561Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-26T11:35:14.088Z",
       "lastOlderAt": "2026-12-26T07:07:12.981Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-27T05:23:22Z",
-    "to": "2026-12-27T02:09:48Z",
-    "posts": 1498
+    "to": "2026-12-27T04:31:53Z",
+    "posts": 1499
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1498,
+    "posts": 1499,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yujfn9",
+      "title": "Nintendo switch modded CFW booting issue - Running picofly",
+      "authorHash": "840ed796a0be38dd",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yujfn9/nintendo_switch_modded_cfw_booting_issue_running/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T04:31:53Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yugsa4",
       "title": "What is the point of Civ7 hack now ?",
@@ -72,19 +86,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T02:09:48Z",
       "score": 0,
-      "comments": 17,
+      "comments": 16,
       "topReplies": [
         {
-          "score": 5,
+          "score": 7,
           "body": "I’ve been a part of the PS5 JB scene for a long time and trust me, something always comes up. You don’t need CFW to take advantage of new games, there are always backports and JB that come out. Patience is the key. JB and full kernel exploit <2 years of a console release is unprecedented so we are way ahead of schedule"
         },
         {
           "score": 2,
-          "body": "This is totally subjective. If you wanna go online you might as well. If you wanna hold on for the chance of deeper jailbreak, go for it. If you got some extra extra money you might buy a second console that you keep offline for the future. Really depends on what you care about in a mod (backups, piracy, homebrew, emulation, …) etc. and even then there is no clear answer."
+          "body": "Yet. The thing that annoys me is how many people talk definitively with regards to where things are going and it's been happening since before the Switch 2 was even released. Timelines that make no sense. Advice that was piss poor such as telling people to not bother with Smilebasic when it was first announced. There's a lot of creative people working on this stuff with obviously new tools. We haven't even hit the stage where there's much worth being dumped and who knows what anyone is working o"
         },
         {
-          "score": 2,
-          "body": "Yet. The thing that annoys me is how many people talk definitively with regards to where things are going and it's been happening since before the Switch 2 was even released. Timelines that make no sense. Advice that was piss poor such as telling people to not bother with Smilebasic when it was first announced. There's a lot of creative people working on this stuff with obviously new tools. We haven't even hit the stage where there's much worth being dumped and who knows what anyone is working o"
+          "score": 1,
+          "body": "For games you own and already have installed on your Switch 2, if you have access to another, non-jailbroken Switch 2, you can match the versions locally and update the games on the jailbroken console. For Silksong specifically, you also have the option of running the Switch 1 version through something like Nx2-flow. I did both on my jailbroken Switch, and both worked perfectly fine. Regarding the Switch 1 version running through Nx2-flow, I honestly noticed zero difference compared to the Switc"
         }
       ],
       "depth": "full"
@@ -208,7 +222,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -24620,7 +24634,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T04:05:18Z",
+    "at": "2026-12-27T04:35:09Z",
     "threads": 30,
     "observations": []
   }
