@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T19:35:05Z",
-  "collectedAt": "2026-12-27T19:35:05Z",
+  "updatedAt": "2026-12-27T20:05:04Z",
+  "collectedAt": "2026-12-27T20:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 177,
-      "mode": "week",
-      "pages": 8,
-      "checkedAt": "2026-12-27T19:35:07.403Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-27T20:05:06.945Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T19:35:07.403Z",
       "lastOlderAt": "2026-12-27T19:35:07.403Z",
       "lastReconciledAt": "2026-12-27T07:05:03.285Z",
-      "posts": 797
+      "posts": 796
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T19:35:25.403Z",
+      "checkedAt": "2026-12-27T20:05:07.553Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:06:16.521Z",
       "lastOlderAt": "2026-12-27T07:06:16.521Z",
@@ -40,23 +40,23 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-27T19:35:26.501Z",
+      "checkedAt": "2026-12-27T20:05:08.662Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:07:02.868Z",
       "lastOlderAt": "2026-12-27T07:07:02.868Z",
       "lastReconciledAt": "2026-12-27T07:07:02.868Z",
-      "posts": 116
+      "posts": 115
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-27T19:42:34Z",
+    "from": "2026-11-27T20:10:54Z",
     "to": "2026-12-27T18:20:38Z",
-    "posts": 1457
+    "posts": 1455
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1457,
+    "posts": 1455,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -99,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T18:01:42Z",
       "score": 5,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -113,7 +113,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T16:37:12Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -613,7 +613,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -1300,7 +1300,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
-      "score": 5,
+      "score": 6,
       "comments": 14,
       "topReplies": [],
       "depth": "body"
@@ -2908,7 +2908,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -24088,38 +24088,10 @@
       "comments": 12,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y72if2",
-      "title": "[development update] bounxy: bringing modern HTML, CSS and JavaScript to homebrew",
-      "authorHash": "52973b90f5e4ed42",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y72if2/development_update_bounxy_bringing_modern_html/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-27T19:58:45Z",
-      "score": 74,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y724zi",
-      "title": "Dual Entry Point Question - Adding CIV VII",
-      "authorHash": "e5e76fce4e2e0572",
-      "externalUrl": null,
-      "body": "My Switch 2 is on 23.0.1. I'm already jailbroken using Seedsow lullaby demo, already have lots of homebrew and everything is working great. Just in case something happens I was wanting another entry point, so I bought CIV VII. I was wondering if there's a way to avoid all the pico+save creation etc, since I already have access to KaiHEN? Could I technically use JKSV/Checkpoint to do something magical? I don't have a pico/etc and I'm not very tech savy, so I was hoping for a simpler solution to maybe be possible.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y724zi/dual_entry_point_question_adding_civ_vii/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T19:42:34Z",
-      "score": 5,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-27T19:35:35Z",
+    "at": "2026-12-27T20:05:09Z",
     "threads": 30,
     "observations": []
   }
