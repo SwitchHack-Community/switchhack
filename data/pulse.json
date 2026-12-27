@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-27T17:13:55Z",
+  "updatedAt": "2026-12-27T17:44:15Z",
   "sourceTimes": {
-    "community": "2026-12-27T17:05:01Z",
-    "gbatemp": "2026-12-27T15:43:32Z",
-    "discords": "2026-12-27T17:13:47Z"
+    "community": "2026-12-27T17:35:04Z",
+    "gbatemp": "2026-12-27T17:43:42Z",
+    "discords": "2026-12-27T17:44:07Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-27T17:21:21Z",
+    "from": "2026-11-27T17:47:07Z",
     "to": "2026-12-27T16:37:12Z"
   },
   "stats": {
-    "posts": 1469,
+    "posts": 1466,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337568,
-    "online": 64160
+    "members": 337577,
+    "online": 65687
   },
   "lead": {
     "name": "Longshot",
@@ -64,7 +64,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 82,
-      "score": 1803,
+      "score": 1804,
       "comments": 1144,
       "firstSeen": "2026-11-27T18:26:43Z",
       "lastSeen": "2026-12-27T09:56:06Z",
@@ -114,7 +114,7 @@
       "key": "port",
       "name": "port",
       "mentions": 55,
-      "score": 1667,
+      "score": 1668,
       "comments": 338,
       "firstSeen": "2026-11-28T13:20:06Z",
       "lastSeen": "2026-12-27T00:59:26Z",
@@ -174,7 +174,7 @@
       "key": "native",
       "name": "native",
       "mentions": 40,
-      "score": 2186,
+      "score": 2187,
       "comments": 642,
       "firstSeen": "2026-11-28T08:28:15Z",
       "lastSeen": "2026-12-26T15:04:04Z",
@@ -219,8 +219,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 36,
-      "score": 1825,
-      "comments": 1030,
+      "score": 1830,
+      "comments": 1032,
       "firstSeen": "2026-11-28T05:37:53Z",
       "lastSeen": "2026-12-26T18:20:06Z",
       "sample": {
@@ -258,10 +258,10 @@
     {
       "key": "mario",
       "name": "Mario",
-      "mentions": 27,
+      "mentions": 26,
       "score": 1293,
-      "comments": 433,
-      "firstSeen": "2026-11-27T17:21:21Z",
+      "comments": 409,
+      "firstSeen": "2026-11-28T22:10:49Z",
       "lastSeen": "2026-12-26T15:18:26Z",
       "sample": {
         "id": "1yayf6l",
@@ -429,18 +429,6 @@
       "match": null
     },
     {
-      "id": "1ycyrjk",
-      "title": "time to play gta 6",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ycyrjk/time_to_play_gta_6/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-04",
-      "score": 769,
-      "comments": 78,
-      "topic": "GTA",
-      "theme": false,
-      "match": null
-    },
-    {
       "id": "1yn4rca",
       "title": "Wish me luck guys.",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
@@ -599,6 +587,18 @@
       "score": 526,
       "comments": 35,
       "topic": "Child",
+      "theme": false,
+      "match": null
+    },
+    {
+      "id": "1yf17d3",
+      "title": "Lonshot 4.0 en gtx 1060 6gb",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yf17d3/lonshot_40_en_gtx_1060_6gb/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-07",
+      "score": 517,
+      "comments": 97,
+      "topic": "GTX",
       "theme": false,
       "match": null
     }
@@ -1169,7 +1169,7 @@
           "title": "RPC STOP 32896",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yuq8g2/rpc_stop_32896/",
           "createdAt": "2026-12-27T11:22:16Z",
-          "score": 4,
+          "score": 5,
           "verdict": "mixed",
           "quote": "everytime it's failing at 2/4. My PC shows this Error: FS acquisition did not complete. restart the console before another launch. Error: Process exited before RO frontend verified: 1 While the console shows RPC STOP 32896. Using Smilebasic"
         },
@@ -1748,7 +1748,7 @@
       "title": "Switch 2 jailbreak",
       "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
       "replies": 0,
-      "lastPostAt": "2026-12-27T14:49:06Z",
+      "lastPostAt": "2026-12-27T17:13:42Z",
       "relevant": true
     },
     {
@@ -1788,19 +1788,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-27T17:13:47Z",
+    "updatedAt": "2026-12-27T17:44:07Z",
     "servers": 6,
-    "members": 337568,
-    "online": 64160,
+    "members": 337577,
+    "online": 65687,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277307,
-        "online": 50849,
-        "change7d": 0.0022190658961375965
+        "members": 277311,
+        "online": 52173,
+        "change7d": 0.002233522351487027
       },
       {
         "name": "r/switch2hacks",
@@ -1808,7 +1808,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19512,
-        "online": 4846,
+        "online": 4927,
         "change7d": 0.0053586150041220115
       },
       {
@@ -1816,18 +1816,18 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15771,
-        "online": 4338,
-        "change7d": 0.0034357701851498376
+        "members": 15772,
+        "online": 4372,
+        "change7d": 0.0034993955589489086
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13483,
-        "online": 2307,
-        "change7d": 0.004694485842026826
+        "members": 13486,
+        "online": 2332,
+        "change7d": 0.004918032786885246
       },
       {
         "name": "SwitchModders",
@@ -1835,7 +1835,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5919,
-        "online": 951,
+        "online": 967,
         "change7d": 0.0008454514710855597
       },
       {
@@ -1843,9 +1843,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5576,
-        "online": 869,
-        "change7d": 0.007953723788864787
+        "members": 5577,
+        "online": 916,
+        "change7d": 0.008134490238611713
       }
     ],
     "announcements": []
