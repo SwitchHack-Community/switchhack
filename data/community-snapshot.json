@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T05:43:16Z",
-  "collectedAt": "2026-12-27T05:35:02Z",
+  "updatedAt": "2026-12-27T06:13:20Z",
+  "collectedAt": "2026-12-27T06:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-27T06:05:04Z",
-    "to": "2026-12-27T05:24:50Z",
+    "from": "2026-11-27T06:13:27Z",
+    "to": "2026-12-27T05:52:22Z",
     "posts": 1498
   },
   "windowDays": 30,
@@ -42,6 +42,23 @@
   },
   "posts": [
     {
+      "id": "1yukuuo",
+      "title": "sshd-switch2 (SSH Server for Switch 2) v1.0.1",
+      "authorHash": "6ceb41d90cdae95e",
+      "sourceLinks": [
+        "https://github.com/shubshub/sshd-switch2"
+      ],
+      "externalUrl": null,
+      "body": "I've just released v1.0.1 of sshd for Switch 2 which is built on wolfSSL and wolfSSH to provide an SSH Server for the Switch 2, you can do easily interact with the SSH Server and Launch Homebrew from it over the network, And then grab logs without having to flip between different homebrew constantly like FTP and manually opening Homebrew Please give it a go and let me know what you think, This is mostly useful for developers https://github.com/shubshub/sshd-switch2",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yukuuo/sshdswitch2_ssh_server_for_switch_2_v101/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-27T05:52:22Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yukdvy",
       "title": "Project Cars Switch 2, progress update",
       "authorHash": "e8112f80f73c360a",
@@ -50,7 +67,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yukdvy/project_cars_switch_2_progress_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T05:24:50Z",
-      "score": 3,
+      "score": 7,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -64,7 +81,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yuk66b/new_to_switch_2_hacking_and_i_have_everything_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T05:12:49Z",
-      "score": 3,
+      "score": 2,
       "comments": 1,
       "topReplies": [
         {
@@ -922,7 +939,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
       "score": 5,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "body"
     },
@@ -24583,20 +24600,6 @@
       "comments": 15,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1y6luky",
-      "title": "N Launcher - Play your Switch 2 nup games (files and split in folders)",
-      "authorHash": "e01af6d1c8d758d6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y6luky/n_launcher_play_your_switch_2_nup_games_files_and/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-27T06:05:04Z",
-      "score": 277,
-      "comments": 118,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
