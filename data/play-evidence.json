@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-28T12:13:47Z",
+    "verifiedAt": "2026-12-28T12:44:12Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -69,7 +69,8 @@
     ],
     "racing": true,
     "offline": true,
-    "amd": true
+    "amd": true,
+    "failed": true
   },
   "samples": {
     "the-legend-of-zelda-ocarina-of-time": {
@@ -1585,9 +1586,16 @@
       ]
     },
     "hyrule-warriors-age-of-imprisonment": {
-      "verifiedAt": "2026-12-28T06:44:07Z",
-      "stamp": "https://lichii.zortos.me/games/hyrule-warriors-age-of-imprisonment-5483959|2026-12-14T16:38:41.959Z|21|Runs|Runs",
+      "verifiedAt": "2026-12-28T12:44:12Z",
+      "stamp": "https://lichii.zortos.me/games/hyrule-warriors-age-of-imprisonment-5483959|2026-12-28T12:42:12.857Z|22|Runs|Runs",
       "rows": [
+        {
+          "id": "1c9070a9-3842-468c-b095-c9082f9431c8",
+          "status": "Runs",
+          "build": "817",
+          "date": "2026-12-28",
+          "caution": null
+        },
         {
           "id": "81fc0b03-201c-4474-b501-a2ce96723c6c",
           "status": "Runs",
@@ -2506,8 +2514,8 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-28T12:05:04Z",
-    "forum": "2026-12-28T12:05:11.000Z",
+    "reddit": "2026-12-28T12:35:03Z",
+    "forum": "2026-12-28T12:35:08.000Z",
     "forumViaCollector": true,
     "discord": false,
     "degraded": [
