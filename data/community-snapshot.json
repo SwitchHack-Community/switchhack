@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:43:19Z",
-  "collectedAt": "2026-12-28T16:35:02Z",
+  "updatedAt": "2026-12-28T17:13:21Z",
+  "collectedAt": "2026-12-28T17:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 791
+      "posts": 790
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 515
+      "posts": 512
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,49 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-28T16:47:29Z",
-    "to": "2026-12-28T16:02:55Z",
-    "posts": 1430
+    "from": "2026-11-28T17:16:48Z",
+    "to": "2026-12-28T16:48:22Z",
+    "posts": 1426
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1430,
+    "posts": 1426,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yvqesl",
+      "title": "[Release] kaiDockPerf v1.0.15-oc — In-Game Ultrahand Overlay (dockperf.ovl), Switch 1 Title Support (0100...), Unplugged Handheld Boost & Stability Overhaul for Switch 2 (kaiHEN)",
+      "authorHash": "f78125d65fb8358c",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvqesl/release_kaidockperf_v1015oc_ingame_ultrahand/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T16:48:22Z",
+      "score": 8,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yvq781",
+      "title": "plugin that automatically changes the language on the switch",
+      "authorHash": "5dabb959299168c3",
+      "sourceLinks": [
+        "https://github.com/Jecced/kaihen-auto-lang"
+      ],
+      "externalUrl": null,
+      "body": "mostly useful for those with japanese switches https://github.com/Jecced/kaihen-auto-lang simply setup the plugin and put your preferred language prefix and it automatically sets the language on kaihen load",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvq781/plugin_that_automatically_changes_the_language_on/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T16:39:51Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvp9sr",
       "title": "Drunken Goddess Reflux running at 60 fps on a Switch 2 using a fork of Steamgrator-Switch from the home screen.",
@@ -50,8 +81,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvp9sr/drunken_goddess_reflux_running_at_60_fps_on_a/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:02:55Z",
-      "score": 14,
-      "comments": 12,
+      "score": 23,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -481,7 +512,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
-      "score": 9,
+      "score": 11,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -23641,93 +23672,6 @@
       "createdAt": "2026-11-28T17:16:48Z",
       "score": 1,
       "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r4s1",
-      "title": "Thank you Longshot, absolute cinema!",
-      "authorHash": "8b5e947d6215470b",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7r4s1/thank_you_longshot_absolute_cinema/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T17:13:20Z",
-      "score": 194,
-      "comments": 39,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r4jk",
-      "title": "Full LayeredFS support for KaiHEN, and memory editing for game processes",
-      "authorHash": "a421e3c060dd7e04",
-      "sourceLinks": [
-        "https://github.com/ouncebrew/kaihen"
-      ],
-      "externalUrl": "https://github.com/ouncebrew/kaihen",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7r4jk/full_layeredfs_support_for_kaihen_and_memory/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T17:13:03Z",
-      "score": 146,
-      "comments": 53,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r3a7",
-      "title": "Dlss5 on longshot nightly / standard",
-      "authorHash": "d66b38236a8b67b7",
-      "externalUrl": null,
-      "body": "Can someone tell / send me a tutorial? I tried everything reshsde + lecram dlss5 on builds folder exe, DLL in local app data longshot folder... Just how?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7r3a7/dlss5_on_longshot_nightly_standard/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T17:11:34Z",
-      "score": 1,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r0zd",
-      "title": "Hi, what's the best way to update my switch2 from 22.1.0 to 23.0.1? Thx",
-      "authorHash": "6e2521705bcf9fc6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7r0zd/hi_whats_the_best_way_to_update_my_switch2_from/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T17:08:48Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7qxws",
-      "title": "Just finished the game",
-      "authorHash": "26915d50a05ed3a9",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7qxws/just_finished_the_game/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T17:05:08Z",
-      "score": 23,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7qil7",
-      "title": "Release: NUP-Loader",
-      "authorHash": "ebf0acd6c864ba63",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7qil7/release_nuploader/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T16:47:29Z",
-      "score": 49,
-      "comments": 18,
       "topReplies": [],
       "depth": "full"
     }
