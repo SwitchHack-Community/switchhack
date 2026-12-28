@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T23:13:22Z",
-  "collectedAt": "2026-12-28T23:05:06Z",
+  "updatedAt": "2026-12-28T23:43:02Z",
+  "collectedAt": "2026-12-28T23:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 787
+      "posts": 788
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 498
+      "posts": 497
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,37 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 122
+      "posts": 121
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-28T23:20:18Z",
-    "to": "2026-12-28T21:53:30Z",
-    "posts": 1407
+    "from": "2026-11-28T23:47:11Z",
+    "to": "2026-12-28T23:26:14Z",
+    "posts": 1406
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1407,
+    "posts": 1406,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yw0691",
+      "title": "Save transfers from sw1 banned to new sw2",
+      "authorHash": "172308a98e81cb09",
+      "externalUrl": null,
+      "body": "Hello there folk. So my nephew has been havinh a great time with his switch 1 and the mig switch cart, unfortunately he got the switch 1 banned. So he got a brand new switch 2 for christmas and asked me if i know, if it is safe to transfer save games and stuff from the banned sw1 to the new sw2? I actually dont know as ive bee away from the piracy scene. Can any of you good folks clarify?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yw0691/save_transfers_from_sw1_banned_to_new_sw2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T23:26:14Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvy1iq",
       "title": "Has the exploits brick protection improved/is there a GitHub issue to track that?",
@@ -51,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T21:53:30Z",
       "score": 4,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -67,8 +81,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvwl3y/nx2upload_manage_your_switch_2_from_your_computer/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:53:04Z",
-      "score": 44,
-      "comments": 14,
+      "score": 48,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -23357,34 +23371,6 @@
       "comments": 8,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7zriy",
-      "title": "Settings to improve FPS on Longshot?",
-      "authorHash": "d5fdccdc9e4ef2ae",
-      "externalUrl": null,
-      "body": "I'm getting a lot of lag spikes and just general FPS drops throughout and was wondering what would be the best settings for my PC's specs? I've included it below: AMD Ryzen 9 5900HS Radeon GraphicsRTX 3070",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7zriy/settings_to_improve_fps_on_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T23:32:38Z",
-      "score": 6,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7zi7k",
-      "title": "[Release] I PORTED GODOT 4.6.3 TO NINTENDO SWITCH",
-      "authorHash": "938aeefe110e739c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y7zi7k/release_i_ported_godot_463_to_nintendo_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-28T23:20:18Z",
-      "score": 45,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
