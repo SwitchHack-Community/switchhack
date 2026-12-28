@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T21:35:04Z",
-  "collectedAt": "2026-12-28T21:35:04Z",
+  "updatedAt": "2026-12-28T23:05:06Z",
+  "collectedAt": "2026-12-28T23:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-28T21:35:07.611Z",
-      "newPosts": 0,
-      "lastRecentAt": "2026-12-28T20:05:10.619Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-28T23:05:08.479Z",
+      "newPosts": 1,
+      "lastRecentAt": "2026-12-28T23:05:08.479Z",
       "lastOlderAt": "2026-12-28T20:05:10.619Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 786
+      "posts": 787
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T21:35:08.245Z",
+      "checkedAt": "2026-12-28T23:05:13.927Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 503
+      "posts": 498
     },
     {
       "name": "SwitchHacks",
@@ -40,28 +40,42 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T21:35:09.101Z",
+      "checkedAt": "2026-12-28T23:05:14.758Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T18:05:10.304Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
       "lastReconciledAt": "2026-12-28T07:07:02.048Z",
-      "posts": 123
+      "posts": 122
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T21:35:55Z",
-    "to": "2026-12-28T20:53:04Z",
-    "posts": 1412
+    "from": "2026-11-28T23:20:18Z",
+    "to": "2026-12-28T21:53:30Z",
+    "posts": 1407
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1412,
+    "posts": 1407,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yvy1iq",
+      "title": "Has the exploits brick protection improved/is there a GitHub issue to track that?",
+      "authorHash": "7986cb7ba4317698",
+      "externalUrl": null,
+      "body": "Wanna use this but brick risk on EVERY boot is scary, so I’m hoping for a way to track the progress on exploit safety!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvy1iq/has_the_exploits_brick_protection_improvedis/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T21:53:30Z",
+      "score": 4,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvwl3y",
       "title": "nx2upload - Manage your Switch 2 from your computer",
@@ -74,8 +88,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvwl3y/nx2upload_manage_your_switch_2_from_your_computer/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:53:04Z",
-      "score": 23,
-      "comments": 3,
+      "score": 44,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -89,7 +103,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:31:21Z",
       "score": 1,
-      "comments": 1,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -105,8 +119,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvvxvl/home_tiles_home_menu_brews/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:26:35Z",
-      "score": 4,
-      "comments": 2,
+      "score": 9,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -119,7 +133,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvr26g/cant_trigger_hbmenu_with_bedrop_mcswitchfskaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:12:58Z",
-      "score": 3,
+      "score": 2,
       "comments": 13,
       "topReplies": [],
       "depth": "full"
@@ -134,7 +148,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:11:24Z",
       "score": 0,
-      "comments": 15,
+      "comments": 68,
       "topReplies": [],
       "depth": "full"
     },
@@ -147,7 +161,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvqesl/release_kaidockperf_v1015oc_ingame_ultrahand/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:48:22Z",
-      "score": 28,
+      "score": 39,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -178,7 +192,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvp9sr/drunken_goddess_reflux_running_at_60_fps_on_a/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:02:55Z",
-      "score": 46,
+      "score": 55,
       "comments": 16,
       "topReplies": [],
       "depth": "full"
@@ -234,8 +248,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvk4l9/how_does_the_ban_on_the_changing_nand_storage_work/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T12:09:33Z",
-      "score": 2,
-      "comments": 9,
+      "score": 3,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -265,7 +279,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvi2gs/local_zelda_notes_server_for_the_legend_of_zelda/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T10:08:27Z",
-      "score": 43,
+      "score": 47,
       "comments": 1,
       "topReplies": [
         {
@@ -284,7 +298,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvh8b0/should_i_update_my_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T09:15:24Z",
-      "score": 10,
+      "score": 8,
       "comments": 13,
       "topReplies": [],
       "depth": "full"
@@ -298,8 +312,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T08:28:32Z",
-      "score": 91,
-      "comments": 15,
+      "score": 100,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -340,7 +354,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvbt41/how_can_i_jailbreak_my_region_locked_console/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T04:04:33Z",
-      "score": 1,
+      "score": 0,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -395,7 +409,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5wgr/switch2homebrew_v3_big_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:18:36Z",
-      "score": 97,
+      "score": 104,
       "comments": 38,
       "topReplies": [],
       "depth": "full"
@@ -423,7 +437,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5mc8/rock_band_3_deluxe_recompiled_for_the_nintendo/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:05:40Z",
-      "score": 35,
+      "score": 36,
       "comments": 8,
       "topReplies": [],
       "depth": "full"
@@ -496,7 +510,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv49ga/android_running_natively_on_s2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:03:50Z",
-      "score": 158,
+      "score": 166,
       "comments": 37,
       "topReplies": [],
       "depth": "full"
@@ -566,7 +580,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T18:20:38Z",
       "score": 0,
-      "comments": 10,
+      "comments": 12,
       "topReplies": [
         {
           "score": 5,
@@ -578,7 +592,7 @@
         },
         {
           "score": 1,
-          "body": "Switch 2 edition games come with the Switch 2 patch so if you buy a normal Switch game but want the Switch 2 patch you need to go online and update"
+          "body": "if they were on blacklist you could play them on a new switch that never has been connected to the internet or not? AFAIK even then you can't play them"
         }
       ],
       "depth": "full"
@@ -593,7 +607,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T18:01:42Z",
       "score": 7,
-      "comments": 15,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -605,7 +619,7 @@
         "https://github.com/jrigdon1/PrimeTrilogyNX"
       ],
       "externalUrl": null,
-      "body": "I have finished (for now) getting the prime trilogy ported to the switch. Prime 1 and 2 are based off of another users decomp project and have been ported natively to the switch as much as possible. I have added the WII motion controls from my MP3nx build and they are listed within both games option menus. The prime trilogy launcher works with this and will load all three games and return when you go to options and quit all 3. The only problems with this currently is that prime 1 and 2 save data is not compatible with the launcher so for now it doesn't properly represent where you are in your games but, when you launch the games the saves are represented and function normally. This also means that the difficulty options from the launcher do not carry over either. Prime 1 and 2 aim for 60fps with potential dips when in heavy combat or shader building and prime 3 got some improvements based on some decomp info from the other games so a stable 30 is closer to the mark. For the full notes check the repo and enjoy https://github.com/jrigdon1/PrimeTrilogyNX",
+      "body": "I have finished (for now) getting the prime trilogy ported to the switch. Prime 1 and 2 are based off of another users decomp project and have been ported natively to the switch as much as possible. I have added the WII motion controls from my MP3nx build and they are listed within both games option menus. I have now gotten the token unlocks to work and appear in the trilogy launcher to unlock extras as well as save integration back working between prime 1 and 2. If you by chance tried v 0.1 or 0.2 your save will now get listed after launching the game. If you have multiple saves it will link the one with the least time. Prime 3 now runs at 60 fps for the majority of the time with some slowdowns in big areas. I have also added a few new things and features so check the github to see what all is added in this release!! https://github.com/jrigdon1/PrimeTrilogyNX",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
@@ -905,7 +919,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yukyf5/uncharted_4_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T05:58:12Z",
-      "score": 119,
+      "score": 120,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -1035,7 +1049,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yub8gn/kaihen_thanks_and_some_early_troubleshooting/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T21:38:52Z",
-      "score": 59,
+      "score": 60,
       "comments": 19,
       "topReplies": [],
       "depth": "full"
@@ -1137,7 +1151,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu7csc/god_of_war_iii_remastered_recompiled_for_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T18:44:23Z",
-      "score": 195,
+      "score": 196,
       "comments": 21,
       "topReplies": [],
       "depth": "full"
@@ -1174,12 +1188,12 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
-      "score": 28,
-      "comments": 26,
+      "score": 29,
+      "comments": 27,
       "topReplies": [
         {
           "score": 4,
@@ -23392,110 +23406,10 @@
       "comments": 6,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1y7ytw9",
-      "title": "Thank you Frizti and HookShot",
-      "authorHash": "1fd1f825f98127da",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7ytw9/thank_you_frizti_and_hookshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T22:48:44Z",
-      "score": 57,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7y0cr",
-      "title": "Mario Kart World everything unlocked save file",
-      "authorHash": "62dbaf8a41f6bb01",
-      "externalUrl": null,
-      "body": "Unlocked all Characters/Outfits (156), Cars, Stickers. This is the first 100% SAV file for MKW since I cracked it myself. Download the sav file Open lichii emulator, right-click on MKW game and Open Game Save Location (it will be a Play folder). Overwrite the account.sav file with the one provided. Just in case, backup your original file. This is for version 1.8.0",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7y0cr/mario_kart_world_everything_unlocked_save_file/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T22:10:49Z",
-      "score": 79,
-      "comments": 20,
-      "topReplies": [
-        {
-          "score": 4,
-          "body": "thanx mate"
-        },
-        {
-          "score": 1,
-          "body": "Nice!"
-        },
-        {
-          "score": 1,
-          "body": "Thank you!"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y7xxsg",
-      "title": "FAKEEEEE",
-      "authorHash": "96ef744965eacf8c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7xxsg/fakeeeee/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T22:07:37Z",
-      "score": 7,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7xqng",
-      "title": "Psychonauts switch port",
-      "authorHash": "e3518c4a6b3aa27f",
-      "sourceLinks": [
-        "https://github.com/Ligux01/Psychonauts-nx"
-      ],
-      "externalUrl": null,
-      "body": "I’ve been working on a psychonauts port for the switch lately, it finally works. try it out. https://github.com/Ligux01/Psychonauts-nx",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y7xqng/psychonauts_switch_port/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-28T21:58:49Z",
-      "score": 10,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y7xgfd",
-      "title": "I finished that masterpiece how can i play the original?",
-      "authorHash": "45dc50baa3ecb9ef",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7xgfd/i_finished_that_masterpiece_how_can_i_play_the/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T21:45:40Z",
-      "score": 87,
-      "comments": 91,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7x8rt",
-      "title": "hi. does anyone join the duskbloods pc discord ?",
-      "authorHash": "1d9ccc433a8f869f",
-      "externalUrl": null,
-      "body": "we can play online duskbloods in pc",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7x8rt/hi_does_anyone_join_the_duskbloods_pc_discord/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T21:35:55Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T21:35:09Z",
+    "at": "2026-12-28T23:05:19Z",
     "threads": 30,
     "observations": []
   }
