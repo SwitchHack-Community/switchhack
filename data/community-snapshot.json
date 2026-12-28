@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T15:35:06Z",
-  "collectedAt": "2026-12-28T15:35:06Z",
+  "updatedAt": "2026-12-28T16:05:04Z",
+  "collectedAt": "2026-12-28T16:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-28T15:35:08.082Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-28T16:05:07.018Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-28T15:35:08.082Z",
       "lastOlderAt": "2026-12-28T13:35:07.433Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 790
+      "posts": 792
     },
     {
       "name": "SwitchPirates2",
@@ -25,43 +25,71 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T15:35:14.312Z",
+      "checkedAt": "2026-12-28T16:05:07.857Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 521
+      "posts": 518
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-28T15:35:15.319Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2026-12-28T16:05:08.707Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-28T13:35:23.130Z",
+      "lastRecentAt": "2026-12-28T16:05:08.707Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
       "lastReconciledAt": "2026-12-28T07:07:02.048Z",
-      "posts": 125
+      "posts": 124
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T15:43:24Z",
-    "to": "2026-12-28T13:31:21Z",
-    "posts": 1436
+    "from": "2026-11-28T16:10:02Z",
+    "to": "2026-12-28T16:02:55Z",
+    "posts": 1434
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1436,
+    "posts": 1434,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yvp9sr",
+      "title": "Drunken Goddess Reflux running at 60 fps on a Switch 2 using a fork of Steamgrator-Switch from the home screen.",
+      "authorHash": "aebca2936b9738bd",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvp9sr/drunken_goddess_reflux_running_at_60_fps_on_a/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T16:02:55Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yvp24u",
+      "title": "Help",
+      "authorHash": "c48b4cbd5872a541",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvp24u/help/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T15:54:51Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvlq5f",
       "title": "Project Cars Switch 2",
@@ -71,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvlq5f/project_cars_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T13:31:21Z",
-      "score": 9,
+      "score": 10,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -416,7 +444,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv0knj/update_swiscord_120_private_calls_pictures_and/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T19:22:56Z",
-      "score": 27,
+      "score": 28,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -956,8 +984,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7uaq/steamgrator_a_homebrew_steam_client_for_switch_2/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T19:05:32Z",
-      "score": 19,
-      "comments": 1,
+      "score": 24,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -970,8 +998,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 153,
-      "comments": 30,
+      "score": 170,
+      "comments": 31,
       "topReplies": [],
       "depth": "body"
     },
@@ -1035,7 +1063,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -1136,7 +1164,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytz8h6/fablenx_fable_lost_chapters_port_for_nintendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T12:17:53Z",
-      "score": 47,
+      "score": 50,
       "comments": 6,
       "topReplies": [],
       "depth": "body"
@@ -1413,7 +1441,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytligl/release_nx_gage_native_nokia_ngage_emulator_for/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T22:34:43Z",
-      "score": 6,
+      "score": 7,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -1812,7 +1840,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
-      "score": 7,
+      "score": 8,
       "comments": 14,
       "topReplies": [],
       "depth": "body"
@@ -1882,7 +1910,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt4b2l/ff7recompnx_final_fantasy_vii_recompilation_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T06:03:12Z",
-      "score": 37,
+      "score": 38,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -2035,7 +2063,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysyoa1/release_forza_horizon_1_port_for_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T00:02:33Z",
-      "score": 88,
+      "score": 90,
       "comments": 9,
       "topReplies": [],
       "depth": "body"
@@ -2049,7 +2077,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysxf9j/stardew_valley_pc_on_nintendo_switch_with_smapi/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T22:54:24Z",
-      "score": 6,
+      "score": 7,
       "comments": 7,
       "topReplies": [],
       "depth": "body"
@@ -2133,7 +2161,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T17:21:25Z",
       "score": 127,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "body"
     },
@@ -2187,8 +2215,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysoknr/update_games_are_now_booting_in_the_jetson_nano/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T15:46:03Z",
-      "score": 111,
-      "comments": 10,
+      "score": 113,
+      "comments": 11,
       "topReplies": [],
       "depth": "body"
     },
@@ -9492,7 +9520,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
       "score": 12,
-      "comments": 61,
+      "comments": 62,
       "topReplies": [],
       "depth": "full"
     },
@@ -9534,10 +9562,10 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 156,
-      "comments": 246,
+      "comments": 249,
       "topReplies": [
         {
-          "score": 48,
+          "score": 49,
           "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
@@ -23779,66 +23807,10 @@
       "comments": 15,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7paas",
-      "title": "Golden Skulltula not rendered on longshot after spirit temple or being an adult in general",
-      "authorHash": "8fabae27709e78bd",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7paas/golden_skulltula_not_rendered_on_longshot_after/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T15:55:21Z",
-      "score": 0,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7p52u",
-      "title": "Fefw obelisk chamber black screen",
-      "authorHash": "198d783f586d7fff",
-      "externalUrl": null,
-      "body": "Not sure this is the place to ask but, I followed all the instructions with download and game romfs ect. When I click play a separate window opens up that's just a black screen, I can hear voice lines when I click some buttons but nothing else.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7p52u/fefw_obelisk_chamber_black_screen/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T15:48:56Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7p4pw",
-      "title": "thug2NX - Tony Hawk's Underground 2 port for Nintendo Switch",
-      "authorHash": "0b1f2ac0ce646772",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y7p4pw/thug2nx_tony_hawks_underground_2_port_for/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-28T15:48:33Z",
-      "score": 43,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y7p0kd",
-      "title": "Can’t wait to homebrew my switch 2 (trust me it’s a switch 2)",
-      "authorHash": "3e5b0943fe400ae0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7p0kd/cant_wait_to_homebrew_my_switch_2_trust_me_its_a/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T15:43:24Z",
-      "score": 5,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T15:35:22Z",
+    "at": "2026-12-28T16:05:13Z",
     "threads": 30,
     "observations": []
   }
