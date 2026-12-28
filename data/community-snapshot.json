@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T20:05:06Z",
-  "collectedAt": "2026-12-28T20:05:06Z",
+  "updatedAt": "2026-12-28T20:35:05Z",
+  "collectedAt": "2026-12-28T20:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-28T20:05:10.619Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-28T20:35:08.050Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-28T20:05:10.619Z",
       "lastOlderAt": "2026-12-28T20:05:10.619Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 788
+      "posts": 790
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T20:05:25.910Z",
+      "checkedAt": "2026-12-28T20:35:08.915Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 504
+      "posts": 503
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T20:05:27.619Z",
+      "checkedAt": "2026-12-28T20:35:09.880Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T18:05:10.304Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
@@ -50,18 +50,49 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T20:11:09Z",
-    "to": "2026-12-28T17:12:58Z",
-    "posts": 1415
+    "from": "2026-11-28T20:46:07Z",
+    "to": "2026-12-28T20:31:21Z",
+    "posts": 1416
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1415,
+    "posts": 1416,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yvw20r",
+      "title": "Nintendo switch 2 Japan version jailbreak?",
+      "authorHash": "775f3bb13c0a5495",
+      "externalUrl": null,
+      "body": "Im in Japan right now and I’m thinking about buying a Nintendo switch 2 so that I can jailbreak it with homebrew. My question is if the homebrew will be in English and the games I launch? Do I need a specific sd card? What firmware on the Nintendo do I need?Any guides and tips?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvw20r/nintendo_switch_2_japan_version_jailbreak/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T20:31:21Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yvvxvl",
+      "title": "Home Tiles - Home (menu) brews",
+      "authorHash": "5c4fa8afc454bec9",
+      "sourceLinks": [
+        "https://github.com/ItsNerisma/sw2-home-tiles"
+      ],
+      "externalUrl": "https://github.com/ItsNerisma/sw2-home-tiles",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvvxvl/home_tiles_home_menu_brews/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T20:26:35Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvr26g",
       "title": "Can't trigger hbmenu with BedROP + MCSwitchFS-kaiHEN",
@@ -1126,7 +1157,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -3525,7 +3556,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -9639,19 +9670,19 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 157,
-      "comments": 253,
+      "comments": 254,
       "topReplies": [
         {
           "score": 49,
           "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
-          "score": 11,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "score": 17,
+          "body": "we are all looking right now hope someone finds it"
         },
         {
           "score": 11,
-          "body": "someone got FEFW DLC 2 and Update 1.2.0? I also coulndt find DLC 1. I guess people thought its not significant enough to upload it."
+          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
         }
       ],
       "depth": "full"
@@ -23514,24 +23545,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7vbol",
-      "title": "Triforce vs. longshot",
-      "authorHash": "b8cee552ed8144ed",
-      "externalUrl": null,
-      "body": "Can someone explain which one is better? Specs: 5070 32gb ram AMD CPU, I forget which one",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7vbol/triforce_vs_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T20:11:09Z",
-      "score": 0,
-      "comments": 22,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T20:05:38Z",
+    "at": "2026-12-28T20:35:15Z",
     "threads": 30,
     "observations": []
   }
