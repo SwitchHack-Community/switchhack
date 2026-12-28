@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T18:05:01Z",
-  "collectedAt": "2026-12-28T18:05:01Z",
+  "updatedAt": "2026-12-28T18:35:05Z",
+  "collectedAt": "2026-12-28T18:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-28T18:05:03.499Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-28T18:35:08.770Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-28T18:05:03.499Z",
       "lastOlderAt": "2026-12-28T13:35:07.433Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 790
+      "posts": 789
     },
     {
       "name": "SwitchPirates2",
@@ -25,38 +25,38 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T18:05:09.132Z",
+      "checkedAt": "2026-12-28T18:35:09.372Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 508
+      "posts": 507
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-28T18:05:10.304Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-28T18:35:10.224Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T18:05:10.304Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
       "lastReconciledAt": "2026-12-28T07:07:02.048Z",
-      "posts": 124
+      "posts": 123
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T18:11:00Z",
+    "from": "2026-11-28T18:46:53Z",
     "to": "2026-12-28T17:12:58Z",
-    "posts": 1422
+    "posts": 1419
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1422,
+    "posts": 1419,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvr26g/cant_trigger_hbmenu_with_bedrop_mcswitchfskaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:12:58Z",
-      "score": 0,
-      "comments": 10,
+      "score": 1,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvr0s3/do_you_still_feel_like_you_need_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:11:24Z",
-      "score": 1,
-      "comments": 10,
+      "score": 0,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -99,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvqesl/release_kaidockperf_v1015oc_ingame_ultrahand/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:48:22Z",
-      "score": 20,
+      "score": 21,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -1005,7 +1005,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
-      "score": 9,
+      "score": 10,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -1126,7 +1126,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -23584,56 +23584,10 @@
       "comments": 33,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7swcy",
-      "title": "I ported bare metal th horizonOS by nintendo for a S20fe 5g",
-      "authorHash": "4e8734e579723164",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y7swcy/i_ported_bare_metal_th_horizonos_by_nintendo_for/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-28T18:28:26Z",
-      "score": 191,
-      "comments": 32,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y7smqy",
-      "title": "KaiVesper v0.3.1-beta + KaiVesper-Prep Update: Real Icons, Host Compatibility Traffic Light, In-App Mod/IPS Manager (.pchtxt support!), Quick Launch & OunceMTP Tools",
-      "authorHash": "eae5bd535bcd0885",
-      "sourceLinks": [
-        "https://github.com/Sank-kab/KaiVesper",
-        "https://github.com/Sank-kab/KaiVesper-Prep"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone! Back with a pretty big quality-of-life update for both KaiVesper (v0.3.1-beta) and KaiVesper-Prep. After the last release focused on fixing stuck logos and Host compatibility, this one is all about making the whole experience feel like a proper native launcher and cutting out as much SD-card juggling as possible. What's New in KaiVesper (v0.3.1-beta) Built-in JPEG Icon Decoder: Both your game profiles (icon.jpg) and your installed console titles in the Hosts tab now render their actual cover art instead of just placeholder tiles, alongside clean display titles and versions (vesper.info). Host Compatibility Traffic Light (NACP + SAC): In Hosts, every installed title gets a Green / Amber / Red indicator based on its real NACP specs (Auto Logo, Save quota, Cache, LDN, BCAT). In Games, each profile is checked against your currently selected Host so you immediately know if everything is green or if a Host is missing a capability / needs a Prep patch. Mod & IPS Patch Manager (>): Highlight any game and press Right (>) to see all patches in exefs_patches/ and toggle them ON / OFF on the fly (.ips32 ↔ .ips32.disabled). Automatic .pchtxt → .ips32 Compiler: Since most community",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7smqy/kaivesper_v031beta_kaivesperprep_update_real/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T18:17:11Z",
-      "score": 15,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7shj8",
-      "title": "Forest Temple paintings bugged on Rekarena port — can't solve the puzzle.help please",
-      "authorHash": "1a60ab46a1bc41a9",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7shj8/forest_temple_paintings_bugged_on_rekarena_port/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T18:11:00Z",
-      "score": 3,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T18:05:22Z",
+    "at": "2026-12-28T18:35:10Z",
     "threads": 30,
     "observations": []
   }
