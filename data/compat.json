@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:13:45Z",
+  "updatedAt": "2026-12-28T06:43:46Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -9,7 +9,7 @@
       "tier": 0,
       "status": 200,
       "rows": 66,
-      "verifiedAt": "2026-12-28T06:13:45Z"
+      "verifiedAt": "2026-12-28T06:43:46Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -19,7 +19,7 @@
       "tier": 0,
       "status": 200,
       "rows": 10,
-      "verifiedAt": "2026-12-28T06:13:45Z"
+      "verifiedAt": "2026-12-28T06:43:46Z"
     },
     {
       "id": "kanso",
@@ -27,7 +27,7 @@
       "url": "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md",
       "repo": "https://github.com/v0lumehi/kanso",
       "tier": 0,
-      "status": 200,
+      "status": 503,
       "rows": 29,
       "verifiedAt": "2026-12-28T06:13:45Z"
     }
@@ -813,7 +813,8 @@
       "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Pokémon Brilliant Diamond",
@@ -823,7 +824,8 @@
       "version": "0.2.33",
       "notes": "",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Super Mario Galaxy",
@@ -833,7 +835,8 @@
       "version": "0.2.33",
       "notes": "Vulkan title. Its videos use the Switch 2 hardware video decoder.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Octopath Traveler II",
@@ -843,7 +846,8 @@
       "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Super Smash Bros. Ultimate",
@@ -853,7 +857,8 @@
       "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Ori and the Will of the Wisps",
@@ -863,7 +868,8 @@
       "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Animal Crossing: New Horizons",
@@ -873,7 +879,8 @@
       "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Pokémon Scarlet",
@@ -883,7 +890,8 @@
       "version": "0.2.33",
       "notes": "30–60 fps (49 fps gameplay at 1080p).",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Castlevania: Belmont's Curse",
@@ -893,7 +901,8 @@
       "version": "0.2.33",
       "notes": "53–60 fps gameplay (Paris docks).",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Hades",
@@ -903,7 +912,8 @@
       "version": "0.2.33",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Octopath Traveler",
@@ -913,7 +923,8 @@
       "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Super Mario Galaxy 2",
@@ -923,7 +934,8 @@
       "version": "0.2.33",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Minecraft",
@@ -933,7 +945,8 @@
       "version": "0.2.33",
       "notes": "Vulkan title. 60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Pikmin 4",
@@ -943,7 +956,8 @@
       "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Balatro",
@@ -953,7 +967,8 @@
       "version": "0.2.33",
       "notes": "OpenGL/EGL title (via libouncevk-gl.so.1). 60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Pokémon Sword",
@@ -963,7 +978,8 @@
       "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Hollow Knight",
@@ -973,7 +989,8 @@
       "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Super Mario Party Jamboree",
@@ -983,7 +1000,8 @@
       "version": "0.2.33",
       "notes": "60 fps gameplay (43–44 fps during 1080p video playback).",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Final Fantasy Resonance",
@@ -993,7 +1011,8 @@
       "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Xenoblade Chronicles 3",
@@ -1003,7 +1022,8 @@
       "version": "0.2.33",
       "notes": "30 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Mario Kart 8 Deluxe",
@@ -1013,7 +1033,8 @@
       "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Mario Kart World",
@@ -1023,7 +1044,8 @@
       "version": "0.2.33",
       "notes": "",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition",
@@ -1033,7 +1055,8 @@
       "version": "0.2.33",
       "notes": "",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
@@ -1043,7 +1066,8 @@
       "version": "0.2.33",
       "notes": "",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Fire Emblem: Fortune's Weave",
@@ -1053,7 +1077,8 @@
       "version": "0.2.33",
       "notes": "",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Pokémon Pokopia",
@@ -1063,7 +1088,8 @@
       "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "The Legend of Zelda: Ocarina of Time",
@@ -1073,7 +1099,8 @@
       "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Kirby Air Riders",
@@ -1083,7 +1110,8 @@
       "version": "0.2.33",
       "notes": "60 fps.",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     },
     {
       "title": "Donkey Kong Bananza",
@@ -1093,7 +1121,8 @@
       "version": "0.2.33",
       "notes": "",
       "state": "yes",
-      "source": "kanso"
+      "source": "kanso",
+      "stale": true
     }
   ]
 }
