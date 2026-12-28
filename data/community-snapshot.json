@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T08:05:03Z",
-  "collectedAt": "2026-12-28T08:05:03Z",
+  "updatedAt": "2026-12-28T08:35:02Z",
+  "collectedAt": "2026-12-28T08:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T08:05:05.312Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-28T08:35:04.750Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-28T07:05:07.420Z",
       "lastOlderAt": "2026-12-28T07:05:07.420Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 799
+      "posts": 800
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T08:05:05.959Z",
+      "checkedAt": "2026-12-28T08:35:05.366Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 532
+      "posts": 530
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T08:05:07.052Z",
+      "checkedAt": "2026-12-28T08:35:06.204Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:07:02.048Z",
       "lastOlderAt": "2026-12-28T07:07:02.048Z",
@@ -50,18 +50,46 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T08:14:53Z",
-    "to": "2026-12-28T07:17:44Z",
-    "posts": 1457
+    "from": "2026-11-28T08:45:30Z",
+    "to": "2026-12-28T08:28:32Z",
+    "posts": 1456
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1457,
+    "posts": 1456,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yvghhs",
+      "title": "Run PC Games Directly on Switch 2 Jailbreak (WIP)",
+      "authorHash": "1aca95cea7913dce",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T08:28:32Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yvgh5i",
+      "title": "Should i update to latest firmware?",
+      "authorHash": "ffcf79c9dd49279a",
+      "externalUrl": null,
+      "body": "I recently noticed that my switch 2 is still on firmware 23.0.1 and i was thinking if i should update or jailbreak it. Since i have the perfect opportunity to do it with some BedROP exploit, i was actually thinking of doing it but im too nervous. So should i do it or not?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvgh5i/should_i_update_to_latest_firmware/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T08:27:59Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvfaug",
       "title": "Is there any AoE port yet?",
@@ -350,7 +378,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
-      "score": 6,
+      "score": 7,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -24083,52 +24111,10 @@
       "comments": 9,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7h59w",
-      "title": "OOT - native (FSR1) looks best?",
-      "authorHash": "df1f7dc04752e4b2",
-      "externalUrl": null,
-      "body": "Why is it that grass movement is really crisp on FSR1 and it is so soft and smooth and barely visible on FSR4? I like the natural FSR1 look best! and I tested even in 4K resolution, so it is not a problem of \"res is too low\". What do you recommend? native upscaler of the game (FSR1) or DLSS4/FSR4 (softer look)?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7h59w/oot_native_fsr1_looks_best/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T08:28:15Z",
-      "score": 0,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7h4f9",
-      "title": "[Guide] Non-Root Android Hotspot Setup for Switch 2 (`ns2jb`) — Offline ConnTest Proxy (No PC Required)",
-      "authorHash": "f78125d65fb8358c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7h4f9/guide_nonroot_android_hotspot_setup_for_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T08:26:38Z",
-      "score": 28,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7gy0o",
-      "title": "I need answers to some things.",
-      "authorHash": "4b84ff07bc5f2faf",
-      "externalUrl": null,
-      "body": "I went to https://hookshot.notrexed.dev/ today and it was down. This was NotRexed new private website and already it won't load. Has this new one already been shutdown? I also heard a rumor he was trying to recomp GTA 6, is this true? If so, he needs to stay away from that ticking time bomb, too risky and just focus on Hookshot. Does anyone know what's going on? And if he changed sites again?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7gy0o/i_need_answers_to_some_things/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T08:14:53Z",
-      "score": 0,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T08:05:07Z",
+    "at": "2026-12-28T08:35:06Z",
     "threads": 30,
     "observations": []
   }
