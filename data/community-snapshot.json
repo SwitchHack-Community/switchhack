@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T11:35:04Z",
-  "collectedAt": "2026-12-28T11:35:04Z",
+  "updatedAt": "2026-12-28T12:05:04Z",
+  "collectedAt": "2026-12-28T12:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-28T11:35:06.855Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-28T12:05:06.796Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T11:35:06.855Z",
       "lastOlderAt": "2026-12-28T07:05:07.420Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 797
+      "posts": 795
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T11:35:12.143Z",
+      "checkedAt": "2026-12-28T12:05:07.402Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
@@ -37,10 +37,10 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-28T11:35:12.986Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-28T12:05:08.515Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T11:35:12.986Z",
       "lastOlderAt": "2026-12-28T07:07:02.048Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T11:42:08Z",
+    "from": "2026-11-28T12:18:45Z",
     "to": "2026-12-28T10:10:34Z",
-    "posts": 1451
+    "posts": 1449
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1451,
+    "posts": 1449,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -88,7 +88,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvi2gs/local_zelda_notes_server_for_the_legend_of_zelda/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T10:08:27Z",
-      "score": 19,
+      "score": 21,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -102,8 +102,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvh8b0/should_i_update_my_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T09:15:24Z",
-      "score": 3,
-      "comments": 4,
+      "score": 1,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -423,7 +423,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
-      "score": 9,
+      "score": 10,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -984,7 +984,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -9483,19 +9483,19 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 156,
-      "comments": 244,
+      "comments": 246,
       "topReplies": [
         {
           "score": 48,
           "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
-          "score": 11,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "score": 17,
+          "body": "we are all looking right now hope someone finds it"
         },
         {
           "score": 11,
-          "body": "someone got FEFW DLC 2 and Update 1.2.0? I also coulndt find DLC 1. I guess people thought its not significant enough to upload it."
+          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
         }
       ],
       "depth": "full"
@@ -24016,38 +24016,10 @@
       "comments": 7,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7kdju",
-      "title": "Check your local libraries :)",
-      "authorHash": "8aad949973cb2f92",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7kdju/check_your_local_libraries/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T11:54:21Z",
-      "score": 231,
-      "comments": 21,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7k6c7",
-      "title": "Anyone got OunceMPT working on MacOs?",
-      "authorHash": "618a7e4eab26c57d",
-      "externalUrl": null,
-      "body": "As the title guys, can’t seem to get this to work. I just want the simplest way to transfer files to my SD card without removing it or any internet connection whatsoever. I did disable SIP on the kernel on my Mac in order to jailbreak with Mac2jb which I haven’t re-enabled yet incase I need to run the exploit again, so I could be this too. Any advice would be great, cheer!! 👾👾",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7k6c7/anyone_got_ouncempt_working_on_macos/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T11:42:08Z",
-      "score": 3,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T11:35:23Z",
+    "at": "2026-12-28T12:05:11Z",
     "threads": 30,
     "observations": []
   }
