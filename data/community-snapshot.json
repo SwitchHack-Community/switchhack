@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T03:35:02Z",
-  "collectedAt": "2026-12-28T03:35:02Z",
+  "updatedAt": "2026-12-28T04:05:02Z",
+  "collectedAt": "2026-12-28T04:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-28T03:35:04.276Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2026-12-28T04:05:04.223Z",
       "newPosts": 1,
-      "lastRecentAt": "2026-12-28T01:35:08.280Z",
+      "lastRecentAt": "2026-12-28T04:05:04.223Z",
       "lastOlderAt": "2026-12-28T01:35:08.280Z",
       "lastReconciledAt": "2026-12-27T07:05:03.285Z",
-      "posts": 799
+      "posts": 800
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T03:35:04.889Z",
+      "checkedAt": "2026-12-28T04:05:09.574Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-27T07:06:16.521Z",
       "lastOlderAt": "2026-12-27T07:06:16.521Z",
@@ -37,12 +37,12 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-28T03:35:05.734Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2026-12-28T04:05:10.408Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-28T01:35:26.119Z",
+      "lastRecentAt": "2026-12-28T04:05:10.408Z",
       "lastOlderAt": "2026-12-27T23:05:08.004Z",
       "lastReconciledAt": "2026-12-27T07:07:02.868Z",
       "posts": 126
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-28T05:35:27Z",
-    "to": "2026-12-28T03:12:39Z",
-    "posts": 1458
+    "to": "2026-12-28T04:04:33Z",
+    "posts": 1459
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1458,
+    "posts": 1459,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yvbt41",
+      "title": "How can I jailbreak my region locked console?",
+      "authorHash": "e5d1859f6d6a5b60",
+      "externalUrl": null,
+      "body": "Got a switch 2 recently off Whatnot but didn’t realize it was region locked to Japan. Can anyone on this sub tell me how I can jailbreak the language settings to put it in English?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvbt41/how_can_i_jailbreak_my_region_locked_console/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T04:04:33Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvat5w",
       "title": "Necesito su ayuda",
@@ -72,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T03:12:39Z",
       "score": 0,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,10 +100,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T01:48:45Z",
       "score": 3,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "Did you disconnect at the start of November?. Game works for me, i use a raspberry pi to fake the internet."
         },
         {
@@ -112,7 +126,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5wgr/switch2homebrew_v3_big_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:18:36Z",
-      "score": 44,
+      "score": 46,
       "comments": 27,
       "topReplies": [],
       "depth": "full"
@@ -140,8 +154,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5mc8/rock_band_3_deluxe_recompiled_for_the_nintendo/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:05:40Z",
-      "score": 14,
-      "comments": 1,
+      "score": 22,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -199,8 +213,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv4hg5/about_sd_card/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:13:52Z",
-      "score": 3,
-      "comments": 2,
+      "score": 4,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -213,8 +227,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv49ga/android_running_natively_on_s2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:03:50Z",
-      "score": 84,
-      "comments": 18,
+      "score": 104,
+      "comments": 22,
       "topReplies": [],
       "depth": "full"
     },
@@ -305,8 +319,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yuym33/definitive_best_homebrew_apps_right_now/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T18:01:42Z",
-      "score": 5,
-      "comments": 9,
+      "score": 6,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -618,7 +632,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yukyf5/uncharted_4_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T05:58:12Z",
-      "score": 97,
+      "score": 100,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -649,7 +663,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yukdvy/project_cars_switch_2_progress_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T05:24:50Z",
-      "score": 25,
+      "score": 26,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -744,7 +758,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yub8gn/kaihen_thanks_and_some_early_troubleshooting/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T21:38:52Z",
-      "score": 56,
+      "score": 58,
       "comments": 18,
       "topReplies": [],
       "depth": "full"
@@ -762,7 +776,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
-      "score": 5,
+      "score": 6,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -804,8 +818,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7uaq/steamgrator_a_homebrew_steam_client_for_switch_2/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T19:05:32Z",
-      "score": 5,
-      "comments": 0,
+      "score": 10,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -818,8 +832,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 66,
-      "comments": 6,
+      "score": 97,
+      "comments": 14,
       "topReplies": [],
       "depth": "body"
     },
@@ -832,7 +846,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu7kp2/god_of_war_collection_i_ii_recompiled_for_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T18:54:10Z",
-      "score": 63,
+      "score": 64,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -846,7 +860,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu7csc/god_of_war_iii_remastered_recompiled_for_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T18:44:23Z",
-      "score": 175,
+      "score": 182,
       "comments": 15,
       "topReplies": [],
       "depth": "full"
@@ -861,7 +875,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T18:20:06Z",
       "score": 0,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [
         {
           "score": 5,
@@ -883,7 +897,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -970,7 +984,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu2dlf/nx2stremio_native_stremio_port_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T15:04:04Z",
-      "score": 62,
+      "score": 63,
       "comments": 8,
       "topReplies": [],
       "depth": "full"
@@ -984,7 +998,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytz8h6/fablenx_fable_lost_chapters_port_for_nintendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T12:17:53Z",
-      "score": 19,
+      "score": 28,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -1067,8 +1081,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T04:34:28Z",
-      "score": 423,
-      "comments": 159,
+      "score": 424,
+      "comments": 160,
       "topReplies": [],
       "depth": "full"
     },
@@ -1161,8 +1175,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytp1gv/aliens_vs_predator_gold_edition_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T01:43:49Z",
-      "score": 2,
-      "comments": 0,
+      "score": 6,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -1230,7 +1244,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytlpsp/silver_blaze_are_coming_to_riders_rebuilt_new/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T22:45:42Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1883,8 +1897,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysyoa1/release_forza_horizon_1_port_for_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T00:02:33Z",
-      "score": 81,
-      "comments": 5,
+      "score": 82,
+      "comments": 6,
       "topReplies": [],
       "depth": "body"
     },
@@ -1897,7 +1911,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysxf9j/stardew_valley_pc_on_nintendo_switch_with_smapi/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T22:54:24Z",
-      "score": 1,
+      "score": 3,
       "comments": 7,
       "topReplies": [],
       "depth": "body"
@@ -1938,7 +1952,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yssmoo/ultimate_spiderman_native_switch_port_60fps_skins/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T18:51:17Z",
-      "score": 59,
+      "score": 60,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1980,7 +1994,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysqnx0/8player_split_screen_for_mario_kart_8_deluxe_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T17:21:25Z",
-      "score": 123,
+      "score": 124,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -2035,7 +2049,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysoknr/update_games_are_now_booting_in_the_jetson_nano/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T15:46:03Z",
-      "score": 109,
+      "score": 111,
       "comments": 10,
       "topReplies": [],
       "depth": "body"
@@ -24142,7 +24156,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T03:35:08Z",
+    "at": "2026-12-28T04:05:17Z",
     "threads": 30,
     "observations": []
   }
