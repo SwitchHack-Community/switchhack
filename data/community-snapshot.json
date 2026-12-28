@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T18:13:42Z",
-  "collectedAt": "2026-12-28T18:05:01Z",
+  "updatedAt": "2026-12-28T18:43:38Z",
+  "collectedAt": "2026-12-28T18:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 790
+      "posts": 789
     },
     {
       "name": "SwitchPirates2",
@@ -24,18 +24,18 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 124
+      "posts": 123
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-28T18:17:11Z",
+    "from": "2026-11-28T18:46:53Z",
     "to": "2026-12-28T17:12:58Z",
-    "posts": 1421
+    "posts": 1419
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1421,
+    "posts": 1419,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -50,8 +50,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvr26g/cant_trigger_hbmenu_with_bedrop_mcswitchfskaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:12:58Z",
-      "score": 0,
-      "comments": 10,
+      "score": 1,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvr0s3/do_you_still_feel_like_you_need_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:11:24Z",
-      "score": 1,
-      "comments": 10,
+      "score": 0,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -78,7 +78,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvqesl/release_kaidockperf_v1015oc_ingame_ultrahand/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:48:22Z",
-      "score": 20,
+      "score": 21,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -984,7 +984,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
-      "score": 9,
+      "score": 10,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -23561,38 +23561,6 @@
       "createdAt": "2026-11-28T18:46:53Z",
       "score": 0,
       "comments": 33,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7swcy",
-      "title": "I ported bare metal th horizonOS by nintendo for a S20fe 5g",
-      "authorHash": "4e8734e579723164",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y7swcy/i_ported_bare_metal_th_horizonos_by_nintendo_for/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-28T18:28:26Z",
-      "score": 191,
-      "comments": 32,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y7smqy",
-      "title": "KaiVesper v0.3.1-beta + KaiVesper-Prep Update: Real Icons, Host Compatibility Traffic Light, In-App Mod/IPS Manager (.pchtxt support!), Quick Launch & OunceMTP Tools",
-      "authorHash": "eae5bd535bcd0885",
-      "sourceLinks": [
-        "https://github.com/Sank-kab/KaiVesper",
-        "https://github.com/Sank-kab/KaiVesper-Prep"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone! Back with a pretty big quality-of-life update for both KaiVesper (v0.3.1-beta) and KaiVesper-Prep. After the last release focused on fixing stuck logos and Host compatibility, this one is all about making the whole experience feel like a proper native launcher and cutting out as much SD-card juggling as possible. What's New in KaiVesper (v0.3.1-beta) Built-in JPEG Icon Decoder: Both your game profiles (icon.jpg) and your installed console titles in the Hosts tab now render their actual cover art instead of just placeholder tiles, alongside clean display titles and versions (vesper.info). Host Compatibility Traffic Light (NACP + SAC): In Hosts, every installed title gets a Green / Amber / Red indicator based on its real NACP specs (Auto Logo, Save quota, Cache, LDN, BCAT). In Games, each profile is checked against your currently selected Host so you immediately know if everything is green or if a Host is missing a capability / needs a Prep patch. Mod & IPS Patch Manager (>): Highlight any game and press Right (>) to see all patches in exefs_patches/ and toggle them ON / OFF on the fly (.ips32 ↔ .ips32.disabled). Automatic .pchtxt → .ips32 Compiler: Since most community",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7smqy/kaivesper_v031beta_kaivesperprep_update_real/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T18:17:11Z",
-      "score": 15,
-      "comments": 15,
       "topReplies": [],
       "depth": "full"
     }
