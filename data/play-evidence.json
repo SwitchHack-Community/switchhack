@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-28T02:13:53Z",
+    "verifiedAt": "2026-12-28T02:43:47Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -69,7 +69,8 @@
     ],
     "racing": true,
     "offline": true,
-    "amd": true
+    "amd": true,
+    "failed": true
   },
   "samples": {
     "the-legend-of-zelda-ocarina-of-time": {
@@ -1877,7 +1878,7 @@
       ]
     },
     "xenoblade-chronicles-2": {
-      "verifiedAt": "2026-12-27T14:14:09Z",
+      "verifiedAt": "2026-12-28T02:44:07Z",
       "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288|2026-12-21T21:18:49.696Z|17|Playable|Runs",
       "rows": [
         {
@@ -2506,10 +2507,13 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-28T02:05:01Z",
-    "forum": "2026-12-28T02:13:33Z",
-    "forumViaCollector": false,
+    "reddit": "2026-12-28T02:35:01Z",
+    "forum": "2026-12-28T02:35:07.000Z",
+    "forumViaCollector": true,
     "discord": false,
-    "degraded": []
+    "degraded": [
+      "gbatempRss",
+      "compat"
+    ]
   }
 }

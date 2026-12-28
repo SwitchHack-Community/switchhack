@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-28T02:13:33.098Z",
-  "attemptedAt": "2026-12-28T02:14:14Z",
+  "startedAt": "2026-12-28T02:43:20.801Z",
+  "attemptedAt": "2026-12-28T02:44:20Z",
   "failedProjects": [],
   "coverage": {
     "community": "completed",
-    "gbatempRss": "completed",
+    "gbatempRss": "degraded",
     "projects": "completed",
     "firmware": "completed",
     "games": "completed",
     "physical": "completed",
     "emulation": "completed",
-    "compat": "completed",
+    "compat": "degraded",
     "pcEvidence": "completed",
     "gbatemp": "local-only",
     "discords": "completed",
@@ -20,14 +20,14 @@
     "icons": "completed",
     "pulse": "completed",
     "pcLane": "completed",
-    "play": "completed",
+    "play": "degraded",
     "art": "local-only",
-    "sources": "completed",
+    "sources": "degraded",
     "downloads": "completed",
     "changes": "completed",
-    "scores": "completed"
+    "scores": "degraded"
   },
-  "communityAt": "2026-12-28T02:05:01Z",
+  "communityAt": "2026-12-28T02:35:01Z",
   "forumAt": "2026-12-28T02:13:33Z",
-  "degraded": false
+  "degraded": true
 }
