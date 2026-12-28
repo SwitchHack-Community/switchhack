@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-28T23:05:06Z",
-  "collectedAt": "2026-12-28T23:05:06Z",
+  "updatedAt": "2026-12-28T23:35:05Z",
+  "collectedAt": "2026-12-28T23:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-28T23:05:08.479Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-28T23:35:08.598Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-28T23:05:08.479Z",
       "lastOlderAt": "2026-12-28T20:05:10.619Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 787
+      "posts": 788
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T23:05:13.927Z",
+      "checkedAt": "2026-12-28T23:35:09.196Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 498
+      "posts": 497
     },
     {
       "name": "SwitchHacks",
@@ -40,28 +40,42 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T23:05:14.758Z",
+      "checkedAt": "2026-12-28T23:35:10.068Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T18:05:10.304Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
       "lastReconciledAt": "2026-12-28T07:07:02.048Z",
-      "posts": 122
+      "posts": 121
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T23:20:18Z",
-    "to": "2026-12-28T21:53:30Z",
-    "posts": 1407
+    "from": "2026-11-28T23:47:11Z",
+    "to": "2026-12-28T23:26:14Z",
+    "posts": 1406
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1407,
+    "posts": 1406,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yw0691",
+      "title": "Save transfers from sw1 banned to new sw2",
+      "authorHash": "172308a98e81cb09",
+      "externalUrl": null,
+      "body": "Hello there folk. So my nephew has been havinh a great time with his switch 1 and the mig switch cart, unfortunately he got the switch 1 banned. So he got a brand new switch 2 for christmas and asked me if i know, if it is safe to transfer save games and stuff from the banned sw1 to the new sw2? I actually dont know as ive bee away from the piracy scene. Can any of you good folks clarify?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yw0691/save_transfers_from_sw1_banned_to_new_sw2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T23:26:14Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvy1iq",
       "title": "Has the exploits brick protection improved/is there a GitHub issue to track that?",
@@ -72,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T21:53:30Z",
       "score": 4,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -88,8 +102,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvwl3y/nx2upload_manage_your_switch_2_from_your_computer/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:53:04Z",
-      "score": 44,
-      "comments": 14,
+      "score": 48,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -1188,7 +1202,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -23378,38 +23392,10 @@
       "comments": 8,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7zriy",
-      "title": "Settings to improve FPS on Longshot?",
-      "authorHash": "d5fdccdc9e4ef2ae",
-      "externalUrl": null,
-      "body": "I'm getting a lot of lag spikes and just general FPS drops throughout and was wondering what would be the best settings for my PC's specs? I've included it below: AMD Ryzen 9 5900HS Radeon GraphicsRTX 3070",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7zriy/settings_to_improve_fps_on_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T23:32:38Z",
-      "score": 6,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7zi7k",
-      "title": "[Release] I PORTED GODOT 4.6.3 TO NINTENDO SWITCH",
-      "authorHash": "938aeefe110e739c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y7zi7k/release_i_ported_godot_463_to_nintendo_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-28T23:20:18Z",
-      "score": 45,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "body"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T23:05:19Z",
+    "at": "2026-12-28T23:35:10Z",
     "threads": 30,
     "observations": []
   }
