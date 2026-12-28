@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-27T05:44:06Z",
+  "updatedAt": "2026-12-28T04:14:00Z",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "type": "project",
+      "title": "Eglantine daily-20261228",
+      "diff": "Latest release daily-20261227 → daily-20261228.",
+      "touches": [
+        {
+          "label": "Eglantine",
+          "href": "/projects/eglantine/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eglantine-releases",
+          "tier": 0,
+          "name": "Eglantine releases",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+          "kind": "release",
+          "observedOn": "2026-12-28"
+        }
+      ],
+      "eventId": "eglantine:12"
+    },
     {
       "date": "2026-12-27",
       "type": "project",
@@ -2470,9 +2493,9 @@
       "upstream": false
     },
     "eglantine": {
-      "version": "daily-20261227",
-      "publishedOn": "2026-12-27",
-      "seq": 11,
+      "version": "daily-20261228",
+      "publishedOn": "2026-12-28",
+      "seq": 12,
       "upstream": false
     },
     "lichii": {
