@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:35:02Z",
-  "collectedAt": "2026-12-28T16:35:02Z",
+  "updatedAt": "2026-12-28T17:05:01Z",
+  "collectedAt": "2026-12-28T17:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T16:35:04.251Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-28T17:05:04.513Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-28T15:35:08.082Z",
       "lastOlderAt": "2026-12-28T13:35:07.433Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 791
+      "posts": 792
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T16:35:04.880Z",
+      "checkedAt": "2026-12-28T17:05:05.133Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 516
+      "posts": 515
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T16:35:05.762Z",
+      "checkedAt": "2026-12-28T17:05:06.487Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T16:05:08.707Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
@@ -50,8 +50,8 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T16:35:30Z",
-    "to": "2026-12-28T16:02:55Z",
+    "from": "2026-11-28T17:05:08Z",
+    "to": "2026-12-28T16:48:22Z",
     "posts": 1431
   },
   "windowDays": 30,
@@ -63,6 +63,37 @@
   },
   "posts": [
     {
+      "id": "1yvqesl",
+      "title": "[Release] kaiDockPerf v1.0.15-oc — In-Game Ultrahand Overlay (dockperf.ovl), Switch 1 Title Support (0100...), Unplugged Handheld Boost & Stability Overhaul for Switch 2 (kaiHEN)",
+      "authorHash": "f78125d65fb8358c",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvqesl/release_kaidockperf_v1015oc_ingame_ultrahand/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T16:48:22Z",
+      "score": 8,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yvq781",
+      "title": "plugin that automatically changes the language on the switch",
+      "authorHash": "5dabb959299168c3",
+      "sourceLinks": [
+        "https://github.com/Jecced/kaihen-auto-lang"
+      ],
+      "externalUrl": null,
+      "body": "mostly useful for those with japanese switches https://github.com/Jecced/kaihen-auto-lang simply setup the plugin and put your preferred language prefix and it automatically sets the language on kaihen load",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvq781/plugin_that_automatically_changes_the_language_on/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T16:39:51Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yvp9sr",
       "title": "Drunken Goddess Reflux running at 60 fps on a Switch 2 using a fork of Steamgrator-Switch from the home screen.",
       "authorHash": "aebca2936b9738bd",
@@ -71,8 +102,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvp9sr/drunken_goddess_reflux_running_at_60_fps_on_a/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:02:55Z",
-      "score": 14,
-      "comments": 12,
+      "score": 23,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -502,7 +533,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
-      "score": 9,
+      "score": 11,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -23737,38 +23768,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7qil7",
-      "title": "Release: NUP-Loader",
-      "authorHash": "ebf0acd6c864ba63",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7qil7/release_nuploader/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T16:47:29Z",
-      "score": 49,
-      "comments": 18,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7q8hn",
-      "title": "Ziperto, NXbrew, or Romslab?",
-      "authorHash": "69231a490209dc37",
-      "externalUrl": null,
-      "body": "Which is safest? Ziperto is not on FMHY's list but feels the most legit, though that's just off vibes",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7q8hn/ziperto_nxbrew_or_romslab/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T16:35:30Z",
-      "score": 15,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T16:35:08Z",
+    "at": "2026-12-28T17:05:06Z",
     "threads": 30,
     "observations": []
   }
