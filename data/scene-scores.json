@@ -131,6 +131,19 @@
       ]
     },
     {
+      "id": "fallout 4 anniversary edition",
+      "slug": null,
+      "name": "Fallout 4: Anniversary Edition",
+      "attempts": [],
+      "pc": "unknown",
+      "console": "yes",
+      "conflict": false,
+      "pcSource": null,
+      "consoleSources": [
+        "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md"
+      ]
+    },
+    {
       "id": "fast fusion",
       "slug": null,
       "name": "Fast Fusion",
@@ -948,14 +961,14 @@
   ],
   "attention": {
     "titles": 46,
-    "reports": 1016,
+    "reports": 1018,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
-      "count": 573,
+      "count": 574,
       "covered": true
     },
     "coveredTitles": 6,
-    "coveredReports": 733
+    "coveredReports": 734
   },
   "bars": [
     {
@@ -1047,7 +1060,7 @@
     {
       "id": "console",
       "title": "On the console",
-      "points": 45,
+      "points": 45.01108647450111,
       "parts": [
         {
           "id": "firmware",
@@ -1105,13 +1118,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.95,
-              "demonstrated": 38,
-              "attempted": 40,
+              "credit": 0.9512195121951219,
+              "demonstrated": 39,
+              "attempted": 41,
               "eligible": true
             }
           ],
-          "points": 17.727272727272727,
+          "points": 17.73835920177384,
           "weight": 18.181818181818183
         },
         {
@@ -1156,6 +1169,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-28T13:14:01Z",
+      "version": 2,
+      "scores": {
+        "pc": 39.75,
+        "console": 45.01108647450111
+      },
+      "moves": [
+        {
+          "bar": "console",
+          "part": "games",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": 0.011086474501108659
+        }
+      ]
+    },
     {
       "at": "2026-12-26T22:44:14Z",
       "version": 2,
@@ -1408,8 +1439,5 @@
       },
       "moves": []
     }
-  ],
-  "held": [
-    "emulation"
   ]
 }

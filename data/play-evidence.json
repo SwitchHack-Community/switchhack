@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-28T12:44:12Z",
+    "verifiedAt": "2026-12-28T13:13:38Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2026-12-28T12:14:03Z",
+    "verifiedAt": "2026-12-28T13:13:52Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -69,14 +69,20 @@
     ],
     "racing": true,
     "offline": true,
-    "amd": true,
-    "failed": true
+    "amd": true
   },
   "samples": {
     "the-legend-of-zelda-ocarina-of-time": {
-      "verifiedAt": "2026-12-28T11:13:56Z",
-      "stamp": "https://lichii.zortos.me/games/the-legend-of-zelda-ocarina-of-time-5532594|2026-12-25T21:32:59.349Z|573|Playable|Playable",
+      "verifiedAt": "2026-12-28T13:13:52Z",
+      "stamp": "https://lichii.zortos.me/games/the-legend-of-zelda-ocarina-of-time-5532594|2026-12-28T13:12:05.249Z|574|Playable|Playable",
       "rows": [
+        {
+          "id": "26f03988-6374-4bd3-b363-4be07d6062b9",
+          "status": "Playable",
+          "build": "817",
+          "date": "2026-12-28",
+          "caution": null
+        },
         {
           "id": "1e48a8d9-d690-4b9e-a731-c1081b952365",
           "status": "Playable",
@@ -277,13 +283,6 @@
           "id": "2c0c9710-6cfa-481a-8491-660ed459ae9f",
           "status": "Playable",
           "build": "366",
-          "date": "2026-11-23",
-          "caution": null
-        },
-        {
-          "id": "a11a9803-82d6-401d-9bd0-92582eac3739",
-          "status": "Loads",
-          "build": "4",
           "date": "2026-11-23",
           "caution": null
         }
@@ -2514,8 +2513,8 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-28T12:35:03Z",
-    "forum": "2026-12-28T12:35:08.000Z",
+    "reddit": "2026-12-28T13:05:04Z",
+    "forum": "2026-12-28T13:05:08.000Z",
     "forumViaCollector": true,
     "discord": false,
     "degraded": [
