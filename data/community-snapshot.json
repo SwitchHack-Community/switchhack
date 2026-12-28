@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T01:43:34Z",
-  "collectedAt": "2026-12-28T01:35:05Z",
+  "updatedAt": "2026-12-28T02:13:33Z",
+  "collectedAt": "2026-12-28T02:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-28T02:08:53Z",
-    "to": "2026-12-27T23:18:36Z",
+    "from": "2026-11-28T02:49:38Z",
+    "to": "2026-12-28T01:48:45Z",
     "posts": 1458
   },
   "windowDays": 30,
@@ -42,6 +42,33 @@
   },
   "posts": [
     {
+      "id": "1yv953p",
+      "title": "Console completely offline, Mario Kart world update notifications?",
+      "authorHash": "2d91e649bf4b6f55",
+      "externalUrl": null,
+      "body": "So i've done everything i believe i needed to.... i took my console offline, deleted all the aved internet settings, 90dns, blocked nintendo services on my home wifi, and its on airplane mode. I went and barrowed mario kart world from my library cause i had friends over and i've done this before barrow games form my local library to play, just not since i've completely taken my console offline. How did my switch get this prompt to update mario kart? Am i going to get supernagged? Yes i can play without updating.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yv953p/console_completely_offline_mario_kart_world/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T01:48:45Z",
+      "score": 2,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Did you disconnect at the start of November?. Game works for me, i use a raspberry pi to fake the internet."
+        },
+        {
+          "score": 1,
+          "body": "I have the same thing but I ignore it and hit start software. I believe the supernag says you need to actually update to start the software."
+        },
+        {
+          "score": 1,
+          "body": "Is it possible you had the game update on the SD card and removed the SD card? The console would have had the recent update but no longer does. So, it knows there is an update but you can still play without it."
+        }
+      ],
+      "depth": "full"
+    },
+    {
       "id": "1yv5wgr",
       "title": "Switch2Homebrew V3 - Big Update 🎄✨",
       "authorHash": "2ff7d31b6c3d8e06",
@@ -50,8 +77,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5wgr/switch2homebrew_v3_big_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:18:36Z",
-      "score": 30,
-      "comments": 11,
+      "score": 32,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -9278,7 +9305,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
       "score": 12,
-      "comments": 59,
+      "comments": 60,
       "topReplies": [],
       "depth": "full"
     },
@@ -9319,20 +9346,20 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 155,
-      "comments": 243,
+      "score": 156,
+      "comments": 244,
       "topReplies": [
         {
           "score": 48,
           "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
-          "score": 17,
-          "body": "we are all looking right now hope someone finds it"
+          "score": 11,
+          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
         },
         {
           "score": 11,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "body": "someone got FEFW DLC 2 and Update 1.2.0? I also coulndt find DLC 1. I guess people thought its not significant enough to upload it."
         }
       ],
       "depth": "full"
@@ -24089,20 +24116,6 @@
       "createdAt": "2026-11-28T02:49:38Z",
       "score": 19,
       "comments": 32,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7afc8",
-      "title": "Please be careful with nx2-relink, nx2-flow and all the forks that are coming out.",
-      "authorHash": "2ff7d31b6c3d8e06",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7afc8/please_be_careful_with_nx2relink_nx2flow_and_all/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T02:08:53Z",
-      "score": 118,
-      "comments": 56,
       "topReplies": [],
       "depth": "full"
     }
