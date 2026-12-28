@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T17:05:01Z",
-  "collectedAt": "2026-12-28T17:05:01Z",
+  "updatedAt": "2026-12-28T17:35:01Z",
+  "collectedAt": "2026-12-28T17:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T17:05:04.513Z",
+      "checkedAt": "2026-12-28T17:35:03.354Z",
       "newPosts": 2,
       "lastRecentAt": "2026-12-28T15:35:08.082Z",
       "lastOlderAt": "2026-12-28T13:35:07.433Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 792
+      "posts": 791
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T17:05:05.133Z",
+      "checkedAt": "2026-12-28T17:35:03.996Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 515
+      "posts": 510
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-28T17:05:06.487Z",
+      "checkedAt": "2026-12-28T17:35:05.376Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T16:05:08.707Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
@@ -50,18 +50,46 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-28T17:05:08Z",
-    "to": "2026-12-28T16:48:22Z",
-    "posts": 1431
+    "from": "2026-11-28T17:39:53Z",
+    "to": "2026-12-28T17:12:58Z",
+    "posts": 1425
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1431,
+    "posts": 1425,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yvr26g",
+      "title": "Can't trigger hbmenu with BedROP + MCSwitchFS-kaiHEN",
+      "authorHash": "543467dcd5ff66ad",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvr26g/cant_trigger_hbmenu_with_bedrop_mcswitchfskaihen/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T17:12:58Z",
+      "score": 0,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yvr0s3",
+      "title": "Do you still feel like you need a kernel exploit, or is the current scene already enough for you?",
+      "authorHash": "c2ba306764bb3780",
+      "externalUrl": null,
+      "body": "Looking at how much the Switch 2 scene has been doing lately, I’ve started wondering how much I personally still need a kernel exploit. There’s so much happening with community ports and emulation, including projects involving games from PC, PS4, Xbox 360, PS2, and other platforms. We also have things like Kanso running Switch 1 games without a donor. Taken together, it already feels like there’s a lot to play around with. I understand that a kernel exploit could open up much more, especially for developers, and potentially allow better recovery options. I’m not questioning its value. I’m more curious about how much it matters to people just looking to enjoy their consoles. Personally, for some weekend gaming on the couch or in handheld mode, I don’t really feel like I’m missing anything right now. Are you still waiting for a kernel exploit before diving in, or are you already enjoying the ports and emulators available today? If you’re waiting, what specifically do you want to do that you can’t do yet?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvr0s3/do_you_still_feel_like_you_need_a_kernel_exploit/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T17:11:24Z",
+      "score": 3,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yvqesl",
       "title": "[Release] kaiDockPerf v1.0.15-oc — In-Game Ultrahand Overlay (dockperf.ovl), Switch 1 Title Support (0100...), Unplugged Handheld Boost & Stability Overhaul for Switch 2 (kaiHEN)",
@@ -71,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvqesl/release_kaidockperf_v1015oc_ingame_ultrahand/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:48:22Z",
-      "score": 8,
-      "comments": 2,
+      "score": 17,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -475,7 +503,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv0knj/update_swiscord_120_private_calls_pictures_and/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T19:22:56Z",
-      "score": 28,
+      "score": 29,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -533,7 +561,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
-      "score": 11,
+      "score": 12,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -974,7 +1002,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
       "score": 9,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -9551,7 +9579,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T18:49:33Z",
       "score": 12,
-      "comments": 62,
+      "comments": 63,
       "topReplies": [],
       "depth": "full"
     },
@@ -9593,19 +9621,19 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 157,
-      "comments": 252,
+      "comments": 253,
       "topReplies": [
         {
           "score": 49,
           "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
-          "score": 17,
-          "body": "we are all looking right now hope someone finds it"
+          "score": 11,
+          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
         },
         {
           "score": 11,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "body": "someone got FEFW DLC 2 and Update 1.2.0? I also coulndt find DLC 1. I guess people thought its not significant enough to upload it."
         }
       ],
       "depth": "full"
@@ -23653,125 +23681,10 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y7rihs",
-      "title": "Struggling with smilebasic setup",
-      "authorHash": "e810e8e5ef772d66",
-      "externalUrl": null,
-      "body": "I'm currently trying to setup Smilebasic so I can install Kaihen.I'm using my og switch as autotyper with the bootstrap.bas file. So the question I have is when the typing process is done, do I have to save the file inside the workspace or somewhere else ? Thanks for the help !",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7rihs/struggling_with_smilebasic_setup/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T17:29:42Z",
-      "score": 2,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7reu5",
-      "title": "I'm getting a pretty good experience on AMD, only Castle town has slight dips",
-      "authorHash": "6bcae58d4cef0d75",
-      "externalUrl": null,
-      "body": "I got 60 fps everywhere. I just reached Castletown and there are occasional dips in to 50s but nothing severe. I want to know is this the most demanding area or will there be more demanding areas? If it gets worse, I'd rather wait for improvements. Playing on 7800 XT and 7700x. No frame gen. On Longshot",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7reu5/im_getting_a_pretty_good_experience_on_amd_only/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T17:25:21Z",
-      "score": 1,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r7py",
-      "title": "Anybody got the switch 2 resident evil requiem dump?",
-      "authorHash": "45193a51ebfc836e",
-      "externalUrl": null,
-      "body": "Anybody got the switch 2 resident evil requiem dump?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7r7py/anybody_got_the_switch_2_resident_evil_requiem/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T17:16:48Z",
-      "score": 1,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r4s1",
-      "title": "Thank you Longshot, absolute cinema!",
-      "authorHash": "8b5e947d6215470b",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7r4s1/thank_you_longshot_absolute_cinema/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T17:13:20Z",
-      "score": 194,
-      "comments": 39,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r4jk",
-      "title": "Full LayeredFS support for KaiHEN, and memory editing for game processes",
-      "authorHash": "a421e3c060dd7e04",
-      "sourceLinks": [
-        "https://github.com/ouncebrew/kaihen"
-      ],
-      "externalUrl": "https://github.com/ouncebrew/kaihen",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7r4jk/full_layeredfs_support_for_kaihen_and_memory/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T17:13:03Z",
-      "score": 146,
-      "comments": 53,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r3a7",
-      "title": "Dlss5 on longshot nightly / standard",
-      "authorHash": "d66b38236a8b67b7",
-      "externalUrl": null,
-      "body": "Can someone tell / send me a tutorial? I tried everything reshsde + lecram dlss5 on builds folder exe, DLL in local app data longshot folder... Just how?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7r3a7/dlss5_on_longshot_nightly_standard/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T17:11:34Z",
-      "score": 1,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7r0zd",
-      "title": "Hi, what's the best way to update my switch2 from 22.1.0 to 23.0.1? Thx",
-      "authorHash": "6e2521705bcf9fc6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y7r0zd/hi_whats_the_best_way_to_update_my_switch2_from/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-28T17:08:48Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7qxws",
-      "title": "Just finished the game",
-      "authorHash": "26915d50a05ed3a9",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7qxws/just_finished_the_game/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T17:05:08Z",
-      "score": 23,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-28T17:05:06Z",
+    "at": "2026-12-28T17:35:07Z",
     "threads": 30,
     "observations": []
   }
