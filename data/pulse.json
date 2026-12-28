@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-28T02:44:07Z",
+  "updatedAt": "2026-12-28T03:14:11Z",
   "sourceTimes": {
-    "community": "2026-12-28T02:35:01Z",
+    "community": "2026-12-28T03:05:03Z",
     "gbatemp": "2026-12-28T02:13:33Z",
-    "discords": "2026-12-28T02:43:58Z"
+    "discords": "2026-12-28T03:14:01Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-28T02:49:38Z",
+    "from": "2026-11-28T05:35:27Z",
     "to": "2026-12-28T01:48:45Z"
   },
   "stats": {
-    "posts": 1458,
+    "posts": 1457,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337661,
-    "online": 72534
+    "members": 337664,
+    "online": 71809
   },
   "lead": {
     "name": "Longshot",
@@ -89,8 +89,8 @@
       "key": "port",
       "name": "port",
       "mentions": 60,
-      "score": 1742,
-      "comments": 354,
+      "score": 1743,
+      "comments": 356,
       "firstSeen": "2026-11-28T13:20:06Z",
       "lastSeen": "2026-12-27T23:07:17Z",
       "sample": {
@@ -238,10 +238,10 @@
     {
       "key": "homebrew",
       "name": "homebrew",
-      "mentions": 34,
-      "score": 782,
-      "comments": 276,
-      "firstSeen": "2026-11-28T02:49:38Z",
+      "mentions": 33,
+      "score": 763,
+      "comments": 244,
+      "firstSeen": "2026-11-28T11:03:44Z",
       "lastSeen": "2026-12-27T18:01:42Z",
       "sample": {
         "id": "1yhrbzv",
@@ -260,7 +260,7 @@
       "name": "Mario",
       "mentions": 28,
       "score": 1315,
-      "comments": 423,
+      "comments": 424,
       "firstSeen": "2026-11-28T22:10:49Z",
       "lastSeen": "2026-12-28T01:48:45Z",
       "sample": {
@@ -973,53 +973,6 @@
       ]
     },
     {
-      "slug": "civilization-vii",
-      "name": "Sid Meier's Civilization VII",
-      "signal": "works",
-      "mentions": 9,
-      "works": 3,
-      "issues": 1,
-      "asks": 6,
-      "samples": [
-        {
-          "id": "1ypyk5q",
-          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
-          "createdAt": "2026-12-21T05:07:54Z",
-          "score": 48,
-          "verdict": "asked",
-          "quote": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?"
-        },
-        {
-          "id": "1yad58b",
-          "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
-          "createdAt": "2026-12-01T19:48:18Z",
-          "score": 23,
-          "verdict": "mixed",
-          "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
-        },
-        {
-          "id": "1ykgq09",
-          "title": "Guide to Mod Switch 2",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
-          "createdAt": "2026-12-14T07:06:35Z",
-          "score": 9,
-          "verdict": "works",
-          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
-        },
-        {
-          "id": "1ypt1by",
-          "title": "Local internet setup",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypt1by/local_internet_setup/",
-          "createdAt": "2026-12-21T00:13:58Z",
-          "score": 4,
-          "verdict": "asked",
-          "quote": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to"
-        }
-      ]
-    },
-    {
       "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
       "name": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
       "signal": "works",
@@ -1110,6 +1063,53 @@
           "score": 0,
           "verdict": "works",
           "quote": "nxbrew Fitgirl Is it really working ? The github page seems to say only level 1 is ok."
+        }
+      ]
+    },
+    {
+      "slug": "civilization-vii",
+      "name": "Sid Meier's Civilization VII",
+      "signal": "works",
+      "mentions": 8,
+      "works": 3,
+      "issues": 1,
+      "asks": 5,
+      "samples": [
+        {
+          "id": "1ypyk5q",
+          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
+          "createdAt": "2026-12-21T05:07:54Z",
+          "score": 48,
+          "verdict": "asked",
+          "quote": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?"
+        },
+        {
+          "id": "1yad58b",
+          "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yad58b/kaivesper_v050beta_kaivesper_prep_update_native/",
+          "createdAt": "2026-12-01T19:48:18Z",
+          "score": 23,
+          "verdict": "mixed",
+          "quote": "Nice! i want to ask, i only have s2 and s1 physical games. i want to be able to play s1 backups.. is there any way i could do that? like if i someway load up hbmenu from the s1 inserted cartridge instead of a s2 game cartdrige? i remember i"
+        },
+        {
+          "id": "1ykgq09",
+          "title": "Guide to Mod Switch 2",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykgq09/guide_to_mod_switch_2/",
+          "createdAt": "2026-12-14T07:06:35Z",
+          "score": 9,
+          "verdict": "works",
+          "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
+        },
+        {
+          "id": "1ypt1by",
+          "title": "Local internet setup",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypt1by/local_internet_setup/",
+          "createdAt": "2026-12-21T00:13:58Z",
+          "score": 4,
+          "verdict": "asked",
+          "quote": "I got the switch 2 jailbroken via the civ 7 exploit and I am interested in the local internet setup where my switch can talk to devices that are on my network but can't access Nintendo servers I got both MacBook and a pc and I would like to"
         }
       ]
     },
@@ -1773,19 +1773,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-28T02:43:58Z",
+    "updatedAt": "2026-12-28T03:14:01Z",
     "servers": 6,
-    "members": 337661,
-    "online": 72534,
+    "members": 337664,
+    "online": 71809,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277358,
-        "online": 59199,
-        "change7d": 0.00215709583358927
+        "members": 277361,
+        "online": 58690,
+        "change7d": 0.002167935511144995
       },
       {
         "name": "r/switch2hacks",
@@ -1793,7 +1793,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19524,
-        "online": 4708,
+        "online": 4649,
         "change7d": 0.0060287525119802135
       },
       {
@@ -1801,18 +1801,18 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15780,
-        "online": 4222,
-        "change7d": 0.0040083985493414775
+        "members": 15779,
+        "online": 4135,
+        "change7d": 0.0039447731755424065
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13491,
-        "online": 2389,
-        "change7d": 0.004542069992553984
+        "members": 13492,
+        "online": 2344,
+        "change7d": 0.004616530156366344
       },
       {
         "name": "SwitchModders",
@@ -1820,7 +1820,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5924,
-        "online": 1049,
+        "online": 1039,
         "change7d": 0.0021992894603282014
       },
       {
@@ -1829,7 +1829,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5584,
-        "online": 967,
+        "online": 952,
         "change7d": 0.009035056017347307
       }
     ],
