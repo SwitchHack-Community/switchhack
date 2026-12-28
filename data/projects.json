@@ -23,7 +23,7 @@
       "latest": {
         "version": "20261201.1",
         "publishedOn": "2026-12-01",
-        "downloads": 7472,
+        "downloads": 7476,
         "releaseId": "465097715",
         "assets": [
           "818363630",
@@ -43,7 +43,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:23Z",
+      "checkedAt": "2026-12-28T10:43:26Z",
       "evidence": [
         {
           "id": "kaihen-releases",
@@ -189,7 +189,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:23Z",
+      "checkedAt": "2026-12-28T10:43:26Z",
       "evidence": [
         {
           "id": "ns2jb-gitlab",
@@ -247,7 +247,7 @@
       },
       "summary": "Loads game backups through kaiHEN on 23.0.1.",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:24Z",
+      "checkedAt": "2026-12-28T10:43:27Z",
       "evidence": [
         {
           "id": "nx2-relink-releases",
@@ -386,7 +386,7 @@
       "latest": {
         "version": "daily-20261228",
         "publishedOn": "2026-12-28",
-        "downloads": 1429,
+        "downloads": 1542,
         "releaseId": "500316874",
         "assets": [
           "956017974",
@@ -401,8 +401,7 @@
           "956018517",
           "956018528",
           "956018578"
-        ],
-        "prerelease": true
+        ]
       },
       "momentum": {
         "stars": 6971,
@@ -410,7 +409,7 @@
       },
       "summary": "Plays Switch 2 games on a PC.",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:25Z",
+      "checkedAt": "2026-12-28T10:43:29Z",
       "evidence": [
         {
           "id": "eglantine-releases",
@@ -450,23 +449,23 @@
         "id": "1437774066"
       },
       "previewRelease": {
-        "version": "daily-20261228",
-        "publishedOn": "2026-12-28",
-        "downloads": 1429,
-        "releaseId": "500316874",
+        "version": "daily-20261227",
+        "publishedOn": "2026-12-27",
+        "downloads": 4180,
+        "releaseId": "499217278",
         "assets": [
-          "956017974",
-          "956017976",
-          "956017977",
-          "956017979",
-          "956017983",
-          "956018169",
-          "956018216",
-          "956018223",
-          "956018312",
-          "956018517",
-          "956018528",
-          "956018578"
+          "950533719",
+          "950533720",
+          "950533724",
+          "950533727",
+          "950533732",
+          "950533975",
+          "950533991",
+          "950534061",
+          "950534233",
+          "950534277",
+          "950534350",
+          "950534421"
         ],
         "prerelease": true
       },
@@ -577,7 +576,7 @@
         {
           "version": "daily-20261228",
           "publishedOn": "2026-12-28",
-          "prerelease": true,
+          "prerelease": false,
           "note": "Fix game graphics, cut replay cost and prepare memory ahead"
         },
         {
@@ -667,7 +666,7 @@
       "latest": {
         "version": "build-817",
         "publishedOn": "2026-12-25",
-        "downloads": 38469,
+        "downloads": 38613,
         "releaseId": "497520637",
         "assets": [
           "941657658",
@@ -684,11 +683,11 @@
       },
       "momentum": {
         "stars": 11089,
-        "lastCommit": "2026-12-28T09:43:30Z"
+        "lastCommit": "2026-12-28T10:29:19Z"
       },
       "summary": "Collects compatibility reports for emulators.",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:26Z",
+      "checkedAt": "2026-12-28T10:43:30Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -730,7 +729,7 @@
       "previewRelease": {
         "version": "nightly",
         "publishedOn": "2026-12-28",
-        "downloads": 1124,
+        "downloads": 1239,
         "releaseId": "500212565",
         "assets": [
           "956433234",
@@ -965,7 +964,7 @@
       "latest": {
         "version": "fritchii-v6.5",
         "publishedOn": "2026-11-21",
-        "downloads": 262744,
+        "downloads": 262797,
         "releaseId": "453924568",
         "assets": [
           "776613315",
@@ -980,7 +979,7 @@
       },
       "summary": "An experimental emulator used to check compatibility.",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:27Z",
+      "checkedAt": "2026-12-28T10:43:31Z",
       "evidence": [
         {
           "id": "reddit-switch2hacks",
@@ -1130,7 +1129,7 @@
       "latest": {
         "version": "v0.4.1",
         "publishedOn": "2026-11-10",
-        "downloads": 2828,
+        "downloads": 2830,
         "releaseId": "440990995",
         "assets": [
           "733183057",
@@ -1149,7 +1148,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:28Z",
+      "checkedAt": "2026-12-28T10:43:32Z",
       "evidence": [
         {
           "id": "gbatemp-sw2",
@@ -1237,7 +1236,7 @@
       },
       "summary": "a proof-of-concept project for a possible Nintendo Switch 2 emulator.",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:29Z",
+      "checkedAt": "2026-12-28T10:43:33Z",
       "evidence": [
         {
           "id": "oboromi-repo",
@@ -1353,7 +1352,7 @@
       },
       "summary": "Semi-untethered kaiHEN loading through civ7, thanks to CivSwitchFS",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:30Z",
+      "checkedAt": "2026-12-28T10:43:33Z",
       "evidence": [
         {
           "id": "civswitchfs-kaihen-repo",
@@ -1451,19 +1450,19 @@
       "latest": {
         "version": "0.0.4",
         "publishedOn": "2026-12-20",
-        "downloads": 1461,
+        "downloads": 1462,
         "releaseId": "489918789",
         "assets": [
           "910157592"
         ]
       },
       "momentum": {
-        "stars": 132,
+        "stars": 133,
         "lastCommit": "2026-12-20T09:34:10Z"
       },
       "summary": "Static recompilation of Xenoblade Chronicles 3 (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:30Z",
+      "checkedAt": "2026-12-28T10:43:34Z",
       "evidence": [
         {
           "id": "xc3-ns2-recomp-repo",
@@ -1564,7 +1563,7 @@
       "latest": {
         "version": "latest",
         "publishedOn": "2026-11-21",
-        "downloads": 508,
+        "downloads": 509,
         "releaseId": "453989656",
         "assets": [
           "776928570"
@@ -1576,7 +1575,7 @@
       },
       "summary": "Resets a games launch version on Nintendo Switch 2, bypassing HOS' Anti-Downgrade features. Uses ns2jb or kaihen",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:31Z",
+      "checkedAt": "2026-12-28T10:43:35Z",
       "evidence": [
         {
           "id": "reset-launch-version-repo",
@@ -1663,7 +1662,7 @@
       },
       "summary": "Sync your Hollow Knight: Silksong save between a modded Nintendo Switch and the Steam version on your PC — over Wi-Fi, both ways, achievements included.  Play on the Switch, press a button, keep playi",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:32Z",
+      "checkedAt": "2026-12-28T10:43:36Z",
       "evidence": [
         {
           "id": "silksync-repo",
@@ -1764,7 +1763,7 @@
       },
       "summary": "PokoEdit: native save editor for Pokemon Pokopia on Nintendo Switch 2 (NRO)",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:32Z",
+      "checkedAt": "2026-12-28T10:43:38Z",
       "evidence": [
         {
           "id": "pokopia-save-editor-repo",
@@ -1849,7 +1848,7 @@
       },
       "summary": "Static recompilation of the Ocarina of Time Switch 2 remake, built from your own game copy for Windows and Linux.",
       "claims": [],
-      "checkedAt": "2026-12-28T10:13:33Z",
+      "checkedAt": "2026-12-28T10:43:38Z",
       "evidence": [
         {
           "id": "longshot-website",
@@ -1900,7 +1899,7 @@
       "previewRelease": {
         "version": "nightly-2047-df9eb0f4",
         "publishedOn": "2026-12-27",
-        "downloads": 1288,
+        "downloads": 1324,
         "releaseId": "24388",
         "assets": [
           "18330",
@@ -1960,7 +1959,7 @@
       "upstream": {
         "version": "v4.3.1",
         "publishedOn": "2026-12-23",
-        "downloads": 25598,
+        "downloads": 25678,
         "releaseId": "23393",
         "assets": [
           "17092",
@@ -2099,7 +2098,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:33Z",
+      "checkedAt": "2026-12-28T10:43:39Z",
       "evidence": [
         {
           "id": "bedrop-reddit",
@@ -2212,7 +2211,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:34Z",
+      "checkedAt": "2026-12-28T10:43:40Z",
       "evidence": [
         {
           "id": "chromium-nx-reddit",
@@ -2253,7 +2252,7 @@
       "upstream": {
         "version": "v0.2.0",
         "publishedOn": "2026-11-19",
-        "downloads": 36840,
+        "downloads": 36855,
         "releaseId": "451898941",
         "assets": [
           "769175991",
@@ -2317,7 +2316,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:35Z",
+      "checkedAt": "2026-12-28T10:43:41Z",
       "evidence": [
         {
           "id": "toronja-reddit",
@@ -2445,7 +2444,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:36Z",
+      "checkedAt": "2026-12-28T10:43:42Z",
       "evidence": [
         {
           "id": "3ds-nx-reddit",
@@ -2488,7 +2487,7 @@
       "previewRelease": {
         "version": "v0.9.1",
         "publishedOn": "2026-12-23",
-        "downloads": 99,
+        "downloads": 100,
         "releaseId": "495070178",
         "assets": [
           "929810473"
@@ -2621,7 +2620,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:36Z",
+      "checkedAt": "2026-12-28T10:43:42Z",
       "evidence": [
         {
           "id": "kaivesper-reddit",
@@ -2775,7 +2774,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:37Z",
+      "checkedAt": "2026-12-28T10:43:43Z",
       "evidence": [
         {
           "id": "seedsow-reddit",
@@ -2846,7 +2845,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:38Z",
+      "checkedAt": "2026-12-28T10:43:44Z",
       "evidence": [
         {
           "id": "nx2-flow-reddit",
@@ -2889,7 +2888,7 @@
       "previewRelease": {
         "version": "v0.9.2",
         "publishedOn": "2026-12-23",
-        "downloads": 1402,
+        "downloads": 1407,
         "releaseId": "495108362",
         "assets": [
           "929957755",
@@ -2908,7 +2907,7 @@
       "upstream": {
         "version": "v0.8.2",
         "publishedOn": "2026-12-15",
-        "downloads": 3697,
+        "downloads": 3704,
         "releaseId": "482857330",
         "assets": [
           "884001810",
@@ -3025,7 +3024,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:39Z",
+      "checkedAt": "2026-12-28T10:43:45Z",
       "evidence": [
         {
           "id": "brerun-reddit",
@@ -3075,7 +3074,7 @@
       "upstream": {
         "version": "v1.2",
         "publishedOn": "2026-12-20",
-        "downloads": 830,
+        "downloads": 832,
         "releaseId": "490379374",
         "assets": [
           "912428953",
@@ -3193,7 +3192,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:39Z",
+      "checkedAt": "2026-12-28T10:43:46Z",
       "evidence": [
         {
           "id": "kanso-reddit",
@@ -3435,7 +3434,7 @@
           "evidence": []
         }
       ],
-      "checkedAt": "2026-12-28T10:13:40Z",
+      "checkedAt": "2026-12-28T10:43:47Z",
       "evidence": [
         {
           "id": "n-launcher-reddit",
