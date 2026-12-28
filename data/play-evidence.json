@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-28T01:13:38Z",
+    "verifiedAt": "2026-12-28T01:43:54Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2026-12-28T01:13:52Z",
+    "verifiedAt": "2026-12-28T01:44:08Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -289,9 +289,16 @@
       ]
     },
     "mario-kart-world": {
-      "verifiedAt": "2026-12-27T23:13:56Z",
-      "stamp": "https://lichii.zortos.me/games/mario-kart-world-5483943|2026-12-22T18:15:14.887Z|69|Playable|Playable",
+      "verifiedAt": "2026-12-28T01:44:08Z",
+      "stamp": "https://lichii.zortos.me/games/mario-kart-world-5483943|2026-12-28T01:20:52.856Z|70|Playable|Playable",
       "rows": [
+        {
+          "id": "ab707a5c-47c0-4e9a-ba07-154387bf49f9",
+          "status": "Playable",
+          "build": null,
+          "date": "2026-12-28",
+          "caution": null
+        },
         {
           "id": "5cd12169-48f4-483e-9657-49b48c73e65c",
           "status": "Playable",
@@ -494,13 +501,6 @@
           "build": "228",
           "date": "2026-11-15",
           "caution": null
-        },
-        {
-          "id": "34c017de-48c5-49b9-bac3-fe2c94a40425",
-          "status": "Runs",
-          "build": "228",
-          "date": "2026-11-15",
-          "caution": "stability"
         }
       ]
     },
@@ -2506,12 +2506,10 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-28T01:05:01Z",
-    "forum": "2026-12-28T01:05:05.000Z",
-    "forumViaCollector": true,
+    "reddit": "2026-12-28T01:35:05Z",
+    "forum": "2026-12-28T01:43:34Z",
+    "forumViaCollector": false,
     "discord": false,
-    "degraded": [
-      "gbatempRss"
-    ]
+    "degraded": []
   }
 }
