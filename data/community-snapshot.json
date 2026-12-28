@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T03:13:27Z",
-  "collectedAt": "2026-12-28T03:05:03Z",
+  "updatedAt": "2026-12-28T03:43:21Z",
+  "collectedAt": "2026-12-28T03:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 798
+      "posts": 799
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,31 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-28T05:35:27Z",
-    "to": "2026-12-28T01:48:45Z",
-    "posts": 1457
+    "to": "2026-12-28T03:12:39Z",
+    "posts": 1458
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1457,
+    "posts": 1458,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yvat5w",
+      "title": "Necesito su ayuda",
+      "authorHash": "eb22bfda15e0be0d",
+      "externalUrl": null,
+      "body": "Una pregunta! He preguntado en todas las plataformas pero veo que en esta son más activos y realmente dan soluciones a los problemas, yo llevé a instalarme magia a mi switch oled, antes de eso la batería le duraba normal, osea no se drenaba a lo mucho un 1 o 2% al día, Lugo que le instalaron la magia drena un 10% al día este o no completamente apagada, hay algun programa o algo que esté drenando la batería, porque si la dejo sin usar por unos 7-10 días la encuentro completamente apagada y descargada, de ante mano gracias por todo.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yvat5w/necesito_su_ayuda/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-28T03:12:39Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yv953p",
       "title": "Console completely offline, Mario Kart world update notifications?",
@@ -50,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv953p/console_completely_offline_mario_kart_world/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T01:48:45Z",
-      "score": 2,
-      "comments": 5,
+      "score": 3,
+      "comments": 6,
       "topReplies": [
         {
           "score": 1,
@@ -59,11 +73,11 @@
         },
         {
           "score": 1,
-          "body": "I have the same thing but I ignore it and hit start software. I believe the supernag says you need to actually update to start the software."
+          "body": "https://m.youtube.com/watch?v=UrjuT7-q4O8&pp=ugUEEgJlbg%3D%3D You're using a Raspberry Pi Pico 2 W to trigger the exploit and launch the game. I'm planning to get a Switch 2 soon and give it a try myself!"
         },
         {
           "score": 1,
-          "body": "Is it possible you had the game update on the SD card and removed the SD card? The console would have had the recent update but no longer does. So, it knows there is an update but you can still play without it."
+          "body": "I have the same thing but I ignore it and hit start software. I believe the supernag says you need to actually update to start the software."
         }
       ],
       "depth": "full"
@@ -77,8 +91,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5wgr/switch2homebrew_v3_big_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:18:36Z",
-      "score": 41,
-      "comments": 25,
+      "score": 44,
+      "comments": 27,
       "topReplies": [],
       "depth": "full"
     },
@@ -229,7 +243,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv0knj/update_swiscord_120_private_calls_pictures_and/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T19:22:56Z",
-      "score": 12,
+      "score": 13,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -727,7 +741,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
-      "score": 4,
+      "score": 5,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
