@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-28T14:14:03Z",
+    "verifiedAt": "2026-12-28T14:43:52Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2026-12-28T14:14:17Z",
+    "verifiedAt": "2026-12-28T14:44:24Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -721,9 +721,16 @@
       ]
     },
     "donkey-kong-bananza": {
-      "verifiedAt": "2026-12-28T11:13:56Z",
-      "stamp": "https://lichii.zortos.me/games/donkey-kong-bananza-5483961|2026-12-19T04:32:00.393Z|39|Playable|Playable",
+      "verifiedAt": "2026-12-28T14:44:24Z",
+      "stamp": "https://lichii.zortos.me/games/donkey-kong-bananza-5483961|2026-12-28T14:38:33.483Z|40|Unplayable|Runs",
       "rows": [
+        {
+          "id": "38d6ea47-e4b6-4c1b-81aa-a56361232f0d",
+          "status": "Unplayable",
+          "build": "817",
+          "date": "2026-12-28",
+          "caution": "stability"
+        },
         {
           "id": "bbfbca21-bfac-4adf-aed6-2bd4bc5c6221",
           "status": "Playable",
@@ -926,13 +933,6 @@
           "build": "117",
           "date": "2026-11-08",
           "caution": null
-        },
-        {
-          "id": "4e88c66d-48a6-4a95-8b6e-a72095e75593",
-          "status": "Loads",
-          "build": "117",
-          "date": "2026-11-08",
-          "caution": "stability"
         }
       ]
     },
@@ -1884,7 +1884,7 @@
       ]
     },
     "xenoblade-chronicles-2": {
-      "verifiedAt": "2026-12-28T02:44:07Z",
+      "verifiedAt": "2026-12-28T14:44:24Z",
       "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288|2026-12-21T21:18:49.696Z|17|Playable|Runs",
       "rows": [
         {
@@ -2513,10 +2513,12 @@
     }
   ],
   "feeds": {
-    "reddit": "2026-12-28T14:05:02Z",
-    "forum": "2026-12-28T14:13:42Z",
-    "forumViaCollector": false,
+    "reddit": "2026-12-28T14:35:02Z",
+    "forum": "2026-12-28T14:35:07.000Z",
+    "forumViaCollector": true,
     "discord": false,
-    "degraded": []
+    "degraded": [
+      "gbatempRss"
+    ]
   }
 }
