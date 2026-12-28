@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-28T16:14:18Z",
+  "updatedAt": "2026-12-28T16:43:59Z",
   "sourceTimes": {
-    "community": "2026-12-28T16:05:04Z",
+    "community": "2026-12-28T16:35:02Z",
     "gbatemp": "2026-12-28T15:43:36Z",
-    "discords": "2026-12-28T16:14:08Z"
+    "discords": "2026-12-28T16:43:50Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-28T16:29:30Z",
+    "from": "2026-11-28T16:47:29Z",
     "to": "2026-12-28T16:02:55Z"
   },
   "stats": {
-    "posts": 1433,
+    "posts": 1430,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337726,
-    "online": 60996
+    "members": 337729,
+    "online": 62872
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 143,
-    "score": 16944,
-    "weightedScore": 8472,
+    "mentions": 142,
+    "score": 14364,
+    "weightedScore": 7182,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,19 +38,19 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 143,
-      "score": 16944,
-      "comments": 4345,
-      "firstSeen": "2026-11-28T16:29:30Z",
+      "mentions": 142,
+      "score": 14364,
+      "comments": 4135,
+      "firstSeen": "2026-11-28T17:11:34Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
-        "id": "1y7q3db",
-        "title": "Man this game is beautiful and running well. Thank You Team Longshot.",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7q3db/man_this_game_is_beautiful_and_running_well_thank/",
+        "id": "1ye3xic",
+        "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
         "where": "r/SwitchPirates2",
-        "date": "2026-11-28",
-        "score": 2580,
-        "comments": 210
+        "date": "2026-12-06",
+        "score": 2545,
+        "comments": 472
       },
       "match": {
         "type": "project",
@@ -89,7 +89,7 @@
       "key": "port",
       "name": "port",
       "mentions": 59,
-      "score": 1701,
+      "score": 1700,
       "comments": 367,
       "firstSeen": "2026-11-28T18:11:00Z",
       "lastSeen": "2026-12-28T07:17:44Z",
@@ -134,8 +134,8 @@
       "key": "fps",
       "name": "fps",
       "mentions": 46,
-      "score": 8511,
-      "comments": 1891,
+      "score": 8524,
+      "comments": 1903,
       "firstSeen": "2026-11-28T23:32:38Z",
       "lastSeen": "2026-12-28T16:02:55Z",
       "sample": {
@@ -174,7 +174,7 @@
       "key": "recomp",
       "name": "Recomp",
       "mentions": 41,
-      "score": 2782,
+      "score": 2781,
       "comments": 1071,
       "firstSeen": "2026-11-28T19:40:52Z",
       "lastSeen": "2026-12-27T16:58:25Z",
@@ -307,23 +307,6 @@
     }
   ],
   "hot": [
-    {
-      "id": "1y7q3db",
-      "title": "Man this game is beautiful and running well. Thank You Team Longshot.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7q3db/man_this_game_is_beautiful_and_running_well_thank/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-11-28",
-      "score": 2580,
-      "comments": 210,
-      "topic": "Longshot",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
-    },
     {
       "id": "1ye3xic",
       "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
@@ -605,6 +588,18 @@
       "comments": 97,
       "topic": "GTX",
       "theme": false,
+      "match": null
+    },
+    {
+      "id": "1yet4xr",
+      "title": "Playing at 5K2K at at over 100FPS is insane.....game looks amazing!",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yet4xr/playing_at_5k2k_at_at_over_100fps_is_insanegame/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-07",
+      "score": 465,
+      "comments": 84,
+      "topic": "fps",
+      "theme": true,
       "match": null
     }
   ],
@@ -1067,53 +1062,6 @@
       ]
     },
     {
-      "slug": "pokemon-pokopia",
-      "name": "Pokémon Pokopia",
-      "signal": "works",
-      "mentions": 7,
-      "works": 3,
-      "issues": 1,
-      "asks": 4,
-      "samples": [
-        {
-          "id": "1yj4zjh",
-          "title": "Pokopia Save editor - Switch2 NRO",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yj4zjh/pokopia_save_editor_switch2_nro/",
-          "createdAt": "2026-12-12T14:25:29Z",
-          "score": 11,
-          "verdict": "works",
-          "quote": "Hi everyone, I released PokoEdit, a native NRO save editor for Pokémon Pokopia on Switch 2. It runs from hbmenu (libnx/libounce + SDL2) and edits the save directly on the SD card. The game must be closed while editing. The app "
-        },
-        {
-          "id": "1ygt58f",
-          "title": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygt58f/where_do_i_get_pokopia_part_1_bubbly_basin_dlc/",
-          "createdAt": "2026-12-09T15:47:13Z",
-          "score": 2,
-          "verdict": "asked",
-          "quote": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?"
-        },
-        {
-          "id": "1yemwlj",
-          "title": "How Low Can You Go (Specs)",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yemwlj/how_low_can_you_go_specs/",
-          "createdAt": "2026-12-06T22:42:07Z",
-          "score": 2,
-          "verdict": "mixed",
-          "quote": "For science, for shits and giggles, for whatever, what's the lowest end machine that you have tested Switch emulation or a recomp on? I'll go first: I managed to get a respectable 25 FPS at near 480p internal res with Pokopia on a Intel HD "
-        },
-        {
-          "id": "1yceqgn",
-          "title": "Pokopia port download",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yceqgn/pokopia_port_download/",
-          "createdAt": "2026-12-04T04:14:25Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "You don't run ports in Lichii. Lichii is an emulator and it runs ROMs. Why is this down voted aren't you right Who knows. This guy is way ouy of his depth though."
-        }
-      ]
-    },
-    {
       "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
       "name": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
       "signal": "works",
@@ -1157,6 +1105,53 @@
           "score": 0,
           "verdict": "works",
           "quote": "Can anyone provide some information about how to get botw a totk roms and how to run it natively on pc cause I've seen some sites but all of them looking fishy ngl"
+        }
+      ]
+    },
+    {
+      "slug": "pokemon-pokopia",
+      "name": "Pokémon Pokopia",
+      "signal": "works",
+      "mentions": 6,
+      "works": 3,
+      "issues": 1,
+      "asks": 3,
+      "samples": [
+        {
+          "id": "1yj4zjh",
+          "title": "Pokopia Save editor - Switch2 NRO",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yj4zjh/pokopia_save_editor_switch2_nro/",
+          "createdAt": "2026-12-12T14:25:29Z",
+          "score": 11,
+          "verdict": "works",
+          "quote": "Hi everyone, I released PokoEdit, a native NRO save editor for Pokémon Pokopia on Switch 2. It runs from hbmenu (libnx/libounce + SDL2) and edits the save directly on the SD card. The game must be closed while editing. The app "
+        },
+        {
+          "id": "1ygt58f",
+          "title": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygt58f/where_do_i_get_pokopia_part_1_bubbly_basin_dlc/",
+          "createdAt": "2026-12-09T15:47:13Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "Where do i get Pokopia Part 1: Bubbly Basin DLC? And how do i install that to my emulator?"
+        },
+        {
+          "id": "1yemwlj",
+          "title": "How Low Can You Go (Specs)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yemwlj/how_low_can_you_go_specs/",
+          "createdAt": "2026-12-06T22:42:07Z",
+          "score": 2,
+          "verdict": "mixed",
+          "quote": "For science, for shits and giggles, for whatever, what's the lowest end machine that you have tested Switch emulation or a recomp on? I'll go first: I managed to get a respectable 25 FPS at near 480p internal res with Pokopia on a Intel HD "
+        },
+        {
+          "id": "1yceqgn",
+          "title": "Pokopia port download",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yceqgn/pokopia_port_download/",
+          "createdAt": "2026-12-04T04:14:25Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "You don't run ports in Lichii. Lichii is an emulator and it runs ROMs. Why is this down voted aren't you right Who knows. This guy is way ouy of his depth though."
         }
       ]
     },
@@ -1773,19 +1768,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-28T16:14:08Z",
+    "updatedAt": "2026-12-28T16:43:50Z",
     "servers": 6,
-    "members": 337726,
-    "online": 60996,
+    "members": 337729,
+    "online": 62872,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277387,
-        "online": 48041,
-        "change7d": 0.0022618793832946114
+        "members": 277389,
+        "online": 49666,
+        "change7d": 0.002269105834998428
       },
       {
         "name": "r/switch2hacks",
@@ -1793,7 +1788,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19546,
-        "online": 4729,
+        "online": 4803,
         "change7d": 0.007162364095429484
       },
       {
@@ -1801,18 +1796,18 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15781,
-        "online": 4210,
-        "change7d": 0.0040720239231405485
+        "members": 15782,
+        "online": 4285,
+        "change7d": 0.0041356492969396195
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13497,
-        "online": 2182,
-        "change7d": 0.004988830975428146
+        "members": 13498,
+        "online": 2240,
+        "change7d": 0.005063291139240506
       },
       {
         "name": "SwitchModders",
@@ -1820,7 +1815,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5927,
-        "online": 950,
+        "online": 985,
         "change7d": 0.0027068177973270176
       },
       {
@@ -1828,9 +1823,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5588,
-        "online": 884,
-        "change7d": 0.009757860498735092
+        "members": 5587,
+        "online": 893,
+        "change7d": 0.009577159378388145
       }
     ],
     "announcements": []
