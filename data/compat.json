@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:43:43Z",
+  "updatedAt": "2026-12-28T06:13:45Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -8,8 +8,8 @@
       "repo": "https://github.com/davidkalil10/n-launcher",
       "tier": 0,
       "status": 200,
-      "rows": 65,
-      "verifiedAt": "2026-12-28T05:43:43Z"
+      "rows": 66,
+      "verifiedAt": "2026-12-28T06:13:45Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -19,7 +19,7 @@
       "tier": 0,
       "status": 200,
       "rows": 10,
-      "verifiedAt": "2026-12-28T05:43:43Z"
+      "verifiedAt": "2026-12-28T06:13:45Z"
     },
     {
       "id": "kanso",
@@ -29,20 +29,20 @@
       "tier": 0,
       "status": 200,
       "rows": 29,
-      "verifiedAt": "2026-12-28T05:43:43Z"
+      "verifiedAt": "2026-12-28T06:13:45Z"
     }
   ],
   "counts": {
-    "rows": 104,
+    "rows": 105,
     "bySource": {
-      "n-launcher": 65,
+      "n-launcher": 66,
       "nx2-over-civ7": 10,
       "kanso": 29
     },
     "matched": 0,
     "yes": 100,
     "partly": 0,
-    "no": 4
+    "no": 5
   },
   "rows": [
     {
@@ -693,6 +693,16 @@
       "version": "0.0.51",
       "notes": "Validated on console (opened via hbmenu over Pokémon Legends: Arceus).",
       "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+      "lane": "switch1",
+      "format": "SW1 · Direct 64-bit",
+      "status": "Not working yet (multi-program)",
+      "version": "0.0.52",
+      "notes": "Collection menu boots cleanly and creates save data, but selecting any title calls nn::oe::ExecuteProgram to switch to another internal program NCA (6 programs total), which is not supported yet by the Switch 2 homebrew loader.",
+      "state": "no",
       "source": "n-launcher"
     },
     {
