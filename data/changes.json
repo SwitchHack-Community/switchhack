@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-28T13:14:01Z",
+  "updatedAt": "2026-12-28T22:29:52Z",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "type": "project",
+      "title": "NX2-Brerun v1.3",
+      "diff": "Latest release v1.2 → v1.3.",
+      "touches": [
+        {
+          "label": "NX2-Brerun",
+          "href": "/projects/brerun/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "brerun-release",
+          "tier": 0,
+          "name": "NX2-Brerun releases",
+          "url": "https://github.com/byizmysh/nx2-brerun/releases",
+          "kind": "release",
+          "observedOn": "2026-12-28"
+        }
+      ],
+      "eventId": "brerun:2"
+    },
     {
       "date": "2026-12-28",
       "type": "project",
@@ -2630,9 +2653,9 @@
       "upstream": true
     },
     "brerun": {
-      "version": "v1.2",
-      "publishedOn": "2026-12-20",
-      "seq": 1,
+      "version": "v1.3",
+      "publishedOn": "2026-12-28",
+      "seq": 2,
       "upstream": true
     },
     "kanso": {

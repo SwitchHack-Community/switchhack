@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T21:43:24Z",
+  "updatedAt": "2026-12-28T22:29:01Z",
   "collectedAt": "2026-12-28T21:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 786
     },
@@ -14,28 +14,28 @@
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 502
+      "posts": 499
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 123
+      "posts": 122
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-28T21:45:40Z",
+    "from": "2026-11-28T22:48:44Z",
     "to": "2026-12-28T20:53:04Z",
-    "posts": 1411
+    "posts": 1407
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1411,
+    "posts": 1407,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -23383,78 +23383,6 @@
       "createdAt": "2026-11-28T22:48:44Z",
       "score": 57,
       "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7y0cr",
-      "title": "Mario Kart World everything unlocked save file",
-      "authorHash": "62dbaf8a41f6bb01",
-      "externalUrl": null,
-      "body": "Unlocked all Characters/Outfits (156), Cars, Stickers. This is the first 100% SAV file for MKW since I cracked it myself. Download the sav file Open lichii emulator, right-click on MKW game and Open Game Save Location (it will be a Play folder). Overwrite the account.sav file with the one provided. Just in case, backup your original file. This is for version 1.8.0",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7y0cr/mario_kart_world_everything_unlocked_save_file/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T22:10:49Z",
-      "score": 79,
-      "comments": 20,
-      "topReplies": [
-        {
-          "score": 4,
-          "body": "thanx mate"
-        },
-        {
-          "score": 1,
-          "body": "Nice!"
-        },
-        {
-          "score": 1,
-          "body": "Thank you!"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y7xxsg",
-      "title": "FAKEEEEE",
-      "authorHash": "96ef744965eacf8c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7xxsg/fakeeeee/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T22:07:37Z",
-      "score": 7,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y7xqng",
-      "title": "Psychonauts switch port",
-      "authorHash": "e3518c4a6b3aa27f",
-      "sourceLinks": [
-        "https://github.com/Ligux01/Psychonauts-nx"
-      ],
-      "externalUrl": null,
-      "body": "I’ve been working on a psychonauts port for the switch lately, it finally works. try it out. https://github.com/Ligux01/Psychonauts-nx",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y7xqng/psychonauts_switch_port/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-28T21:58:49Z",
-      "score": 10,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y7xgfd",
-      "title": "I finished that masterpiece how can i play the original?",
-      "authorHash": "45dc50baa3ecb9ef",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y7xgfd/i_finished_that_masterpiece_how_can_i_play_the/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-28T21:45:40Z",
-      "score": 87,
-      "comments": 91,
       "topReplies": [],
       "depth": "full"
     }
