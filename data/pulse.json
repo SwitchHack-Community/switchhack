@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-28T14:44:24Z",
+  "updatedAt": "2026-12-28T15:14:12Z",
   "sourceTimes": {
-    "community": "2026-12-28T14:35:02Z",
+    "community": "2026-12-28T15:05:01Z",
     "gbatemp": "2026-12-28T14:13:42Z",
-    "discords": "2026-12-28T14:44:14Z"
+    "discords": "2026-12-28T15:14:02Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-28T14:59:13Z",
+    "from": "2026-11-28T15:16:55Z",
     "to": "2026-12-28T13:31:21Z"
   },
   "stats": {
-    "posts": 1441,
+    "posts": 1439,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337718,
-    "online": 55519
+    "members": 337712,
+    "online": 57210
   },
   "lead": {
     "name": "Longshot",
@@ -705,25 +705,6 @@
       }
     },
     {
-      "name": "kaivesper",
-      "mentions": 6,
-      "tracked": true,
-      "match": {
-        "type": "project",
-        "slug": "kaivesper",
-        "name": "KaiVesper",
-        "href": "/projects/kaivesper/"
-      },
-      "sample": {
-        "title": "In a spectacular fashion, I BRICKED my switch attempting the SEEDSOW EXPLOIT SAVE",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/in_a_spectacular_fashion_i_bricked_my_switch/",
-        "where": "Reddit",
-        "date": "2026-12-13",
-        "score": 25,
-        "comments": 0
-      }
-    },
-    {
       "name": "kanso",
       "mentions": 5,
       "tracked": true,
@@ -739,6 +720,25 @@
         "where": "Reddit",
         "date": "2026-12-10",
         "score": 76,
+        "comments": 0
+      }
+    },
+    {
+      "name": "kaivesper",
+      "mentions": 5,
+      "tracked": true,
+      "match": {
+        "type": "project",
+        "slug": "kaivesper",
+        "name": "KaiVesper",
+        "href": "/projects/kaivesper/"
+      },
+      "sample": {
+        "title": "In a spectacular fashion, I BRICKED my switch attempting the SEEDSOW EXPLOIT SAVE",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/in_a_spectacular_fashion_i_bricked_my_switch/",
+        "where": "Reddit",
+        "date": "2026-12-13",
+        "score": 25,
         "comments": 0
       }
     },
@@ -1773,37 +1773,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-28T14:44:14Z",
+    "updatedAt": "2026-12-28T15:14:02Z",
     "servers": 6,
-    "members": 337718,
-    "online": 55519,
+    "members": 337712,
+    "online": 57210,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277382,
-        "online": 43394,
-        "change7d": 0.0022438132540350698
+        "members": 277377,
+        "online": 44866,
+        "change7d": 0.002225747124775528
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19541,
-        "online": 4502,
-        "change7d": 0.0069047250991910135
+        "members": 19540,
+        "online": 4525,
+        "change7d": 0.006853197299943319
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15782,
-        "online": 3923,
-        "change7d": 0.0041356492969396195
+        "members": 15783,
+        "online": 4001,
+        "change7d": 0.0041992746707386905
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1811,7 +1811,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13497,
-        "online": 2031,
+        "online": 2089,
         "change7d": 0.004988830975428146
       },
       {
@@ -1819,9 +1819,9 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5928,
-        "online": 907,
-        "change7d": 0.002875993909659956
+        "members": 5927,
+        "online": 932,
+        "change7d": 0.0027068177973270176
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1829,7 +1829,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5588,
-        "online": 762,
+        "online": 797,
         "change7d": 0.009757860498735092
       }
     ],
