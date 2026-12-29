@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T01:13:22Z",
-  "collectedAt": "2026-12-29T01:05:03Z",
+  "updatedAt": "2026-12-29T01:43:23Z",
+  "collectedAt": "2026-12-29T01:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 786
+      "posts": 787
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 493
+      "posts": 491
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,45 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-29T01:16:57Z",
-    "to": "2026-12-29T00:47:00Z",
-    "posts": 1400
+    "from": "2026-11-29T02:36:41Z",
+    "to": "2026-12-29T01:20:27Z",
+    "posts": 1399
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1400,
+    "posts": 1399,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yw2rtw",
+      "title": "Has anyone been able to find Civilization 7 XCI?",
+      "authorHash": "bbd1b7154009dcd6",
+      "externalUrl": null,
+      "body": "I looked everywhere and nothing, only NSP. I may try to convert it but did someone find the XCI? I am not asking for any links, I just want to know what people have used in the past. Thank you! Update: Conversion doesn't work.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yw2rtw/has_anyone_been_able_to_find_civilization_7_xci/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T01:20:27Z",
+      "score": 0,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Xci and nsp are incredibly trivial when it comes to formats. Why do you ask?"
+        },
+        {
+          "score": 1,
+          "body": "Hey, I want to use it with a M I G."
+        },
+        {
+          "score": 1,
+          "body": "Thanks, please delete the link. Is an NSP format."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yw22il",
       "title": "Civ-Autoloader 1.7.5Beta stuck at 42% with \"STATE IS SAFE TO RESTART\"",
@@ -51,7 +78,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T00:47:00Z",
       "score": 1,
-      "comments": 3,
+      "comments": 9,
       "topReplies": [
         {
           "score": 1,
@@ -59,11 +86,11 @@
         },
         {
           "score": 1,
-          "body": "What version Kaihen are you using?I personally use SeanHeuc KaiHEN 20261219.1.Usually works good for me. SeanHeuc also made a Civ Autoloader 1.7.5beta so it should all go through"
+          "body": "I've tried several times already (around 6 attempts)"
         },
         {
           "score": 1,
-          "body": "I had error too until i put it in dock mode then it worked"
+          "body": "What version Kaihen are you using?I personally use SeanHeuc KaiHEN 20261219.1.Usually works good for me. SeanHeuc also made a Civ Autoloader 1.7.5beta so it should all go through"
         }
       ],
       "depth": "full"
@@ -108,8 +135,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvy1iq/has_the_exploits_brick_protection_improvedis/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T21:53:30Z",
-      "score": 4,
-      "comments": 5,
+      "score": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -125,8 +152,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvwl3y/nx2upload_manage_your_switch_2_from_your_computer/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:53:04Z",
-      "score": 48,
-      "comments": 16,
+      "score": 61,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -156,8 +183,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvvxvl/home_tiles_home_menu_brews/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:26:35Z",
-      "score": 9,
-      "comments": 3,
+      "score": 11,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -185,7 +212,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:11:24Z",
       "score": 0,
-      "comments": 68,
+      "comments": 74,
       "topReplies": [],
       "depth": "full"
     },
@@ -198,7 +225,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvqesl/release_kaidockperf_v1015oc_ingame_ultrahand/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:48:22Z",
-      "score": 39,
+      "score": 42,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -229,7 +256,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvp9sr/drunken_goddess_reflux_running_at_60_fps_on_a/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:02:55Z",
-      "score": 55,
+      "score": 57,
       "comments": 16,
       "topReplies": [],
       "depth": "full"
@@ -257,7 +284,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvlq5f/project_cars_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T13:31:21Z",
-      "score": 13,
+      "score": 14,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -286,7 +313,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T12:09:33Z",
       "score": 3,
-      "comments": 17,
+      "comments": 30,
       "topReplies": [],
       "depth": "full"
     },
@@ -317,11 +344,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T10:08:27Z",
       "score": 47,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 1,
           "body": "Yay"
+        },
+        {
+          "score": 1,
+          "body": "Very neat."
         }
       ],
       "depth": "full"
@@ -335,8 +366,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvh8b0/should_i_update_my_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T09:15:24Z",
-      "score": 8,
-      "comments": 13,
+      "score": 10,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -349,8 +380,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T08:28:32Z",
-      "score": 100,
-      "comments": 17,
+      "score": 106,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -446,7 +477,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5wgr/switch2homebrew_v3_big_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:18:36Z",
-      "score": 104,
+      "score": 107,
       "comments": 38,
       "topReplies": [],
       "depth": "full"
@@ -460,7 +491,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5nnj/tdu2nx2_test_drive_unlimited_2_switch_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:07:17Z",
-      "score": 13,
+      "score": 14,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -474,8 +505,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5mc8/rock_band_3_deluxe_recompiled_for_the_nintendo/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:05:40Z",
-      "score": 36,
-      "comments": 8,
+      "score": 38,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -534,7 +565,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:13:52Z",
       "score": 4,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -547,7 +578,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv49ga/android_running_natively_on_s2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:03:50Z",
-      "score": 166,
+      "score": 167,
       "comments": 37,
       "topReplies": [],
       "depth": "full"
@@ -901,8 +932,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yuouag/switch_2_kaihen_is_the_minecraft_method_safe/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T09:56:06Z",
-      "score": 10,
-      "comments": 20,
+      "score": 11,
+      "comments": 21,
       "topReplies": [
         {
           "score": 11,
@@ -956,7 +987,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yukyf5/uncharted_4_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T05:58:12Z",
-      "score": 120,
+      "score": 121,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -1087,7 +1118,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T21:38:52Z",
       "score": 60,
-      "comments": 19,
+      "comments": 21,
       "topReplies": [],
       "depth": "full"
     },
@@ -23254,34 +23285,6 @@
       "createdAt": "2026-11-29T02:36:41Z",
       "score": 1,
       "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y824b2",
-      "title": "best port/emu for orbitals?",
-      "authorHash": "a431085482ad5859",
-      "externalUrl": null,
-      "body": "i wanna play that switch 2 exclusive with my bf via PC but don’t know which port to use, i’ve seen like 2 that are barely optimized or can’t have two controllers connected yet",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y824b2/best_portemu_for_orbitals/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T01:26:57Z",
-      "score": 3,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y81x8j",
-      "title": "I just wanna know, It's essentially impossible for me to move OOT right?",
-      "authorHash": "bf78f447e095b9ad",
-      "externalUrl": null,
-      "body": "I have a Ryzen 3 3200G, an RX 580 (4gb) and 12 GB DDR4 on dual Channel, there is no shot i could run oot right?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y81x8j/i_just_wanna_know_its_essentially_impossible_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T01:16:57Z",
-      "score": 0,
-      "comments": 18,
       "topReplies": [],
       "depth": "full"
     }
