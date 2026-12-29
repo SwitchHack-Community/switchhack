@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T14:43:22Z",
-  "collectedAt": "2026-12-29T14:35:00Z",
+  "updatedAt": "2026-12-29T15:13:28Z",
+  "collectedAt": "2026-12-29T15:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 785
+      "posts": 786
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 464
+      "posts": 462
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-29T14:46:06Z",
-    "to": "2026-12-29T13:57:22Z",
-    "posts": 1369
+    "from": "2026-11-29T15:18:53Z",
+    "to": "2026-12-29T14:53:32Z",
+    "posts": 1368
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1369,
+    "posts": 1368,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1ywhxo1",
+      "title": "Is Tinfoil dead?",
+      "authorHash": "bd600649e5dc25a7",
+      "externalUrl": null,
+      "body": "When I originally modded my switch I used Tinfoil for my games. Since I think the FW 21.x.x update I've used MagicMonkei and only seen workarounds to get tinfoil working and with very few free shops. Is it still out there? Are there free shops? Is it worth just sticking with MagicMonkei now?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywhxo1/is_tinfoil_dead/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T14:53:32Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ywgn39",
       "title": "Civilization VII's xci+bin dump should be available for everyone.",
@@ -51,19 +65,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T13:57:22Z",
       "score": 0,
-      "comments": 14,
+      "comments": 26,
       "topReplies": [
         {
-          "score": 8,
-          "body": "What are we supposed to do with a dump of Civ7 when the exploit requieres a phisical copy of Civ7 ?"
-        },
-        {
-          "score": 4,
+          "score": 6,
           "body": "It's already available on the internet, don't worry about it."
         },
         {
+          "score": 3,
+          "body": "Yes, there are groups on telegram with dozens of dumps."
+        },
+        {
           "score": 1,
-          "body": "It's good for those who have migflash."
+          "body": "No, is not."
         }
       ],
       "depth": "full"
@@ -2235,12 +2249,12 @@
           "body": "I used version 1.7.0, but it was very buggy, so I went back to 1.6.1 Beta."
         },
         {
-          "score": 2,
-          "body": "Did you try with Airplne mode active?"
+          "score": 3,
+          "body": "Try deleting you civ7 save data and try again, i use the 1.5 version and fail like 60 times, but when i redo the exploit work at first try"
         },
         {
           "score": 2,
-          "body": "Try deleting you civ7 save data and try again, i use the 1.5 version and fail like 60 times, but when i redo the exploit work at first try"
+          "body": "1.7.0 is for more reliability (safer) vs success"
         }
       ],
       "depth": "full"
@@ -3408,7 +3422,7 @@
       "comments": 21,
       "topReplies": [
         {
-          "score": 3,
+          "score": 4,
           "body": "You have smilebasic. Maybe run kaihen with https://gitlab.com/so1anum/ns2jb before doing it just to be safe, takes a few seconds and is considered the current safest jailbreak method. You could also then remove the blacklist entry and play it as is."
         },
         {
@@ -22976,34 +22990,6 @@
       "createdAt": "2026-11-29T15:18:53Z",
       "score": 1,
       "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8giyz",
-      "title": "Lol",
-      "authorHash": "d854d908fc860385",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8giyz/lol/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T14:54:27Z",
-      "score": 3,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8gc55",
-      "title": "Is Redtunic (OoT remake recomp) safe?",
-      "authorHash": "6d03d0cbe7905efa",
-      "externalUrl": null,
-      "body": "I've seen someone recommend it on here, but I've never heard of it before, thanks!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8gc55/is_redtunic_oot_remake_recomp_safe/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T14:46:06Z",
-      "score": 0,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }
