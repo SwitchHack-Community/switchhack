@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-28T22:29:52Z",
+  "updatedAt": "2026-12-29T00:13:59Z",
   "entries": [
+    {
+      "date": "2026-12-29",
+      "type": "project",
+      "title": "Eglantine v1.2.1",
+      "diff": "Latest release v1.2.0 → v1.2.1.",
+      "touches": [
+        {
+          "label": "Eglantine",
+          "href": "/projects/eglantine/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "eglantine-releases",
+          "tier": 0,
+          "name": "Eglantine releases",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases",
+          "kind": "release",
+          "observedOn": "2026-12-29"
+        }
+      ],
+      "eventId": "eglantine:14"
+    },
     {
       "date": "2026-12-28",
       "type": "project",
@@ -2539,9 +2562,9 @@
       "upstream": false
     },
     "eglantine": {
-      "version": "v1.2.0",
-      "publishedOn": "2026-12-28",
-      "seq": 13,
+      "version": "v1.2.1",
+      "publishedOn": "2026-12-29",
+      "seq": 14,
       "upstream": false
     },
     "lichii": {
