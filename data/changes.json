@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-29T14:44:07Z",
+  "updatedAt": "2026-12-29T19:44:09Z",
   "entries": [
+    {
+      "date": "2026-12-29",
+      "type": "project",
+      "title": "kaiHEN 1.0.0",
+      "diff": "Latest release 20261201.1 → 1.0.0.",
+      "touches": [
+        {
+          "label": "kaiHEN",
+          "href": "/projects/kaihen/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "kaihen-releases",
+          "tier": 0,
+          "name": "kaiHEN releases",
+          "url": "https://github.com/ouncebrew/kaihen/releases",
+          "kind": "release",
+          "observedOn": "2026-12-29"
+        }
+      ],
+      "eventId": "kaihen:1"
+    },
     {
       "date": "2026-12-29",
       "type": "project",
@@ -2567,9 +2590,9 @@
   ],
   "projectCursors": {
     "kaihen": {
-      "version": "20261201.1",
-      "publishedOn": "2026-12-01",
-      "seq": 0,
+      "version": "1.0.0",
+      "publishedOn": "2026-12-29",
+      "seq": 1,
       "upstream": false
     },
     "ns2jb": {
