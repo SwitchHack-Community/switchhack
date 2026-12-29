@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2026-12-29T10:43:46Z",
+    "verifiedAt": "2026-12-29T11:38:55Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2026-12-29T10:44:17Z",
+    "verifiedAt": "2026-12-29T11:39:08Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -937,7 +937,7 @@
       ]
     },
     "splatoon-raiders": {
-      "verifiedAt": "2026-12-28T23:04:29Z",
+      "verifiedAt": "2026-12-29T11:39:08Z",
       "stamp": "https://lichii.zortos.me/games/splatoon-raiders-5492483|2026-12-28T10:35:22.275Z|32|Perfect|Playable",
       "rows": [
         {
@@ -2272,7 +2272,7 @@
       ]
     },
     "yoshi-and-the-mysterious-book": {
-      "verifiedAt": "2026-12-28T23:14:02Z",
+      "verifiedAt": "2026-12-29T11:39:08Z",
       "stamp": "https://lichii.zortos.me/games/yoshi-and-the-mysterious-book-5510100|2026-12-19T04:28:34.754Z|10|Playable|Runs",
       "rows": [
         {
@@ -2407,7 +2407,8 @@
           "date": "2026-11-07",
           "caution": null
         }
-      ]
+      ],
+      "failed": true
     },
     "star-fox": {
       "verifiedAt": "2026-12-29T06:44:01Z",
@@ -2528,10 +2529,11 @@
   ],
   "feeds": {
     "reddit": "2026-12-29T10:35:03Z",
-    "forum": "2026-12-29T10:35:10.000Z",
-    "forumViaCollector": true,
+    "forum": null,
+    "forumViaCollector": false,
     "discord": false,
     "degraded": [
+      "community",
       "gbatempRss"
     ]
   }

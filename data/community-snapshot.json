@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T10:43:20Z",
+  "updatedAt": "2026-12-29T11:38:31Z",
   "collectedAt": "2026-12-29T10:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 786
+      "posts": 785
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 470
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 121
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-11-29T11:01:09Z",
+    "from": "2026-11-29T12:32:33Z",
     "to": "2026-12-29T09:57:41Z",
-    "posts": 1377
+    "posts": 1376
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1377,
+    "posts": 1376,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -23068,20 +23068,6 @@
       "createdAt": "2026-11-29T12:32:33Z",
       "score": 128,
       "comments": 42,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8c4i7",
-      "title": "accidentely updated switch 2",
-      "authorHash": "272ea6063c9f19e0",
-      "externalUrl": null,
-      "body": "what do i do now? should i wait a couple months until we find a physical flaw, or i just dont update it more than 23.5.0?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y8c4i7/accidentely_updated_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T11:01:09Z",
-      "score": 0,
-      "comments": 25,
       "topReplies": [],
       "depth": "full"
     }
