@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T08:35:04Z",
-  "collectedAt": "2026-12-29T08:35:04Z",
+  "updatedAt": "2026-12-29T09:05:04Z",
+  "collectedAt": "2026-12-29T09:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 27,
+      "fresh": 3,
       "mode": "latest",
-      "pages": 2,
-      "checkedAt": "2026-12-29T08:35:06.646Z",
-      "newPosts": 3,
+      "pages": 1,
+      "checkedAt": "2026-12-29T09:05:07.375Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:05:07.452Z",
       "lastOlderAt": "2026-12-29T07:05:07.452Z",
       "lastReconciledAt": "2026-12-29T07:05:07.452Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T08:35:09.512Z",
+      "checkedAt": "2026-12-29T09:05:07.976Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:13.198Z",
       "lastOlderAt": "2026-12-29T07:06:13.198Z",
       "lastReconciledAt": "2026-12-29T07:06:13.198Z",
-      "posts": 475
+      "posts": 471
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T08:35:10.362Z",
+      "checkedAt": "2026-12-29T09:05:09.088Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:53.620Z",
       "lastOlderAt": "2026-12-29T07:06:53.620Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-29T08:54:48Z",
+    "from": "2026-11-29T09:23:13Z",
     "to": "2026-12-29T08:24:53Z",
-    "posts": 1381
+    "posts": 1377
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1381,
+    "posts": 1377,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -71,9 +71,18 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywasft/can_we_install_mkw_nup_to_the_main_console_to_use/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:24:53Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "score": 0,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "if there's a way to install game files to home like switch 1 cfw, why would you need a donor game at all?"
+        },
+        {
+          "score": 1,
+          "body": "Is there a way? And true, although space would soon fill up too"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -81,12 +90,12 @@
       "title": "Banned switch 2 solutions",
       "authorHash": "feaa6eb942b3a942",
       "externalUrl": null,
-      "body": "From time to time I just come to ask if there are any solutions for banned 2 switches collecting dust 🤣🤣 Mine was banned few weeks after release for buying a game from cjskeys so still on very early firmware. Don't have a switch 1 as am not really a Nintendo fan just looking to maybe make it work and maybe resell.",
+      "body": "From time to time I just come to ask if there are any solutions for banned 2 switches collecting dust 🤣🤣 Mine was banned few weeks after release for buying a game from cjskeys so still on very early firmware. 20.1.5 Don't have a switch 1 as am not really a Nintendo fan just looking to maybe make it work and maybe resell.",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywao2a/banned_switch_2_solutions/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:17:16Z",
       "score": 0,
-      "comments": 3,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -114,7 +123,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -23089,66 +23098,10 @@
       "comments": 1,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y8ab12",
-      "title": "Domanda da ignorante",
-      "authorHash": "a4c27e8fd33773e6",
-      "externalUrl": null,
-      "body": "Ciao a tutti, Recentemente ho scaricato Longshot per giocare OoT in modo nativo sul mio PC (funziona egregiamente, ve lo consiglio). Mi chiedevo, fin ora ho giocato a giochi come Tomodachi Life, Pokemon ZA, Hyrule Warriors, ecc tramite emulatori. Purtroppo alcuni girano davvero male e vorrei sapere se ci sia un modo per giocare in modo nativo anche gli altri giochi su PC. Grazie a tutti e scusate la domanda probabilmente stupida ma non ne capisco minimamente😂😅🙏🏻",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8ab12/domanda_da_ignorante/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T09:04:31Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8a9t7",
-      "title": "FC 27 corriendo a 60 FPS en MacBook M1 pro",
-      "authorHash": "397daffdfc46f581",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8a9t7/fc_27_corriendo_a_60_fps_en_macbook_m1_pro/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T09:02:19Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8a62j",
-      "title": "I got it while I could!",
-      "authorHash": "4b84ff07bc5f2faf",
-      "externalUrl": null,
-      "body": "Since Hookshot is gone and NotRexed website is down. I'm glad I grabbed ''Blueshell''. It's a recomp of Mario Kart World from Switch 2. He didn't update much but it does run. Anyone else have it?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8a62j/i_got_it_while_i_could/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T08:56:09Z",
-      "score": 1,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8a5aw",
-      "title": "Alguien tiene la página web del rekarina?",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "Se que es una estupides pero la verdad no me fío mucho de las páginas que aparecen al principio del buscador , me da miedo a que mi computadora de la nada diga \"Rusia por siempre \" y empiese a minar criptomonedas alo loco , alguien lo tiene por favor ?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8a5aw/alguien_tiene_la_página_web_del_rekarina/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T08:54:48Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T08:35:10Z",
+    "at": "2026-12-29T09:05:11Z",
     "threads": 30,
     "observations": []
   }
