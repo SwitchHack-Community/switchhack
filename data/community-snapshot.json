@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T19:43:22Z",
-  "collectedAt": "2026-12-29T19:35:00Z",
+  "updatedAt": "2026-12-29T20:13:27Z",
+  "collectedAt": "2026-12-29T20:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 443
+      "posts": 442
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,40 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 120
+      "posts": 119
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-29T19:43:47Z",
-    "to": "2026-12-29T18:24:03Z",
-    "posts": 1344
+    "from": "2026-11-29T20:18:43Z",
+    "to": "2026-12-29T20:02:43Z",
+    "posts": 1342
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1344,
+    "posts": 1342,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1ywpqi3",
+      "title": "kaiHEN 1.0.0 Released with support for hot reloading kaiHEN & plugins; reducing reboots significantly!",
+      "authorHash": "1312f463ee4e0b86",
+      "sourceLinks": [
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "externalUrl": "https://github.com/ouncebrew/kaihen",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywpqi3/kaihen_100_released_with_support_for_hot/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T20:02:43Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ywn7xi",
       "title": "Risk of modding my switch 2",
@@ -65,7 +82,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T17:53:40Z",
       "score": 0,
-      "comments": 22,
+      "comments": 25,
       "topReplies": [],
       "depth": "full"
     },
@@ -10089,10 +10106,10 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 159,
-      "comments": 256,
+      "comments": 257,
       "topReplies": [
         {
-          "score": 50,
+          "score": 51,
           "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
@@ -22553,54 +22570,6 @@
       "comments": 9,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y8o228",
-      "title": "What is your favorite reshade preset in longshot?",
-      "authorHash": "1f7e2867d24fcc0f",
-      "externalUrl": null,
-      "body": "I was trying out the reshade presets that are inside the longshot graphics menu, and I have found two that I really like but I can't pick one so I was wanted to ask if any of you guys have tried out the presets and if any stood out to you. 1440p DLAA Preset K 2X Frame gen 9800x3d 5070ti and 32gb ddr5 ram",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8o228/what_is_your_favorite_reshade_preset_in_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T20:05:29Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8ny6w",
-      "title": "Limited Internet for Switch 2",
-      "authorHash": "f7641663815b113b",
-      "externalUrl": null,
-      "body": "So I just jailbroken my switch and saw that some homebrew apps use wifi. I on nov 11 deleted all my wifi networks, and to jailbreak my switch 2 i used an ethernet from my mac to make a fake wifi. I cant really tinker with the wifi router because I live with other people but i do have access to windows, macos, and linux. Is there any app for them that can filter nearly all of the internet accept limited amount like Github and stuff for other apps?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y8ny6w/limited_internet_for_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T20:01:00Z",
-      "score": 3,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8nj4k",
-      "title": "Research discussion: existing Switch NRO streaming clients and a possible second-screen receiver",
-      "authorHash": "cd5e2084ff9c14ee",
-      "sourceLinks": [
-        "https://github.com/Blade-Punisher/SwitchNOW",
-        "https://github.com/XITRIX/Moonlight-Switch",
-        "https://github.com/vanilla-wiiu/vanilla",
-        "https://github.com/switchbrew/libnx"
-      ],
-      "externalUrl": null,
-      "body": "Hi everyone, I've been researching a concept called PS5-U Dual Screen, and I'd like to discuss the Nintendo Switch homebrew side of its architecture. The idea is to use a PS5 as the main host, running emulators for the Wii U, Nintendo DS and Nintendo 3DS. The TV would display the primary screen directly from the PS5, while a Nintendo Switch 1 would act as an external second-screen device. The Switch would not run any emulators or process the games. It would only receive the secondary screen over a normal local network connection, display it, and send touchscreen and physical controller inputs back to the host. One architectural detail is important: I'm not thinking of a separate streaming implementation for every emulator. The broader idea is a developer-integrated DualScreen SDK/Bridge. Emulator developers, or developers of compatible native homebrew ports, would integrate the host-side SDK into their applications. The user would only need one generic receiver application on the secondary device. For example: - Cemu would provide its Wii U GamePad output. - Azahar would provide the 3DS lower-screen output. - melonDS would provide the DS lower-screen output. - A native homebrew por",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y8nj4k/research_discussion_existing_switch_nro_streaming/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-29T19:43:47Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
