@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-29T08:44:17Z",
+  "updatedAt": "2026-12-29T09:14:05Z",
   "sourceTimes": {
-    "community": "2026-12-29T08:35:04Z",
+    "community": "2026-12-29T09:05:04Z",
     "gbatemp": "2026-12-29T08:43:37Z",
-    "discords": "2026-12-29T08:44:08Z"
+    "discords": "2026-12-29T09:13:57Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-29T08:54:48Z",
+    "from": "2026-11-29T09:23:13Z",
     "to": "2026-12-29T08:24:53Z"
   },
   "stats": {
-    "posts": 1381,
+    "posts": 1377,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337856,
-    "online": 50178
+    "members": 337855,
+    "online": 49006
   },
   "lead": {
     "name": "Longshot",
@@ -133,10 +133,10 @@
     {
       "key": "fps",
       "name": "fps",
-      "mentions": 46,
-      "score": 6976,
+      "mentions": 45,
+      "score": 6975,
       "comments": 1541,
-      "firstSeen": "2026-11-29T09:02:19Z",
+      "firstSeen": "2026-11-29T19:14:52Z",
       "lastSeen": "2026-12-29T07:53:30Z",
       "sample": {
         "id": "1ye3xic",
@@ -778,10 +778,10 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 68,
+      "mentions": 67,
       "works": 19,
       "issues": 11,
-      "asks": 45,
+      "asks": 44,
       "samples": [
         {
           "id": "1ybr8c2",
@@ -912,53 +912,6 @@
           "score": 1,
           "verdict": "mixed",
           "quote": "Xenoblade chronicles 3 wont boot on any sw2 emulator"
-        }
-      ]
-    },
-    {
-      "slug": "mario-kart-world",
-      "name": "Mario Kart World",
-      "signal": "mixed",
-      "mentions": 10,
-      "works": 3,
-      "issues": 3,
-      "asks": 6,
-      "samples": [
-        {
-          "id": "1ygmzyh",
-          "title": "MKW local multiplayer lichi",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygmzyh/mkw_local_multiplayer_lichi/",
-          "createdAt": "2026-12-09T10:33:19Z",
-          "score": 6,
-          "verdict": "mixed",
-          "quote": "Seems wild to not use that recomp. This runs perfect in the recomp.... Had massive texture problems with the recomp, but lichii runs fine for me."
-        },
-        {
-          "id": "1ybmzqd",
-          "title": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmzqd/mkwrecomp_nonstop_stuttering_during_races_on/",
-          "createdAt": "2026-12-03T06:32:32Z",
-          "score": 2,
-          "verdict": "issues",
-          "quote": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)"
-        },
-        {
-          "id": "1yf6qe9",
-          "title": "MKW Running at 20 FPS on RX5700XT 16GB Ram",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yf6qe9/mkw_running_at_20_fps_on_rx5700xt_16gb_ram/",
-          "createdAt": "2026-12-07T15:57:53Z",
-          "score": 1,
-          "verdict": "mixed",
-          "quote": "MKW Running at 20 FPS on RX5700XT 16GB Ram"
-        },
-        {
-          "id": "1y8a62j",
-          "title": "I got it while I could!",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8a62j/i_got_it_while_i_could/",
-          "createdAt": "2026-11-29T08:56:09Z",
-          "score": 1,
-          "verdict": "works",
-          "quote": "Since Hookshot is gone and NotRexed website is down. I'm glad I grabbed ''Blueshell''. It's a recomp of Mario Kart World from Switch 2. He didn't update much but it does run. Anyone else have it?"
         }
       ]
     },
@@ -1151,6 +1104,53 @@
       ]
     },
     {
+      "slug": "mario-kart-world",
+      "name": "Mario Kart World",
+      "signal": "mixed",
+      "mentions": 9,
+      "works": 2,
+      "issues": 3,
+      "asks": 6,
+      "samples": [
+        {
+          "id": "1ygmzyh",
+          "title": "MKW local multiplayer lichi",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygmzyh/mkw_local_multiplayer_lichi/",
+          "createdAt": "2026-12-09T10:33:19Z",
+          "score": 6,
+          "verdict": "mixed",
+          "quote": "Seems wild to not use that recomp. This runs perfect in the recomp.... Had massive texture problems with the recomp, but lichii runs fine for me."
+        },
+        {
+          "id": "1ybmzqd",
+          "title": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmzqd/mkwrecomp_nonstop_stuttering_during_races_on/",
+          "createdAt": "2026-12-03T06:32:32Z",
+          "score": 2,
+          "verdict": "issues",
+          "quote": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)"
+        },
+        {
+          "id": "1yf6qe9",
+          "title": "MKW Running at 20 FPS on RX5700XT 16GB Ram",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yf6qe9/mkw_running_at_20_fps_on_rx5700xt_16gb_ram/",
+          "createdAt": "2026-12-07T15:57:53Z",
+          "score": 1,
+          "verdict": "mixed",
+          "quote": "MKW Running at 20 FPS on RX5700XT 16GB Ram"
+        },
+        {
+          "id": "1yfsqk7",
+          "title": "Mario Kart World via MkW Recomp - native support of Xbox Controller like Longshot?",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfsqk7/mario_kart_world_via_mkw_recomp_native_support_of/",
+          "createdAt": "2026-12-08T08:56:29Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "Mario Kart World via MkW Recomp - native support of Xbox Controller like Longshot?"
+        }
+      ]
+    },
+    {
       "slug": "smilebasic-4-4-9",
       "name": "SmileBASIC 4.4.9",
       "signal": "works",
@@ -1285,35 +1285,6 @@
       ]
     },
     {
-      "slug": "pokemon-legends-z-a",
-      "name": "Pokémon Legends: Z-A",
-      "signal": "works",
-      "mentions": 2,
-      "works": 1,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1yfeczg",
-          "title": "Where can I download a safe ROM for Legends ZA for Recomp Launcher",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfeczg/where_can_i_download_a_safe_rom_for_legends_za/",
-          "createdAt": "2026-12-07T20:54:40Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "Hey, Have been trying for a few hours now to get Legends ZA running on Recomp Launcher but I am not able to find a safe ROM neither to set it up on Recomp. Does anybody has a safe website and/or any instructions on how I can set it up on Re"
-        },
-        {
-          "id": "1y8ab12",
-          "title": "Domanda da ignorante",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8ab12/domanda_da_ignorante/",
-          "createdAt": "2026-11-29T09:04:31Z",
-          "score": 0,
-          "verdict": "asked",
-          "quote": "Ciao a tutti, Recentemente ho scaricato Longshot per giocare OoT in modo nativo sul mio PC (funziona egregiamente, ve lo consiglio). Mi chiedevo, fin ora ho giocato a giochi come Tomodachi Life, Pokemon ZA, Hyrule Warriors, ecc tramite emul"
-        }
-      ]
-    },
-    {
       "slug": "star-fox",
       "name": "Star Fox",
       "signal": "works",
@@ -1392,6 +1363,26 @@
       ]
     },
     {
+      "slug": "pokemon-legends-z-a",
+      "name": "Pokémon Legends: Z-A",
+      "signal": "works",
+      "mentions": 1,
+      "works": 1,
+      "issues": 0,
+      "asks": 0,
+      "samples": [
+        {
+          "id": "1yfeczg",
+          "title": "Where can I download a safe ROM for Legends ZA for Recomp Launcher",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfeczg/where_can_i_download_a_safe_rom_for_legends_za/",
+          "createdAt": "2026-12-07T20:54:40Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "Hey, Have been trying for a few hours now to get Legends ZA running on Recomp Launcher but I am not able to find a safe ROM neither to set it up on Recomp. Does anybody has a safe website and/or any instructions on how I can set it up on Re"
+        }
+      ]
+    },
+    {
       "slug": "super-mario-bros-wonder",
       "name": "Super Mario Bros. Wonder",
       "signal": "mixed",
@@ -1452,35 +1443,6 @@
       ]
     },
     {
-      "slug": "hyrule-warriors-age-of-imprisonment",
-      "name": "Hyrule Warriors: Age of Imprisonment",
-      "signal": "asked",
-      "mentions": 3,
-      "works": 0,
-      "issues": 0,
-      "asks": 3,
-      "samples": [
-        {
-          "id": "1yat0w9",
-          "title": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builde",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat0w9/release_hyrule_warriors_age_of_imprisonment/",
-          "createdAt": "2026-12-02T08:10:00Z",
-          "score": 41,
-          "verdict": "asked",
-          "quote": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builder AppImage)"
-        },
-        {
-          "id": "1yagnnc",
-          "title": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yagnnc/wip_hyrule_warriors_age_of_imprisonment_native/",
-          "createdAt": "2026-12-01T22:05:25Z",
-          "score": 14,
-          "verdict": "asked",
-          "quote": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)"
-        }
-      ]
-    },
-    {
       "slug": "fire-emblem-fortunes-weave",
       "name": "Fire Emblem: Fortune's Weave",
       "signal": "asked",
@@ -1535,6 +1497,35 @@
           "score": 0,
           "verdict": "asked",
           "quote": "I feel lucky to be on 23.0.1 as I’ve always wanted CFW on Switch 2. However I want to wait for it to be less risky and more stable. But at the same time I want to update so I can play the Sea of Sorrow DLC. What would you do in this situati"
+        }
+      ]
+    },
+    {
+      "slug": "hyrule-warriors-age-of-imprisonment",
+      "name": "Hyrule Warriors: Age of Imprisonment",
+      "signal": "asked",
+      "mentions": 2,
+      "works": 0,
+      "issues": 0,
+      "asks": 2,
+      "samples": [
+        {
+          "id": "1yat0w9",
+          "title": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builde",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat0w9/release_hyrule_warriors_age_of_imprisonment/",
+          "createdAt": "2026-12-02T08:10:00Z",
+          "score": 41,
+          "verdict": "asked",
+          "quote": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builder AppImage)"
+        },
+        {
+          "id": "1yagnnc",
+          "title": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yagnnc/wip_hyrule_warriors_age_of_imprisonment_native/",
+          "createdAt": "2026-12-01T22:05:25Z",
+          "score": 14,
+          "verdict": "asked",
+          "quote": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)"
         }
       ]
     },
@@ -1763,19 +1754,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-29T08:44:08Z",
+    "updatedAt": "2026-12-29T09:13:57Z",
     "servers": 6,
-    "members": 337856,
-    "online": 50178,
+    "members": 337855,
+    "online": 49006,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277485,
-        "online": 39870,
-        "change7d": 0.002358831348976997
+        "members": 277483,
+        "online": 38761,
+        "change7d": 0.0023516067506646633
       },
       {
         "name": "r/switch2hacks",
@@ -1783,7 +1774,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19556,
-        "online": 3605,
+        "online": 3571,
         "change7d": 0.006588429071443277
       },
       {
@@ -1792,7 +1783,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15786,
-        "online": 3426,
+        "online": 3418,
         "change7d": 0.0036876907426246185
       },
       {
@@ -1800,9 +1791,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13504,
-        "online": 1779,
-        "change7d": 0.004537677601725805
+        "members": 13505,
+        "online": 1772,
+        "change7d": 0.004612065759131146
       },
       {
         "name": "SwitchModders",
@@ -1810,7 +1801,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5928,
-        "online": 822,
+        "online": 802,
         "change7d": 0.002197802197802198
       },
       {
@@ -1819,7 +1810,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5597,
-        "online": 676,
+        "online": 682,
         "change7d": 0.010471204188481676
       }
     ],
