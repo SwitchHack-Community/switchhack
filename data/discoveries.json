@@ -1,13 +1,73 @@
 {
-  "updatedAt": "2026-12-29T07:43:47Z",
+  "updatedAt": "2026-12-29T08:23:15Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 153,
-    "newThisRun": 0,
-    "stored": 160
+    "seen": 162,
+    "newThisRun": 3,
+    "stored": 163
   },
   "items": [
+    {
+      "host": "github",
+      "repo": "wesleyxdz/ffxiii-2-switch2",
+      "url": "https://github.com/wesleyxdz/ffxiii-2-switch2",
+      "description": "FF XIII-2 recomp 1.0: Final Fantasy XIII-2 on the Nintendo Switch 2, by recomp-nx, RAMIEL and wesleyxdz. No game files are included: bring your own game.",
+      "stars": 0,
+      "pushedAt": "2026-12-29",
+      "pushedAtIso": "2026-12-29T06:01:38Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 4,
+      "firstSeen": "2026-12-29T08:23:15Z",
+      "lastSeen": "2026-12-29T08:23:15Z",
+      "sample": {
+        "title": "FF XIII-2 recomp: Final Fantasy XIII-2 running natively on Switch 2 at 60 fps (source and build guide)",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "recomp-nx/fnxf_xiii-2",
+      "url": "https://github.com/recomp-nx/fnxf_xiii-2",
+      "description": "Static Recompilation of Final Fantasy XIII-2 for Nintendo Switch ",
+      "stars": 3,
+      "pushedAt": "2026-12-28",
+      "pushedAtIso": "2026-12-28T18:15:31Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2026-12-29T08:23:15Z",
+      "lastSeen": "2026-12-29T08:23:15Z",
+      "sample": {
+        "title": "FF XIII-2 recomp: Final Fantasy XIII-2 running natively on Switch 2 at 60 fps (source and build guide)",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
+    {
+      "host": "github",
+      "repo": "RAM-1EL/gungnir",
+      "url": "https://github.com/RAM-1EL/gungnir",
+      "description": "Gungnir: Final Fantasy XIII (Xbox 360) on the Nintendo Switch 2 under kaiHEN. A Switch 2 port of fnxf_xiii by recomp-nx. No game files included.",
+      "stars": 1,
+      "pushedAt": "2026-12-24",
+      "pushedAtIso": "2026-12-24T13:55:27Z",
+      "archived": false,
+      "fork": true,
+      "mentions": 1,
+      "firstSeen": "2026-12-29T08:23:15Z",
+      "lastSeen": "2026-12-29T08:23:15Z",
+      "sample": {
+        "title": "FF XIII-2 recomp: Final Fantasy XIII-2 running natively on Switch 2 at 60 fps (source and build guide)",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "fork"
+    },
     {
       "host": "github",
       "repo": "Paskale84/openscreamer-switch2-kit-vulkan-65k",
