@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-29T02:13:53Z",
+  "updatedAt": "2026-12-29T02:44:00Z",
   "sourceTimes": {
-    "community": "2026-12-29T02:05:00Z",
+    "community": "2026-12-29T02:35:00Z",
     "gbatemp": "2026-12-28T18:43:38Z",
-    "discords": "2026-12-29T02:13:46Z"
+    "discords": "2026-12-29T02:43:51Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-29T02:36:41Z",
-    "to": "2026-12-29T01:20:27Z"
+    "from": "2026-11-29T03:22:09Z",
+    "to": "2026-12-29T02:27:15Z"
   },
   "stats": {
     "posts": 1399,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337818,
-    "online": 74118
+    "members": 337820,
+    "online": 73051
   },
   "lead": {
     "name": "Longshot",
@@ -64,8 +64,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 77,
-      "score": 1683,
-      "comments": 1036,
+      "score": 1687,
+      "comments": 1038,
       "firstSeen": "2026-11-29T07:48:22Z",
       "lastSeen": "2026-12-28T16:48:22Z",
       "sample": {
@@ -89,7 +89,7 @@
       "key": "port",
       "name": "port",
       "mentions": 56,
-      "score": 1700,
+      "score": 1701,
       "comments": 354,
       "firstSeen": "2026-11-29T04:01:24Z",
       "lastSeen": "2026-12-28T07:17:44Z",
@@ -133,11 +133,11 @@
     {
       "key": "fps",
       "name": "fps",
-      "mentions": 45,
-      "score": 8563,
+      "mentions": 46,
+      "score": 8570,
       "comments": 1896,
       "firstSeen": "2026-11-29T05:36:30Z",
-      "lastSeen": "2026-12-28T16:02:55Z",
+      "lastSeen": "2026-12-29T02:27:15Z",
       "sample": {
         "id": "1ye3xic",
         "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
@@ -194,8 +194,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 36,
-      "score": 1895,
-      "comments": 1105,
+      "score": 1908,
+      "comments": 1109,
       "firstSeen": "2026-11-29T13:35:19Z",
       "lastSeen": "2026-12-28T17:11:24Z",
       "sample": {
@@ -204,7 +204,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
         "where": "r/switch2hacks",
         "date": "2026-12-25",
-        "score": 666,
+        "score": 676,
         "comments": 84
       },
       "match": null,
@@ -214,8 +214,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 35,
-      "score": 399,
-      "comments": 582,
+      "score": 400,
+      "comments": 583,
       "firstSeen": "2026-11-29T13:43:27Z",
       "lastSeen": "2026-12-27T09:56:06Z",
       "sample": {
@@ -284,7 +284,7 @@
       "key": "bedrop",
       "name": "bedrop",
       "mentions": 25,
-      "score": 974,
+      "score": 975,
       "comments": 645,
       "firstSeen": "2026-12-09T17:10:37Z",
       "lastSeen": "2026-12-28T17:12:58Z",
@@ -446,6 +446,18 @@
       }
     },
     {
+      "id": "1yt1a3a",
+      "title": "Apparently, someone has found a kernel exploit",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-25",
+      "score": 676,
+      "comments": 84,
+      "topic": "exploit",
+      "theme": true,
+      "match": null
+    },
+    {
       "id": "1y8mu0f",
       "title": "Rekarina 2.0: ~90-120 fps at native 1440p with no upscaling, Linux and Steam Deck builds, and 40+ new features and fixes",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8mu0f/rekarina_20_90120_fps_at_native_1440p_with_no/",
@@ -454,18 +466,6 @@
       "score": 669,
       "comments": 214,
       "topic": "fps",
-      "theme": true,
-      "match": null
-    },
-    {
-      "id": "1yt1a3a",
-      "title": "Apparently, someone has found a kernel exploit",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-25",
-      "score": 666,
-      "comments": 84,
-      "topic": "exploit",
       "theme": true,
       "match": null
     },
@@ -1768,46 +1768,46 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-29T02:13:46Z",
+    "updatedAt": "2026-12-29T02:43:51Z",
     "servers": 6,
-    "members": 337818,
-    "online": 74118,
+    "members": 337820,
+    "online": 73051,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277457,
-        "online": 60455,
-        "change7d": 0.002257686972604323
+        "members": 277458,
+        "online": 59617,
+        "change7d": 0.00226129927176049
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19550,
-        "online": 4803,
-        "change7d": 0.006279596458719374
+        "members": 19551,
+        "online": 4728,
+        "change7d": 0.006331068560840025
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15785,
-        "online": 4335,
-        "change7d": 0.00362410986775178
+        "members": 15786,
+        "online": 4236,
+        "change7d": 0.0036876907426246185
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13503,
-        "online": 2458,
-        "change7d": 0.004463289444320465
+        "members": 13502,
+        "online": 2420,
+        "change7d": 0.004388901286915123
       },
       {
         "name": "SwitchModders",
@@ -1815,7 +1815,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5927,
-        "online": 1063,
+        "online": 1051,
         "change7d": 0.0020287404902789518
       },
       {
@@ -1824,7 +1824,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5596,
-        "online": 1004,
+        "online": 999,
         "change7d": 0.010290666185231992
       }
     ],
