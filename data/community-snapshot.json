@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T14:35:00Z",
-  "collectedAt": "2026-12-29T14:35:00Z",
+  "updatedAt": "2026-12-29T15:05:05Z",
+  "collectedAt": "2026-12-29T15:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-29T14:35:03.668Z",
-      "newPosts": 4,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-29T15:05:07.785Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-29T14:35:03.668Z",
       "lastOlderAt": "2026-12-29T14:35:03.668Z",
       "lastReconciledAt": "2026-12-29T07:05:07.452Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T14:35:18.398Z",
+      "checkedAt": "2026-12-29T15:05:08.439Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:13.198Z",
       "lastOlderAt": "2026-12-29T07:06:13.198Z",
       "lastReconciledAt": "2026-12-29T07:06:13.198Z",
-      "posts": 465
+      "posts": 462
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T14:35:19.497Z",
+      "checkedAt": "2026-12-29T15:05:09.279Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:53.620Z",
       "lastOlderAt": "2026-12-29T07:06:53.620Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-29T14:36:25Z",
-    "to": "2026-12-29T13:57:22Z",
-    "posts": 1371
+    "from": "2026-11-29T15:18:53Z",
+    "to": "2026-12-29T14:53:32Z",
+    "posts": 1368
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1371,
+    "posts": 1368,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1ywhxo1",
+      "title": "Is Tinfoil dead?",
+      "authorHash": "bd600649e5dc25a7",
+      "externalUrl": null,
+      "body": "When I originally modded my switch I used Tinfoil for my games. Since I think the FW 21.x.x update I've used MagicMonkei and only seen workarounds to get tinfoil working and with very few free shops. Is it still out there? Are there free shops? Is it worth just sticking with MagicMonkei now?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywhxo1/is_tinfoil_dead/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T14:53:32Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ywgn39",
       "title": "Civilization VII's xci+bin dump should be available for everyone.",
@@ -72,19 +86,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T13:57:22Z",
       "score": 0,
-      "comments": 14,
+      "comments": 26,
       "topReplies": [
         {
-          "score": 8,
-          "body": "What are we supposed to do with a dump of Civ7 when the exploit requieres a phisical copy of Civ7 ?"
-        },
-        {
-          "score": 4,
+          "score": 6,
           "body": "It's already available on the internet, don't worry about it."
         },
         {
+          "score": 3,
+          "body": "Yes, there are groups on telegram with dozens of dumps."
+        },
+        {
           "score": 1,
-          "body": "It's good for those who have migflash."
+          "body": "No, is not."
         }
       ],
       "depth": "full"
@@ -253,7 +267,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -1532,7 +1546,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -2256,12 +2270,12 @@
           "body": "I used version 1.7.0, but it was very buggy, so I went back to 1.6.1 Beta."
         },
         {
-          "score": 2,
-          "body": "Did you try with Airplne mode active?"
+          "score": 3,
+          "body": "Try deleting you civ7 save data and try again, i use the 1.5 version and fail like 60 times, but when i redo the exploit work at first try"
         },
         {
           "score": 2,
-          "body": "Try deleting you civ7 save data and try again, i use the 1.5 version and fail like 60 times, but when i redo the exploit work at first try"
+          "body": "1.7.0 is for more reliability (safer) vs success"
         }
       ],
       "depth": "full"
@@ -3429,7 +3443,7 @@
       "comments": 21,
       "topReplies": [
         {
-          "score": 3,
+          "score": 4,
           "body": "You have smilebasic. Maybe run kaihen with https://gitlab.com/so1anum/ns2jb before doing it just to be safe, takes a few seconds and is considered the current safest jailbreak method. You could also then remove the blacklist entry and play it as is."
         },
         {
@@ -22999,66 +23013,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y8giyz",
-      "title": "Lol",
-      "authorHash": "d854d908fc860385",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8giyz/lol/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T14:54:27Z",
-      "score": 3,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8gc55",
-      "title": "Is Redtunic (OoT remake recomp) safe?",
-      "authorHash": "6d03d0cbe7905efa",
-      "externalUrl": null,
-      "body": "I've seen someone recommend it on here, but I've never heard of it before, thanks!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8gc55/is_redtunic_oot_remake_recomp_safe/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T14:46:06Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8g9s3",
-      "title": "Desbloquear Swich",
-      "authorHash": "d1c094a5adbfbfb0",
-      "externalUrl": null,
-      "body": "Hola amigos, experiencias con desbloquear nintendo Swich, lo recomiendan?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8g9s3/desbloquear_swich/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T14:43:04Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8g4lp",
-      "title": "just a quick question about 23.5.0 because i'm dumb, is it impossible to jailbreak from now on?",
-      "authorHash": "73117d85be7ff001",
-      "externalUrl": null,
-      "body": "TLDR: Got a switch 2, haven't looked about jailbreak since i've never dreamed of getting one, it ask me to update when i first open it, i did. Should i get my hopes up and never updates again, or wait for a hardmod like switch 1 when it was patched. i have a severe case of dumb so i'll need to ask those things 'cause i don't really know how it works. Thanks in advance!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y8g4lp/just_a_quick_question_about_2350_because_im_dumb/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T14:36:25Z",
-      "score": 0,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T14:35:34Z",
+    "at": "2026-12-29T15:05:21Z",
     "threads": 30,
     "observations": []
   }
