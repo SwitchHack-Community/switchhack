@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T07:35:04Z",
-  "collectedAt": "2026-12-29T07:35:04Z",
+  "updatedAt": "2026-12-29T08:05:01Z",
+  "collectedAt": "2026-12-29T08:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T07:35:06.852Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-29T08:05:03.721Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-29T07:05:07.452Z",
       "lastOlderAt": "2026-12-29T07:05:07.452Z",
       "lastReconciledAt": "2026-12-29T07:05:07.452Z",
-      "posts": 782
+      "posts": 783
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T07:35:07.939Z",
+      "checkedAt": "2026-12-29T08:05:04.299Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:13.198Z",
       "lastOlderAt": "2026-12-29T07:06:13.198Z",
       "lastReconciledAt": "2026-12-29T07:06:13.198Z",
-      "posts": 479
+      "posts": 477
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T07:35:08.770Z",
+      "checkedAt": "2026-12-29T08:05:05.169Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:53.620Z",
       "lastOlderAt": "2026-12-29T07:06:53.620Z",
@@ -50,18 +50,64 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-29T07:37:31Z",
-    "to": "2026-12-29T03:10:11Z",
-    "posts": 1382
+    "from": "2026-11-29T08:23:09Z",
+    "to": "2026-12-29T07:53:30Z",
+    "posts": 1381
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1382,
+    "posts": 1381,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1ywa9qd",
+      "title": "FF XIII-2 recomp: Final Fantasy XIII-2 running natively on Switch 2 at 60 fps (source and build guide)",
+      "authorHash": "8439b5fa65d9580f",
+      "sourceLinks": [
+        "https://github.com/wesleyxdz/ffxiii-2-switch2",
+        "https://github.com/recomp-nx/fnxf_xiii-2",
+        "https://github.com/RAM-1EL/gungnir"
+      ],
+      "externalUrl": null,
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T07:53:30Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ywa741",
+      "title": "What are my options and how stable are they?",
+      "authorHash": "f7ed33c87416ff38",
+      "externalUrl": null,
+      "body": "I know this gets asked pretty often in the sub. I've been following it loosely since the initial SmileBasic stuff went down, but I haven't been looking closely enough to really see what's developed in the last month and a half or so. Basically, when the shit went down I grabbed SmileBasic4, the Seedsow demo, and made sure my Switch 2 had the SD card update. I've had it in airplane mode ever since then. Haven't checked in the last couple weeks, but afaik I haven't been supernagged. What's possible with what I've got, and what's the ballpark estimate on failure rate? I've been following decently close, but I do think keeping up with all the info on the exploits themselves has become pretty confusing. I've been considering buying an Odin 3 Portal, but I don't have a lot of money and I've seen enough of what can be done with the Switch 2 now to realize I could save a lot by just jailbreaking it. I mainly want to emulate retro systems (PS2/GCN and down), and play my Steam indies. Anything else is just icing on the cake. Any guidance, links, or just general insight is appreciated even if that's saying to wait until things get even more stable.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa741/what_are_my_options_and_how_stable_are_they/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T07:48:55Z",
+      "score": 2,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "please just search the board, this gets asked every day every week for the last two months"
+        },
+        {
+          "score": 1,
+          "body": "I have, the information is disorganized af. Shit changes like every other day, too."
+        },
+        {
+          "score": 1,
+          "body": "not hard to look up \"nsjb smilebasic\" https://www.reddit.com/r/switch2hacks/comments/1yrjm5a/smile_basic_4_2301_jb_switch_1_what_is_the_safest/"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yw50dk",
       "title": "anybody in bali here who could help me?",
@@ -12872,7 +12918,7 @@
       "title": "Ultimate review of OOT recomp projects and recommendations",
       "authorHash": "2f200778af8f70f2",
       "externalUrl": null,
-      "body": "I tested a lot of different ways of playing Ocarina of Time Remake on PC, joined some project Discord servers, opened issues on Github repos, wandered through most areas, dungeons and quests in Hyrule, and now I finally have a bigger picture view that could maybe help someone else make their choice. MY SPECS RX 9060 XT 16 GB | Ryzen 5 3600X | 16 GB 3200 Mhz RAM | SSD NVME M2 1 TB Kingston Systems tested: Windows 11, Arch Linux LIST OF RECOMPS I TESTED ALONG WITH TRUSTABLE DOWNLOAD SOURCES Longshot (Last version: 4.0) Site/repo: https[:]//longshot.magicbean.dev/ Platforms (tested): Windows 11, Linux Review: The best in stability and now, after 4.0 release, also performance. I tried different releases of this recomp in Linux and Windows, didn't get very good results before 4.0. Linux performance is just ok, FSR 4 support was not out of the box then (I don't know how it is now). In Windows this is the absolute best way possible now: selected the \"Auto (this PC)\" quality preset in the in-game recomp menu and never looked back, got steady 60 FPS in all areas (1080p, FSR 4.1 upscaler in Quality mode, no frame generation) with virtually no stutters besides some ~5 FPS drops when entering ",
+      "body": "I tested a lot of different ways of playing Ocarina of Time Remake on PC, joined some project Discord servers, opened issues on Github repos, wandered through most areas, dungeons and quests in Hyrule, and now I finally have a bigger picture view that could maybe help someone else make their choice. MY SPECS RX 9060 XT 16 GB | Ryzen 5 3600X | 16 GB 3200 Mhz RAM | SSD NVME M2 1 TB Kingston Systems tested: Windows 11, Arch Linux LIST OF RECOMPS I TESTED ALONG WITH TRUSTABLE DOWNLOAD SOURCES Longshot (Last version: 4.0) Site/repo: https[:]//longshot.magicbean.dev/ Platforms (tested): Windows 11, Linux Review: The best in stability and now, after 4.0 release, also performance. I tried different releases of this recomp in Linux and Windows, didn't get very good results before 4.0. Linux performance is just ok, FSR 4 support was not out of the box then (I don't know how it is now). In Windows this is the absolute best way possible now: selected the \"Auto (this PC)\" quality preset in the in-game recomp menu and never looked back, got steady 60 FPS in all areas (1080p, FSR 4.1 upscaler in Quality mode, no frame generation) with virtually no stutters besides some ~5 FPS drops when entering",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfba1v/ultimate_review_of_oot_recomp_projects_and/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T18:53:05Z",
@@ -16272,7 +16318,20 @@
       "createdAt": "2026-12-04T19:49:45Z",
       "score": 0,
       "comments": 28,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "Yes."
+        },
+        {
+          "score": 4,
+          "body": "Yup almost finished the game on the last quest!"
+        },
+        {
+          "score": 1,
+          "body": "Si también a mí si lo tienes porfavor"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -17565,7 +17624,20 @@
       "createdAt": "2026-12-03T17:07:23Z",
       "score": 0,
       "comments": 5,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 4,
+          "body": "F1"
+        },
+        {
+          "score": 2,
+          "body": "I think it's F1"
+        },
+        {
+          "score": 2,
+          "body": "Try google"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -18059,16 +18131,16 @@
       "comments": 36,
       "topReplies": [
         {
-          "score": 10,
+          "score": 11,
           "body": "here bro https://buzzheavier.com/fc5eba9vrlxm"
         },
         {
-          "score": 2,
-          "body": "Not sure if broken but lichii doesn't boot it too. Here's the thread for lichii https://github.com/zortos293/Lichii/issues/3125"
+          "score": 9,
+          "body": "Xenoblade 3 doesn't require a newer firmware."
         },
         {
-          "score": 2,
-          "body": "the files seem to be all present but the folder structure is wrong. havent been able to figure this out yet"
+          "score": 4,
+          "body": "Yeah, actually there is a delay of approximately 90 days between firmware releases and said firmwares to be on cartridges. Xenoblade 3 is going to be dumpable, the real question is, Metroid Ravenous. That one will either be 23.0.1 or later, so 50-50."
         }
       ],
       "depth": "full"
@@ -22614,13 +22686,26 @@
       "title": "Oot on i3-1215u I'm amazed how well it goes",
       "authorHash": "c4e35e6962afd869",
       "externalUrl": null,
-      "body": "",
+      "body": "I hope it gets even better",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8j9kl/oot_on_i31215u_im_amazed_how_well_it_goes/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-11-29T16:50:32Z",
       "score": 35,
       "comments": 41,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 22,
+          "body": "That looks like you are playing at 10-15 fps not sure I would expect much more from that system."
+        },
+        {
+          "score": 10,
+          "body": "if youre amazed, then we will leave you to it. enjoy"
+        },
+        {
+          "score": 7,
+          "body": "He has no dedicated gpu"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -23060,52 +23145,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y89bg5",
-      "title": "Running into problems with rekarina",
-      "authorHash": "e675fd625eba5381",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y89bg5/running_into_problems_with_rekarina/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T08:01:56Z",
-      "score": 2,
-      "comments": 15,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y893ew",
-      "title": "Best way to update kaiHEN without rebooting? (Civ7 persistent save method)",
-      "authorHash": "5bd764fa10de0fd4",
-      "externalUrl": null,
-      "body": "I'm currently running kaiHEN using the Civ7 persistent save/autoload method, and everything is working perfectly. I'd like to update kaiHEN while keeping the number of exploit executions to an absolute minimum due to the potential brick risk. I have a few questions: Is there currently a way to update kaiHEN without rebooting the console? Can I simply replace the kaiHEN files on the SD card using MTP or FTP while kaiHEN is running? Since kaiHEN remains active in the background, would replacing the files actually activate the new version, or would the old code remain loaded in memory? Is there any way to reload or restart kaiHEN itself without rebooting the entire console? If a reboot is unavoidable, can I continue using my existing Civ7 persistent save without reinstalling it? Has anyone successfully updated kaiHEN this way? Any tips or recommendations would be appreciated!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y893ew/best_way_to_update_kaihen_without_rebooting_civ7/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T07:48:22Z",
-      "score": 12,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y88x9l",
-      "title": "Performance on Steam Deck?",
-      "authorHash": "dd3890c77b56c600",
-      "externalUrl": null,
-      "body": "Which one should i use to get the best performance and settings? :)",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y88x9l/performance_on_steam_deck/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T07:37:31Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T07:35:21Z",
+    "at": "2026-12-29T08:05:16Z",
     "threads": 30,
     "observations": []
   }
