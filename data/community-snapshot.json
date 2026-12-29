@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T21:13:26Z",
-  "collectedAt": "2026-12-29T21:05:07Z",
+  "updatedAt": "2026-12-29T21:43:39Z",
+  "collectedAt": "2026-12-29T21:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 782
+      "posts": 783
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,34 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-11-29T21:59:47Z",
-    "to": "2026-12-29T20:48:49Z",
-    "posts": 1338
+    "to": "2026-12-29T21:18:35Z",
+    "posts": 1339
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1338,
+    "posts": 1339,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1ywrm6k",
+      "title": "GitHub - Paskale84/openscreamer-rally-switch2-kit: Screamer Rally (1997) for Nintendo Switch 2: 3Dfx via Vulkan, 1280x960, 60 fps. Needs your own copy of the game.",
+      "authorHash": "029813f6af80f69d",
+      "sourceLinks": [
+        "https://github.com/Paskale84/openscreamer-rally-switch2-kit"
+      ],
+      "externalUrl": "https://github.com/Paskale84/openscreamer-rally-switch2-kit",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywrm6k/github_paskale84openscreamerrallyswitch2kit/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T21:18:35Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ywqw1g",
       "title": "GitHub - Paskale84/segarally-switch2-kit: Sega Rally Championship (arcade) for Nintendo Switch 2 with Vulkan: patches and build scripts, no ROMs",
@@ -67,20 +84,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywqopm/seedswap_is_way_better_than_all_the_other/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:40:31Z",
-      "score": 4,
-      "comments": 5,
+      "score": 3,
+      "comments": 9,
       "topReplies": [
         {
+          "score": 5,
+          "body": "I would suggest you to learn the meaning of anecdotal evidence. Stating facts that you don’t like isn’t trashing. Just because your switch wasn’t bricked doesn’t mean it can’t brick. The author themselves put a big warning to let you know it can brick your console. It also caution you that installing on home screen add another potential risk of getting your switch 2 ban, on top of using the fs exploit. It’s also not specific to seedswap. The exploit is still in the experimental stage for all lau"
+        },
+        {
           "score": 2,
-          "body": "Of course, since it directly modifies the NAND, but as reported on Github itself, if you just install the games, Without messing with things you don't understand, the app will work without problems."
+          "body": "Hacking with the hope to avoid a ban is mentally ill. The second you play random internet games on your Nintendo console, its an offline device or on the ban hammer list. Playstation doesnt care so you can do it there, or on PC. But the big N? Even on the switch 1 its a thin layer and requires safeguards. Still a lot of people got banned. My switch 2 is an offline device, and when i play enough games to get its worth back (so around 7 big games) its a free gaming console in my opinion"
         },
         {
-          "score": 1,
-          "body": "I have the demo and the latest KaiHEN just released but they suggest using SmileBasic4 for it. Im on Civ7 and yeah there are time that I gotta keep retrying the civautoloader but in my case never more then 3 times. It mostly the plugins causing the problem and when I just put KaiHEN 2026.12.19.1 on its own folder with nothing else in it, it usually works on the first try. It sounds nice though to install games. I’d rather do that but things are still in development. I wait til it’s more common. "
-        },
-        {
-          "score": 1,
-          "body": "I understand, as I said, everything works perfectly for me, so you can try it, use it and see what you think. There's the option to install games directly to the SD card, without needing to install anything on the NAND.So you could try it and see if it works well for you. I would just suggest studying it a bit, as there aren't many videos about it on YouTube, and you have to learn through trial and error in some cases, for example.I had a problem with STF6, where the game asked to update but wou"
+          "score": 2,
+          "body": "The problem with Seedswap is that you can actually fuck up your Switch 2 really fast."
         }
       ],
       "depth": "full"

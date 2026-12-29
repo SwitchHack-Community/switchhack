@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-29T21:14:05Z",
+  "updatedAt": "2026-12-29T21:44:18Z",
   "sourceTimes": {
-    "community": "2026-12-29T21:05:07Z",
-    "gbatemp": "2026-12-29T16:43:39Z",
-    "discords": "2026-12-29T21:13:57Z"
+    "community": "2026-12-29T21:35:03Z",
+    "gbatemp": "2026-12-29T21:43:39Z",
+    "discords": "2026-12-29T21:44:09Z"
   },
   "window": {
     "days": 30,
     "from": "2026-11-29T21:59:47Z",
-    "to": "2026-12-29T20:48:49Z"
+    "to": "2026-12-29T21:18:35Z"
   },
   "stats": {
-    "posts": 1338,
+    "posts": 1339,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337936,
-    "online": 76536
+    "members": 337941,
+    "online": 77051
   },
   "lead": {
     "name": "Longshot",
@@ -133,11 +133,11 @@
     {
       "key": "fps",
       "name": "fps",
-      "mentions": 44,
-      "score": 6343,
+      "mentions": 45,
+      "score": 6344,
       "comments": 1343,
       "firstSeen": "2026-11-30T02:08:12Z",
-      "lastSeen": "2026-12-29T07:53:30Z",
+      "lastSeen": "2026-12-29T21:18:35Z",
       "sample": {
         "id": "1ye3xic",
         "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
@@ -1197,10 +1197,10 @@
       "slug": "seedsow-lullaby",
       "name": "Seedsow Lullaby",
       "signal": "works",
-      "mentions": 7,
+      "mentions": 8,
       "works": 1,
       "issues": 0,
-      "asks": 6,
+      "asks": 7,
       "samples": [
         {
           "id": "1yqek6z",
@@ -1212,13 +1212,13 @@
           "quote": "https://github.com/Ultra-NX/UltraNX2/wiki/RU-3-Jailbreak Go here and find seedsow lullaby, then with translator follow the guide, download files, put on your sd and do what he write here. You need sd (better express), and a bridge game, bet"
         },
         {
-          "id": "1yjt248",
-          "title": "Is Seedsow Lullaby a good exploit?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yjt248/is_seedsow_lullaby_a_good_exploit/",
-          "createdAt": "2026-12-13T11:39:47Z",
-          "score": 0,
+          "id": "1ywqopm",
+          "title": "SeedSwap is way better than all the other launchers, and you should definitely use it.",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1ywqopm/seedswap_is_way_better_than_all_the_other/",
+          "createdAt": "2026-12-29T20:40:31Z",
+          "score": 3,
           "verdict": "asked",
-          "quote": "It's been my daily driver for most of the time now, yeah it works and you'll be able to boot KaiHEN with it. Apparently (and take this with a huge grain of salt) it has a higher chance of randomly bricking your console, though. The brick ri"
+          "quote": "SeedSwap is way better than all the other launchers, and you should definitely use it."
         }
       ]
     },
@@ -1647,7 +1647,21 @@
       "title": "A new contender for hacking the switch 2! BedROP!",
       "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
       "replies": 0,
-      "lastPostAt": "2026-12-29T16:42:04Z",
+      "lastPostAt": "2026-12-29T21:27:16Z",
+      "relevant": true
+    },
+    {
+      "title": "Hack now, hack later, or make a kid super happy for Christmas",
+      "url": "https://gbatemp.net/threads/hack-now-hack-later-or-make-a-kid-super-happy-for-christmas.687819/",
+      "replies": 0,
+      "lastPostAt": "2026-12-29T19:50:09Z",
+      "relevant": true
+    },
+    {
+      "title": "Seedsow FS-Kaihen Installer – NRO for Nintendo Switch 2",
+      "url": "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
+      "replies": 0,
+      "lastPostAt": "2026-12-29T18:25:27Z",
       "relevant": true
     },
     {
@@ -1665,68 +1679,54 @@
       "relevant": true
     },
     {
-      "title": "Hack now, hack later, or make a kid super happy for Christmas",
-      "url": "https://gbatemp.net/threads/hack-now-hack-later-or-make-a-kid-super-happy-for-christmas.687819/",
-      "replies": 0,
-      "lastPostAt": "2026-12-29T13:44:04Z",
-      "relevant": true
-    },
-    {
       "title": "nx2-flow",
       "url": "https://gbatemp.net/threads/nx2-flow.686916/",
       "replies": 0,
       "lastPostAt": "2026-12-29T10:58:32Z",
       "relevant": true
-    },
-    {
-      "title": "MiG Switch Flash bootloader/firmware dump",
-      "url": "https://gbatemp.net/threads/mig-switch-flash-bootloader-firmware-dump.674798/",
-      "replies": 0,
-      "lastPostAt": "2026-12-29T10:54:30Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-29T21:13:57Z",
+    "updatedAt": "2026-12-29T21:44:09Z",
     "servers": 6,
-    "members": 337936,
-    "online": 76536,
+    "members": 337941,
+    "online": 77051,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277531,
-        "online": 61381,
-        "change7d": 0.002524997110160675
+        "members": 277534,
+        "online": 61867,
+        "change7d": 0.0025358340076291758
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19569,
-        "online": 5459,
-        "change7d": 0.007257566399011736
+        "members": 19568,
+        "online": 5467,
+        "change7d": 0.007206094296891085
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15790,
-        "online": 4888,
-        "change7d": 0.003942014242115971
+        "members": 15791,
+        "online": 4897,
+        "change7d": 0.00400559511698881
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13513,
-        "online": 2655,
-        "change7d": 0.0052071710183738745
+        "members": 13514,
+        "online": 2676,
+        "change7d": 0.005281559175779216
       },
       {
         "name": "SwitchModders",
@@ -1734,7 +1734,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5927,
-        "online": 1112,
+        "online": 1114,
         "change7d": 0.0020287404902789518
       },
       {
@@ -1742,9 +1742,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5606,
-        "online": 1041,
-        "change7d": 0.012096046217728832
+        "members": 5607,
+        "online": 1030,
+        "change7d": 0.012276584220978517
       }
     ],
     "announcements": []
