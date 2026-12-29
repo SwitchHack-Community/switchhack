@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T00:35:05Z",
-  "collectedAt": "2026-12-29T00:35:05Z",
+  "updatedAt": "2026-12-29T01:05:03Z",
+  "collectedAt": "2026-12-29T01:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T00:35:06.845Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-29T01:05:06.504Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-28T23:05:08.479Z",
       "lastOlderAt": "2026-12-28T20:05:10.619Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T00:35:07.895Z",
+      "checkedAt": "2026-12-29T01:05:07.111Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 494
+      "posts": 493
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T00:35:09.804Z",
+      "checkedAt": "2026-12-29T01:05:08.239Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T18:05:10.304Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
@@ -50,18 +50,45 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-29T00:46:57Z",
-    "to": "2026-12-29T00:03:12Z",
-    "posts": 1401
+    "from": "2026-11-29T01:16:57Z",
+    "to": "2026-12-29T00:47:00Z",
+    "posts": 1400
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1401,
+    "posts": 1400,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yw22il",
+      "title": "Civ-Autoloader 1.7.5Beta stuck at 42% with \"STATE IS SAFE TO RESTART\"",
+      "authorHash": "d8a8c74f874787eb",
+      "externalUrl": null,
+      "body": "Hi everyone, I'm trying to run Civ-Autoloader (latest release) but it gets stuck at 42% and shows the message: STATE IS SAFE TO RESTART. It never progresses past that point. Setup: Switch 2 on firmware 23.0.1 (never connected to the internet) Civilization VII physical cartridge (1.0.0) 256GB microSD Express, exFAT (I did the exFAT driver update; I was able to run Civ-Autoloader before) Modded Switch 1 I followed the procedure using the latest version. Has anyone run into this or knows what I should check? Also, quick question: is a Switch 2 game mandatory to run homebrew (like ports and emulators), or can they be launched from a Switch 1 game as well? CIV VII is the only game I have.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yw22il/civautoloader_175beta_stuck_at_42_with_state_is/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T00:47:00Z",
+      "score": 1,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "How many times are you trying? Didnt know there was a 1.7.5 but 1.6.1 works but i had to do it 4 times to get it to work"
+        },
+        {
+          "score": 1,
+          "body": "What version Kaihen are you using?I personally use SeanHeuc KaiHEN 20261219.1.Usually works good for me. SeanHeuc also made a Civ Autoloader 1.7.5beta so it should all go through"
+        },
+        {
+          "score": 1,
+          "body": "I had error too until i put it in dock mode then it worked"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yw12y5",
       "title": "GitHub - Paskale84/openscreamer-switch2-kit-vulkan-65k",
@@ -74,7 +101,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yw12y5/github_paskale84openscreamerswitch2kitvulkan65k/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T00:03:12Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -23278,51 +23305,10 @@
       "comments": 18,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y81mxj",
-      "title": "choosing the wrong graphics build",
-      "authorHash": "a2d64e51c9bfeaab",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y81mxj/choosing_the_wrong_graphics_build/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T01:02:26Z",
-      "score": 1,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y81bwm",
-      "title": "Got them both for pretty good deals. Civ 7 doesn't seem that expensive in Japan (yet).",
-      "authorHash": "8b3c6d9712ae2408",
-      "externalUrl": null,
-      "body": "Finally bit the bullet and purchased a switch 2 after playing OOT and relieving some childhood nostalgia. The zelda switch 2 (japan only version) was 50,500 yen (317 USD) and the civ 7 was on sale on Amazon for 6300 yen (39.50 USD). Now the difficult part would be to update the switch to firmware 23.0.1. I already have an switch 1 running homebrew. Base on the guide I think I need to purchase/find a copy of Mario Kart 8 Deluxe.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y81bwm/got_them_both_for_pretty_good_deals_civ_7_doesnt/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T00:46:57Z",
-      "score": 36,
-      "comments": 26,
-      "topReplies": [
-        {
-          "score": 3,
-          "body": "May I ask where did you get that deal for the Zelda Switch 2? I am in Japan too but only see it is sold for 62000 yen"
-        },
-        {
-          "score": 2,
-          "body": "can you change the language?"
-        },
-        {
-          "score": 2,
-          "body": " I'd check to see if civ7 is version 1.0 because that's what you need It's unlikely it would be anything beyond that but doesn't hurt to check"
-        }
-      ],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T00:35:12Z",
+    "at": "2026-12-29T01:05:10Z",
     "threads": 30,
     "observations": []
   }
