@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-29T20:35:05Z",
-  "collectedAt": "2026-12-29T20:35:05Z",
+  "updatedAt": "2026-12-29T21:05:07Z",
+  "collectedAt": "2026-12-29T21:05:07Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-29T20:35:08.825Z",
-      "newPosts": 0,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-29T21:05:14.714Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-29T20:35:08.825Z",
       "lastOlderAt": "2026-12-29T20:35:08.825Z",
       "lastReconciledAt": "2026-12-29T07:05:07.452Z",
-      "posts": 781
+      "posts": 783
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T20:35:24.417Z",
+      "checkedAt": "2026-12-29T21:05:16.983Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:13.198Z",
       "lastOlderAt": "2026-12-29T07:06:13.198Z",
       "lastReconciledAt": "2026-12-29T07:06:13.198Z",
-      "posts": 439
+      "posts": 438
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T20:35:25.316Z",
+      "checkedAt": "2026-12-29T21:05:19.355Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:53.620Z",
       "lastOlderAt": "2026-12-29T07:06:53.620Z",
@@ -50,18 +50,62 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-29T20:37:31Z",
-    "to": "2026-12-29T20:02:43Z",
-    "posts": 1339
+    "from": "2026-11-29T21:06:35Z",
+    "to": "2026-12-29T20:48:49Z",
+    "posts": 1340
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1339,
+    "posts": 1340,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1ywqw1g",
+      "title": "GitHub - Paskale84/segarally-switch2-kit: Sega Rally Championship (arcade) for Nintendo Switch 2 with Vulkan: patches and build scripts, no ROMs",
+      "authorHash": "029813f6af80f69d",
+      "sourceLinks": [
+        "https://github.com/Paskale84/segarally-switch2-kit"
+      ],
+      "externalUrl": "https://github.com/Paskale84/segarally-switch2-kit",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywqw1g/github_paskale84segarallyswitch2kit_sega_rally/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T20:48:49Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1ywqopm",
+      "title": "SeedSwap is way better than all the other launchers, and you should definitely use it.",
+      "authorHash": "d365563386cbb20a",
+      "externalUrl": null,
+      "body": "I just jailbreak my switch a few days ago, using Civ7 and Kaihen. I had a lot of unsuccessful attempts with Civ Autoloader 1.7.5 Beta, so I decided to try version 1.6.1 Beta instead, and it worked within the first few attempts. I'm using Seedswap so I can install games directly on the Home Menu and the console's internal storage, alongside my 256GB Express card. This allows me to install a much larger number of games, not to mention that they all appear directly on the Home Menu, which is a million times more convenient than using N Launcher. I'm bringing this up because I see so many people absolutely TRASHING Seedswap, claiming that it causes bricks and is unstable. However, I've been using it for a few days now, restarted my console several times, and haven't experienced a single issue. I'd like to hear your thoughts: what do you think about Seedswap? Would it be better for me to delete everything and switch exclusively to N Launcher to reduce the risk of bricking my console? Or, once everything is already installed, is there really nothing else to worry about? Sorry if I don't know much about this scene. I haven't had much time to study it, so I'm not really in a position to ma",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywqopm/seedswap_is_way_better_than_all_the_other/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T20:40:31Z",
+      "score": 4,
+      "comments": 5,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Of course, since it directly modifies the NAND, but as reported on Github itself, if you just install the games, Without messing with things you don't understand, the app will work without problems."
+        },
+        {
+          "score": 1,
+          "body": "I have the demo and the latest KaiHEN just released but they suggest using SmileBasic4 for it. Im on Civ7 and yeah there are time that I gotta keep retrying the civautoloader but in my case never more then 3 times. It mostly the plugins causing the problem and when I just put KaiHEN 2026.12.19.1 on its own folder with nothing else in it, it usually works on the first try. It sounds nice though to install games. I’d rather do that but things are still in development. I wait til it’s more common. "
+        },
+        {
+          "score": 1,
+          "body": "I understand, as I said, everything works perfectly for me, so you can try it, use it and see what you think. There's the option to install games directly to the SD card, without needing to install anything on the NAND.So you could try it and see if it works well for you. I would just suggest studying it a bit, as there aren't many videos about it on YouTube, and you have to learn through trial and error in some cases, for example.I had a problem with STF6, where the game asked to update but wou"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1ywpqi3",
       "title": "kaiHEN 1.0.0 Released with support for hot reloading kaiHEN & plugins; reducing reboots significantly!",
@@ -74,8 +118,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywpqi3/kaihen_100_released_with_support_for_hot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:02:43Z",
-      "score": 17,
-      "comments": 2,
+      "score": 37,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -326,7 +370,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -1605,7 +1649,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -22535,24 +22579,10 @@
       "comments": 3,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y8otv3",
-      "title": "Long shot Switch wired controller issue",
-      "authorHash": "30e96a98232a8e07",
-      "externalUrl": null,
-      "body": "I have tried every configuration in settings possible but for some reason the game is not able to select a switch controller as the option for mapping. Im guessing the game things I have an individual switch joy on turned sideways? Because The issue I have with this is the screen shows I need to push B (the right button) but I actually need to push The top button. It makes playing the songs super hard. Am I dumb?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8otv3/long_shot_switch_wired_controller_issue/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T20:37:31Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T20:35:35Z",
+    "at": "2026-12-29T21:05:27Z",
     "threads": 30,
     "observations": []
   }
