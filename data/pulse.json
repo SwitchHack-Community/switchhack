@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-29T05:14:03Z",
+  "updatedAt": "2026-12-29T05:43:52Z",
   "sourceTimes": {
-    "community": "2026-12-29T05:05:04Z",
+    "community": "2026-12-29T05:35:01Z",
     "gbatemp": "2026-12-29T03:43:37Z",
-    "discords": "2026-12-29T05:13:53Z"
+    "discords": "2026-12-29T05:43:45Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-29T05:26:52Z",
+    "from": "2026-11-29T05:52:37Z",
     "to": "2026-12-29T03:10:11Z"
   },
   "stats": {
-    "posts": 1392,
+    "posts": 1390,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337834,
-    "online": 66000
+    "members": 337838,
+    "online": 63628
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 134,
-    "score": 13684,
-    "weightedScore": 6842,
+    "mentions": 133,
+    "score": 12057,
+    "weightedScore": 6028.5,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 134,
-      "score": 13684,
-      "comments": 3981,
-      "firstSeen": "2026-11-29T05:36:30Z",
+      "mentions": 133,
+      "score": 12057,
+      "comments": 3622,
+      "firstSeen": "2026-11-29T08:23:09Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1ye3xic",
@@ -133,10 +133,10 @@
     {
       "key": "fps",
       "name": "fps",
-      "mentions": 46,
-      "score": 8580,
-      "comments": 1896,
-      "firstSeen": "2026-11-29T05:36:30Z",
+      "mentions": 45,
+      "score": 6956,
+      "comments": 1537,
+      "firstSeen": "2026-11-29T09:02:19Z",
       "lastSeen": "2026-12-29T02:27:15Z",
       "sample": {
         "id": "1ye3xic",
@@ -315,23 +315,6 @@
       "date": "2026-12-06",
       "score": 2545,
       "comments": 472,
-      "topic": "Longshot",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
-    },
-    {
-      "id": "1y86v3j",
-      "title": "Longshot 3.2.0 is absolutely incredible – 160 FPS with DLAA at 3440x1440",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y86v3j/longshot_320_is_absolutely_incredible_160_fps/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-11-29",
-      "score": 1627,
-      "comments": 359,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -599,6 +582,18 @@
       "score": 465,
       "comments": 84,
       "topic": "fps",
+      "theme": true,
+      "match": null
+    },
+    {
+      "id": "1yhkdp5",
+      "title": "New Switch 2 exploit entry point discovered.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-10",
+      "score": 462,
+      "comments": 113,
+      "topic": "exploit",
       "theme": true,
       "match": null
     }
@@ -1768,19 +1763,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-29T05:13:53Z",
+    "updatedAt": "2026-12-29T05:43:45Z",
     "servers": 6,
-    "members": 337834,
-    "online": 66000,
+    "members": 337838,
+    "online": 63628,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277469,
-        "online": 53887,
-        "change7d": 0.002301034562478326
+        "members": 277471,
+        "online": 51895,
+        "change7d": 0.00230825916079066
       },
       {
         "name": "r/switch2hacks",
@@ -1788,7 +1783,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19554,
-        "online": 4206,
+        "online": 4073,
         "change7d": 0.006485484867201977
       },
       {
@@ -1796,18 +1791,18 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15785,
-        "online": 3869,
-        "change7d": 0.00362410986775178
+        "members": 15784,
+        "online": 3757,
+        "change7d": 0.003560528992878942
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13502,
-        "online": 2177,
-        "change7d": 0.004388901286915123
+        "members": 13504,
+        "online": 2121,
+        "change7d": 0.004537677601725805
       },
       {
         "name": "SwitchModders",
@@ -1815,7 +1810,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5927,
-        "online": 976,
+        "online": 936,
         "change7d": 0.0020287404902789518
       },
       {
@@ -1823,9 +1818,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5597,
-        "online": 885,
-        "change7d": 0.010471204188481676
+        "members": 5598,
+        "online": 846,
+        "change7d": 0.010651742191731359
       }
     ],
     "announcements": []
