@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T18:05:02Z",
-  "collectedAt": "2026-12-29T18:05:02Z",
+  "updatedAt": "2026-12-29T18:35:04Z",
+  "collectedAt": "2026-12-29T18:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T18:05:04.567Z",
+      "checkedAt": "2026-12-29T18:35:06.764Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-29T16:35:07.120Z",
       "lastOlderAt": "2026-12-29T14:35:03.668Z",
       "lastReconciledAt": "2026-12-29T07:05:07.452Z",
-      "posts": 784
+      "posts": 782
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T18:05:05.190Z",
+      "checkedAt": "2026-12-29T18:35:07.371Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:13.198Z",
       "lastOlderAt": "2026-12-29T07:06:13.198Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T18:05:06.027Z",
+      "checkedAt": "2026-12-29T18:35:08.345Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:53.620Z",
       "lastOlderAt": "2026-12-29T07:06:53.620Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-29T18:18:56Z",
-    "to": "2026-12-29T17:53:40Z",
-    "posts": 1353
+    "from": "2026-11-29T18:37:52Z",
+    "to": "2026-12-29T18:24:03Z",
+    "posts": 1351
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1353,
+    "posts": 1351,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1ywn7xi",
+      "title": "Risk of modding my switch 2",
+      "authorHash": "f0b039a95bff610f",
+      "externalUrl": null,
+      "body": "I was wondering how risky it is to mod my switch 2 at the current time? So what are the chances of a brick, a ban and a account ban? I am only going to use online guides. I dont want and plan to install malitious tools and apps. Thanks for your Help!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywn7xi/risk_of_modding_my_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T18:24:03Z",
+      "score": 2,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ywmfea",
       "title": "Banned switch 2",
@@ -71,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywmfea/banned_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T17:53:40Z",
-      "score": 1,
-      "comments": 4,
+      "score": 0,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,7 +100,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T14:53:32Z",
       "score": 0,
-      "comments": 6,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -22706,68 +22720,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y8lr07",
-      "title": "MIG flash cart + Civ VII XCI creates a different timing environment - canary never flips - My Theory is that MIG Flash Cards do not work at all with this exploit as it create different environment conditions and the race never get won.",
-      "authorHash": "70e86061b2e2b2dd",
-      "sourceLinks": [
-        "https://github.com/s8n/CivSwitchFS-kaiHEN"
-      ],
-      "externalUrl": null,
-      "body": "I've been running CivSwitchFS-kaiHEN https://github.com/s8n/CivSwitchFS-kaiHEN on Switch 2 fw 23.0.1 and after extensive debugging I believe the MIG flash cart is the core reason the exploit fails on my case, it creates a fundamentally different timing environment than the original Civ VII game card the exploit was developed on and the canary never get flip. Why the original card matters (theory): The entire exploit is a race condition against fsp-srv (FileSystem Services). The timing chain depends on a 64KiB IStorage::Read from the game cart (the \"bottleneck\" worker). On the original Civ VII card, this read takes ~3.4ms. The trigger fires right after this read finishes (bottleneckDoneGate), and the race succeeds when the trigger's cache mutation lands while a guard rename is still in-flight. The exploit was tuned for maybe on different conditions than the MIG. Every delay, every gate, every sleep in the chain assumes the bottleneck read returns in that window. What the MIG cart changes: The MIG flash cart serves the same XCI data, but at a different speed. My MIG reads the same 64KiB in ~5.0ms That could be difference cascades through the entire timing chain than a real card: - Th",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y8lr07/mig_flash_cart_civ_vii_xci_creates_a_different/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T18:31:24Z",
-      "score": 22,
-      "comments": 59,
-      "topReplies": [
-        {
-          "score": 11,
-          "body": "I personally use a v2, haven't had any issues. Here's also a full guide using a mig: https://www.youtube.com/watch?v=mvWghFgfURk"
-        },
-        {
-          "score": 5,
-          "body": "I initially triggered the exploit using an original Civilization VII cartridge. After that, whenever I needed to reactivate it (after rebooting the console), I used my MIG Switch cartridge instead. So far, it has worked every single time."
-        },
-        {
-          "score": 3,
-          "body": "Ohh wait, the CivSwitch works for me. What doesn’t work is to get KaiHEN to run as the CivSwitch FS is a race exploit and I feel that the MIG doesn’t create the same conditions than the original cartridge…"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y8ll3u",
-      "title": "I have an unopened Day 1 Switch 2",
-      "authorHash": "6c1fd7505a6fbea8",
-      "externalUrl": null,
-      "body": "Bought 2 Switch 2's on launch, kept one in box. Is there anything I can do with FW 1.0? Or should I update it and just wait for something to come out for current FW? edit: Not FW 1.0 as other have pointed out, but y'all know what I mean.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y8ll3u/i_have_an_unopened_day_1_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T18:24:46Z",
-      "score": 2,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8lg3c",
-      "title": "External Hard Drive!",
-      "authorHash": "659830300f80b0b4",
-      "externalUrl": null,
-      "body": "Could it be possible to read and write on an external hard drive, or at least transfer from it? Example: transfer from my pc to the hdd and from the hdd transfer to de internal or SDMC.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y8lg3c/external_hard_drive/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T18:18:56Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T18:05:09Z",
+    "at": "2026-12-29T18:35:09Z",
     "threads": 30,
     "observations": []
   }
