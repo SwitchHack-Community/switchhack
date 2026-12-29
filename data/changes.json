@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-29T00:13:59Z",
+  "updatedAt": "2026-12-29T14:44:07Z",
   "entries": [
+    {
+      "date": "2026-12-29",
+      "type": "project",
+      "title": "Lichii build-861",
+      "diff": "Latest release build-817 → build-861.",
+      "touches": [
+        {
+          "label": "Lichii",
+          "href": "/projects/lichii/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "lichii-release",
+          "tier": 0,
+          "name": "Lichii releases",
+          "url": "https://github.com/zortos293/Lichii/releases",
+          "kind": "release",
+          "observedOn": "2026-12-29"
+        }
+      ],
+      "eventId": "lichii:9"
+    },
     {
       "date": "2026-12-29",
       "type": "project",
@@ -2568,9 +2591,9 @@
       "upstream": false
     },
     "lichii": {
-      "version": "build-817",
-      "publishedOn": "2026-12-25",
-      "seq": 8,
+      "version": "build-861",
+      "publishedOn": "2026-12-29",
+      "seq": 9,
       "upstream": false
     },
     "orchid": {
