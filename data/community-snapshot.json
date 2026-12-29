@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T00:05:04Z",
-  "collectedAt": "2026-12-29T00:05:04Z",
+  "updatedAt": "2026-12-29T00:35:05Z",
+  "collectedAt": "2026-12-29T00:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T00:05:07.952Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-29T00:35:06.845Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-28T23:05:08.479Z",
       "lastOlderAt": "2026-12-28T20:05:10.619Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 787
+      "posts": 786
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T00:05:08.567Z",
+      "checkedAt": "2026-12-29T00:35:07.895Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
       "lastReconciledAt": "2026-12-28T07:06:17.364Z",
-      "posts": 495
+      "posts": 494
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T00:05:09.698Z",
+      "checkedAt": "2026-12-29T00:35:09.804Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T18:05:10.304Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-29T00:18:39Z",
+    "from": "2026-11-29T00:46:57Z",
     "to": "2026-12-29T00:03:12Z",
-    "posts": 1403
+    "posts": 1401
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1403,
+    "posts": 1401,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -74,7 +74,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yw12y5/github_paskale84openscreamerswitch2kitvulkan65k/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T00:03:12Z",
-      "score": 1,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -103,7 +103,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T21:53:30Z",
       "score": 4,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -596,7 +596,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv0knj/update_swiscord_120_private_calls_pictures_and/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T19:22:56Z",
-      "score": 29,
+      "score": 30,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -9732,19 +9732,19 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 158,
-      "comments": 254,
+      "comments": 255,
       "topReplies": [
         {
-          "score": 49,
+          "score": 50,
           "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
-          "score": 17,
-          "body": "we are all looking right now hope someone finds it"
+          "score": 4,
+          "body": "Yes, I am currently playing Part 2 Dazzling Decorations."
         },
         {
-          "score": 11,
-          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
+          "score": 4,
+          "body": "I generally don't post links because I saw someone get bombed by mods on one subreddit. So if you have a link, you can encode it using any online base64 encoder, or you can give it to ChatGPT."
         }
       ],
       "depth": "full"
@@ -23319,41 +23319,10 @@
         }
       ],
       "depth": "full"
-    },
-    {
-      "id": "1y812jm",
-      "title": "nx2-flow updated for layered fs usage (latest kaihen)",
-      "authorHash": "de4ed76177480d56",
-      "sourceLinks": [
-        "https://gbatemp.net/threads/nx2-flow.686916"
-      ],
-      "externalUrl": null,
-      "body": "nx2-flow updated for layered fs (switch 1 and switch 2 games), need to extract before launching with layered fs, though. https://gbatemp.net/threads/nx2-flow.686916/post-10957503",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y812jm/nx2flow_updated_for_layered_fs_usage_latest_kaihen/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T00:34:02Z",
-      "score": 36,
-      "comments": 49,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y80r1s",
-      "title": "Xenoblade X DE nearly playable",
-      "authorHash": "20ea09e3b875ff50",
-      "externalUrl": null,
-      "body": "So come to find out the latest build of Eglantine has this title nearly playable. There are some graohica anokolors that appear as you walk but it does load with full color.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y80r1s/xenoblade_x_de_nearly_playable/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T00:18:39Z",
-      "score": 2,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T00:05:11Z",
+    "at": "2026-12-29T00:35:12Z",
     "threads": 30,
     "observations": []
   }
