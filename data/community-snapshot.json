@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T15:13:28Z",
-  "collectedAt": "2026-12-29T15:05:05Z",
+  "updatedAt": "2026-12-29T15:43:41Z",
+  "collectedAt": "2026-12-29T15:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 786
+      "posts": 785
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 462
+      "posts": 459
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-29T15:18:53Z",
+    "from": "2026-11-29T15:52:27Z",
     "to": "2026-12-29T14:53:32Z",
-    "posts": 1368
+    "posts": 1364
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1368,
+    "posts": 1364,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -65,19 +65,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T13:57:22Z",
       "score": 0,
-      "comments": 26,
+      "comments": 32,
       "topReplies": [
         {
-          "score": 6,
+          "score": 11,
+          "body": "What are we supposed to do with a dump of Civ7 when the exploit requieres a phisical copy of Civ7 ?"
+        },
+        {
+          "score": 7,
           "body": "It's already available on the internet, don't worry about it."
         },
         {
-          "score": 3,
-          "body": "Yes, there are groups on telegram with dozens of dumps."
-        },
-        {
-          "score": 1,
-          "body": "No, is not."
+          "score": 5,
+          "body": "It's good for those who have migflash."
         }
       ],
       "depth": "full"
@@ -1404,7 +1404,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
-      "score": 12,
+      "score": 13,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -22921,75 +22921,6 @@
       "createdAt": "2026-11-29T15:52:27Z",
       "score": 0,
       "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8het8",
-      "title": "Question about potential ban avoidance when installing dumped games",
-      "authorHash": "5dfcae7cc882497d",
-      "externalUrl": null,
-      "body": "I'm seeing a lot of progress being made on installing dumped games, and I started to wonder: Knowing that you can backup the NAND, would restoring a backup from before you started installing dumps be enough to avoid getting banned? That way, you could go full airplane mode, start installing games and playing some of them, and then in the future, when restoring a backup is possible, you would only need to do that to start playing online games and such. Of course, you would have to count on the possibility of restoring backups, and due to the nature of the switch 2 games encryption you won't be able to play a lot of games. But we are staying in 23.0.1 and counting ourselves out of all of that, so a little more waiting couldn't hurt a lot. (Forgive my english)",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y8het8/question_about_potential_ban_avoidance_when/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T15:32:51Z",
-      "score": 5,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8hc57",
-      "title": "meu switch lite desbloqueado congela a tela",
-      "authorHash": "f133671605dc590c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8hc57/meu_switch_lite_desbloqueado_congela_a_tela/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T15:29:44Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y8h6s1",
-      "title": "Zelda BOTW ROMs",
-      "authorHash": "48fe9749ee4d55ee",
-      "externalUrl": null,
-      "body": "So im currently trying to run Zelda BOTW natively on my computer, but i dont have the roms. Does anyone know how I could get them? I didnt choose to do emulation because I have a potato Laptop, that doesnt even have a dedicated GPU so I thought it would be better for performance if I ran it natively. Im using Savage Wind for this. Thank you for any form of help!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8h6s1/zelda_botw_roms/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T15:23:22Z",
-      "score": 0,
-      "comments": 18,
-      "topReplies": [
-        {
-          "score": 4,
-          "body": "It is literally 1 Google search away. You cannot not find the game if you start looking. Don't be lazy."
-        },
-        {
-          "score": 4,
-          "body": "I wouldn't even bother trying tbh."
-        },
-        {
-          "score": 3,
-          "body": "No gpu?? U probably don't even have 3 GB of ram. Your not running anything natively on that but your web browser. Maybe you could have some frun with cmc+ or something."
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y8h38q",
-      "title": "Heptic Feedback, Built-in Speaker in Dualsense",
-      "authorHash": "8ae40d756c09ae0e",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8h38q/heptic_feedback_builtin_speaker_in_dualsense/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-29T15:18:53Z",
-      "score": 1,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }
