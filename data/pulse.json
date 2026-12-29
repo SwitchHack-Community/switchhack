@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T02:44:00Z",
+  "updatedAt": "2026-12-29T03:14:15Z",
   "sourceTimes": {
-    "community": "2026-12-29T02:35:00Z",
-    "gbatemp": "2026-12-28T18:43:38Z",
-    "discords": "2026-12-29T02:43:51Z"
+    "community": "2026-12-29T03:05:01Z",
+    "gbatemp": "2026-12-29T03:13:41Z",
+    "discords": "2026-12-29T03:14:07Z"
   },
   "window": {
     "days": 30,
@@ -15,8 +15,8 @@
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337820,
-    "online": 73051
+    "members": 337824,
+    "online": 72289
   },
   "lead": {
     "name": "Longshot",
@@ -134,7 +134,7 @@
       "key": "fps",
       "name": "fps",
       "mentions": 46,
-      "score": 8570,
+      "score": 8573,
       "comments": 1896,
       "firstSeen": "2026-11-29T05:36:30Z",
       "lastSeen": "2026-12-29T02:27:15Z",
@@ -1725,10 +1725,24 @@
   ],
   "threads": [
     {
+      "title": "nx2-flow",
+      "url": "https://gbatemp.net/threads/nx2-flow.686916/",
+      "replies": 0,
+      "lastPostAt": "2026-12-29T01:32:16Z",
+      "relevant": true
+    },
+    {
+      "title": "[Release] Godot Platform Switch Booster Story Edition and Godot Switch 2 Booster Story Edition",
+      "url": "https://gbatemp.net/threads/release-godot-platform-switch-booster-story-edition-and-godot-switch-2-booster-story-edition.688134/",
+      "replies": 0,
+      "lastPostAt": "2026-12-29T00:23:48Z",
+      "relevant": false
+    },
+    {
       "title": "Switch 2 jailbreak",
       "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
       "replies": 0,
-      "lastPostAt": "2026-12-28T18:29:34Z",
+      "lastPostAt": "2026-12-28T18:51:42Z",
       "relevant": true
     },
     {
@@ -1751,54 +1765,40 @@
       "replies": 0,
       "lastPostAt": "2026-12-28T12:08:47Z",
       "relevant": true
-    },
-    {
-      "title": "[RELEASE] NAS Game Shelf 1.0.1 - keep your Switch 2 games on a NAS, pull them to the console over LAN",
-      "url": "https://gbatemp.net/threads/release-nas-game-shelf-1-0-1-keep-your-switch-2-games-on-a-nas-pull-them-to-the-console-over-lan.688104/",
-      "replies": 0,
-      "lastPostAt": "2026-12-28T09:37:37Z",
-      "relevant": true
-    },
-    {
-      "title": "TOTK cheat code request",
-      "url": "https://gbatemp.net/threads/totk-cheat-code-request.688099/",
-      "replies": 0,
-      "lastPostAt": "2026-12-28T06:17:00Z",
-      "relevant": false
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-29T02:43:51Z",
+    "updatedAt": "2026-12-29T03:14:07Z",
     "servers": 6,
-    "members": 337820,
-    "online": 73051,
+    "members": 337824,
+    "online": 72289,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277458,
-        "online": 59617,
-        "change7d": 0.00226129927176049
+        "members": 277460,
+        "online": 59068,
+        "change7d": 0.002268523870072824
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19551,
-        "online": 4728,
-        "change7d": 0.006331068560840025
+        "members": 19552,
+        "online": 4633,
+        "change7d": 0.006382540662960675
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15786,
-        "online": 4236,
-        "change7d": 0.0036876907426246185
+        "members": 15787,
+        "online": 4180,
+        "change7d": 0.003751271617497457
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1806,7 +1806,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13502,
-        "online": 2420,
+        "online": 2384,
         "change7d": 0.004388901286915123
       },
       {
@@ -1815,7 +1815,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5927,
-        "online": 1051,
+        "online": 1055,
         "change7d": 0.0020287404902789518
       },
       {
@@ -1824,7 +1824,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5596,
-        "online": 999,
+        "online": 969,
         "change7d": 0.010290666185231992
       }
     ],
