@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-29T02:35:00Z",
-  "collectedAt": "2026-12-29T02:35:00Z",
+  "updatedAt": "2026-12-29T03:05:01Z",
+  "collectedAt": "2026-12-29T03:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-29T02:35:02.687Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-29T03:05:03.697Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-29T02:35:02.687Z",
       "lastOlderAt": "2026-12-29T02:35:02.687Z",
       "lastReconciledAt": "2026-12-28T07:05:07.420Z",
-      "posts": 788
+      "posts": 787
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T02:35:17.503Z",
+      "checkedAt": "2026-12-29T03:05:04.378Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T07:06:17.364Z",
       "lastOlderAt": "2026-12-28T07:06:17.364Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T02:35:18.367Z",
+      "checkedAt": "2026-12-29T03:05:05.223Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-28T18:05:10.304Z",
       "lastOlderAt": "2026-12-28T13:35:23.130Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-29T02:36:41Z",
+    "from": "2026-11-29T03:22:09Z",
     "to": "2026-12-29T02:27:15Z",
-    "posts": 1400
+    "posts": 1399
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1400,
+    "posts": 1399,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
@@ -71,7 +71,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yw452h/nx2imgui_an_overlay_with_an_fps_counter_cheats/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T02:27:15Z",
-      "score": 4,
+      "score": 7,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -112,9 +112,13 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yw22il/civautoloader_175beta_stuck_at_42_with_state_is/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T00:47:00Z",
-      "score": 1,
-      "comments": 9,
+      "score": 3,
+      "comments": 12,
       "topReplies": [
+        {
+          "score": 2,
+          "body": "I'm using SeanHeuc's kaiHEN (20261219.1) together with Civ-Autoloader 1.7.5 beta."
+        },
         {
           "score": 1,
           "body": "How many times are you trying? Didnt know there was a 1.7.5 but 1.6.1 works but i had to do it 4 times to get it to work"
@@ -122,10 +126,6 @@
         {
           "score": 1,
           "body": "I've tried several times already (around 6 attempts)"
-        },
-        {
-          "score": 1,
-          "body": "What version Kaihen are you using?I personally use SeanHeuc KaiHEN 20261219.1.Usually works good for me. SeanHeuc also made a Civ Autoloader 1.7.5beta so it should all go through"
         }
       ],
       "depth": "full"
@@ -1291,7 +1291,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -23312,24 +23312,10 @@
       "comments": 16,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y83gij",
-      "title": "Switch sports resort and docking safety",
-      "authorHash": "75f055c1f58aca91",
-      "externalUrl": null,
-      "body": "I’m on 2.3.01 and I’ve completed a seedlow exploit. I have the internet profile completely deleted from my switch 2 Is it safe to put switch sports resort in the console I may have heard wrong but I thought I heard some of these games have system updates built into them. Also second question if I dock the console is that also some how magically going to update the console. I heard a few months ago that happened to someone",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y83gij/switch_sports_resort_and_docking_safety/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-29T02:36:41Z",
-      "score": 1,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T02:35:27Z",
+    "at": "2026-12-29T03:05:07Z",
     "threads": 30,
     "observations": []
   }
