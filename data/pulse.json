@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-29T17:13:58Z",
+  "updatedAt": "2026-12-29T17:44:04Z",
   "sourceTimes": {
-    "community": "2026-12-29T17:05:04Z",
+    "community": "2026-12-29T17:35:02Z",
     "gbatemp": "2026-12-29T16:43:39Z",
-    "discords": "2026-12-29T17:13:49Z"
+    "discords": "2026-12-29T17:43:55Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-29T17:15:35Z",
+    "from": "2026-11-29T17:49:24Z",
     "to": "2026-12-29T14:53:32Z"
   },
   "stats": {
-    "posts": 1356,
+    "posts": 1353,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337901,
-    "online": 64737
+    "members": 337904,
+    "online": 66524
   },
   "lead": {
     "name": "Longshot",
@@ -64,7 +64,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 76,
-      "score": 1686,
+      "score": 1685,
       "comments": 1036,
       "firstSeen": "2026-11-30T00:44:55Z",
       "lastSeen": "2026-12-29T13:02:37Z",
@@ -174,7 +174,7 @@
       "key": "recomp",
       "name": "Recomp",
       "mentions": 39,
-      "score": 2805,
+      "score": 2806,
       "comments": 1064,
       "firstSeen": "2026-11-29T21:59:47Z",
       "lastSeen": "2026-12-29T07:53:30Z",
@@ -194,7 +194,7 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 36,
-      "score": 1921,
+      "score": 1920,
       "comments": 1074,
       "firstSeen": "2026-11-29T18:31:24Z",
       "lastSeen": "2026-12-29T13:02:37Z",
@@ -214,7 +214,7 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 35,
-      "score": 407,
+      "score": 406,
       "comments": 596,
       "firstSeen": "2026-11-29T18:31:24Z",
       "lastSeen": "2026-12-29T13:02:37Z",
@@ -258,10 +258,10 @@
     {
       "key": "mario",
       "name": "Mario",
-      "mentions": 27,
-      "score": 1243,
-      "comments": 424,
-      "firstSeen": "2026-11-29T17:15:35Z",
+      "mentions": 26,
+      "score": 1241,
+      "comments": 391,
+      "firstSeen": "2026-12-01T00:38:38Z",
       "lastSeen": "2026-12-28T01:48:45Z",
       "sample": {
         "id": "1yayf6l",
@@ -284,7 +284,7 @@
       "key": "bedrop",
       "name": "bedrop",
       "mentions": 26,
-      "score": 982,
+      "score": 981,
       "comments": 656,
       "firstSeen": "2026-12-09T17:10:37Z",
       "lastSeen": "2026-12-29T13:02:37Z",
@@ -751,26 +751,6 @@
         "score": 26,
         "comments": 0
       }
-    },
-    {
-      "name": "eden nx2",
-      "mentions": 3,
-      "tracked": false,
-      "match": {
-        "type": "tool",
-        "slug": null,
-        "name": "eden nx2",
-        "href": null,
-        "tracked": false
-      },
-      "sample": {
-        "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhgpns/ops_i_did_it_again_sons_of_sparta_ported_to/",
-        "where": "Reddit",
-        "date": "2026-12-10",
-        "score": 44,
-        "comments": 0
-      }
     }
   ],
   "pcGames": [
@@ -909,7 +889,7 @@
           "title": "Would It Be Possible to Port the Kaihen Exploit from Civ 7 to Minecraft Bedrop?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ywfih2/would_it_be_possible_to_port_the_kaihen_exploit/",
           "createdAt": "2026-12-29T13:02:37Z",
-          "score": 4,
+          "score": 3,
           "verdict": "asked",
           "quote": "That is kinda what I did here https://www.reddit.com/r/switch2hacks/comments/1yrk42k/success_mig_civ_vii_bedrop_injection_no_friend/ You could then use your civ vii cart to inject everyone's switch 2 with a bedROP exploit world. It bypasses"
         }
@@ -1365,26 +1345,6 @@
       ]
     },
     {
-      "slug": "super-mario-bros-wonder",
-      "name": "Super Mario Bros. Wonder",
-      "signal": "mixed",
-      "mentions": 1,
-      "works": 1,
-      "issues": 1,
-      "asks": 0,
-      "samples": [
-        {
-          "id": "1y8jvsc",
-          "title": "Super Mario Bros. Wonder DLC",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y8jvsc/super_mario_bros_wonder_dlc/",
-          "createdAt": "2026-11-29T17:15:35Z",
-          "score": 2,
-          "verdict": "mixed",
-          "quote": "I have the game in nup form. Tried multiple emulators. The base game works fine, but no dlc. Tried nup extractor in order to create folders for base, update, and dlc. Tried emulators again. No luck. Tried NSP box to create nsp files for bas"
-        }
-      ]
-    },
-    {
       "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
       "name": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition",
       "signal": "works",
@@ -1438,7 +1398,7 @@
           "title": "Would It Be Possible to Port the Kaihen Exploit from Civ 7 to Minecraft Bedrop?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ywfih2/would_it_be_possible_to_port_the_kaihen_exploit/",
           "createdAt": "2026-12-29T13:02:37Z",
-          "score": 4,
+          "score": 3,
           "verdict": "asked",
           "quote": "That is kinda what I did here https://www.reddit.com/r/switch2hacks/comments/1yrk42k/success_mig_civ_vii_bedrop_injection_no_friend/ You could then use your civ vii cart to inject everyone's switch 2 with a bedROP exploit world. It bypasses"
         },
@@ -1663,20 +1623,6 @@
   ],
   "blindSpots": [
     {
-      "name": "eden nx2",
-      "mentions": 3,
-      "score": 44,
-      "sample": {
-        "title": "OPS I did it again! Sons of Sparta ported to Switch 2",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yhgpns/ops_i_did_it_again_sons_of_sparta_ported_to/",
-        "where": "Reddit",
-        "date": "2026-12-10",
-        "score": 44,
-        "comments": 0
-      },
-      "kind": "tool"
-    },
-    {
       "name": "kaimods",
       "mentions": 3,
       "score": 26,
@@ -1736,19 +1682,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-29T17:13:49Z",
+    "updatedAt": "2026-12-29T17:43:55Z",
     "servers": 6,
-    "members": 337901,
-    "online": 64737,
+    "members": 337904,
+    "online": 66524,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277506,
-        "online": 51194,
-        "change7d": 0.0024346896312565022
+        "members": 277509,
+        "online": 52707,
+        "change7d": 0.002445526528725003
       },
       {
         "name": "r/switch2hacks",
@@ -1756,7 +1702,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19568,
-        "online": 4870,
+        "online": 4992,
         "change7d": 0.007206094296891085
       },
       {
@@ -1765,7 +1711,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15788,
-        "online": 4413,
+        "online": 4444,
         "change7d": 0.0038148524923702952
       },
       {
@@ -1773,9 +1719,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13512,
-        "online": 2366,
-        "change7d": 0.005132782860968534
+        "members": 13511,
+        "online": 2424,
+        "change7d": 0.005058394703563193
       },
       {
         "name": "SwitchModders",
@@ -1783,7 +1729,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5926,
-        "online": 984,
+        "online": 1016,
         "change7d": 0.0018596787827557058
       },
       {
@@ -1791,9 +1737,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5601,
-        "online": 910,
-        "change7d": 0.011193356201480412
+        "members": 5602,
+        "online": 941,
+        "change7d": 0.011373894204730096
       }
     ],
     "announcements": []
