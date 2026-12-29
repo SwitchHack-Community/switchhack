@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-29T09:35:03Z",
-  "collectedAt": "2026-12-29T09:35:03Z",
+  "updatedAt": "2026-12-29T10:05:01Z",
+  "collectedAt": "2026-12-29T10:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-29T09:35:05.359Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-29T10:05:03.601Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-29T09:35:05.359Z",
       "lastOlderAt": "2026-12-29T07:05:07.452Z",
       "lastReconciledAt": "2026-12-29T07:05:07.452Z",
-      "posts": 786
+      "posts": 787
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T09:35:10.521Z",
+      "checkedAt": "2026-12-29T10:05:04.213Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:13.198Z",
       "lastOlderAt": "2026-12-29T07:06:13.198Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-29T09:35:11.384Z",
+      "checkedAt": "2026-12-29T10:05:05.067Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:53.620Z",
       "lastOlderAt": "2026-12-29T07:06:53.620Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-29T10:26:59Z",
-    "to": "2026-12-29T09:15:30Z",
-    "posts": 1377
+    "to": "2026-12-29T09:57:41Z",
+    "posts": 1378
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1377,
+    "posts": 1378,
     "gamesTracked": 40,
     "gamingWorks": 18,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1ywc9jr",
+      "title": "For someone who mainly cares about retro games, worth it to jail break my Switch now?",
+      "authorHash": "8fe44068a635c685",
+      "externalUrl": null,
+      "body": "Are there emulator developed for the system like PS1-2, GC, DS..etc?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1ywc9jr/for_someone_who_mainly_cares_about_retro_games/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-29T09:57:41Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1ywblva",
       "title": "v0.1.2 - nx2upload - Manage your Switch 2 from your computer",
@@ -74,7 +88,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywblva/v012_nx2upload_manage_your_switch_2_from_your/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T09:15:30Z",
-      "score": 5,
+      "score": 8,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -89,10 +103,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:24:53Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [
         {
-          "score": 2,
+          "score": 5,
           "body": "if there's a way to install game files to home like switch 1 cfw, why would you need a donor game at all?"
         },
         {
@@ -100,7 +114,7 @@
           "body": "Learn to think and process information"
         },
         {
-          "score": -1,
+          "score": -4,
           "body": "Is there a way? And true, although space would soon fill up too"
         }
       ],
@@ -144,7 +158,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -23108,7 +23122,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-29T09:35:13Z",
+    "at": "2026-12-29T10:05:07Z",
     "threads": 30,
     "observations": []
   }
