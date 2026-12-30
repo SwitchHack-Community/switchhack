@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-30T20:44:03Z",
+  "updatedAt": "2026-12-30T21:14:16Z",
   "sourceTimes": {
-    "community": "2026-12-30T20:35:02Z",
-    "gbatemp": "2026-12-30T20:13:44Z",
-    "discords": "2026-12-30T20:43:53Z"
+    "community": "2026-12-30T21:05:04Z",
+    "gbatemp": "2026-12-30T21:13:36Z",
+    "discords": "2026-12-30T21:14:06Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-30T21:02:49Z",
+    "from": "2026-11-30T21:25:10Z",
     "to": "2026-12-30T19:31:53Z"
   },
   "stats": {
-    "posts": 1312,
+    "posts": 1311,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338067,
-    "online": 75558
+    "members": 338075,
+    "online": 76686
   },
   "lead": {
     "name": "Longshot",
@@ -64,7 +64,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 72,
-      "score": 1797,
+      "score": 1800,
       "comments": 1067,
       "firstSeen": "2026-12-01T14:15:29Z",
       "lastSeen": "2026-12-30T19:31:53Z",
@@ -175,7 +175,7 @@
       "name": "exploit",
       "mentions": 38,
       "score": 1918,
-      "comments": 1040,
+      "comments": 1041,
       "firstSeen": "2026-11-30T23:53:08Z",
       "lastSeen": "2026-12-30T19:03:58Z",
       "sample": {
@@ -193,10 +193,10 @@
     {
       "key": "recomp",
       "name": "Recomp",
-      "mentions": 37,
+      "mentions": 36,
       "score": 2696,
-      "comments": 1011,
-      "firstSeen": "2026-11-30T21:02:49Z",
+      "comments": 1005,
+      "firstSeen": "2026-12-01T07:40:11Z",
       "lastSeen": "2026-12-29T07:53:30Z",
       "sample": {
         "id": "1ye72cq",
@@ -215,7 +215,7 @@
       "name": "Civ",
       "mentions": 34,
       "score": 394,
-      "comments": 513,
+      "comments": 514,
       "firstSeen": "2026-12-01T00:02:38Z",
       "lastSeen": "2026-12-30T19:03:58Z",
       "sample": {
@@ -762,10 +762,10 @@
     {
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
-      "signal": "mixed",
-      "mentions": 59,
+      "signal": "works",
+      "mentions": 58,
       "works": 17,
-      "issues": 9,
+      "issues": 8,
       "asks": 39,
       "samples": [
         {
@@ -1615,6 +1615,20 @@
   ],
   "threads": [
     {
+      "title": "Did I miss Switch 2 Homebrew?",
+      "url": "https://gbatemp.net/threads/did-i-miss-switch-2-homebrew.688216/",
+      "replies": 0,
+      "lastPostAt": "2026-12-30T20:50:12Z",
+      "relevant": true
+    },
+    {
+      "title": "Gamepadly Desktop v0.5.0 - Wireless Switch 1/2 Pro & Joy-Con 2 (Optical Mouse, MIT)",
+      "url": "https://gbatemp.net/threads/gamepadly-desktop-v0-5-0-wireless-switch-1-2-pro-joy-con-2-optical-mouse-mit.687615/",
+      "replies": 0,
+      "lastPostAt": "2026-12-30T20:12:20Z",
+      "relevant": false
+    },
+    {
       "title": "Will I be banned for trading Pokémon if the other player used MIG Switch?",
       "url": "https://gbatemp.net/threads/will-i-be-banned-for-trading-pokemon-if-the-other-player-used-mig-switch.672501/",
       "replies": 0,
@@ -1641,45 +1655,31 @@
       "replies": 0,
       "lastPostAt": "2026-12-30T16:44:50Z",
       "relevant": true
-    },
-    {
-      "title": "Seedsow FS-Kaihen Installer – NRO for Nintendo Switch 2",
-      "url": "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
-      "replies": 0,
-      "lastPostAt": "2026-12-30T16:40:27Z",
-      "relevant": true
-    },
-    {
-      "title": "Switch 2 jailbreak",
-      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
-      "replies": 0,
-      "lastPostAt": "2026-12-30T13:18:51Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-30T20:43:53Z",
+    "updatedAt": "2026-12-30T21:14:06Z",
     "servers": 6,
-    "members": 338067,
-    "online": 75558,
+    "members": 338075,
+    "online": 76686,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277632,
-        "online": 60611,
-        "change7d": 0.0026797645274296653
+        "members": 277639,
+        "online": 61494,
+        "change7d": 0.0027050453248582467
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19569,
-        "online": 5394,
-        "change7d": 0.0063252082690527615
+        "members": 19570,
+        "online": 5486,
+        "change7d": 0.0063766327265247355
       },
       {
         "name": "ReSwitched",
@@ -1687,7 +1687,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15800,
-        "online": 4811,
+        "online": 4916,
         "change7d": 0.004067107269954245
       },
       {
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13523,
-        "online": 2611,
+        "online": 2650,
         "change7d": 0.004829840986773666
       },
       {
@@ -1705,7 +1705,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5926,
-        "online": 1082,
+        "online": 1118,
         "change7d": 0.0027072758037225042
       },
       {
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5617,
-        "online": 1049,
+        "online": 1022,
         "change7d": 0.013898916967509025
       }
     ],
