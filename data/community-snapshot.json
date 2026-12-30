@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T11:35:01Z",
-  "collectedAt": "2026-12-30T11:35:01Z",
+  "updatedAt": "2026-12-30T12:05:02Z",
+  "collectedAt": "2026-12-30T12:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T11:35:02.954Z",
-      "newPosts": 1,
+      "checkedAt": "2026-12-30T12:05:04.576Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-30T11:05:07.596Z",
       "lastOlderAt": "2026-12-30T07:05:04.912Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 783
+      "posts": 785
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T11:35:03.579Z",
+      "checkedAt": "2026-12-30T12:05:05.180Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
@@ -37,12 +37,12 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-30T11:35:04.503Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2026-12-30T12:05:06.055Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-30T09:35:06.818Z",
+      "lastRecentAt": "2026-12-30T12:05:06.055Z",
       "lastOlderAt": "2026-12-30T07:06:45.514Z",
       "lastReconciledAt": "2026-12-30T07:06:45.514Z",
       "posts": 130
@@ -51,17 +51,45 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-30T12:15:47Z",
-    "to": "2026-12-30T11:23:03Z",
-    "posts": 1322
+    "to": "2026-12-30T12:03:26Z",
+    "posts": 1324
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1322,
+    "posts": 1324,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yx8kg7",
+      "title": "Which Switch 2 jailbreak method should I use with my setup?",
+      "authorHash": "dc6648933edb5925",
+      "externalUrl": null,
+      "body": "Hi everyone,I’m looking for some advice on which jailbreak/homebrew method would be best for my current setup. Here are my hardware and software details: Console: Nintendo Switch 2Firmware: 23.0.1Game: Civilization VII (physical cartridge)Game version: 1.0.0Hardware: ESP32-S3 N16R8 I’ve been reading about different methods, particularly kaiHEN, CivSwitch and CivSwitchFS, but I’m not entirely sure which approach is the best or most suitable for my setup. My questions:Which method would you recommend for my configuration?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yx8kg7/which_switch_2_jailbreak_method_should_i_use_with/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T12:03:26Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yx87k7",
+      "title": "How to get pepared for the next exploid for firmwares > 23.5.0",
+      "authorHash": "05220a8d284760e8",
+      "externalUrl": null,
+      "body": "I, like many others, missed the boat on the firmware 23.0.1. So i have to wait patiently for a next exploit. I froze my Japanese switch 2 on firmware 23.5.0 so i'll be able to get the next one. Does anyone know of any guide/guidance on what to do to not miss the next exploit? Like, where should i look up for news so i'll buy/download any exploitable games before they take them off the store? Edit: I found out you can update your switch 2 to a specific firmware with NX2 Local Updater AIO v1.0.1, using a moded switch 1 on that firmware. i might write a guide for other people to prepare also. thank you all in advance",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yx87k7/how_to_get_pepared_for_the_next_exploid_for/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T11:43:29Z",
+      "score": 0,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yx7v8l",
       "title": "DNS app for switch 2",
@@ -71,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx7v8l/dns_app_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T11:23:03Z",
-      "score": 1,
-      "comments": 2,
+      "score": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -388,8 +416,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywu6gj/animal_crossing_new_leaf_port_to_ns/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T23:10:22Z",
-      "score": 12,
-      "comments": 0,
+      "score": 15,
+      "comments": 1,
       "topReplies": [],
       "depth": "body"
     },
@@ -433,8 +461,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywsrxd/i_tried_to_statically_recompile_a_ps2_game_to/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T22:08:19Z",
-      "score": 9,
-      "comments": 2,
+      "score": 5,
+      "comments": 3,
       "topReplies": [],
       "depth": "body"
     },
@@ -525,7 +553,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywp0bz/warband_nx_update_workshop_mods_work_natively_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T19:34:26Z",
-      "score": 5,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -707,7 +735,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 34,
+      "score": 41,
       "comments": 8,
       "topReplies": [],
       "depth": "body"
@@ -949,8 +977,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 51,
-      "comments": 8,
+      "score": 64,
+      "comments": 9,
       "topReplies": [],
       "depth": "body"
     },
@@ -1084,8 +1112,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvpjzv/def_jam_fight_for_ny_remastered_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T16:14:12Z",
-      "score": 6,
-      "comments": 1,
+      "score": 12,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -2064,7 +2092,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 329,
+      "score": 332,
       "comments": 49,
       "topReplies": [],
       "depth": "body"
@@ -10650,7 +10678,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 160,
+      "score": 161,
       "comments": 259,
       "topReplies": [
         {
@@ -22359,7 +22387,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T11:35:04Z",
+    "at": "2026-12-30T12:05:08Z",
     "threads": 30,
     "observations": []
   }
