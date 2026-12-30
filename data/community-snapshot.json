@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T23:19:01Z",
-  "collectedAt": "2026-12-30T23:05:06Z",
+  "updatedAt": "2026-12-30T23:43:20Z",
+  "collectedAt": "2026-12-30T23:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 797
+      "posts": 798
     },
     {
       "name": "SwitchPirates2",
@@ -29,18 +29,46 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-30T23:25:23Z",
-    "to": "2026-12-30T22:38:14Z",
-    "posts": 1307
+    "from": "2026-11-30T23:46:51Z",
+    "to": "2026-12-30T23:19:24Z",
+    "posts": 1308
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1307,
+    "posts": 1308,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxogdu",
+      "title": "I got Android 17 (LineageOS 24.0) running natively with GPU acceleration on the Nintendo Switch 2! (NX2Phone 0.1.0)",
+      "authorHash": "c8587f6f2a69baae",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T23:19:24Z",
+      "score": 19,
+      "comments": 6,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yxo6la",
+      "title": "[WIP] Infam2-Ounce: inFAMOUS 2 (PS3) running natively on Switch 2, mostly around 40 fps",
+      "authorHash": "d365563386cbb20a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxo6la/wip_infam2ounce_infamous_2_ps3_running_natively/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T23:07:19Z",
+      "score": 7,
+      "comments": 7,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yxnj54",
       "title": "FPS overlay help",
@@ -659,7 +687,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx0geb/showcase_mario_luigi_dream_team_3ds_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T04:06:31Z",
-      "score": 6,
+      "score": 7,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -758,7 +786,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 9,
+      "score": 10,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -22211,20 +22239,6 @@
       "createdAt": "2026-11-30T23:46:51Z",
       "score": 1,
       "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9napk",
-      "title": "nand+cpu",
-      "authorHash": "5a5f66b6773a996a",
-      "externalUrl": null,
-      "body": "Can I copy my NAND and replace my CPU to update it, and then switch back to my CPU to avoid the eFUSE issue, using my NAND backup?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9napk/nandcpu/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-30T23:25:23Z",
-      "score": 0,
-      "comments": 8,
       "topReplies": [],
       "depth": "full"
     }
