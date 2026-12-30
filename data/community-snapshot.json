@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T22:35:04Z",
-  "collectedAt": "2026-12-30T22:35:04Z",
+  "updatedAt": "2026-12-30T23:05:06Z",
+  "collectedAt": "2026-12-30T23:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,7 +10,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T22:35:07.049Z",
+      "checkedAt": "2026-12-30T23:05:09.343Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-30T21:35:07.666Z",
       "lastOlderAt": "2026-12-30T19:35:05.644Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T22:35:07.686Z",
+      "checkedAt": "2026-12-30T23:05:09.975Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
       "lastReconciledAt": "2026-12-30T07:06:10.840Z",
-      "posts": 389
+      "posts": 388
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T22:35:08.523Z",
+      "checkedAt": "2026-12-30T23:05:10.818Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T22:05:10.006Z",
       "lastOlderAt": "2026-12-30T19:35:24.351Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-30T22:54:07Z",
-    "to": "2026-12-30T22:25:42Z",
-    "posts": 1308
+    "from": "2026-11-30T23:25:23Z",
+    "to": "2026-12-30T22:38:14Z",
+    "posts": 1307
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1308,
+    "posts": 1307,
     "gamesTracked": 41,
     "gamingWorks": 21,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxnj54",
+      "title": "FPS overlay help",
+      "authorHash": "2be4e657ec988c33",
+      "externalUrl": null,
+      "body": "I got ultrahand and nx2 monitor running How do i get the FPS?I see attach=0? Tried to compile Lite-Salt , doesn’t launch on my switch either, i jsut get an error Thanks",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxnj54/fps_overlay_help/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T22:38:14Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yxn8vr",
       "title": "this could be helpful in order to get more switch 1 jailbroken and use them into switch 2 jailbreak methods",
@@ -103,7 +117,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxj4wt/release_talnx2_111_cheat_menu_and_memory_editor/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:31:53Z",
-      "score": 13,
+      "score": 14,
       "comments": 1,
       "topReplies": [
         {
@@ -118,7 +132,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -666,7 +680,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx0geb/showcase_mario_luigi_dream_team_3ds_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T04:06:31Z",
-      "score": 5,
+      "score": 6,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -22234,38 +22248,10 @@
       "comments": 8,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y9mm82",
-      "title": "copy nand",
-      "authorHash": "5a5f66b6773a996a",
-      "externalUrl": null,
-      "body": "Will I be able to copy the NAND from the Switch 2 so I can reinstall it in the future and work my magic on it?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9mm82/copy_nand/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-30T22:56:15Z",
-      "score": 0,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9mkkl",
-      "title": "Steps forward on a v23.0.1 Switch 2?",
-      "authorHash": "35e66cd03b5798b6",
-      "externalUrl": null,
-      "body": "I have my Switch 2 offline on v23.0.1. I also have the demo for both Seedsow and SmileBasic 4, what are my paths forward to play Switch 1 and Switch 2 backups? Unfortunately I don't have access to a Switch 1. But I do have a Windows PC, and an Android phone in case either are helpful.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9mkkl/steps_forward_on_a_v2301_switch_2/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T22:54:07Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T22:35:08Z",
+    "at": "2026-12-30T23:05:11Z",
     "threads": 30,
     "observations": []
   }
