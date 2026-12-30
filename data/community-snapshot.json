@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T17:05:03Z",
-  "collectedAt": "2026-12-30T17:05:03Z",
+  "updatedAt": "2026-12-30T17:35:03Z",
+  "collectedAt": "2026-12-30T17:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 27,
+      "fresh": 3,
       "mode": "latest",
-      "pages": 2,
-      "checkedAt": "2026-12-30T17:05:06.025Z",
-      "newPosts": 3,
+      "pages": 1,
+      "checkedAt": "2026-12-30T17:35:05.612Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-30T15:35:07.341Z",
       "lastOlderAt": "2026-12-30T13:05:08.078Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 793
+      "posts": 794
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T17:05:09.598Z",
+      "checkedAt": "2026-12-30T17:35:06.203Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T17:05:10.741Z",
+      "checkedAt": "2026-12-30T17:35:07.063Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T15:35:16.342Z",
       "lastOlderAt": "2026-12-30T13:35:06.914Z",
@@ -51,17 +51,31 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-30T17:35:32Z",
-    "to": "2026-12-30T16:55:14Z",
-    "posts": 1319
+    "to": "2026-12-30T17:34:26Z",
+    "posts": 1320
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1319,
-    "gamesTracked": 42,
-    "gamingWorks": 20,
+    "posts": 1320,
+    "gamesTracked": 41,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxg4r1",
+      "title": "Firmware update higher then 23.0.2 on Gamecard?",
+      "authorHash": "9614d67af303c033",
+      "externalUrl": null,
+      "body": "i brought a new copy of Mario Kart World in Germany. Is there a risk of a new firmware update on the card? is a superNAG/blacklist possible if i am offline and if there is a update on the card?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxg4r1/firmware_update_higher_then_2302_on_gamecard/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T17:34:26Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yxf4wc",
       "title": "Is a regular microSD card safe for the Switch 2 exploit?",
@@ -72,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:55:14Z",
       "score": 0,
-      "comments": 2,
+      "comments": 9,
       "topReplies": [
         {
           "score": 1,
@@ -81,6 +95,10 @@
         {
           "score": 1,
           "body": "Yes they are if you did the update"
+        },
+        {
+          "score": 1,
+          "body": "But the Civ Autoloader GitHub mentions that regular microSD cards are supported too. I'm so confused rn."
         }
       ],
       "depth": "full"
@@ -108,7 +126,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxesfl/just_cause_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:41:08Z",
-      "score": 10,
+      "score": 12,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -489,7 +507,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -615,7 +633,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 8,
+      "score": 9,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -22393,7 +22411,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T17:05:24Z",
+    "at": "2026-12-30T17:35:09Z",
     "threads": 30,
     "observations": []
   }
