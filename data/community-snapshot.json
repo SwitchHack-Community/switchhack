@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T14:43:22Z",
-  "collectedAt": "2026-12-30T14:35:04Z",
+  "updatedAt": "2026-12-30T15:13:23Z",
+  "collectedAt": "2026-12-30T15:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 788
+      "posts": 791
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 408
+      "posts": 407
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,60 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-30T14:43:53Z",
-    "to": "2026-12-30T13:55:01Z",
-    "posts": 1323
+    "from": "2026-11-30T15:16:11Z",
+    "to": "2026-12-30T14:59:15Z",
+    "posts": 1325
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1323,
+    "posts": 1325,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxc8oj",
+      "title": "Switch 2 SoC has about roughly +38% GPU clock, +70% CPU clock and +17% memory clock headroom over stock docked settings",
+      "authorHash": "b4a824facd18c82c",
+      "externalUrl": null,
+      "body": "I just wanted to share this information with an eye toward future optimism. (I asked several AIs for the percentages.)",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc8oj/switch_2_soc_has_about_roughly_38_gpu_clock_70/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T14:59:15Z",
+      "score": 3,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yxc7lf",
+      "title": "YARG-NX2 & STEPMANIA-NX2 Ports!!",
+      "authorHash": "bfd57107b73b1b1b",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc7lf/yargnx2_stepmanianx2_ports/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T14:57:58Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yxbyf7",
+      "title": "I'm lost",
+      "authorHash": "f9009d50aa5e89a2",
+      "externalUrl": null,
+      "body": "When I was young and beautiful, there was only one way to hack a Switch: AtmosphereToday, on Switch 2, we have several forks of nearly everything. I hacked my 1st SW2 with Civ7 and managed to implent Seedsow save (Seedsow FS-Kaihen Installer) to get rid of the cartdrige (I still have it tho). I tried to update Kaihen, but it failed, so I managed to install what I needed, and don't update anything. Today I want to hack my other SW2 (Zelda 40th) and wow, I don't know which Kaihen to choose: Original, SeunHeuc ? Civ7 exploit is multi-forked too... How to create the save for Seedsow with Kaihen 1.0.0 for example? Which app to choose to boot games? NXFlow seems to need a special fork of kaihen, damn. I found a guide online but outdated, still ask for a november kaihen version.Do we have an up-to-date guide? Asking google ai is not relevant, it says \"do this and that with this version\" but when you say \"wait, this version is old there is another\" it answer \"oh your right do this\" then yiou answer \"nxflow need a special version ? \" \"Oh yes my bad do this and that\"... If someone has the wisedom, please, please, enlight me (us?)! EDIT: the guide i've used on my 1str SW2: https://switch2.cfw",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxbyf7/im_lost/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T14:46:58Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yxarzv",
       "title": "Firmware on ChromaGun 2: Dye Hard",
@@ -64,19 +106,19 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx9zpx/just_tried_the_civ7_exploit_for_the_first_time/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T13:17:38Z",
-      "score": 2,
-      "comments": 6,
+      "score": 3,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 2,
+          "score": 4,
           "body": "you have to change the keyboard language as well"
         },
         {
-          "score": 2,
+          "score": 3,
           "body": "There is also a section for peripherals or external devices or something, which needs to be set to English US. Have a look around the settings"
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "This 👆. Under Controllers & Accessories in the system settings, make sure the USB Keyboard is set to ENGLISH (Us)"
         }
       ],
@@ -105,12 +147,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx8xxv/can_switch_1_games_get_switch_2_enhancements/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T12:23:49Z",
-      "score": 0,
-      "comments": 2,
+      "score": 1,
+      "comments": 4,
       "topReplies": [
         {
           "score": 2,
           "body": "If you jailbreak, you can use \"sharebridge\" which is a homebrew to send game updates locally or remotely But besides that, I heard ~one~ report that game updates might have all the code to handle both switch 1 and switch 2. I'm honestly not sure if that's really true and maybe that's only for few games. But, yeah, you could try and see if any one works Also, sorry for the weird censoring. The convo is from the discord server"
+        },
+        {
+          "score": 2,
+          "body": "No on Z-A, because the “Switch 2 Edition” is a separate thing. Yes on Scarlet, because it was a free patch, not an actual update. The game remained on 4.0.0."
         },
         {
           "score": 1,
@@ -128,19 +174,19 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx8kg7/which_switch_2_jailbreak_method_should_i_use_with/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T12:03:26Z",
-      "score": 1,
-      "comments": 10,
+      "score": 2,
+      "comments": 12,
       "topReplies": [
         {
-          "score": 1,
-          "body": "try this"
+          "score": 2,
+          "body": "I used civ autoloader 1.7.7 beta last night and it worked on the first try. my question now to those with more experience, do I keep my S2 on/sleep all the time to keep the exploit? if some reason I turn it off, I'd have to do exploit again??"
         },
         {
-          "score": 1,
-          "body": "Thats correct, but the process with the Pico 2 is more difficult than with the esp32. I recommend you doing it with the esp32 and search the prod.keys in the internet, it should not be too hard to find them. Good luck"
+          "score": 2,
+          "body": "If you power it off or reboot, then yes you need to run the exploit again. If you simply put it to sleep, it will be there on resume still"
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "You need a micro sd card and product keys. Google it Prepare the Switch 2 SD Card Copy kaiHEN's sdcard/ contents to the SD card root Download the civ-autoloader Run from the extracted ESP32 package folder py -3 flash_prebuilt.py --keys \"C:\\path\\to\\prod.keys\" --port COM6 Flash (connect board via USB, change COM port to the correct one as per Device Manager, change the path of productkeys): After successful flashing, The board resets into the N-Hole hotspot. Keep the esp32 connected to your PC. In"
         }
       ],
@@ -151,12 +197,12 @@
       "title": "How to get pepared for the next exploid for firmwares > 23.5.0",
       "authorHash": "05220a8d284760e8",
       "externalUrl": null,
-      "body": "I, like many others, missed the boat on the firmware 23.0.1. So i have to wait patiently for a next exploit. I froze my Japanese switch 2 on firmware 23.5.0 so i'll be able to get the next one. Does anyone know of any guide/guidance on what to do to not miss the next exploit? Like, where should i look up for news so i'll buy/download any exploitable games before they take them off the store? i might write a guide for other people to prepare also. thank you all in advance Edit: I found out you can update your switch 2 to a specific firmware with NX2 Local Updater AIO v1.0.1, using a moded switch 1 on that firmware. It's only possible to upgrade firmware, no downgrades. So it it possible to upgrade to a possible future exploitable firmware, even if that one is not the latest one. But, if you need a game/app to run the exploit you won't be able to download it if not on the latest firmware. The ideal time to mod, it's within the few hours when a exploit in found in a game and before Nintendo takes it off the store.",
+      "body": "I, like many others, missed the boat on the firmware 23.0.1. So i have to wait patiently for a next exploit. if that ever happens. I froze my Japanese switch 2 on firmware 23.5.0 so i'll be able to get the next one. Does anyone know of any guide/guidance on what to do to not miss the next exploit? Like, where should i look up for news so i'll buy/download any exploitable games before they take them off the store? i might write a guide for other people to prepare also. thank you all in advance Edit: I found out you can update your switch 2 to a specific firmware with NX2 Local Updater AIO v1.0.1, using a moded switch 1 on that firmware. It's only possible to upgrade firmware, no downgrades. So it it possible to upgrade to a possible future exploitable firmware, even if that one is not the latest one. But, if you need a game/app to run the exploit you won't be able to download it if not on the latest firmware. The ideal time to mod, it's within the few hours when a exploit in found in a game and before Nintendo takes it off the store.",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx87k7/how_to_get_pepared_for_the_next_exploid_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T11:43:29Z",
       "score": 0,
-      "comments": 18,
+      "comments": 28,
       "topReplies": [],
       "depth": "full"
     },
@@ -170,7 +216,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T11:23:03Z",
       "score": 3,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -213,7 +259,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5ixa/release_ultrahand_overlay_270/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
-      "score": 23,
+      "score": 27,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -227,7 +273,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5hny/nx2flow_ux_rewrite/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:54:57Z",
-      "score": 16,
+      "score": 22,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -271,20 +317,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx1kr1/n_launcher_v0053_57_confirmed_working_games_36/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T05:04:04Z",
-      "score": 74,
-      "comments": 5,
+      "score": 80,
+      "comments": 9,
       "topReplies": [
         {
-          "score": 3,
+          "score": 5,
           "body": "Awesome! Thank you for this, I've been using n-launcher for a while and it's great, this update seems amazing, ainda mais vindo de um brazuca. Parabéns e obrigado pelo seu trabalho."
+        },
+        {
+          "score": 4,
+          "body": "Do WE need donor Games for Switch 1 Games ?"
         },
         {
           "score": 3,
           "body": "Thanks for this"
-        },
-        {
-          "score": 2,
-          "body": "u/Front_Struggle3631 thanks my friend!!"
         }
       ],
       "depth": "full"
@@ -301,8 +347,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
-      "score": 10,
-      "comments": 3,
+      "score": 9,
+      "comments": 6,
       "topReplies": [
         {
           "score": 3,
@@ -351,7 +397,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx03cc/kaihen_manager_update_kaihen_and_install_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T03:47:54Z",
-      "score": 32,
+      "score": 35,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -369,7 +415,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywzqjq/release_geometry_wars_retro_evolved_2_native/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T03:29:38Z",
-      "score": 5,
+      "score": 6,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -400,7 +446,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywyp5b/60_fps_mod_for_fc_27_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T02:38:16Z",
-      "score": 1,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -418,7 +464,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 4,
+      "score": 5,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -478,7 +524,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T23:39:49Z",
       "score": 13,
-      "comments": 45,
+      "comments": 52,
       "topReplies": [],
       "depth": "full"
     },
@@ -525,7 +571,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywu0us/retro_online_v10_14_systems_nsostyle_ui_2p/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T23:03:29Z",
-      "score": 36,
+      "score": 38,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -587,7 +633,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywqopm/seedswap_is_way_better_than_all_the_other/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:40:31Z",
-      "score": 4,
+      "score": 5,
       "comments": 21,
       "topReplies": [
         {
@@ -617,8 +663,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywpqi3/kaihen_100_released_with_support_for_hot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:02:43Z",
-      "score": 118,
-      "comments": 36,
+      "score": 120,
+      "comments": 40,
       "topReplies": [],
       "depth": "full"
     },
@@ -22378,20 +22424,6 @@
       "comments": 0,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1y99tvd",
-      "title": "Rekarina 2.0 vs HeyListen vs LongshotRecomp?",
-      "authorHash": "32fed72021abdefd",
-      "externalUrl": null,
-      "body": "I have a friend with a GTX 1080 and ryzen 7 2700. What is best for his machine? Longshot runs fine for me, but my machine is 2x beefier than his. best wishes.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y99tvd/rekarina_20_vs_heylisten_vs_longshotrecomp/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T14:43:53Z",
-      "score": 0,
-      "comments": 22,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
