@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-30T10:43:58Z",
+  "updatedAt": "2026-12-30T11:13:54Z",
   "sourceTimes": {
-    "community": "2026-12-30T10:35:03Z",
+    "community": "2026-12-30T11:05:05Z",
     "gbatemp": "2026-12-30T10:13:36Z",
-    "discords": "2026-12-30T10:43:50Z"
+    "discords": "2026-12-30T11:13:47Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-30T10:54:49Z",
+    "from": "2026-11-30T11:17:30Z",
     "to": "2026-12-30T09:17:48Z"
   },
   "stats": {
-    "posts": 1325,
+    "posts": 1322,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338020,
-    "online": 47806
+    "members": 338026,
+    "online": 48083
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 120,
-    "score": 11882,
-    "weightedScore": 5941,
+    "mentions": 119,
+    "score": 11202,
+    "weightedScore": 5601,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 120,
-      "score": 11882,
-      "comments": 3473,
-      "firstSeen": "2026-11-30T11:06:40Z",
+      "mentions": 119,
+      "score": 11202,
+      "comments": 3387,
+      "firstSeen": "2026-11-30T13:03:49Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1ye3xic",
@@ -64,7 +64,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 76,
-      "score": 1775,
+      "score": 1779,
       "comments": 1063,
       "firstSeen": "2026-11-30T12:15:47Z",
       "lastSeen": "2026-12-30T03:47:54Z",
@@ -107,8 +107,8 @@
     },
     {
       "key": "fps",
-      "name": "fps",
-      "mentions": 46,
+      "name": "FPS",
+      "mentions": 47,
       "score": 6374,
       "comments": 1345,
       "firstSeen": "2026-11-30T13:03:49Z",
@@ -195,7 +195,7 @@
       "name": "exploit",
       "mentions": 35,
       "score": 1914,
-      "comments": 1023,
+      "comments": 1025,
       "firstSeen": "2026-11-30T16:18:10Z",
       "lastSeen": "2026-12-30T09:17:48Z",
       "sample": {
@@ -214,8 +214,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 35,
-      "score": 389,
-      "comments": 538,
+      "score": 388,
+      "comments": 541,
       "firstSeen": "2026-11-30T15:47:36Z",
       "lastSeen": "2026-12-30T08:32:16Z",
       "sample": {
@@ -265,7 +265,7 @@
       "name": "bedrop",
       "mentions": 27,
       "score": 986,
-      "comments": 678,
+      "comments": 679,
       "firstSeen": "2026-12-09T17:10:37Z",
       "lastSeen": "2026-12-30T09:17:48Z",
       "sample": {
@@ -424,23 +424,6 @@
       "match": null
     },
     {
-      "id": "1y95ht9",
-      "title": "Ocarina Of time en GTX 1060 6gb longshot 3.2.0",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y95ht9/ocarina_of_time_en_gtx_1060_6gb_longshot_320/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-11-30",
-      "score": 680,
-      "comments": 86,
-      "topic": "Longshot",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
-    },
-    {
       "id": "1ybcz1r",
       "title": "Decisions, decisions...",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybcz1r/decisions_decisions/",
@@ -569,7 +552,7 @@
       "date": "2026-12-07",
       "score": 465,
       "comments": 84,
-      "topic": "fps",
+      "topic": "FPS",
       "theme": true,
       "match": null
     },
@@ -601,12 +584,29 @@
         "name": "Longshot",
         "href": "/projects/longshot/"
       }
+    },
+    {
+      "id": "1yg45bu",
+      "title": "Longshot devs are absolutely cracked",
+      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg45bu/longshot_devs_are_absolutely_cracked/",
+      "where": "r/SwitchPirates2",
+      "date": "2026-12-08",
+      "score": 427,
+      "comments": 124,
+      "topic": "Longshot",
+      "theme": false,
+      "match": {
+        "type": "project",
+        "slug": "longshot",
+        "name": "Longshot",
+        "href": "/projects/longshot/"
+      }
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 48,
+      "mentions": 47,
       "tracked": true,
       "match": {
         "type": "project",
@@ -653,11 +653,11 @@
         "href": "/projects/nx2-flow/"
       },
       "sample": {
-        "title": "[nx2-flow] Update 0.6.0. Improved compatbility (still not 100%), and saves directly on SD card WITHOUT replacing NAND save. More secure now ",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yagtxk/nx2flow_update_060_improved_compatbility_still/",
+        "title": "N Launcher v0.0.53: 57 Confirmed Working Games (36 Switch 2 + 21 Switch 1), Opt-in SW1 Direct 64-bit Boot (No Extraction!), 1080p/4K UI, Cus",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yx1kr1/n_launcher_v0053_57_confirmed_working_games_36/",
         "where": "Reddit",
-        "date": "2026-12-01",
-        "score": 57,
+        "date": "2026-12-30",
+        "score": 61,
         "comments": 0
       }
     },
@@ -763,10 +763,10 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 61,
+      "mentions": 59,
       "works": 17,
       "issues": 9,
-      "asks": 41,
+      "asks": 39,
       "samples": [
         {
           "id": "1ybr8c2",
@@ -857,20 +857,11 @@
       "slug": "civilization-vii",
       "name": "Sid Meier's Civilization VII",
       "signal": "works",
-      "mentions": 9,
+      "mentions": 10,
       "works": 3,
       "issues": 1,
-      "asks": 6,
+      "asks": 7,
       "samples": [
-        {
-          "id": "1ypyk5q",
-          "title": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ypyk5q/offline_switch_2_fw_2301_civ_vii_cart_no_pico_can/",
-          "createdAt": "2026-12-21T05:07:54Z",
-          "score": 49,
-          "verdict": "asked",
-          "quote": "Offline Switch 2 (FW 23.0.1) + Civ VII cart, NO Pico — Can I jailbreak with just a PC/Mac?"
-        },
         {
           "id": "1yad58b",
           "title": "KaiVesper v0.5.0-beta + KaiVesper Prep update: native kaiHEN 20261201.1 support, Civ VII Semi-Untethered 1-click SD install, on-console kaih",
@@ -897,6 +888,15 @@
           "score": 6,
           "verdict": "asked",
           "quote": "That is kinda what I did here https://www.reddit.com/r/switch2hacks/comments/1yrk42k/success_mig_civ_vii_bedrop_injection_no_friend/ You could then use your civ vii cart to inject everyone's switch 2 with a bedROP exploit world. It bypasses"
+        },
+        {
+          "id": "1y9o6r5",
+          "title": "Did civ 7 and got it working but my micro SD express died on me",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
+          "createdAt": "2026-12-01T00:02:38Z",
+          "score": 2,
+          "verdict": "works",
+          "quote": "Did civ 7 and got it working but my micro SD express died on me"
         }
       ]
     },
@@ -1658,37 +1658,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-30T10:43:50Z",
+    "updatedAt": "2026-12-30T11:13:47Z",
     "servers": 6,
-    "members": 338020,
-    "online": 47806,
+    "members": 338026,
+    "online": 48083,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277594,
-        "online": 37431,
-        "change7d": 0.002542525912817364
+        "members": 277598,
+        "online": 37541,
+        "change7d": 0.002556972082776554
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19569,
-        "online": 3720,
-        "change7d": 0.0063252082690527615
+        "members": 19570,
+        "online": 3808,
+        "change7d": 0.0063766327265247355
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15795,
-        "online": 3493,
-        "change7d": 0.0037493645144890697
+        "members": 15796,
+        "online": 3542,
+        "change7d": 0.0038129130655821047
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13519,
-        "online": 1743,
+        "online": 1774,
         "change7d": 0.0045326200029722095
       },
       {
@@ -1705,7 +1705,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5928,
-        "online": 758,
+        "online": 749,
         "change7d": 0.003045685279187817
       },
       {
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5615,
-        "online": 661,
+        "online": 669,
         "change7d": 0.013537906137184115
       }
     ],
