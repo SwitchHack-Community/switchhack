@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T16:35:01Z",
-  "collectedAt": "2026-12-30T16:35:01Z",
+  "updatedAt": "2026-12-30T17:05:03Z",
+  "collectedAt": "2026-12-30T17:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
+      "fresh": 27,
       "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-30T16:35:03.624Z",
-      "newPosts": 1,
+      "pages": 2,
+      "checkedAt": "2026-12-30T17:05:06.025Z",
+      "newPosts": 3,
       "lastRecentAt": "2026-12-30T15:35:07.341Z",
       "lastOlderAt": "2026-12-30T13:05:08.078Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 790
+      "posts": 793
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T16:35:04.222Z",
+      "checkedAt": "2026-12-30T17:05:09.598Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
       "lastReconciledAt": "2026-12-30T07:06:10.840Z",
-      "posts": 405
+      "posts": 401
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T16:35:05.101Z",
+      "checkedAt": "2026-12-30T17:05:10.741Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T15:35:16.342Z",
       "lastOlderAt": "2026-12-30T13:35:06.914Z",
@@ -50,18 +50,69 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-30T16:54:03Z",
-    "to": "2026-12-30T16:28:55Z",
-    "posts": 1320
+    "from": "2026-11-30T17:35:32Z",
+    "to": "2026-12-30T16:55:14Z",
+    "posts": 1319
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1320,
-    "gamesTracked": 41,
-    "gamingWorks": 19,
+    "posts": 1319,
+    "gamesTracked": 42,
+    "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxf4wc",
+      "title": "Is a regular microSD card safe for the Switch 2 exploit?",
+      "authorHash": "4f132d74c1aab38d",
+      "externalUrl": null,
+      "body": "I have a Switch 2 on 23.0.1 (offline), Civ 7, ESP32-S3, MacBook and Windows 11. Planning to try the exploit tomorrow. Is my regular Samsung EVO Plus 1TB microSD safe to use? I've never used an Express card, so I don't have the exFAT update either.",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxf4wc/is_a_regular_microsd_card_safe_for_the_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T16:55:14Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "microSD’s aren’t supported by the switch 2"
+        },
+        {
+          "score": 1,
+          "body": "Yes they are if you did the update"
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1yxexwl",
+      "title": "any exploit progress on FW below 23.0.1?",
+      "authorHash": "71074b03eba0a3a5",
+      "externalUrl": null,
+      "body": "Hi, i have a switch 2 on firmware 20.2.0 and think about updating since there is only news for lastest fw 23.0.1 -> is anyone working on making the exploit compatible with lower firmware versions? or is there no interest in doing this and its better to update to 23.0.1?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxexwl/any_exploit_progress_on_fw_below_2301/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T16:47:21Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yxesfl",
+      "title": "Just Cause 2 port",
+      "authorHash": "d05da59a0a138292",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxesfl/just_cause_2_port/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T16:41:08Z",
+      "score": 10,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yxehap",
       "title": "nx2-flow problem",
@@ -71,7 +122,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxehap/nx2flow_problem/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:28:55Z",
-      "score": 1,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -85,7 +136,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxds5m/what_does_this_mean/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:01:03Z",
-      "score": 2,
+      "score": 0,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -99,7 +150,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxd28b/n_launcher_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:32:30Z",
-      "score": 5,
+      "score": 6,
       "comments": 1,
       "topReplies": [
         {
@@ -118,8 +169,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 12,
-      "comments": 2,
+      "score": 19,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -132,8 +183,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc8oj/switch_2_soc_has_about_roughly_38_gpu_clock_70/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T14:59:15Z",
-      "score": 7,
-      "comments": 4,
+      "score": 15,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -146,7 +197,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc7lf/yargnx2_stepmanianx2_ports/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T14:57:58Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -201,20 +252,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx9zpx/just_tried_the_civ7_exploit_for_the_first_time/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T13:17:38Z",
-      "score": 3,
-      "comments": 10,
+      "score": 6,
+      "comments": 15,
       "topReplies": [
         {
-          "score": 5,
+          "score": 7,
           "body": "you have to change the keyboard language as well"
+        },
+        {
+          "score": 5,
+          "body": "This 👆. Under Controllers & Accessories in the system settings, make sure the USB Keyboard is set to ENGLISH (Us)"
         },
         {
           "score": 4,
           "body": "There is also a section for peripherals or external devices or something, which needs to be set to English US. Have a look around the settings"
-        },
-        {
-          "score": 3,
-          "body": "This 👆. Under Controllers & Accessories in the system settings, make sure the USB Keyboard is set to ENGLISH (Us)"
         }
       ],
       "depth": "full"
@@ -228,8 +279,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx9p2a/bypass_system_update_for_games/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T13:03:14Z",
-      "score": 1,
-      "comments": 17,
+      "score": 2,
+      "comments": 19,
       "topReplies": [],
       "depth": "full"
     },
@@ -242,11 +293,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx8xxv/can_switch_1_games_get_switch_2_enhancements/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T12:23:49Z",
-      "score": 1,
-      "comments": 5,
+      "score": 0,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "If you jailbreak, you can use \"sharebridge\" which is a homebrew to send game updates locally or remotely But besides that, I heard ~one~ report that game updates might have all the code to handle both switch 1 and switch 2. I'm honestly not sure if that's really true and maybe that's only for few games. But, yeah, you could try and see if any one works Also, sorry for the weird censoring. The convo is from the discord server"
         },
         {
@@ -297,7 +348,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T11:43:29Z",
       "score": 0,
-      "comments": 28,
+      "comments": 29,
       "topReplies": [],
       "depth": "full"
     },
@@ -311,7 +362,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T11:23:03Z",
       "score": 3,
-      "comments": 6,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -324,16 +375,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5uty/can_i_use_the_new_bedrop_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T09:17:48Z",
-      "score": 2,
-      "comments": 5,
+      "score": 1,
+      "comments": 6,
       "topReplies": [
         {
-          "score": 2,
-          "body": "The requirement for this: 1/ your profile needs at least 1 friend like this picture. 2/ you need to have modded switch 1 or Linux, but I found that having switch 1 is easier to jb with bedROP."
+          "score": 3,
+          "body": "That’s not possible; bedrop is an entry point for version 23.0.1, intended for users who already have a friend added. If your sw2 hasn't connected since November 10th, you can use civ7. If your sw2 has no friends and you connected after the 10th, you will have to wait for a different entry point."
         },
         {
           "score": 2,
-          "body": "That’s not possible; bedrop is an entry point for version 23.0.1, intended for users who already have a friend added. If your sw2 hasn't connected since November 10th, you can use civ7. If your sw2 has no friends and you connected after the 10th, you will have to wait for a different entry point."
+          "body": "The requirement for this: 1/ your profile needs at least 1 friend like this picture. 2/ you need to have modded switch 1 or Linux, but I found that having switch 1 is easier to jb with bedROP."
         },
         {
           "score": 1,
@@ -354,7 +405,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5ixa/release_ultrahand_overlay_270/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
-      "score": 28,
+      "score": 35,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -368,7 +419,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5hny/nx2flow_ux_rewrite/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:54:57Z",
-      "score": 21,
+      "score": 24,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -412,16 +463,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx1kr1/n_launcher_v0053_57_confirmed_working_games_36/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T05:04:04Z",
-      "score": 82,
-      "comments": 10,
+      "score": 85,
+      "comments": 12,
       "topReplies": [
         {
-          "score": 5,
-          "body": "Awesome! Thank you for this, I've been using n-launcher for a while and it's great, this update seems amazing, ainda mais vindo de um brazuca. Parabéns e obrigado pelo seu trabalho."
+          "score": 6,
+          "body": "Do WE need donor Games for Switch 1 Games ?"
         },
         {
           "score": 5,
-          "body": "Do WE need donor Games for Switch 1 Games ?"
+          "body": "Awesome! Thank you for this, I've been using n-launcher for a while and it's great, this update seems amazing, ainda mais vindo de um brazuca. Parabéns e obrigado pelo seu trabalho."
         },
         {
           "score": 3,
@@ -438,7 +489,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -492,7 +543,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx03cc/kaihen_manager_update_kaihen_and_install_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T03:47:54Z",
-      "score": 38,
+      "score": 39,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -510,7 +561,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywzqjq/release_geometry_wars_retro_evolved_2_native/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T03:29:38Z",
-      "score": 6,
+      "score": 7,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -541,9 +592,14 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywyp5b/60_fps_mod_for_fc_27_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T02:38:16Z",
-      "score": 3,
-      "comments": 0,
-      "topReplies": [],
+      "score": 5,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "OMG thank you for this, I have been so annoyed on EA’s laziness on these ports to cap them at 30fps on switch 2 especially compared to the last gen versions being at 60"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -559,7 +615,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 9,
+      "score": 8,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -619,7 +675,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T23:39:49Z",
       "score": 13,
-      "comments": 52,
+      "comments": 53,
       "topReplies": [],
       "depth": "full"
     },
@@ -22334,66 +22390,10 @@
       "comments": 21,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y9dggu",
-      "title": "Pokopia",
-      "authorHash": "6622e68ce1291723",
-      "externalUrl": null,
-      "body": "Can someone give me step by step instruction to download a pokopia rom and get it started.. i tried a few times by now but im so lost and it never works 😭",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9dggu/pokopia/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T17:04:27Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9dcku",
-      "title": "[Issue] I have trouble with Longshot on Linux with AMD GPU",
-      "authorHash": "c20a7724d1a57731",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9dcku/issue_i_have_trouble_with_longshot_on_linux_with/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T17:00:46Z",
-      "score": 13,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9d68f",
-      "title": "Actually Insane",
-      "authorHash": "247b5e2f853312f0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9d68f/actually_insane/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T16:54:23Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9d5x0",
-      "title": "Help with static/glitch",
-      "authorHash": "9c7463ad4e7e198e",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9d5x0/help_with_staticglitch/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T16:54:03Z",
-      "score": 0,
-      "comments": 18,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T16:35:07Z",
+    "at": "2026-12-30T17:05:24Z",
     "threads": 30,
     "observations": []
   }
