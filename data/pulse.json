@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-30T09:13:52Z",
+  "updatedAt": "2026-12-30T09:44:03Z",
   "sourceTimes": {
-    "community": "2026-12-30T09:05:03Z",
+    "community": "2026-12-30T09:35:02Z",
     "gbatemp": "2026-12-30T06:43:35Z",
-    "discords": "2026-12-30T09:13:44Z"
+    "discords": "2026-12-30T09:43:54Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-30T09:16:41Z",
-    "to": "2026-12-30T08:57:15Z"
+    "from": "2026-11-30T09:48:29Z",
+    "to": "2026-12-30T09:17:48Z"
   },
   "stats": {
-    "posts": 1329,
+    "posts": 1328,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338013,
-    "online": 49039
+    "members": 338014,
+    "online": 48141
   },
   "lead": {
     "name": "Longshot",
@@ -88,10 +88,10 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 59,
-      "score": 1786,
-      "comments": 372,
-      "firstSeen": "2026-11-30T09:18:33Z",
+      "mentions": 58,
+      "score": 1693,
+      "comments": 330,
+      "firstSeen": "2026-12-01T07:13:05Z",
       "lastSeen": "2026-12-30T03:29:38Z",
       "sample": {
         "id": "1ykygt4",
@@ -109,7 +109,7 @@
       "key": "fps",
       "name": "fps",
       "mentions": 46,
-      "score": 6371,
+      "score": 6374,
       "comments": 1345,
       "firstSeen": "2026-11-30T13:03:49Z",
       "lastSeen": "2026-12-30T04:29:28Z",
@@ -153,10 +153,10 @@
     {
       "key": "native",
       "name": "native",
-      "mentions": 42,
-      "score": 1585,
-      "comments": 433,
-      "firstSeen": "2026-11-30T09:18:33Z",
+      "mentions": 41,
+      "score": 1463,
+      "comments": 386,
+      "firstSeen": "2026-11-30T13:03:49Z",
       "lastSeen": "2026-12-30T03:29:38Z",
       "sample": {
         "id": "1yhrbzv",
@@ -173,10 +173,10 @@
     {
       "key": "recomp",
       "name": "Recomp",
-      "mentions": 38,
-      "score": 2824,
-      "comments": 1059,
-      "firstSeen": "2026-11-30T09:18:33Z",
+      "mentions": 37,
+      "score": 2694,
+      "comments": 1011,
+      "firstSeen": "2026-11-30T21:02:49Z",
       "lastSeen": "2026-12-29T07:53:30Z",
       "sample": {
         "id": "1ye72cq",
@@ -186,6 +186,26 @@
         "date": "2026-12-06",
         "score": 809,
         "comments": 55
+      },
+      "match": null,
+      "theme": true
+    },
+    {
+      "key": "exploit",
+      "name": "exploit",
+      "mentions": 35,
+      "score": 1914,
+      "comments": 1021,
+      "firstSeen": "2026-11-30T16:18:10Z",
+      "lastSeen": "2026-12-30T09:17:48Z",
+      "sample": {
+        "id": "1yt1a3a",
+        "title": "Apparently, someone has found a kernel exploit",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-25",
+        "score": 695,
+        "comments": 85
       },
       "match": null,
       "theme": true
@@ -216,30 +236,10 @@
       "theme": false
     },
     {
-      "key": "exploit",
-      "name": "exploit",
-      "mentions": 34,
-      "score": 1912,
-      "comments": 1020,
-      "firstSeen": "2026-11-30T16:18:10Z",
-      "lastSeen": "2026-12-29T13:02:37Z",
-      "sample": {
-        "id": "1yt1a3a",
-        "title": "Apparently, someone has found a kernel exploit",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-25",
-        "score": 695,
-        "comments": 85
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "mario",
       "name": "Mario",
       "mentions": 27,
-      "score": 1248,
+      "score": 1249,
       "comments": 392,
       "firstSeen": "2026-12-01T00:38:38Z",
       "lastSeen": "2026-12-30T04:06:31Z",
@@ -257,6 +257,31 @@
         "slug": "mario-kart-world",
         "name": "Mario Kart World",
         "href": "/games/mario-kart-world/"
+      },
+      "theme": false
+    },
+    {
+      "key": "bedrop",
+      "name": "bedrop",
+      "mentions": 27,
+      "score": 986,
+      "comments": 676,
+      "firstSeen": "2026-12-09T17:10:37Z",
+      "lastSeen": "2026-12-30T09:17:48Z",
+      "sample": {
+        "id": "1ygv7ht",
+        "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/bedrop_a_minecraft_bedrock_switch_1_edition/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-09",
+        "score": 313,
+        "comments": 160
+      },
+      "match": {
+        "type": "project",
+        "slug": "bedrop",
+        "name": "BedROP",
+        "href": "/projects/bedrop/"
       },
       "theme": false
     },
@@ -279,31 +304,6 @@
       },
       "match": null,
       "theme": true
-    },
-    {
-      "key": "bedrop",
-      "name": "bedrop",
-      "mentions": 26,
-      "score": 984,
-      "comments": 675,
-      "firstSeen": "2026-12-09T17:10:37Z",
-      "lastSeen": "2026-12-29T13:02:37Z",
-      "sample": {
-        "id": "1ygv7ht",
-        "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/bedrop_a_minecraft_bedrock_switch_1_edition/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-09",
-        "score": 313,
-        "comments": 160
-      },
-      "match": {
-        "type": "project",
-        "slug": "bedrop",
-        "name": "BedROP",
-        "href": "/projects/bedrop/"
-      },
-      "theme": false
     }
   ],
   "hot": [
@@ -624,6 +624,25 @@
       }
     },
     {
+      "name": "bedrop",
+      "mentions": 33,
+      "tracked": true,
+      "match": {
+        "type": "project",
+        "slug": "bedrop",
+        "name": "BedROP",
+        "href": "/projects/bedrop/"
+      },
+      "sample": {
+        "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/bedrop_a_minecraft_bedrock_switch_1_edition/",
+        "where": "Reddit",
+        "date": "2026-12-09",
+        "score": 313,
+        "comments": 0
+      }
+    },
+    {
       "name": "nx2-flow",
       "mentions": 32,
       "tracked": true,
@@ -639,25 +658,6 @@
         "where": "Reddit",
         "date": "2026-12-01",
         "score": 57,
-        "comments": 0
-      }
-    },
-    {
-      "name": "bedrop",
-      "mentions": 32,
-      "tracked": true,
-      "match": {
-        "type": "project",
-        "slug": "bedrop",
-        "name": "BedROP",
-        "href": "/projects/bedrop/"
-      },
-      "sample": {
-        "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ygv7ht/bedrop_a_minecraft_bedrock_switch_1_edition/",
-        "where": "Reddit",
-        "date": "2026-12-09",
-        "score": 313,
         "comments": 0
       }
     },
@@ -1036,10 +1036,10 @@
       "slug": "donkey-kong-bananza",
       "name": "Donkey Kong Bananza",
       "signal": "works",
-      "mentions": 7,
+      "mentions": 6,
       "works": 2,
       "issues": 1,
-      "asks": 5,
+      "asks": 4,
       "samples": [
         {
           "id": "1yfiep5",
@@ -1364,10 +1364,10 @@
       "slug": "minecraft",
       "name": "Minecraft",
       "signal": "asked",
-      "mentions": 3,
+      "mentions": 4,
       "works": 0,
       "issues": 0,
-      "asks": 3,
+      "asks": 4,
       "samples": [
         {
           "id": "1ywfih2",
@@ -1379,13 +1379,13 @@
           "quote": "That is kinda what I did here https://www.reddit.com/r/switch2hacks/comments/1yrk42k/success_mig_civ_vii_bedrop_injection_no_friend/ You could then use your civ vii cart to inject everyone's switch 2 with a bedROP exploit world. It bypasses"
         },
         {
-          "id": "1ykxzff",
-          "title": "Anyone else getting this error?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ykxzff/anyone_else_getting_this_error/",
-          "createdAt": "2026-12-14T20:58:03Z",
-          "score": 3,
+          "id": "1yx5uty",
+          "title": "Can I use the new Bedrop exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5uty/can_i_use_the_new_bedrop_exploit/",
+          "createdAt": "2026-12-30T09:17:48Z",
+          "score": 2,
           "verdict": "asked",
-          "quote": "[Error] FileNotFoundError: [Errno 2] No such file or directory: ‘server/bedrock_server’? Anyone else run into that? Using a Steamdeck to run the Linux script btw."
+          "quote": "I have an ns2 that MIGHT be supernaged I dont have a way to check, could I use a physical copy of minecraft for switch and a digital copy on a modded switch to version match then send over the exploit to use bedrop on the ns2? or am I missi"
         }
       ]
     },
@@ -1658,19 +1658,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-30T09:13:44Z",
+    "updatedAt": "2026-12-30T09:43:54Z",
     "servers": 6,
-    "members": 338013,
-    "online": 49039,
+    "members": 338014,
+    "online": 48141,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277589,
-        "online": 38804,
-        "change7d": 0.0025244682003683775
+        "members": 277590,
+        "online": 37954,
+        "change7d": 0.0025280797428581746
       },
       {
         "name": "r/switch2hacks",
@@ -1678,7 +1678,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19569,
-        "online": 3618,
+        "online": 3626,
         "change7d": 0.0063252082690527615
       },
       {
@@ -1687,7 +1687,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15795,
-        "online": 3379,
+        "online": 3405,
         "change7d": 0.0037493645144890697
       },
       {
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13519,
-        "online": 1773,
+        "online": 1737,
         "change7d": 0.0045326200029722095
       },
       {
@@ -1705,7 +1705,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5928,
-        "online": 810,
+        "online": 781,
         "change7d": 0.003045685279187817
       },
       {
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5613,
-        "online": 655,
+        "online": 638,
         "change7d": 0.013176895306859206
       }
     ],
