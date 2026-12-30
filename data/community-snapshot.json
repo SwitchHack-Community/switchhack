@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T16:05:04Z",
-  "collectedAt": "2026-12-30T16:05:04Z",
+  "updatedAt": "2026-12-30T16:35:01Z",
+  "collectedAt": "2026-12-30T16:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T16:05:07.114Z",
+      "checkedAt": "2026-12-30T16:35:03.624Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-30T15:35:07.341Z",
       "lastOlderAt": "2026-12-30T13:05:08.078Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 791
+      "posts": 790
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T16:05:10.452Z",
+      "checkedAt": "2026-12-30T16:35:04.222Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
@@ -40,28 +40,42 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T16:05:13.295Z",
+      "checkedAt": "2026-12-30T16:35:05.101Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T15:35:16.342Z",
       "lastOlderAt": "2026-12-30T13:35:06.914Z",
       "lastReconciledAt": "2026-12-30T07:06:45.514Z",
-      "posts": 126
+      "posts": 125
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-30T16:17:46Z",
-    "to": "2026-12-30T16:01:03Z",
-    "posts": 1322
+    "from": "2026-11-30T16:54:03Z",
+    "to": "2026-12-30T16:28:55Z",
+    "posts": 1320
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1322,
+    "posts": 1320,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxehap",
+      "title": "nx2-flow problem",
+      "authorHash": "cfdb8e4c8aad5aa3",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxehap/nx2flow_problem/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T16:28:55Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yxds5m",
       "title": "what does this mean?",
@@ -71,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxds5m/what_does_this_mean/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:01:03Z",
-      "score": 1,
-      "comments": 1,
+      "score": 2,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,9 +99,14 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxd28b/n_launcher_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:32:30Z",
-      "score": 3,
-      "comments": 0,
-      "topReplies": [],
+      "score": 5,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Just use seedswap, it works great."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -540,7 +559,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 7,
+      "score": 9,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -22371,55 +22390,10 @@
       "comments": 18,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y9ckgd",
-      "title": "SwitchBoard USB-HID Android keyboard for Switch 2 and more",
-      "authorHash": "1d457c2410395e50",
-      "sourceLinks": [
-        "https://github.com/ygecesefa/Switchboard"
-      ],
-      "externalUrl": null,
-      "body": "I made Usb Hid apk for upgrade my Seedsow save editor to pro. Here enjoy you too.Use it as many purposes civ and others. I made Switchboard: turn a rooted Android phone into a USB keyboard + controller for Switch 2, Switch 1 and PC Typing long text on the Switch on-screen keyboard is painful, so I built Switchboard, an Android app that turns your phone into a real USB keyboard (and a wired controller) over a single USB cable. Paste your text on the phone, plug it in, press ▶ PLAY. The console or PC sees a real keyboard, and the text is typed line by line at a human-like speed. Highlights \\- 🎮 Switch mode (Switch 2 focused): the phone becomes a keyboard + HORI-compatible wired controller. It works around the 32-character limit of the Switch keyboard: types a piece, confirms with \\`+ +\\`, reopens the keyboard with \\`A\\`, and keeps going. Hands-free. \\- 💻 PC mode: plain USB keyboard with no length limit. Works with Windows, Linux, macOS and anything that accepts a USB keyboard. \\- ⌨️ Human-like typing presets (random key timing and pauses), or set your own timing. \\- 🦆 Ducky Script support, with an extra \\`PAD\\` command for controller buttons. \\- 📂 Open .txt files directly. Warns",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y9ckgd/switchboard_usbhid_android_keyboard_for_switch_2/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-30T16:31:31Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y9c7t0",
-      "title": "If kernel access is found in an earlier version, would that expose future firmware even without the FS exploit?",
-      "authorHash": "85e08231e24f0ebf",
-      "externalUrl": null,
-      "body": "Just curious. I'm seeing mixed messages about it.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9c7t0/if_kernel_access_is_found_in_an_earlier_version/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-30T16:18:10Z",
-      "score": 18,
-      "comments": 16,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9c7fl",
-      "title": "ivilization VII worth buying for €80 right now, or should I wait for another entry point?",
-      "authorHash": "8747870a23fdafba",
-      "externalUrl": null,
-      "body": "Hey everyone, I've been looking everywhere for a physical copy of Civilization VII for the original Switch, but prices have gone absolutely crazy. The cheapest copy I can currently find is around €80, even second-hand. My Switch 2 is currently on firmware 23.0.1, and I've kept it offline to avoid updating. I'm wondering what the community thinks: Is it worth spending €80 on Civilization VII just for the current entry point? How likely is it that another game or a different entry point will be discovered in the coming months? Could a future entry point potentially eliminate the need for a specific physical game altogether? I don't mind waiting a few months, but I also don't want to miss the opportunity if Civilization VII becomes even more expensive or harder to find. I know nobody can predict future discoveries, but I'm curious about what people who have been following the Switch 2 hacking scene closely would do in my position. Would you buy it now or wait? Thanks!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9c7fl/ivilization_vii_worth_buying_for_80_right_now_or/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-30T16:17:46Z",
-      "score": 0,
-      "comments": 20,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T16:05:13Z",
+    "at": "2026-12-30T16:35:07Z",
     "threads": 30,
     "observations": []
   }
