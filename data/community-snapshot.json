@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T18:43:23Z",
-  "collectedAt": "2026-12-30T18:35:06Z",
+  "updatedAt": "2026-12-30T19:13:17Z",
+  "collectedAt": "2026-12-30T19:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 795
+      "posts": 797
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 397
+      "posts": 396
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,46 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-30T18:43:56Z",
-    "to": "2026-12-30T17:50:44Z",
-    "posts": 1314
+    "from": "2026-11-30T19:16:11Z",
+    "to": "2026-12-30T19:03:58Z",
+    "posts": 1315
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1314,
+    "posts": 1315,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxifco",
+      "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
+      "authorHash": "b17d54e1f11a9225",
+      "externalUrl": null,
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T19:03:58Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yxhpd7",
+      "title": "New games",
+      "authorHash": "0d78fa5a76f4632b",
+      "externalUrl": null,
+      "body": "What third-party games do you think could be coming to Nintendo Switch 2 in the future, apart from the ones that have already been officially announced?I’m curious to hear your predictions, rumours and hopes. Which big AAA games from other developers do you think we might see on the Switch 2?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxhpd7/new_games/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T18:35:40Z",
+      "score": 1,
+      "comments": 7,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yxgjl2",
       "title": "Ultrahand on Switch 2: FPS Locker support, 60 FPS patches and future plugins?",
@@ -50,7 +78,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxgjl2/ultrahand_on_switch_2_fps_locker_support_60_fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T17:50:44Z",
-      "score": 4,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -647,7 +675,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 8,
+      "score": 9,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -22308,20 +22336,6 @@
       "createdAt": "2026-11-30T19:16:11Z",
       "score": 0,
       "comments": 14,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9g5b3",
-      "title": "Can't find a clean copy that's not damaged or incomplete....",
-      "authorHash": "d9c9c474df4b8b04",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9g5b3/cant_find_a_clean_copy_thats_not_damaged_or/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T18:43:56Z",
-      "score": 0,
-      "comments": 6,
       "topReplies": [],
       "depth": "full"
     }
