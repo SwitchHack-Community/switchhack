@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-30T16:44:01Z",
+  "updatedAt": "2026-12-30T17:14:09Z",
   "sourceTimes": {
-    "community": "2026-12-30T16:35:01Z",
+    "community": "2026-12-30T17:05:03Z",
     "gbatemp": "2026-12-30T16:13:39Z",
-    "discords": "2026-12-30T16:43:53Z"
+    "discords": "2026-12-30T17:14:00Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-30T16:54:03Z",
-    "to": "2026-12-30T16:28:55Z"
+    "from": "2026-11-30T17:35:32Z",
+    "to": "2026-12-30T16:55:14Z"
   },
   "stats": {
-    "posts": 1320,
+    "posts": 1319,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338048,
-    "online": 63011
+    "members": 338053,
+    "online": 65086
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 117,
-    "score": 11003,
-    "weightedScore": 5501.5,
+    "mentions": 116,
+    "score": 10990,
+    "weightedScore": 5495,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 117,
-      "score": 11003,
-      "comments": 3292,
-      "firstSeen": "2026-11-30T17:00:46Z",
+      "mentions": 116,
+      "score": 10990,
+      "comments": 3278,
+      "firstSeen": "2026-11-30T17:40:05Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1ye3xic",
@@ -64,7 +64,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 73,
-      "score": 1791,
+      "score": 1792,
       "comments": 1054,
       "firstSeen": "2026-11-30T18:14:57Z",
       "lastSeen": "2026-12-30T03:47:54Z",
@@ -88,11 +88,11 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 58,
-      "score": 1736,
+      "mentions": 59,
+      "score": 1747,
       "comments": 335,
       "firstSeen": "2026-12-01T07:13:05Z",
-      "lastSeen": "2026-12-30T03:29:38Z",
+      "lastSeen": "2026-12-30T16:41:08Z",
       "sample": {
         "id": "1ykygt4",
         "title": "Twilight Princess (Dusklight) Switch 2 port",
@@ -109,8 +109,8 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 46,
-      "score": 6187,
-      "comments": 1259,
+      "score": 6189,
+      "comments": 1260,
       "firstSeen": "2026-12-01T07:13:05Z",
       "lastSeen": "2026-12-30T04:29:28Z",
       "sample": {
@@ -193,11 +193,11 @@
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 35,
-      "score": 1901,
-      "comments": 1020,
+      "mentions": 37,
+      "score": 1903,
+      "comments": 1028,
       "firstSeen": "2026-11-30T23:53:08Z",
-      "lastSeen": "2026-12-30T13:17:38Z",
+      "lastSeen": "2026-12-30T16:55:14Z",
       "sample": {
         "id": "1yt1a3a",
         "title": "Apparently, someone has found a kernel exploit",
@@ -264,8 +264,8 @@
       "key": "bedrop",
       "name": "bedrop",
       "mentions": 27,
-      "score": 986,
-      "comments": 680,
+      "score": 985,
+      "comments": 681,
       "firstSeen": "2026-12-09T17:10:37Z",
       "lastSeen": "2026-12-30T09:17:48Z",
       "sample": {
@@ -657,7 +657,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yx1kr1/n_launcher_v0053_57_confirmed_working_games_36/",
         "where": "Reddit",
         "date": "2026-12-30",
-        "score": 82,
+        "score": 85,
         "comments": 0
       }
     },
@@ -857,10 +857,10 @@
       "slug": "civilization-vii",
       "name": "Sid Meier's Civilization VII",
       "signal": "works",
-      "mentions": 10,
+      "mentions": 11,
       "works": 3,
       "issues": 1,
-      "asks": 7,
+      "asks": 8,
       "samples": [
         {
           "id": "1yad58b",
@@ -881,15 +881,6 @@
           "quote": "Where can I find a comprehensive guide to mod a switch 2 without a pico. I have a modded switch 1, civ 7, and a pc. I have a switch 2 with an express sd currently running 23.0.1 that hasn’t been connected online to get super nagged. Just lo"
         },
         {
-          "id": "1ywfih2",
-          "title": "Would It Be Possible to Port the Kaihen Exploit from Civ 7 to Minecraft Bedrop?",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1ywfih2/would_it_be_possible_to_port_the_kaihen_exploit/",
-          "createdAt": "2026-12-29T13:02:37Z",
-          "score": 6,
-          "verdict": "asked",
-          "quote": "That is kinda what I did here https://www.reddit.com/r/switch2hacks/comments/1yrk42k/success_mig_civ_vii_bedrop_injection_no_friend/ You could then use your civ vii cart to inject everyone's switch 2 with a bedROP exploit world. It bypasses"
-        },
-        {
           "id": "1y9o6r5",
           "title": "Did civ 7 and got it working but my micro SD express died on me",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1y9o6r5/did_civ_7_and_got_it_working_but_my_micro_sd/",
@@ -897,6 +888,15 @@
           "score": 2,
           "verdict": "works",
           "quote": "Did civ 7 and got it working but my micro SD express died on me"
+        },
+        {
+          "id": "1yxf4wc",
+          "title": "Is a regular microSD card safe for the Switch 2 exploit?",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yxf4wc/is_a_regular_microsd_card_safe_for_the_switch_2/",
+          "createdAt": "2026-12-30T16:55:14Z",
+          "score": 0,
+          "verdict": "asked",
+          "quote": "I have a Switch 2 on 23.0.1 (offline), Civ 7, ESP32-S3, MacBook and Windows 11. Planning to try the exploit tomorrow. Is my regular Samsung EVO Plus 1TB microSD safe to use? I've never used an Express card, so I don't have the exFAT update "
         }
       ]
     },
@@ -1383,7 +1383,7 @@
           "title": "Can I use the new Bedrop exploit?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5uty/can_i_use_the_new_bedrop_exploit/",
           "createdAt": "2026-12-30T09:17:48Z",
-          "score": 2,
+          "score": 1,
           "verdict": "asked",
           "quote": "I have an ns2 that MIGHT be supernaged I dont have a way to check, could I use a physical copy of minecraft for switch and a digital copy on a modded switch to version match then send over the exploit to use bedrop on the ns2? or am I missi"
         }
@@ -1658,19 +1658,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-30T16:43:53Z",
+    "updatedAt": "2026-12-30T17:14:00Z",
     "servers": 6,
-    "members": 338048,
-    "online": 63011,
+    "members": 338053,
+    "online": 65086,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277612,
-        "online": 49666,
-        "change7d": 0.0026075336776337174
+        "members": 277617,
+        "online": 51388,
+        "change7d": 0.0026255913900827045
       },
       {
         "name": "r/switch2hacks",
@@ -1678,7 +1678,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19570,
-        "online": 4814,
+        "online": 4946,
         "change7d": 0.0063766327265247355
       },
       {
@@ -1686,27 +1686,27 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15796,
-        "online": 4382,
-        "change7d": 0.0038129130655821047
+        "members": 15798,
+        "online": 4498,
+        "change7d": 0.003940010167768175
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13523,
-        "online": 2294,
-        "change7d": 0.004829840986773666
+        "members": 13522,
+        "online": 2339,
+        "change7d": 0.004755535740823302
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5931,
-        "online": 990,
-        "change7d": 0.003553299492385787
+        "members": 5930,
+        "online": 998,
+        "change7d": 0.00338409475465313
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5616,
-        "online": 865,
+        "online": 917,
         "change7d": 0.013718411552346571
       }
     ],
