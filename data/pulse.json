@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-30T08:14:00Z",
+  "updatedAt": "2026-12-30T08:43:53Z",
   "sourceTimes": {
-    "community": "2026-12-30T08:05:01Z",
+    "community": "2026-12-30T08:35:00Z",
     "gbatemp": "2026-12-30T06:43:35Z",
-    "discords": "2026-12-30T08:13:51Z"
+    "discords": "2026-12-30T08:43:44Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-30T08:23:41Z",
-    "to": "2026-12-30T05:04:04Z"
+    "from": "2026-11-30T08:48:30Z",
+    "to": "2026-12-30T08:32:16Z"
   },
   "stats": {
     "posts": 1329,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338012,
-    "online": 52129
+    "members": 338010,
+    "online": 50397
   },
   "lead": {
     "name": "Longshot",
@@ -89,7 +89,7 @@
       "key": "port",
       "name": "port",
       "mentions": 60,
-      "score": 1803,
+      "score": 1804,
       "comments": 373,
       "firstSeen": "2026-11-30T09:02:21Z",
       "lastSeen": "2026-12-30T03:29:38Z",
@@ -109,7 +109,7 @@
       "key": "fps",
       "name": "fps",
       "mentions": 46,
-      "score": 6369,
+      "score": 6371,
       "comments": 1345,
       "firstSeen": "2026-11-30T13:03:49Z",
       "lastSeen": "2026-12-30T04:29:28Z",
@@ -129,7 +129,7 @@
       "key": "native",
       "name": "native",
       "mentions": 43,
-      "score": 1601,
+      "score": 1603,
       "comments": 434,
       "firstSeen": "2026-11-30T09:02:21Z",
       "lastSeen": "2026-12-30T03:29:38Z",
@@ -191,6 +191,31 @@
       "theme": true
     },
     {
+      "key": "civ",
+      "name": "Civ",
+      "mentions": 35,
+      "score": 389,
+      "comments": 538,
+      "firstSeen": "2026-11-30T15:47:36Z",
+      "lastSeen": "2026-12-30T08:32:16Z",
+      "sample": {
+        "id": "1ydecge",
+        "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-05",
+        "score": 66,
+        "comments": 31
+      },
+      "match": {
+        "type": "game",
+        "slug": "civilization-vii",
+        "name": "Sid Meier's Civilization VII",
+        "href": "/games/civilization-vii/"
+      },
+      "theme": false
+    },
+    {
       "key": "exploit",
       "name": "exploit",
       "mentions": 34,
@@ -211,35 +236,10 @@
       "theme": true
     },
     {
-      "key": "civ",
-      "name": "Civ",
-      "mentions": 34,
-      "score": 388,
-      "comments": 538,
-      "firstSeen": "2026-11-30T15:47:36Z",
-      "lastSeen": "2026-12-29T13:02:37Z",
-      "sample": {
-        "id": "1ydecge",
-        "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-05",
-        "score": 66,
-        "comments": 31
-      },
-      "match": {
-        "type": "game",
-        "slug": "civilization-vii",
-        "name": "Sid Meier's Civilization VII",
-        "href": "/games/civilization-vii/"
-      },
-      "theme": false
-    },
-    {
       "key": "mario",
       "name": "Mario",
       "mentions": 27,
-      "score": 1247,
+      "score": 1248,
       "comments": 392,
       "firstSeen": "2026-12-01T00:38:38Z",
       "lastSeen": "2026-12-30T04:06:31Z",
@@ -1658,37 +1658,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-30T08:13:51Z",
+    "updatedAt": "2026-12-30T08:43:44Z",
     "servers": 6,
-    "members": 338012,
-    "online": 52129,
+    "members": 338010,
+    "online": 50397,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277588,
-        "online": 41759,
-        "change7d": 0.00252085665787858
+        "members": 277587,
+        "online": 40122,
+        "change7d": 0.0025172451153887827
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19570,
-        "online": 3634,
-        "change7d": 0.0063766327265247355
+        "members": 19569,
+        "online": 3636,
+        "change7d": 0.0063252082690527615
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15794,
-        "online": 3441,
-        "change7d": 0.0036858159633960347
+        "members": 15795,
+        "online": 3403,
+        "change7d": 0.0037493645144890697
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13519,
-        "online": 1814,
+        "online": 1776,
         "change7d": 0.0045326200029722095
       },
       {
@@ -1704,9 +1704,9 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5929,
-        "online": 819,
-        "change7d": 0.003214890016920474
+        "members": 5928,
+        "online": 809,
+        "change7d": 0.003045685279187817
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5612,
-        "online": 662,
+        "online": 651,
         "change7d": 0.012996389891696752
       }
     ],
