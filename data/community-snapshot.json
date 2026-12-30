@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T11:05:05Z",
-  "collectedAt": "2026-12-30T11:05:05Z",
+  "updatedAt": "2026-12-30T11:35:01Z",
+  "collectedAt": "2026-12-30T11:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-30T11:05:07.596Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-30T11:35:02.954Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-30T11:05:07.596Z",
       "lastOlderAt": "2026-12-30T07:05:04.912Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T11:05:12.711Z",
+      "checkedAt": "2026-12-30T11:35:03.579Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
       "lastReconciledAt": "2026-12-30T07:06:10.840Z",
-      "posts": 411
+      "posts": 409
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T11:05:13.552Z",
+      "checkedAt": "2026-12-30T11:35:04.503Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T09:35:06.818Z",
       "lastOlderAt": "2026-12-30T07:06:45.514Z",
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-30T11:06:40Z",
-    "to": "2026-12-30T09:17:48Z",
-    "posts": 1324
+    "from": "2026-11-30T12:15:47Z",
+    "to": "2026-12-30T11:23:03Z",
+    "posts": 1322
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1324,
-    "gamesTracked": 41,
-    "gamingWorks": 20,
+    "posts": 1322,
+    "gamesTracked": 40,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yx7v8l",
+      "title": "DNS app for switch 2",
+      "authorHash": "f323625c8015309e",
+      "externalUrl": null,
+      "body": "Hi All community, Do you know app for switch 2 that can be use to safety connect to Internet with blocking Nintendo and avoid get super nac?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yx7v8l/dns_app_for_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T11:23:03Z",
+      "score": 1,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yx5uty",
       "title": "Can I use the new Bedrop exploit?",
@@ -101,7 +115,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5ixa/release_ultrahand_overlay_270/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
-      "score": 18,
+      "score": 20,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -185,7 +199,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -298,7 +312,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 5,
+      "score": 4,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -777,7 +791,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -22342,65 +22356,10 @@
       "comments": 5,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y95o4l",
-      "title": "Seedsow Entry point tutorial",
-      "authorHash": "85bf24a76371d7e9",
-      "externalUrl": null,
-      "body": "Is there any tutorial out there for a seedsow route entry point? I want to access FS on my S2 that is on 23.0.1. Since I saw that layeredFS can now run S1 games, i got really interested. Any relevant video or step by step tutorial?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y95o4l/seedsow_entry_point_tutorial/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-30T11:17:30Z",
-      "score": 1,
-      "comments": 7,
-      "topReplies": [
-        {
-          "score": 3,
-          "body": "Have you checked out these? Currently running latest kaihen using only seedsow demo after using alula's save and the semi untethered from rushinz. https://github.com/Malev0/seedsow-fs-kaihen https://gitlab.com/rushinz/seedsow-semi-untethered"
-        },
-        {
-          "score": 2,
-          "body": "You have the modofied save ?"
-        },
-        {
-          "score": 2,
-          "body": "https://s2-help.wasmer.app/ this can lead you to the right road but the instructions are in each repo and as quickly as things are moving a video can easily get outdated"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y95joc",
-      "title": "Are recomps really that much better/stable over lichii?",
-      "authorHash": "0adff194df51d342",
-      "externalUrl": null,
-      "body": "I see that a lot of people are recompiling with longshot or hookshot. I have been playing on lichii since the game was dumped and except the very first few days where performances were bad and the game was freezing a lot, I am progressing in OOT just fine now. It takes 1-2 minutes before launch to load shaders, but otherswise the game is buttery smooth, 60fps for 99% of the time. What am I missing? Am I even missing out on something by sticking to lichii? EDIT: I play on a very modest 3070, i5 12400 and 16gb of ram. Lichii stays at 60fps basically the whole time, rarely I get some freeze, but it doesn’t bother me at all.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y95joc/are_recomps_really_that_much_betterstable_over/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T11:09:54Z",
-      "score": 30,
-      "comments": 35,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y95ht9",
-      "title": "Ocarina Of time en GTX 1060 6gb longshot 3.2.0",
-      "authorHash": "38946fd562b42da8",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y95ht9/ocarina_of_time_en_gtx_1060_6gb_longshot_320/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T11:06:40Z",
-      "score": 680,
-      "comments": 86,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T11:05:26Z",
+    "at": "2026-12-30T11:35:04Z",
     "threads": 30,
     "observations": []
   }
