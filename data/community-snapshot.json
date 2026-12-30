@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T21:13:35Z",
-  "collectedAt": "2026-12-30T21:05:04Z",
+  "updatedAt": "2026-12-30T21:43:23Z",
+  "collectedAt": "2026-12-30T21:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 392
+      "posts": 390
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-30T21:25:10Z",
-    "to": "2026-12-30T19:31:53Z",
-    "posts": 1311
+    "from": "2026-11-30T21:44:31Z",
+    "to": "2026-12-30T21:18:39Z",
+    "posts": 1309
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1311,
+    "posts": 1309,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxlpf0",
+      "title": "Dilema: sell switch 1 with cfw and stay switch 2 with Kaihen?",
+      "authorHash": "4494369a994d9cb7",
+      "externalUrl": null,
+      "body": "Now I got 3 consolesOne switch 1 with emuNAND EristaOne switch 2 regular with 23.6One switch 2 with 23.0.1 and Kaihen two points of entry Do you think is interesting sell Switch 1 and stay with Kaihen and switch 2 betting for the future? Maybe 70% what I got in switch 1 is possible do it in switch 2 with Kaihen. And then mantain the regular switch 2 to play normal",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxlpf0/dilema_sell_switch_1_with_cfw_and_stay_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T21:18:39Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yxj4wt",
       "title": "[Release] TalNX2 1.11 - Cheat menu and memory editor / trainer maker for Switch 2 (kaiHEN / nx2-imgui)",
@@ -54,9 +68,14 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxj4wt/release_talnx2_111_cheat_menu_and_memory_editor/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:31:53Z",
-      "score": 5,
-      "comments": 0,
-      "topReplies": [],
+      "score": 8,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Finally a cheat menu"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -69,7 +88,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
       "score": 4,
-      "comments": 4,
+      "comments": 6,
       "topReplies": [
         {
           "score": 4,
@@ -81,7 +100,7 @@
         },
         {
           "score": 1,
-          "body": "To get rid of the pending update, follow this comment. I just tried it and it works perfectly. No more update notifications"
+          "body": "Booting into safe mode automatically removes the pending update"
         }
       ],
       "depth": "full"
@@ -109,9 +128,14 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxgjl2/ultrahand_on_switch_2_fps_locker_support_60_fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T17:50:44Z",
-      "score": 6,
-      "comments": 0,
-      "topReplies": [],
+      "score": 7,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "I mostly finished working on FrameGen for FFVII Remake & Rebirth and I should publish it soon and it includes an overlay with fps and other info for any game.I’ve also done a patch for 60 fps for FC 27. In general we didn’t need Ultrahand to make 60 fps patches but ultrahand is handy for enabling / disabling features - patches Afaik it needs to be individual patches for games not general for all games"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -146,20 +170,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxf4wc/is_a_regular_microsd_card_safe_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:55:14Z",
-      "score": 2,
-      "comments": 9,
+      "score": 1,
+      "comments": 12,
       "topReplies": [
         {
-          "score": 1,
-          "body": "microSD’s aren’t supported by the switch 2"
-        },
-        {
-          "score": 1,
+          "score": 2,
           "body": "Yes they are if you did the update"
         },
         {
+          "score": 2,
+          "body": "Yep, it will work fine, juste ignore the popup that will harass you (press home to dismiss the sd card not compatible popup) Normal SD cards works fine for homebrew stuff, you just can't install games from the eShop or use it for \"official\" stuff, you can still play backups of games if you split the NUP"
+        },
+        {
           "score": 1,
-          "body": "But the Civ Autoloader GitHub mentions that regular microSD cards are supported too. I'm so confused rn."
+          "body": "From what I've seen it has a higher chance of brick than an express one."
         }
       ],
       "depth": "full"
@@ -187,7 +211,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxesfl/just_cause_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:41:08Z",
-      "score": 22,
+      "score": 26,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -202,7 +226,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:28:55Z",
       "score": 5,
-      "comments": 1,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -229,8 +253,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxd28b/n_launcher_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:32:30Z",
-      "score": 8,
-      "comments": 5,
+      "score": 9,
+      "comments": 6,
       "topReplies": [
         {
           "score": 4,
@@ -256,7 +280,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 45,
+      "score": 60,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -270,8 +294,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc8oj/switch_2_soc_has_about_roughly_38_gpu_clock_70/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T14:59:15Z",
-      "score": 19,
-      "comments": 15,
+      "score": 22,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -284,7 +308,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc7lf/yargnx2_stepmanianx2_ports/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T14:57:58Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -339,7 +363,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx9zpx/just_tried_the_civ7_exploit_for_the_first_time/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T13:17:38Z",
-      "score": 9,
+      "score": 10,
       "comments": 17,
       "topReplies": [
         {
@@ -492,8 +516,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5ixa/release_ultrahand_overlay_270/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
-      "score": 42,
-      "comments": 1,
+      "score": 45,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -506,8 +530,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5hny/nx2flow_ux_rewrite/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:54:57Z",
-      "score": 30,
-      "comments": 5,
+      "score": 32,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -550,7 +574,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx1kr1/n_launcher_v0053_57_confirmed_working_games_36/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T05:04:04Z",
-      "score": 88,
+      "score": 90,
       "comments": 15,
       "topReplies": [
         {
@@ -630,7 +654,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx03cc/kaihen_manager_update_kaihen_and_install_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T03:47:54Z",
-      "score": 42,
+      "score": 43,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -648,7 +672,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywzqjq/release_geometry_wars_retro_evolved_2_native/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T03:29:38Z",
-      "score": 8,
+      "score": 9,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -765,8 +789,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywutzm/civautoloader_v177_beta_always_fails_at_94_state/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T23:39:49Z",
-      "score": 13,
-      "comments": 55,
+      "score": 14,
+      "comments": 56,
       "topReplies": [],
       "depth": "full"
     },
@@ -905,8 +929,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywpqi3/kaihen_100_released_with_support_for_hot/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:02:43Z",
-      "score": 129,
-      "comments": 50,
+      "score": 133,
+      "comments": 51,
       "topReplies": [],
       "depth": "full"
     },
@@ -976,7 +1000,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T13:57:22Z",
       "score": 0,
-      "comments": 47,
+      "comments": 49,
       "topReplies": [
         {
           "score": 12,
@@ -1115,7 +1139,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywauh7/cooking_up_something_good_for_yall/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:28:32Z",
-      "score": 73,
+      "score": 76,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -1405,7 +1429,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvvxvl/home_tiles_home_menu_brews/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:26:35Z",
-      "score": 21,
+      "score": 22,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -1520,7 +1544,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvlq5f/project_cars_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T13:31:21Z",
-      "score": 18,
+      "score": 19,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -1633,7 +1657,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T08:28:32Z",
-      "score": 126,
+      "score": 127,
       "comments": 20,
       "topReplies": [],
       "depth": "full"
@@ -1845,7 +1869,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv49ga/android_running_natively_on_s2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:03:50Z",
-      "score": 188,
+      "score": 189,
       "comments": 37,
       "topReplies": [],
       "depth": "full"
@@ -22229,61 +22253,6 @@
       "createdAt": "2026-11-30T21:44:31Z",
       "score": 0,
       "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9kj5x",
-      "title": "GPU advice",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "Does anybody know if a intel arc B580 would be able to run switch 2 titles? Donkey Kong, Oot remake etc?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9kj5x/gpu_advice/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T21:31:30Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9kfu2",
-      "title": "Civilization VII update nag",
-      "authorHash": "c8cf68fd9d7e9cab",
-      "externalUrl": null,
-      "body": "Hello Just wondering if is it possible to remove update nag for Civilization VII game? I have the pop up every time i start the game Thanks",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9kfu2/civilization_vii_update_nag/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-30T21:27:49Z",
-      "score": 0,
-      "comments": 25,
-      "topReplies": [
-        {
-          "score": 2,
-          "body": "Sounds like you let the console see an internet connection. No, there's not."
-        },
-        {
-          "score": 1,
-          "body": "Actually I have the popup saying \"start download update \" that will fail because im offline or \"Start software\" so I can actually launch the game and use exploit but I was wondering was I have this update popup with only civ 7 Entering maintenance mode didn't remove the nag "
-        },
-        {
-          "score": 1,
-          "body": "I am talking about the software update nag when I start civilization 7 Im dont think the switch 2 has been connected to internet because I dont have system update nag, only with civ 7 But I think everyone has this update nag , even on all youtube tutorial I have seen, they all have this too https://preview.redd.it/5ttueh93d05i1.jpeg?width=4000&format=pjpg&auto=webp&s=e46a2b6327bb60f4c8ad87b586226527b35a507e"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y9kded",
-      "title": "Third party games sites?",
-      "authorHash": "d2cd53b97a992259",
-      "externalUrl": null,
-      "body": "I only see pages with the same ns2 exclusives and i wonder if someone found some site with other games than only those",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9kded/third_party_games_sites/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T21:25:10Z",
-      "score": 0,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }
