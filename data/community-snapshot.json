@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T09:05:03Z",
-  "collectedAt": "2026-12-30T09:05:03Z",
+  "updatedAt": "2026-12-30T09:35:02Z",
+  "collectedAt": "2026-12-30T09:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-30T09:05:06.081Z",
-      "newPosts": 2,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-30T09:35:05.365Z",
+      "newPosts": 1,
       "lastRecentAt": "2026-12-30T09:05:06.081Z",
       "lastOlderAt": "2026-12-30T07:05:04.912Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 784
+      "posts": 785
     },
     {
       "name": "SwitchPirates2",
@@ -25,24 +25,24 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T09:05:11.401Z",
+      "checkedAt": "2026-12-30T09:35:05.974Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
       "lastReconciledAt": "2026-12-30T07:06:10.840Z",
-      "posts": 415
+      "posts": 413
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-30T09:05:12.250Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2026-12-30T09:35:06.818Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-30T07:06:45.514Z",
+      "lastRecentAt": "2026-12-30T09:35:06.818Z",
       "lastOlderAt": "2026-12-30T07:06:45.514Z",
       "lastReconciledAt": "2026-12-30T07:06:45.514Z",
       "posts": 130
@@ -50,18 +50,37 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-30T09:16:41Z",
-    "to": "2026-12-30T08:57:15Z",
-    "posts": 1329
+    "from": "2026-11-30T09:48:29Z",
+    "to": "2026-12-30T09:17:48Z",
+    "posts": 1328
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1329,
-    "gamesTracked": 41,
-    "gamingWorks": 23,
+    "posts": 1328,
+    "gamesTracked": 40,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yx5uty",
+      "title": "Can I use the new Bedrop exploit?",
+      "authorHash": "da303e68c896ddf5",
+      "externalUrl": null,
+      "body": "I have an ns2 that MIGHT be supernaged I dont have a way to check, could I use a physical copy of minecraft for switch and a digital copy on a modded switch to version match then send over the exploit to use bedrop on the ns2? or am I missing something? (im on a FS usable version) I also saw somewhere a windows implementation of this, my switch has never had any minecraft friends but it has had friends in other games connect to it",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5uty/can_i_use_the_new_bedrop_exploit/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T09:17:48Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "you can version match with a modded and official system (including one of a higher version as long as the firmware requirement for what youre version matching isnt higher than what youre on otherwise it wants to send the firmware (you can get around this with kaihen and local-update-tool tho)) just make sure that all the networks are removed on both systems first mcswitchfs needs an update first for newer version of kaihen https://github.com/CanadaBry/MCSwitchFS-kaiHEN/pull/4 the repo uses an ol"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yx5ixa",
       "title": "Release Ultrahand Overlay 2.7.0 · ppkantorski/Ultrahand-Overlay",
@@ -74,7 +93,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5ixa/release_ultrahand_overlay_270/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
-      "score": 2,
+      "score": 11,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -88,8 +107,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5hny/nx2flow_ux_rewrite/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:54:57Z",
-      "score": 2,
-      "comments": 2,
+      "score": 6,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -141,7 +160,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -164,7 +183,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx0geb/showcase_mario_luigi_dream_team_3ds_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T04:06:31Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -237,7 +256,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 4,
+      "score": 5,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -282,7 +301,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywx1zd/rayman_3_hd_now_runs_natively_on_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T01:17:43Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -313,7 +332,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywu6gj/animal_crossing_new_leaf_port_to_ns/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T23:10:22Z",
-      "score": 6,
+      "score": 12,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -358,8 +377,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywsrxd/i_tried_to_statically_recompile_a_ps2_game_to/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T22:08:19Z",
-      "score": 3,
-      "comments": 1,
+      "score": 9,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -450,7 +469,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywp0bz/warband_nx_update_workshop_mods_work_natively_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T19:34:26Z",
-      "score": 3,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -632,8 +651,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 20,
-      "comments": 3,
+      "score": 34,
+      "comments": 8,
       "topReplies": [],
       "depth": "body"
     },
@@ -716,7 +735,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -874,8 +893,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 24,
-      "comments": 2,
+      "score": 51,
+      "comments": 8,
       "topReplies": [],
       "depth": "body"
     },
@@ -1009,7 +1028,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvpjzv/def_jam_fight_for_ny_remastered_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T16:14:12Z",
-      "score": 3,
+      "score": 6,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -1096,7 +1115,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yviqgt/i_just_ported_driver2_to_the_switch_1/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T10:49:00Z",
-      "score": 2,
+      "score": 6,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1261,7 +1280,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv5zit/my_google_tv_inspired_launcher/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T23:22:24Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1933,7 +1952,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
-      "score": 15,
+      "score": 16,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -1989,8 +2008,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 326,
-      "comments": 48,
+      "score": 329,
+      "comments": 49,
       "topReplies": [],
       "depth": "body"
     },
@@ -22406,51 +22425,10 @@
       "comments": 7,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y93qu9",
-      "title": "[Release] dkb-ps5-recomp v0.1.0 — Native Donkey Kong Bananza Static Recomp Port for PS5 (1080p/1440p, FSR 3.1 2x FrameGen, Open-Source Builder AppImage)",
-      "authorHash": "5901c702614bf028",
-      "externalUrl": null,
-      "body": "Legal Notice: This repository and AppImage contain ZERO copyrighted Nintendo files (no ROMs, no ExeFS/RomFS, no precompiled eboot.bin, no shaders, no prod.keys, and no third-party artwork). You must supply your own legally obtained copy of Donkey Kong Bananza (and prod.keys if using encrypted .xci/.nsp). Hi again everyone! I'm releasing dkb-ps5-recomp v0.1.0, an open-source (GPL-3.0-or-later) static recompilation port and Linux x64 PS5DkbBuilder AppImage that builds a native PlayStation 5 (PPSA99200) FSELF port of Donkey Kong Bananza running directly on PS5 Mesa RADV (NAVI21 + VK_KHR_display) — no Linux install or Switch emulator needed on the console. Key Features Native PS5 Execution on Mesa RADV (NAVI21): Built on dkb-pc-recomp (v0.5.2) with zero-copy UMA (DKB_SHADOW=0), demand-commit DMEM memory management, and offline pre-translated shaders (0 offline shader misses). Verified on real PS5 hardware at 1080p (54.4–57.9 FPS) and 1440p (50.5–56.0 FPS). AMD FSR 3.1 2x Frame Generation over FIFO: Unlocks 2x interpolation over PS5's VK_PRESENT_MODE_FIFO_KHR (30 → 60 FPS @ 60 Hz or up to 60 → 120 FPS @ 120 Hz HDMI). Native DualSense (1P/2P) + SixAxis + Audio + VP9 Video: Native libSceP",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y93qu9/release_dkbps5recomp_v010_native_donkey_kong/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T09:18:33Z",
-      "score": 130,
-      "comments": 48,
-      "topReplies": [
-        {
-          "score": 16,
-          "body": "Nintendo games on PS5. What a time to be alive"
-        },
-        {
-          "score": 15,
-          "body": "I wish there was a way to get these burned on to a disc"
-        },
-        {
-          "score": 9,
-          "body": "And? We're still using physical media in 2026, fortunately"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y93pqj",
-      "title": "nintendo is taking action, be careful😹",
-      "authorHash": "f7b7daecf510b5b3",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y93pqj/nintendo_is_taking_action_be_careful/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T09:16:41Z",
-      "score": 395,
-      "comments": 308,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T09:05:19Z",
+    "at": "2026-12-30T09:35:11Z",
     "threads": 30,
     "observations": []
   }
