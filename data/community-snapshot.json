@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T18:05:05Z",
-  "collectedAt": "2026-12-30T18:05:05Z",
+  "updatedAt": "2026-12-30T18:35:06Z",
+  "collectedAt": "2026-12-30T18:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2026-12-30T18:05:08.218Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-30T18:35:08.118Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-30T18:05:08.218Z",
       "lastOlderAt": "2026-12-30T13:05:08.078Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T18:05:15.742Z",
+      "checkedAt": "2026-12-30T18:35:08.716Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
@@ -37,28 +37,28 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-30T18:05:16.585Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-30T18:35:09.592Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T18:05:16.585Z",
       "lastOlderAt": "2026-12-30T13:35:06.914Z",
       "lastReconciledAt": "2026-12-30T07:06:45.514Z",
-      "posts": 124
+      "posts": 122
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-30T18:14:57Z",
+    "from": "2026-11-30T18:43:56Z",
     "to": "2026-12-30T17:50:44Z",
-    "posts": 1316
+    "posts": 1314
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1316,
-    "gamesTracked": 42,
-    "gamingWorks": 23,
+    "posts": 1314,
+    "gamesTracked": 41,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
@@ -71,7 +71,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxgjl2/ultrahand_on_switch_2_fps_locker_support_60_fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T17:50:44Z",
-      "score": 1,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -108,7 +108,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxf4wc/is_a_regular_microsd_card_safe_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:55:14Z",
-      "score": 0,
+      "score": 1,
       "comments": 9,
       "topReplies": [
         {
@@ -538,7 +538,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -569,7 +569,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx0geb/showcase_mario_luigi_dream_team_3ds_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T04:06:31Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -668,7 +668,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 9,
+      "score": 8,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1147,7 +1147,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -22345,38 +22345,10 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y9fdj2",
-      "title": "[Release] Hozon: two-way save sync between your Switch 2 (kaiHEN) and a folder on your PC",
-      "authorHash": "1c9463f27f179b71",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y9fdj2/release_hozon_twoway_save_sync_between_your/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-30T18:15:48Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y9fcma",
-      "title": "[Release] hbmenu grid: a grid layout for the Switch 2 Homebrew Menu (kaiHEN), with touch scrolling and cartridge themes",
-      "authorHash": "1c9463f27f179b71",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y9fcma/release_hbmenu_grid_a_grid_layout_for_the_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-30T18:14:57Z",
-      "score": 6,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T18:05:29Z",
+    "at": "2026-12-30T18:35:10Z",
     "threads": 30,
     "observations": []
   }
