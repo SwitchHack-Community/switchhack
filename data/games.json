@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:13:53Z",
+  "updatedAt": "2026-12-30T04:43:41Z",
   "games": [
     {
       "slug": "mario-kart-world",
@@ -3930,12 +3930,12 @@
       "publisher": "Bethesda Softworks",
       "sales": null,
       "switchLane": {
-        "state": "unverified",
+        "state": "yes",
         "firmware": "unknown",
-        "method": "unknown",
-        "summary": "The Switch lane is not verified yet.",
+        "method": "N Launcher 0.0.53",
+        "summary": "Indiana Jones and the Great Circle is working on N Launcher 0.0.53.",
         "banRisk": "unknown",
-        "notes": "A physical release is listed; the hack lane still needs a public source.",
+        "notes": "Validated on console (0400C11023B5A000, v1.0.3 + 1 DLC, 15-part split NUP) after adding support for trailing-TOC NUP containers (blob before TOC) in input.cpp and nativeinput.cpp.",
         "evidence": [
           {
             "id": "nintendo-life-full-game-list",
@@ -3944,6 +3944,30 @@
             "url": "https://www.nintendolife.com/guides/every-nintendo-switch-2-physical-release-with-the-full-game-on-the-cart",
             "kind": "news",
             "observedOn": "2026-12-14"
+          },
+          {
+            "id": "n-launcher-compat-list",
+            "tier": 0,
+            "name": "N Launcher compatibility list (maintainer table)",
+            "url": "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md",
+            "kind": "repo",
+            "observedOn": "2026-12-30"
+          },
+          {
+            "id": "n-launcher-repo",
+            "tier": 0,
+            "name": "N Launcher repository",
+            "url": "https://github.com/davidkalil10/n-launcher",
+            "kind": "repo",
+            "observedOn": "2026-12-30"
+          },
+          {
+            "id": "n-launcher-releases",
+            "tier": 0,
+            "name": "N Launcher releases",
+            "url": "https://github.com/davidkalil10/n-launcher/releases",
+            "kind": "release",
+            "observedOn": "2026-12-30"
           }
         ]
       },
@@ -3993,7 +4017,7 @@
         "switch": "Switch recipe not written yet.",
         "pc": "PC recipe not written yet."
       },
-      "checkedAt": "2026-12-16T16:43:45Z",
+      "checkedAt": "2026-12-30T04:43:41Z",
       "published": true
     },
     {

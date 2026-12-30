@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:13:40Z",
+  "updatedAt": "2026-12-30T04:43:41Z",
   "sources": [
     {
       "id": "n-launcher",
@@ -8,8 +8,8 @@
       "repo": "https://github.com/davidkalil10/n-launcher",
       "tier": 0,
       "status": 200,
-      "rows": 67,
-      "verifiedAt": "2026-12-30T04:13:40Z"
+      "rows": 68,
+      "verifiedAt": "2026-12-30T04:43:41Z"
     },
     {
       "id": "nx2-over-civ7",
@@ -19,7 +19,7 @@
       "tier": 0,
       "status": 200,
       "rows": 11,
-      "verifiedAt": "2026-12-30T04:13:40Z"
+      "verifiedAt": "2026-12-30T04:43:41Z"
     },
     {
       "id": "kanso",
@@ -29,18 +29,18 @@
       "tier": 0,
       "status": 200,
       "rows": 29,
-      "verifiedAt": "2026-12-30T04:13:40Z"
+      "verifiedAt": "2026-12-30T04:43:41Z"
     }
   ],
   "counts": {
-    "rows": 107,
+    "rows": 108,
     "bySource": {
-      "n-launcher": 67,
+      "n-launcher": 68,
       "nx2-over-civ7": 11,
       "kanso": 29
     },
-    "matched": 0,
-    "yes": 102,
+    "matched": 1,
+    "yes": 103,
     "partly": 0,
     "no": 5
   },
@@ -362,6 +362,16 @@
       "status": "Working",
       "version": "0.0.52",
       "notes": "Validated on console over Split Fiction.",
+      "state": "yes",
+      "source": "n-launcher"
+    },
+    {
+      "title": "Indiana Jones and the Great Circle",
+      "lane": "switch2",
+      "format": "Split NUP",
+      "status": "Working",
+      "version": "0.0.53",
+      "notes": "Validated on console (0400C11023B5A000, v1.0.3 + 1 DLC, 15-part split NUP) after adding support for trailing-TOC NUP containers (blob before TOC) in input.cpp and nativeinput.cpp.",
       "state": "yes",
       "source": "n-launcher"
     },

@@ -251,10 +251,12 @@
         "https://lichii.zortos.me/games/indiana-jones-and-the-great-circle-5441885"
       ],
       "pc": "unknown",
-      "console": "unverified",
+      "console": "yes",
       "conflict": false,
       "pcSource": null,
-      "consoleSources": []
+      "consoleSources": [
+        "https://raw.githubusercontent.com/davidkalil10/n-launcher/main/docs/COMPATIBILITY.md"
+      ]
     },
     {
       "id": "kirby air riders",
@@ -1061,7 +1063,7 @@
     {
       "id": "console",
       "title": "On the console",
-      "points": 45.01108647450111,
+      "points": 45.02164502164503,
       "parts": [
         {
           "id": "firmware",
@@ -1119,13 +1121,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.9512195121951219,
-              "demonstrated": 39,
-              "attempted": 41,
+              "credit": 0.9523809523809523,
+              "demonstrated": 40,
+              "attempted": 42,
               "eligible": true
             }
           ],
-          "points": 17.73835920177384,
+          "points": 17.748917748917748,
           "weight": 18.181818181818183
         },
         {
@@ -1170,6 +1172,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-30T04:44:03Z",
+      "version": 2,
+      "scores": {
+        "pc": 39.75,
+        "console": 45.02164502164503
+      },
+      "moves": [
+        {
+          "bar": "console",
+          "part": "games",
+          "id": "breadth",
+          "name": "Change in the mix of tested games",
+          "kind": "coverage",
+          "delta": 0.010558547143912913
+        }
+      ]
+    },
     {
       "at": "2026-12-28T13:14:01Z",
       "version": 2,
