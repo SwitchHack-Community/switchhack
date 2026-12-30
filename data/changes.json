@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-29T20:14:23Z",
+  "updatedAt": "2026-12-30T02:44:09Z",
   "entries": [
+    {
+      "date": "2026-12-30",
+      "type": "physical",
+      "title": "3 physical releases added",
+      "diff": "The physical index now covers 242 titles.",
+      "touches": [
+        {
+          "label": "Physical",
+          "href": "/physical/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "nintendoeverything-keycard",
+          "tier": 1,
+          "name": "Nintendo Everything key-card list",
+          "url": "https://nintendoeverything.com/list-of-all-nintendo-switch-2-games-with-a-game-key-card-release/",
+          "kind": "news",
+          "observedOn": "2026-12-30"
+        }
+      ],
+      "eventId": "physical:2026-12-30:shrek-2-remastered,spongebob-squarepants-battle-for-bikini-bottom-rehydrated,spongebob-squarepants-the-cosmic-shake"
+    },
     {
       "date": "2026-12-29",
       "type": "project",
@@ -4329,6 +4352,9 @@
           "slug": "shnobi-art-of-vengeance"
         },
         {
+          "slug": "shrek-2-remastered"
+        },
+        {
           "slug": "shuten-order-nintendo-switch-2-edition"
         },
         {
@@ -4345,6 +4371,12 @@
         },
         {
           "slug": "splatoon-raiders"
+        },
+        {
+          "slug": "spongebob-squarepants-battle-for-bikini-bottom-rehydrated"
+        },
+        {
+          "slug": "spongebob-squarepants-the-cosmic-shake"
         },
         {
           "slug": "spongebob-squarepants-titans-of-the-tide"
