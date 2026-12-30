@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T10:05:00Z",
-  "collectedAt": "2026-12-30T10:05:00Z",
+  "updatedAt": "2026-12-30T10:35:03Z",
+  "collectedAt": "2026-12-30T10:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T10:05:02.998Z",
+      "checkedAt": "2026-12-30T10:35:05.509Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T09:05:06.081Z",
       "lastOlderAt": "2026-12-30T07:05:04.912Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 784
+      "posts": 783
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T10:05:03.609Z",
+      "checkedAt": "2026-12-30T10:35:06.105Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
       "lastReconciledAt": "2026-12-30T07:06:10.840Z",
-      "posts": 413
+      "posts": 412
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T10:05:04.458Z",
+      "checkedAt": "2026-12-30T10:35:06.942Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T09:35:06.818Z",
       "lastOlderAt": "2026-12-30T07:06:45.514Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-30T10:15:57Z",
+    "from": "2026-11-30T10:54:49Z",
     "to": "2026-12-30T09:17:48Z",
-    "posts": 1327
+    "posts": 1325
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1327,
+    "posts": 1325,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -71,12 +71,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5uty/can_i_use_the_new_bedrop_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T09:17:48Z",
-      "score": 1,
-      "comments": 1,
+      "score": 2,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
           "body": "you can version match with a modded and official system (including one of a higher version as long as the firmware requirement for what youre version matching isnt higher than what youre on otherwise it wants to send the firmware (you can get around this with kaihen and local-update-tool tho)) just make sure that all the networks are removed on both systems first mcswitchfs needs an update first for newer version of kaihen https://github.com/CanadaBry/MCSwitchFS-kaiHEN/pull/4 the repo uses an ol"
+        },
+        {
+          "score": 1,
+          "body": "The requirement for this: 1/ your profile needs at least 1 friend like this picture. 2/ you need to have modded switch 1 or Linux, but I found that having switch 1 is easier to jb with bedROP."
+        },
+        {
+          "score": 1,
+          "body": "how do i add a friend without forcing the switch 2 to update?"
         }
       ],
       "depth": "full"
@@ -93,7 +101,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5ixa/release_ultrahand_overlay_270/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
-      "score": 14,
+      "score": 16,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -107,7 +115,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5hny/nx2flow_ux_rewrite/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:54:57Z",
-      "score": 9,
+      "score": 11,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -22383,38 +22391,10 @@
       "comments": 1,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y94pyq",
-      "title": "Need advice for ioad pro M5",
-      "authorHash": "d02a4ce1e64ade73",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y94pyq/need_advice_for_ioad_pro_m5/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T10:20:11Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y94nee",
-      "title": "What is the correct way to update kaihen?",
-      "authorHash": "0a3ff0d31046b8a4",
-      "externalUrl": null,
-      "body": "I am using the civ7 exploit and I got it to work on kaiHEN 20261127.1 and after was able to power off and reload hack through civ7 load game option. Then I seen an update so I deleted the kaihen folder and copied over the new kaihen folder for latest right now kaiHEN 20261128.1 and now trying to go through the load it constantly attempts and does it 10 attempts and I have to restart or close game. I’ve done about 7-8 times already and still no go What did I do wrong?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y94nee/what_is_the_correct_way_to_update_kaihen/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-30T10:15:57Z",
-      "score": 10,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T10:05:04Z",
+    "at": "2026-12-30T10:35:09Z",
     "threads": 30,
     "observations": []
   }
