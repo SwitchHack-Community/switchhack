@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-30T15:44:04Z",
+  "updatedAt": "2026-12-30T16:14:20Z",
   "sourceTimes": {
-    "community": "2026-12-30T15:35:05Z",
-    "gbatemp": "2026-12-30T14:13:37Z",
-    "discords": "2026-12-30T15:43:56Z"
+    "community": "2026-12-30T16:05:04Z",
+    "gbatemp": "2026-12-30T16:13:39Z",
+    "discords": "2026-12-30T16:14:11Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-30T15:47:36Z",
-    "to": "2026-12-30T15:32:30Z"
+    "from": "2026-11-30T16:17:46Z",
+    "to": "2026-12-30T16:01:03Z"
   },
   "stats": {
-    "posts": 1324,
+    "posts": 1322,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338047,
-    "online": 59594
+    "members": 338052,
+    "online": 61233
   },
   "lead": {
     "name": "Longshot",
@@ -63,10 +63,10 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 75,
+      "mentions": 73,
       "score": 1791,
-      "comments": 1067,
-      "firstSeen": "2026-11-30T15:47:36Z",
+      "comments": 1054,
+      "firstSeen": "2026-11-30T18:14:57Z",
       "lastSeen": "2026-12-30T03:47:54Z",
       "sample": {
         "id": "1ybpuyc",
@@ -154,7 +154,7 @@
       "key": "native",
       "name": "native",
       "mentions": 40,
-      "score": 1263,
+      "score": 1264,
       "comments": 296,
       "firstSeen": "2026-12-01T07:13:05Z",
       "lastSeen": "2026-12-30T03:29:38Z",
@@ -213,10 +213,10 @@
     {
       "key": "civ",
       "name": "Civ",
-      "mentions": 35,
+      "mentions": 34,
       "score": 389,
-      "comments": 541,
-      "firstSeen": "2026-11-30T15:47:36Z",
+      "comments": 531,
+      "firstSeen": "2026-11-30T19:28:29Z",
       "lastSeen": "2026-12-30T08:32:16Z",
       "sample": {
         "id": "1ydecge",
@@ -239,7 +239,7 @@
       "key": "mario",
       "name": "Mario",
       "mentions": 27,
-      "score": 1250,
+      "score": 1249,
       "comments": 392,
       "firstSeen": "2026-12-01T00:38:38Z",
       "lastSeen": "2026-12-30T04:06:31Z",
@@ -606,7 +606,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 46,
+      "mentions": 45,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1615,24 +1615,31 @@
   ],
   "threads": [
     {
-      "title": "Switch 2 jailbreak",
-      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
+      "title": "Unable to boot kaiHEN with Civ-Autoloader – Always freezing at 94–96% across multiple versions (FW 23.0.1)",
+      "url": "https://gbatemp.net/threads/unable-to-boot-kaihen-with-civ-autoloader-always-freezing-at-94-96-across-multiple-versions-fw-23-0-1.688202/",
       "replies": 0,
-      "lastPostAt": "2026-12-30T13:18:51Z",
+      "lastPostAt": "2026-12-30T15:08:11Z",
       "relevant": true
     },
     {
       "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
       "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
       "replies": 0,
-      "lastPostAt": "2026-12-30T12:58:51Z",
+      "lastPostAt": "2026-12-30T14:51:34Z",
       "relevant": true
     },
     {
       "title": "Seedsow FS-Kaihen Installer – NRO for Nintendo Switch 2",
       "url": "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
       "replies": 0,
-      "lastPostAt": "2026-12-30T11:48:00Z",
+      "lastPostAt": "2026-12-30T14:43:13Z",
+      "relevant": true
+    },
+    {
+      "title": "Switch 2 jailbreak",
+      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
+      "replies": 0,
+      "lastPostAt": "2026-12-30T13:18:51Z",
       "relevant": true
     },
     {
@@ -1648,47 +1655,40 @@
       "replies": 0,
       "lastPostAt": "2026-12-30T09:30:01Z",
       "relevant": true
-    },
-    {
-      "title": "nx2upload - Manage your Switch 2 from your computer",
-      "url": "https://gbatemp.net/threads/nx2upload-manage-your-switch-2-from-your-computer.688189/",
-      "replies": 0,
-      "lastPostAt": "2026-12-30T08:22:19Z",
-      "relevant": false
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-30T15:43:56Z",
+    "updatedAt": "2026-12-30T16:14:11Z",
     "servers": 6,
-    "members": 338047,
-    "online": 59594,
+    "members": 338052,
+    "online": 61233,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277610,
-        "online": 46715,
-        "change7d": 0.0026003105926541226
+        "members": 277613,
+        "online": 48081,
+        "change7d": 0.002611145220123515
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19571,
-        "online": 4681,
-        "change7d": 0.0064280571839967085
+        "members": 19572,
+        "online": 4764,
+        "change7d": 0.0064794816414686825
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15797,
-        "online": 4233,
-        "change7d": 0.0038764616166751397
+        "members": 15798,
+        "online": 4332,
+        "change7d": 0.003940010167768175
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13522,
-        "online": 2201,
+        "online": 2226,
         "change7d": 0.004755535740823302
       },
       {
@@ -1705,7 +1705,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5931,
-        "online": 932,
+        "online": 973,
         "change7d": 0.003553299492385787
       },
       {
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5616,
-        "online": 832,
+        "online": 857,
         "change7d": 0.013718411552346571
       }
     ],
