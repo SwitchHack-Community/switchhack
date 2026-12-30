@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T13:05:05Z",
-  "collectedAt": "2026-12-30T13:05:05Z",
+  "updatedAt": "2026-12-30T13:35:02Z",
+  "collectedAt": "2026-12-30T13:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 152,
-      "mode": "week",
-      "pages": 7,
-      "checkedAt": "2026-12-30T13:05:08.078Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-30T13:35:05.467Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-30T13:05:08.078Z",
       "lastOlderAt": "2026-12-30T13:05:08.078Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 786
+      "posts": 787
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T13:05:23.058Z",
+      "checkedAt": "2026-12-30T13:35:06.076Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
@@ -37,13 +37,13 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-30T13:05:23.928Z",
+      "fresh": 52,
+      "mode": "week",
+      "pages": 3,
+      "checkedAt": "2026-12-30T13:35:06.914Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-30T12:05:06.055Z",
-      "lastOlderAt": "2026-12-30T07:06:45.514Z",
+      "lastRecentAt": "2026-12-30T13:35:06.914Z",
+      "lastOlderAt": "2026-12-30T13:35:06.914Z",
       "lastReconciledAt": "2026-12-30T07:06:45.514Z",
       "posts": 129
     }
@@ -51,17 +51,44 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-11-30T14:11:31Z",
-    "to": "2026-12-30T13:03:14Z",
-    "posts": 1323
+    "to": "2026-12-30T13:17:38Z",
+    "posts": 1324
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1323,
-    "gamesTracked": 41,
-    "gamingWorks": 23,
+    "posts": 1324,
+    "gamesTracked": 40,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yx9zpx",
+      "title": "Just tried the Civ7 exploit for the first time. Looks like it hasn’t worked. Any ideas on what I’m doing wrong?",
+      "authorHash": "00c7a2c3d2aeb48c",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yx9zpx/just_tried_the_civ7_exploit_for_the_first_time/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T13:17:38Z",
+      "score": 1,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Did you set your languages correctly? You need to set both language and keyboard to US I believe."
+        },
+        {
+          "score": 1,
+          "body": "Under System, there’s only a language option. I’ve set that to English US"
+        },
+        {
+          "score": 1,
+          "body": "There is also a section for peripherals or external devices or something, which needs to be set to English US. Have a look around the settings"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yx9p2a",
       "title": "Bypass system update for games?",
@@ -72,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T13:03:14Z",
       "score": 1,
-      "comments": 0,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -81,13 +108,22 @@
       "title": "Can Switch 1 Games Get Switch 2 Enhancements Through Local Updates?",
       "authorHash": "d67f7d59b7f964b5",
       "externalUrl": null,
-      "body": "Hi! I recently discovered the “Update Version Using Local Users” feature on my Switch 2. I bought it second-hand and it was already banned, but I also own a Switch 1 and several physical games. Are there any games that could benefit from this kind of update? Or do I necessarily need to be connected to Nintendo's servers to enjoy the enhancements available on the Switch 2?",
+      "body": "Hi! I recently discovered the “Update Version Using Local Users” feature on my Switch 2. I bought it second-hand and it was already banned, but I also own a Switch 1 and several physical games. Are there any games that could benefit from this kind of update? Or do I necessarily need to be connected to Nintendo's servers to enjoy the enhancements available on the Switch 2? Edit: I already succesfully update metroid dread without homebrew apps, the feature work like a charm.",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx8xxv/can_switch_1_games_get_switch_2_enhancements/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T12:23:49Z",
-      "score": 1,
-      "comments": 1,
-      "topReplies": [],
+      "score": 0,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "If you jailbreak, you can use \"sharebridge\" which is a homebrew to send game updates locally or remotely But besides that, I heard ~one~ report that game updates might have all the code to handle both switch 1 and switch 2. I'm honestly not sure if that's really true and maybe that's only for few games. But, yeah, you could try and see if any one works Also, sorry for the weird censoring. The convo is from the discord server"
+        },
+        {
+          "score": 1,
+          "body": "Thanks man, i'll try, i already succesfully update metroid dread by the console's share feature (no homebrew needed) and got the update features, but i wonder if pokemon za or scarlet got the 60 fps"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -268,7 +304,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -465,7 +501,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywu6gj/animal_crossing_new_leaf_port_to_ns/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T23:10:22Z",
-      "score": 15,
+      "score": 19,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -510,7 +546,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywsrxd/i_tried_to_statically_recompile_a_ps2_game_to/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T22:08:19Z",
-      "score": 5,
+      "score": 6,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -784,8 +820,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 41,
-      "comments": 8,
+      "score": 51,
+      "comments": 11,
       "topReplies": [],
       "depth": "body"
     },
@@ -868,7 +904,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -1026,7 +1062,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 64,
+      "score": 65,
       "comments": 9,
       "topReplies": [],
       "depth": "body"
@@ -1161,7 +1197,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvpjzv/def_jam_fight_for_ny_remastered_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T16:14:12Z",
-      "score": 12,
+      "score": 13,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1248,7 +1284,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yviqgt/i_just_ported_driver2_to_the_switch_1/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T10:49:00Z",
-      "score": 6,
+      "score": 8,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1641,7 +1677,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
-      "score": 20,
+      "score": 21,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -2141,7 +2177,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 332,
+      "score": 334,
       "comments": 49,
       "topReplies": [],
       "depth": "body"
@@ -2206,7 +2242,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -2321,7 +2357,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytz8h6/fablenx_fable_lost_chapters_port_for_nintendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T12:17:53Z",
-      "score": 60,
+      "score": 61,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -3220,7 +3256,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysyoa1/release_forza_horizon_1_port_for_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T00:02:33Z",
-      "score": 108,
+      "score": 111,
       "comments": 9,
       "topReplies": [],
       "depth": "body"
@@ -3317,7 +3353,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysqnx0/8player_split_screen_for_mario_kart_8_deluxe_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T17:21:25Z",
-      "score": 134,
+      "score": 135,
       "comments": 6,
       "topReplies": [],
       "depth": "body"
@@ -3372,7 +3408,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysoknr/update_games_are_now_booting_in_the_jetson_nano/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T15:46:03Z",
-      "score": 117,
+      "score": 119,
       "comments": 14,
       "topReplies": [],
       "depth": "body"
@@ -3698,7 +3734,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-23T16:18:15Z",
       "score": 33,
-      "comments": 15,
+      "comments": 16,
       "topReplies": [],
       "depth": "body"
     },
@@ -5439,7 +5475,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-20T11:12:20Z",
       "score": 14,
-      "comments": 5,
+      "comments": 7,
       "topReplies": [],
       "depth": "body"
     },
@@ -22394,7 +22430,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T13:05:35Z",
+    "at": "2026-12-30T13:35:16Z",
     "threads": 30,
     "observations": []
   }
