@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T12:13:21Z",
-  "collectedAt": "2026-12-30T12:05:02Z",
+  "updatedAt": "2026-12-30T12:43:17Z",
+  "collectedAt": "2026-12-30T12:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -24,23 +24,37 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 130
+      "posts": 129
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-11-30T12:15:47Z",
-    "to": "2026-12-30T12:03:26Z",
-    "posts": 1324
+    "from": "2026-11-30T13:03:49Z",
+    "to": "2026-12-30T12:23:49Z",
+    "posts": 1323
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1324,
+    "posts": 1323,
     "gamesTracked": 40,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yx8xxv",
+      "title": "Can Switch 1 Games Get Switch 2 Enhancements Through Local Updates?",
+      "authorHash": "d67f7d59b7f964b5",
+      "externalUrl": null,
+      "body": "Hi! I recently discovered the “Update Version Using Local Users” feature on my Switch 2. I bought it second-hand and it was already banned, but I also own a Switch 1 and several physical games. Are there any games that could benefit from this kind of update? Or do I necessarily need to be connected to Nintendo's servers to enjoy the enhancements available on the Switch 2?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yx8xxv/can_switch_1_games_get_switch_2_enhancements/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-30T12:23:49Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yx8kg7",
       "title": "Which Switch 2 jailbreak method should I use with my setup?",
@@ -51,8 +65,21 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T12:03:26Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 9,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "try this"
+        },
+        {
+          "score": 1,
+          "body": "Thats correct, but the process with the Pico 2 is more difficult than with the esp32. I recommend you doing it with the esp32 and search the prod.keys in the internet, it should not be too hard to find them. Good luck"
+        },
+        {
+          "score": 1,
+          "body": "You need a micro sd card and product keys. Google it Prepare the Switch 2 SD Card Copy kaiHEN's sdcard/ contents to the SD card root Download the civ-autoloader Run from the extracted ESP32 package folder py -3 flash_prebuilt.py --keys \"C:\\path\\to\\prod.keys\" --port COM6 Flash (connect board via USB, change COM port to the correct one as per Device Manager, change the path of productkeys): After successful flashing, The board resets into the N-Hole hotspot. Keep the esp32 connected to your PC. In"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -60,12 +87,12 @@
       "title": "How to get pepared for the next exploid for firmwares > 23.5.0",
       "authorHash": "05220a8d284760e8",
       "externalUrl": null,
-      "body": "I, like many others, missed the boat on the firmware 23.0.1. So i have to wait patiently for a next exploit. I froze my Japanese switch 2 on firmware 23.5.0 so i'll be able to get the next one. Does anyone know of any guide/guidance on what to do to not miss the next exploit? Like, where should i look up for news so i'll buy/download any exploitable games before they take them off the store? Edit: I found out you can update your switch 2 to a specific firmware with NX2 Local Updater AIO v1.0.1, using a moded switch 1 on that firmware. i might write a guide for other people to prepare also. thank you all in advance",
+      "body": "I, like many others, missed the boat on the firmware 23.0.1. So i have to wait patiently for a next exploit. I froze my Japanese switch 2 on firmware 23.5.0 so i'll be able to get the next one. Does anyone know of any guide/guidance on what to do to not miss the next exploit? Like, where should i look up for news so i'll buy/download any exploitable games before they take them off the store? i might write a guide for other people to prepare also. thank you all in advance Edit: I found out you can update your switch 2 to a specific firmware with NX2 Local Updater AIO v1.0.1, using a moded switch 1 on that firmware. It's only possible to upgrade firmware, no downgrades. So it it possible to upgrade to a possible future exploitable firmware, even if that one is not the latest one. But, if you need a game/app to run the exploit you won't be able to download it if not on the latest firmware. The ideal time to mod, it's within the few hours when a exploit in found in a game and before Nintendo takes it off the store.",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx87k7/how_to_get_pepared_for_the_next_exploid_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T11:43:29Z",
       "score": 0,
-      "comments": 4,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -22333,34 +22360,6 @@
       "createdAt": "2026-11-30T13:03:49Z",
       "score": 199,
       "comments": 93,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y971c2",
-      "title": "Compendium 0.0.5, the Persona mod manager for Switch: a brand new Persona 5 style interface, background music with your own songs, support for game versions 1.01 and 1.02, and updates from inside the app",
-      "authorHash": "3ef0a65f2cd7f78f",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1y971c2/compendium_005_the_persona_mod_manager_for_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-11-30T12:34:26Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1y96p40",
-      "title": "Updating kaiHEN from an older version with ns2jb",
-      "authorHash": "9a8e1ee31f90574e",
-      "externalUrl": null,
-      "body": "I got kaiHEN working on my Switch 2 with Seedsow and ns2jb. I’m on an older kaiHEN build and want to update to 20261128.1, but the release notes don’t explain how upgrades work with ns2jb. Does ns2jb pick up the new release automatically, or does it stick with the version it came with?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y96p40/updating_kaihen_from_an_older_version_with_ns2jb/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-11-30T12:15:47Z",
-      "score": 4,
-      "comments": 5,
       "topReplies": [],
       "depth": "full"
     }
