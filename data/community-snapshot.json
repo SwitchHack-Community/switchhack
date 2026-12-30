@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T05:35:05Z",
-  "collectedAt": "2026-12-30T05:35:05Z",
+  "updatedAt": "2026-12-30T06:05:05Z",
+  "collectedAt": "2026-12-30T06:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2026-12-30T05:35:07.422Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-30T06:05:07.494Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T05:35:07.422Z",
       "lastOlderAt": "2026-12-30T03:05:08.372Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T05:35:12.614Z",
+      "checkedAt": "2026-12-30T06:05:08.095Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-29T07:06:13.198Z",
       "lastOlderAt": "2026-12-29T07:06:13.198Z",
       "lastReconciledAt": "2026-12-29T07:06:13.198Z",
-      "posts": 421
+      "posts": 420
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-30T05:35:13.477Z",
+      "checkedAt": "2026-12-30T06:05:09.217Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T04:35:07.039Z",
       "lastOlderAt": "2026-12-30T04:35:07.039Z",
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-11-30T05:49:59Z",
+    "from": "2026-11-30T06:42:16Z",
     "to": "2026-12-30T05:04:04Z",
-    "posts": 1336
+    "posts": 1335
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1336,
+    "posts": 1335,
     "gamesTracked": 41,
-    "gamingWorks": 23,
+    "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
@@ -74,9 +74,14 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx1kr1/n_launcher_v0053_57_confirmed_working_games_36/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T05:04:04Z",
-      "score": 10,
-      "comments": 0,
-      "topReplies": [],
+      "score": 25,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Thanks for this"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -91,7 +96,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
-      "score": 4,
+      "score": 6,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -128,7 +133,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx03cc/kaihen_manager_update_kaihen_and_install_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T03:47:54Z",
-      "score": 12,
+      "score": 19,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -179,7 +184,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
       "score": 1,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "body"
     },
@@ -657,7 +662,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -22505,24 +22510,10 @@
       "comments": 5,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y90bn2",
-      "title": "RenHDrum 0.7.0: HD Haptics+ is out. DualSense triggers and speaker now react to what you're actually doing in Ocarina of Time and Tears of the Kingdom (wired + Bluetooth)",
-      "authorHash": "0dd1c6c4a5fa6f72",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y90bn2/renhdrum_070_hd_haptics_is_out_dualsense_triggers/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-11-30T05:49:59Z",
-      "score": 122,
-      "comments": 38,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-30T05:35:16Z",
+    "at": "2026-12-30T06:05:11Z",
     "threads": 30,
     "observations": []
   }
