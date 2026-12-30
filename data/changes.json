@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-30T04:44:03Z",
+  "updatedAt": "2026-12-30T05:13:59Z",
   "entries": [
+    {
+      "date": "2026-12-30",
+      "type": "project",
+      "title": "N Launcher v0.0.53",
+      "diff": "Latest release v0.0.52 → v0.0.53.",
+      "touches": [
+        {
+          "label": "N Launcher",
+          "href": "/projects/n-launcher/"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "n-launcher-release",
+          "tier": 0,
+          "name": "N Launcher releases",
+          "url": "https://github.com/davidkalil10/n-launcher/releases",
+          "kind": "release",
+          "observedOn": "2026-12-30"
+        }
+      ],
+      "eventId": "n-launcher:8"
+    },
     {
       "date": "2026-12-30",
       "type": "game",
@@ -2802,9 +2825,9 @@
       "upstream": true
     },
     "n-launcher": {
-      "version": "v0.0.52",
-      "publishedOn": "2026-12-25",
-      "seq": 7,
+      "version": "v0.0.53",
+      "publishedOn": "2026-12-30",
+      "seq": 8,
       "upstream": true
     }
   },

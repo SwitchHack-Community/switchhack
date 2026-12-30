@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-30T04:43:54Z",
+  "updatedAt": "2026-12-30T05:13:49Z",
   "sourceTimes": {
-    "community": "2026-12-30T04:35:02Z",
+    "community": "2026-12-30T05:05:03Z",
     "gbatemp": "2026-12-30T00:43:32Z",
-    "discords": "2026-12-30T04:43:46Z"
+    "discords": "2026-12-30T05:13:42Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-11-30T04:59:47Z",
-    "to": "2026-12-30T04:29:28Z"
+    "from": "2026-11-30T05:14:39Z",
+    "to": "2026-12-30T05:04:04Z"
   },
   "stats": {
     "posts": 1337,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 337989,
-    "online": 68209
+    "members": 337995,
+    "online": 66257
   },
   "lead": {
     "name": "Longshot",
@@ -64,7 +64,7 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 77,
-      "score": 1749,
+      "score": 1751,
       "comments": 1064,
       "firstSeen": "2026-11-30T10:15:57Z",
       "lastSeen": "2026-12-30T03:47:54Z",
@@ -89,8 +89,8 @@
       "key": "port",
       "name": "port",
       "mentions": 60,
-      "score": 1769,
-      "comments": 368,
+      "score": 1770,
+      "comments": 369,
       "firstSeen": "2026-11-30T09:02:21Z",
       "lastSeen": "2026-12-30T03:29:38Z",
       "sample": {
@@ -109,7 +109,7 @@
       "key": "fps",
       "name": "fps",
       "mentions": 46,
-      "score": 6358,
+      "score": 6360,
       "comments": 1343,
       "firstSeen": "2026-11-30T13:03:49Z",
       "lastSeen": "2026-12-30T04:29:28Z",
@@ -129,8 +129,8 @@
       "key": "native",
       "name": "native",
       "mentions": 43,
-      "score": 1594,
-      "comments": 428,
+      "score": 1595,
+      "comments": 430,
       "firstSeen": "2026-11-30T09:02:21Z",
       "lastSeen": "2026-12-30T03:29:38Z",
       "sample": {
@@ -624,6 +624,25 @@
       }
     },
     {
+      "name": "nx2-flow",
+      "mentions": 32,
+      "tracked": true,
+      "match": {
+        "type": "project",
+        "slug": "nx2-flow",
+        "name": "nx2-flow",
+        "href": "/projects/nx2-flow/"
+      },
+      "sample": {
+        "title": "[nx2-flow] Update 0.6.0. Improved compatbility (still not 100%), and saves directly on SD card WITHOUT replacing NAND save. More secure now ",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yagtxk/nx2flow_update_060_improved_compatbility_still/",
+        "where": "Reddit",
+        "date": "2026-12-01",
+        "score": 57,
+        "comments": 0
+      }
+    },
+    {
       "name": "bedrop",
       "mentions": 32,
       "tracked": true,
@@ -643,27 +662,8 @@
       }
     },
     {
-      "name": "nx2-flow",
-      "mentions": 31,
-      "tracked": true,
-      "match": {
-        "type": "project",
-        "slug": "nx2-flow",
-        "name": "nx2-flow",
-        "href": "/projects/nx2-flow/"
-      },
-      "sample": {
-        "title": "[nx2-flow] Update 0.6.0. Improved compatbility (still not 100%), and saves directly on SD card WITHOUT replacing NAND save. More secure now ",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yagtxk/nx2flow_update_060_improved_compatbility_still/",
-        "where": "Reddit",
-        "date": "2026-12-01",
-        "score": 57,
-        "comments": 0
-      }
-    },
-    {
       "name": "n launcher",
-      "mentions": 13,
+      "mentions": 14,
       "tracked": true,
       "match": {
         "type": "project",
@@ -763,9 +763,9 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 61,
-      "works": 17,
-      "issues": 10,
+      "mentions": 60,
+      "works": 16,
+      "issues": 9,
       "asks": 41,
       "samples": [
         {
@@ -1658,37 +1658,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-30T04:43:46Z",
+    "updatedAt": "2026-12-30T05:13:42Z",
     "servers": 6,
-    "members": 337989,
-    "online": 68209,
+    "members": 337995,
+    "online": 66257,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277567,
-        "online": 55704,
-        "change7d": 0.0024450142655928347
+        "members": 277569,
+        "online": 54055,
+        "change7d": 0.0024522373505724295
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19569,
-        "online": 4343,
-        "change7d": 0.0063252082690527615
+        "members": 19571,
+        "online": 4241,
+        "change7d": 0.0064280571839967085
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15793,
-        "online": 3997,
-        "change7d": 0.0036222674123029997
+        "members": 15795,
+        "online": 3887,
+        "change7d": 0.0037493645144890697
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13516,
-        "online": 2226,
+        "online": 2181,
         "change7d": 0.004309704265121118
       },
       {
@@ -1705,7 +1705,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5931,
-        "online": 1029,
+        "online": 1012,
         "change7d": 0.003553299492385787
       },
       {
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5613,
-        "online": 910,
+        "online": 881,
         "change7d": 0.013176895306859206
       }
     ],
