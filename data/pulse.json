@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T19:57:48Z",
+  "updatedAt": "2026-12-31T20:14:04Z",
   "sourceTimes": {
-    "community": "2026-12-31T19:35:05Z",
-    "gbatemp": "2026-12-31T15:13:43Z",
-    "discords": "2026-12-31T19:57:40Z"
+    "community": "2026-12-31T20:13:03Z",
+    "gbatemp": "2026-12-31T20:13:25Z",
+    "discords": "2026-12-31T20:13:54Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-01T20:10:06Z",
-    "to": "2026-12-31T18:50:19Z"
+    "from": "2026-12-01T20:18:35Z",
+    "to": "2026-12-31T19:42:12Z"
   },
   "stats": {
     "posts": 1258,
@@ -16,7 +16,7 @@
     "threads": 30,
     "servers": 6,
     "members": 338204,
-    "online": 68043
+    "online": 68468
   },
   "lead": {
     "name": "Longshot",
@@ -89,7 +89,7 @@
       "key": "port",
       "name": "port",
       "mentions": 59,
-      "score": 1753,
+      "score": 1755,
       "comments": 324,
       "firstSeen": "2026-12-01T22:05:25Z",
       "lastSeen": "2026-12-31T18:24:29Z",
@@ -263,11 +263,11 @@
     {
       "key": "mario",
       "name": "Mario",
-      "mentions": 25,
+      "mentions": 26,
       "score": 1255,
-      "comments": 385,
+      "comments": 395,
       "firstSeen": "2026-12-02T07:33:01Z",
-      "lastSeen": "2026-12-30T04:06:31Z",
+      "lastSeen": "2026-12-31T19:42:12Z",
       "sample": {
         "id": "1yayf6l",
         "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
@@ -658,7 +658,7 @@
     },
     {
       "name": "n launcher",
-      "mentions": 15,
+      "mentions": 14,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1581,18 +1581,25 @@
   ],
   "threads": [
     {
-      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
-      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
+      "title": "MiG Switch Flash bootloader/firmware dump",
+      "url": "https://gbatemp.net/threads/mig-switch-flash-bootloader-firmware-dump.674798/",
       "replies": 0,
-      "lastPostAt": "2026-12-31T15:07:34Z",
+      "lastPostAt": "2026-12-31T17:25:55Z",
       "relevant": true
     },
     {
       "title": "[Release] NX2Phone 0.1.0 – Android 17 (LineageOS 24.0) natively on Nintendo Switch 2",
       "url": "https://gbatemp.net/threads/release-nx2phone-0-1-0-android-17-lineageos-24-0-natively-on-nintendo-switch-2.688225/",
       "replies": 0,
-      "lastPostAt": "2026-12-31T13:47:39Z",
+      "lastPostAt": "2026-12-31T17:24:20Z",
       "relevant": false
+    },
+    {
+      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
+      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
+      "replies": 0,
+      "lastPostAt": "2026-12-31T15:07:34Z",
+      "relevant": true
     },
     {
       "title": "nx2-flow",
@@ -1614,20 +1621,13 @@
       "replies": 0,
       "lastPostAt": "2026-12-31T10:05:15Z",
       "relevant": true
-    },
-    {
-      "title": "Unable to boot kaiHEN with Civ-Autoloader – Always freezing at 94–96% across multiple versions (FW 23.0.1)",
-      "url": "https://gbatemp.net/threads/unable-to-boot-kaihen-with-civ-autoloader-always-freezing-at-94-96-across-multiple-versions-fw-23-0-1.688202/",
-      "replies": 0,
-      "lastPostAt": "2026-12-31T08:37:55Z",
-      "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-31T19:57:40Z",
+    "updatedAt": "2026-12-31T20:13:54Z",
     "servers": 6,
     "members": 338204,
-    "online": 68043,
+    "online": 68468,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1635,7 +1635,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 277713,
-        "online": 54389,
+        "online": 54782,
         "change7d": 0.0026789808319282525
       },
       {
@@ -1644,7 +1644,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19602,
-        "online": 4937,
+        "online": 4953,
         "change7d": 0.007090012330456227
       },
       {
@@ -1653,7 +1653,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15808,
-        "online": 4389,
+        "online": 4410,
         "change7d": 0.004256400482815577
       },
       {
@@ -1662,7 +1662,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13530,
-        "online": 2374,
+        "online": 2348,
         "change7d": 0.004827330115113257
       },
       {
@@ -1671,7 +1671,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5929,
-        "online": 977,
+        "online": 999,
         "change7d": 0.002875507442489851
       },
       {
@@ -1680,7 +1680,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5622,
-        "online": 977,
+        "online": 976,
         "change7d": 0.014984654269723776
       }
     ],
