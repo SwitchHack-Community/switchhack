@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T16:35:05Z",
-  "collectedAt": "2026-12-31T16:35:05Z",
+  "updatedAt": "2026-12-31T17:05:04Z",
+  "collectedAt": "2026-12-31T17:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,7 +10,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T16:35:08.736Z",
+      "checkedAt": "2026-12-31T17:05:06.291Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T15:05:08.395Z",
       "lastOlderAt": "2026-12-31T13:05:07.829Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T16:35:09.332Z",
+      "checkedAt": "2026-12-31T17:05:06.893Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:11.499Z",
       "lastOlderAt": "2026-12-31T07:06:11.499Z",
       "lastReconciledAt": "2026-12-31T07:06:11.499Z",
-      "posts": 360
+      "posts": 358
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T16:35:10.466Z",
+      "checkedAt": "2026-12-31T17:05:07.748Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:42.319Z",
       "lastOlderAt": "2026-12-31T07:06:42.319Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-01T16:44:39Z",
+    "from": "2026-12-01T17:29:19Z",
     "to": "2026-12-31T15:47:07Z",
-    "posts": 1273
+    "posts": 1271
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1273,
+    "posts": 1271,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -71,11 +71,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy717i/switch_1_games_and_software_updates/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T15:47:07Z",
-      "score": 0,
-      "comments": 2,
+      "score": 1,
+      "comments": 3,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "That is not your firmware version, since that doesn't exist."
         },
         {
@@ -154,7 +154,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:31:05Z",
       "score": 6,
-      "comments": 26,
+      "comments": 27,
       "topReplies": [],
       "depth": "full"
     },
@@ -21823,38 +21823,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1ya8ifq",
-      "title": "Problem with LongshotLauncher",
-      "authorHash": "96560b534cc4968b",
-      "externalUrl": null,
-      "body": "I have added exceptions in ESET and the firewall for all folders related to LongShot. Longshot Launcher v1.3.1 (installed), launcher channel stable, builds from stable Microsoft Windows 10.0.26200, X64, .NET 10.0.15 network: git-cdn.magicbean.dev first, then git.magicbean.dev; proxy: none what happened: The game file was not taken: The builder's own compiler (tools/llvm-mingw) could not build a test program: clang-23: error: unable to make temporary file: No such file or directory. Unpack the zip again into a folder your antivirus allows. game file: The Legend of Zelda Ocarina of TIme [04004860224DEC000].nup, 25020741061 bytes",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ya8ifq/problem_with_longshotlauncher/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T16:55:31Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya87tk",
-      "title": "Having little \"freezes\" in zelda using longshot 3.2, Help?",
-      "authorHash": "fd417732573227c9",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ya87tk/having_little_freezes_in_zelda_using_longshot_32/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T16:44:39Z",
-      "score": 36,
-      "comments": 40,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-31T16:35:13Z",
+    "at": "2026-12-31T17:05:10Z",
     "threads": 30,
     "observations": []
   }
