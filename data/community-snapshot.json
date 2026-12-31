@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T16:13:15Z",
-  "collectedAt": "2026-12-31T16:05:04Z",
+  "updatedAt": "2026-12-31T16:43:22Z",
+  "collectedAt": "2026-12-31T16:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 796
+      "posts": 793
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 361
+      "posts": 360
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T16:18:55Z",
+    "from": "2026-12-01T16:44:39Z",
     "to": "2026-12-31T15:47:07Z",
-    "posts": 1277
+    "posts": 1273
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1277,
+    "posts": 1273,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -50,12 +50,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy717i/switch_1_games_and_software_updates/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T15:47:07Z",
-      "score": 1,
-      "comments": 1,
+      "score": 0,
+      "comments": 2,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "That is not your firmware version, since that doesn't exist."
+        },
+        {
+          "score": 1,
+          "body": "😭😭😭"
         }
       ],
       "depth": "full"
@@ -114,8 +118,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy39ia/kaidockperf_050_docked_performance_and_quality_in/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:47:51Z",
-      "score": 12,
-      "comments": 1,
+      "score": 14,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -128,8 +132,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy2zbl/has_someone_tested_the_new_civautoloader_v178_beta/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:31:05Z",
-      "score": 5,
-      "comments": 22,
+      "score": 6,
+      "comments": 26,
       "topReplies": [],
       "depth": "full"
     },
@@ -21824,62 +21828,6 @@
       "createdAt": "2026-12-01T16:44:39Z",
       "score": 36,
       "comments": 40,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya7xwb",
-      "title": "23.0.1 Nothing installed",
-      "authorHash": "f32fd84601604ddb",
-      "externalUrl": null,
-      "body": "Hey everyone. Just got my hands on a switch 2 yesterday and have been following the jb a little. I’m on 23.0.1 and kept it offline. Ordered a pico 2 w as well to help with the offline setup. It looks like I’m able to do civswitch method rn but that wouldn’t grant full access. Is doing civswitch method worth using at this point? Is there any other method out rn that would grant full access for mods etc that I can do? I have a modded switch 1 if that helps. Looks like for seed sow I would’ve had to installed it previously. Any help is greatly appreciated.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ya7xwb/2301_nothing_installed/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T16:34:01Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya7k2t",
-      "title": "Local Update - MK8D doesn't boot on my Switch 2 22.5",
-      "authorHash": "ef52a165892ad36f",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ya7k2t/local_update_mk8d_doesnt_boot_on_my_switch_2_225/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T16:19:20Z",
-      "score": 9,
-      "comments": 25,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya7k0c",
-      "title": "Statistical bias in brick reports",
-      "authorHash": "f6c0907ffa9b92af",
-      "externalUrl": null,
-      "body": "I just wanted to make a post about statistical bias since I see a lot of people theorising what could cause bricks and I feel people should be aware of different types of statistical bias. I see people talking about how some entry points are more prone to risk, when it could easily be explained by exposure bias. If a certain entry point seems to have a higher brick rate, ask yourself how popular that entry point is. If two entry points have a brick rate of 1%, then an entry point with 2000 users would have 20 bricks while an entry point with 1000 users would have 10 bricks. Both would have the same level of risk, yet one still has more reported bricks. Another post I saw theorised that using a regular microSD card posed more risk compared to an Express microSD card, yet it's very possible that many people modding their Switch's for the first time were using their internal storage to store their games, and didn't have any reason to buy an express card. Therefore it's also possible that there is simply a much higher chance that a user will use a regular microSD card, causing more users who use them to have a brick. Again, this doesn't at all show a correlation between using a regular",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ya7k0c/statistical_bias_in_brick_reports/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T16:19:15Z",
-      "score": 29,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya7jnq",
-      "title": "FEFW Recomp Launcher Crash Help",
-      "authorHash": "7549690bc4430247",
-      "externalUrl": null,
-      "body": "Edit: Fixed. I reinstalled Microsoft Edge WebView2 and it fixed the launcher. I have no idea how XD I am just happy that it finally works :) Old: Hello everyone. I am having a weird bug and I hoped you might be able to help me, I really miss playing fire emblem. My recomp launcher suddenly stopped loading/launching. I am not getting any error messages and I haven't seen anything new written in the log. I also saw that no recomp launcher works for me on my laptop anymore (Goldoire 0.2.0, Metrist38 0.6.0 or 0.5.2 or 0.5.1, obeliskchamber 0.3.4). (EmblemWeave launches, but I am getting C++ environment error when trying to build game, despite installing all tools). 3 days ago I was playing Fire Emblem Fortune Weave using metrist38 recomp version 0.5.2 - it worked beautifully. I was playing on normal (docked) graphic settings getting 60fps even in Dagsion. Then 2 days ago when I opened the launcher I saw that I could update it to 0.6.0 version. I immediately started downloading the update. I left my room for around 1-2 hours and saw that the update was still running. Believing that the app freezed I closed it using the task manager. After that I opened the launcher again and rebuilt the",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ya7jnq/fefw_recomp_launcher_crash_help/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T16:18:55Z",
-      "score": 2,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }
