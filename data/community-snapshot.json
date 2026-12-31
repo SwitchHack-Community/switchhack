@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T00:35:03Z",
-  "collectedAt": "2026-12-31T00:35:03Z",
+  "updatedAt": "2026-12-31T01:05:04Z",
+  "collectedAt": "2026-12-31T01:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T00:35:05.896Z",
+      "checkedAt": "2026-12-31T01:05:06.077Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T00:05:03.446Z",
       "lastOlderAt": "2026-12-30T19:35:05.644Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 796
+      "posts": 795
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T00:35:06.488Z",
+      "checkedAt": "2026-12-31T01:05:06.694Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
       "lastReconciledAt": "2026-12-30T07:06:10.840Z",
-      "posts": 386
+      "posts": 385
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T00:35:07.436Z",
+      "checkedAt": "2026-12-31T01:05:07.542Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T00:05:11.726Z",
       "lastOlderAt": "2026-12-30T19:35:24.351Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-01T00:38:38Z",
+    "from": "2026-12-01T01:13:37Z",
     "to": "2026-12-30T23:19:24Z",
-    "posts": 1304
+    "posts": 1302
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1304,
+    "posts": 1302,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 65,
-      "comments": 16,
+      "score": 90,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxo6la/wip_infam2ounce_infamous_2_ps3_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:07:19Z",
-      "score": 8,
+      "score": 11,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -99,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxnj54/fps_overlay_help/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T22:38:14Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -825,7 +825,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 10,
+      "score": 11,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -22160,51 +22160,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y9p0o8",
-      "title": "Does Civilization VII force a system update on Switch 2 running 23.0.1 if the update is already pending?",
-      "authorHash": "bfb0c299ee5502cc",
-      "externalUrl": null,
-      "body": "My Switch 2 is still on 23.0.1. It was connected to Wi-Fi after November 9, and now it keeps asking me to install a system update even though I’m offline. I assume the update was downloaded in the background, but I haven’t installed it. I’m considering buying the physical Switch 1 cartridge of Civilization VII. Before I spend the money, I’d like to know whether the regular system update prompt tells me anything about the SuperNag people have reported when launching Civ VII. Has anyone here tried the cartridge on a Switch 2 in the same situation? If you were still on 23.0.1 and already seeing the generic update prompt while offline, did Civ VII itself require a system update to launch? I’m mainly looking for firsthand reports so I can decide whether it’s worth buying the cartridge to check.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9p0o8/does_civilization_vii_force_a_system_update_on/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T00:39:37Z",
-      "score": 2,
-      "comments": 19,
-      "topReplies": [
-        {
-          "score": 8,
-          "body": "You can delete the downloaded firmware update by entering maintenance mode, but the exploitable games will have already been blacklisted. You’ll need to wait for a new entry point. **Maintenance Mode instructions:** *power off the console completely, then hold both the Volume Up (+) and Volume Down (-) buttons while pressing the Power button once. Keep holding both volume buttons until the Recovery/Maintenance Mode menu appears on screen*"
-        },
-        {
-          "score": 2,
-          "body": "99% chance Your system has the supernag like mine. You're cooked until they find a new entry point"
-        },
-        {
-          "score": 1,
-          "body": "Can the supernag be pushed onto older firmwares like 23.0.0? "
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1y9ozvs",
-      "title": "\"man i wonder why it wont let me mod mario kart world ive been at this for hours\" the elephant in the room:",
-      "authorHash": "1593072cb1d71dfe",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9ozvs/man_i_wonder_why_it_wont_let_me_mod_mario_kart/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T00:38:38Z",
-      "score": 11,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-31T00:35:07Z",
+    "at": "2026-12-31T01:05:07Z",
     "threads": 30,
     "observations": []
   }
