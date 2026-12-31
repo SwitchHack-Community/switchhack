@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T11:13:16Z",
-  "collectedAt": "2026-12-31T11:05:03Z",
+  "updatedAt": "2026-12-31T11:43:19Z",
+  "collectedAt": "2026-12-31T11:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 798
+      "posts": 797
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 370
+      "posts": 369
     },
     {
       "name": "SwitchHacks",
@@ -24,18 +24,18 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 122
+      "posts": 121
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T11:21:20Z",
+    "from": "2026-12-01T13:05:16Z",
     "to": "2026-12-31T09:06:46Z",
-    "posts": 1290
+    "posts": 1287
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1290,
+    "posts": 1287,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -78,7 +78,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T08:36:14Z",
       "score": 0,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -105,8 +105,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 18,
-      "comments": 0,
+      "score": 42,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -119,24 +119,24 @@
         "https://github.com/alula/switch-artemis-launcher"
       ],
       "externalUrl": null,
-      "body": "repo is available here: https://github.com/gqqcsu/nora2-semi-untethered course youll need alula's artemis launcher setup first: https://github.com/alula/switch-artemis-launcher if you already have an entrypoint you can just restore the save using your favorite save manager instead for those of you with nora princess 2 here you are (tho most people go with seedsow i think having more entrypoints is nice) it apparently came out a couple days ago",
+      "body": "repo is available here: https://github.com/gqqcsu/nora2-semi-untethered course youll need alula's artemis launcher setup first: https://github.com/alula/switch-artemis-launcher if you already have an entrypoint you can just restore the save using your favorite save manager instead for those of you with nora princess 2 here you are (tho most people go with seedsow i think having more entrypoints is nice) it apparently came out a couple days ago edit: btw mean semi-untethered on the title, excitement + lack of sleep got me a bit",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxyal4/news_it_seems_that_nora_princess_2_just_got_an/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:37:05Z",
-      "score": 11,
-      "comments": 9,
+      "score": 14,
+      "comments": 27,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Yes, I know the dev. I've been using it as my jb method for a few days already. I've also tested KaiHEN 1.0.0 today. It's my main method at the moment."
         },
         {
-          "score": 2,
+          "score": 3,
           "body": "i believe what youre referring to is when people would use jksv to restore the save on sw1 and then save transfer to sw2 you cant do that anymore because 23.0.1 isnt the latest firmware currently if you dont have artemis launcher already (lets you use an http server to upload files) youll have to load kaihen a different way to restore the save in the github to the game"
         },
         {
-          "score": 1,
-          "body": "cool, mine is seedsow but plan to also update my nora2 with this (i got basically all the demos when artemis was mentioned, including ones people rumored to being able to being used) i wonder if theyd support the full release as well in the future (even tho the game is now like $150+ as i see it)"
+          "score": 2,
+          "body": "indeed"
         }
       ],
       "depth": "full"
@@ -150,15 +150,15 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxws92/how_to_avoid_supernag_while_jailbreaking/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T06:08:21Z",
-      "score": 3,
-      "comments": 6,
+      "score": 4,
+      "comments": 7,
       "topReplies": [
         {
-          "score": 3,
+          "score": 4,
           "body": "Stay offline! Dont use 90dns dont work for everyone. Use MTP to Transfer files 👍"
         },
         {
-          "score": 1,
+          "score": 2,
           "body": "No, you need a local network, not internet access."
         },
         {
@@ -177,7 +177,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxwmdy/can_someone_port_this_release_of_mario64_its_like/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T05:59:53Z",
-      "score": 0,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -220,7 +220,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T02:22:19Z",
       "score": 5,
-      "comments": 29,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -250,8 +250,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 240,
-      "comments": 43,
+      "score": 269,
+      "comments": 80,
       "topReplies": [],
       "depth": "full"
     },
@@ -334,7 +334,7 @@
         "https://github.com/capibawa/nx2-imgui"
       ],
       "externalUrl": null,
-      "body": "TalNX2 A cheat menu for the Switch 2, and a PC program to make your own cheats TalNX2 is my free and open source plugin for kaiHEN. It has two parts: On the console: a cheat menu over the game. It downloads the cheats for your game by itself, so you don't need a PC to use them. On the PC: a Windows program to search the game's memory, edit its code, debug it, and turn what you find into cheats for that menu. Download: https://github.com/Talixme/TalNX2/releases/latest Source and guide: https://github.com/Talixme/TalNX2 Console menu Hold C, or press ZL + ZR + -. Controller and touch Tabs for each kind of cheat (L / R), and numbers you can change R3 moves it to the left or right side Remembers what was on, and warns you before a cheat that changes your save for good Updates itself, and the game stays open New in 1.11: if there are no cheats for your version or region, it can offer those of another one. They weren't tested on yours, so they may do nothing or close the game. Save first PC program Memory search (exact, fuzzy, ranges, text, unknown values), pointers and freeze Disassembler with live edits, ASM hooks in code caves Debugger: breakpoints, stepping, registers, call stack, wha",
+      "body": "TalNX2 A cheat menu for the Switch 2, and a PC program to make your own cheats ---Now works with Ultrahand / nx2-imgui--- TalNX2 is my free and open source plugin for kaiHEN. It has two parts: On the console: a cheat menu over the game. It downloads the cheats for your game by itself, so you don't need a PC to use them. On the PC: a Windows program to search the game's memory, edit its code, debug it, and turn what you find into cheats for that menu. Download: https://github.com/Talixme/TalNX2/releases/latest Source and guide: https://github.com/Talixme/TalNX2 Console menu Hold C, or press ZL + ZR + -. Controller and touch Tabs for each kind of cheat (L / R), and numbers you can change R3 moves it to the left or right side Remembers what was on, and warns you before a cheat that changes your save for good Updates itself, and the game stays open New in 1.11: if there are no cheats for your version or region, it can offer those of another one. They weren't tested on yours, so they may do nothing or close the game. Save first PC program Memory search (exact, fuzzy, ranges, text, unknown values), pointers and freeze Disassembler with live edits, ASM hooks in code caves Debugger: breakp",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxj4wt/release_talnx2_111_cheat_menu_and_memory_editor/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:31:53Z",
@@ -566,7 +566,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 92,
+      "score": 95,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -594,7 +594,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc7lf/yargnx2_stepmanianx2_ports/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T14:57:58Z",
-      "score": 4,
+      "score": 5,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -803,7 +803,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
       "score": 49,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -1189,15 +1189,15 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywqopm/seedswap_is_way_better_than_all_the_other/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:40:31Z",
-      "score": 5,
-      "comments": 21,
+      "score": 6,
+      "comments": 23,
       "topReplies": [
         {
-          "score": 21,
+          "score": 24,
           "body": "I would suggest you to learn the meaning of anecdotal evidence. Stating facts that you don’t like isn’t trashing. Just because your switch wasn’t bricked doesn’t mean it can’t brick. The author themselves put a big warning to let you know it can brick your console. It also caution you that installing on home screen add another potential risk of getting your switch 2 ban, on top of using the fs exploit. It’s also not specific to seedswap. The exploit is still in the experimental stage for all lau"
         },
         {
-          "score": 7,
+          "score": 9,
           "body": "Hacking with the hope to avoid a ban is mentally ill. The second you play random internet games on your Nintendo console, its an offline device or on the ban hammer list. Playstation doesnt care so you can do it there, or on PC. But the big N? Even on the switch 1 its a thin layer and requires safeguards. Still a lot of people got banned. My switch 2 is an offline device, and when i play enough games to get its worth back (so around 7 big games) its a free gaming console in my opinion"
         },
         {
@@ -1429,7 +1429,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywauh7/cooking_up_something_good_for_yall/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:28:32Z",
-      "score": 84,
+      "score": 85,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -1444,7 +1444,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:24:53Z",
       "score": 0,
-      "comments": 33,
+      "comments": 34,
       "topReplies": [
         {
           "score": 6,
@@ -11358,7 +11358,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 164,
+      "score": 166,
       "comments": 259,
       "topReplies": [
         {
@@ -22013,52 +22013,6 @@
       "comments": 20,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ya15d6",
-      "title": "OOT ”Rekarina” RTX 3070 PC",
-      "authorHash": "523a53b0c9cddbce",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ya15d6/oot_rekarina_rtx_3070_pc/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T11:38:53Z",
-      "score": 163,
-      "comments": 55,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya157v",
-      "title": "Enabling ExFAT without a switch 1",
-      "authorHash": "ae7a93217c4b321f",
-      "sourceLinks": [
-        "https://github.com/Th3D0cto2/exFATTE2.git",
-        "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892"
-      ],
-      "externalUrl": null,
-      "body": "[outdated] there are new and easier ways Good news everybody, i didn’t know that you have to download an update for ExFAT until the super nag and the new firmware dropped and i searched and couldn’t find anything except have a modded switch 1 or embracing the FAT32 format but i found a way yesterday without a switch 1 but you need those thing (my setup) (Fully offline ofc) 1- ESP32-S3 Devkit (TESTED) running N-hole (you could find it anywhere and its prettycheap ) or if you Originally have KeiHEN ignore cv-autoloader, it means your exploit and the rest of the post only explains the steps for the ESP, the pico exact steps is going to be at my program in addition to the ESP of courseand it's pretty easy and simple follow the steps and gather the resources just like LEGOs https://github.com/Th3D0cto2/exFATTE2.git YOU CAN SKIP THE POST AND DOWNLOAD THE PROGRAM 2- A PC 3- your Nintendo switch 2 running 23.0.1 4- Civ-autoloader v1.3 beta by SeanHeuc, which bundles kaiHEN 20261128.1 (i tested on this, it might work on future updates) 5- your own Switch 1 prod.keys (same ones the Civ-autoloader board uses) 6- a Switch 1 firmware dump zip (any version 17.0.0 to 23.5.0, i used 23.0.0). The P",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ya157v/enabling_exfat_without_a_switch_1/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T11:38:40Z",
-      "score": 81,
-      "comments": 38,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya0ugy",
-      "title": "W.I.P of a new/rewrite engine in C for The Sims 1",
-      "authorHash": "631ab158ec46af86",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ya0ugy/wip_of_a_newrewrite_engine_in_c_for_the_sims_1/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-01T11:21:20Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
