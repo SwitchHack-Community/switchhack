@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T02:13:20Z",
-  "collectedAt": "2026-12-31T02:05:02Z",
+  "updatedAt": "2026-12-31T02:43:20Z",
+  "collectedAt": "2026-12-31T02:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 794
+      "posts": 796
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 384
+      "posts": 382
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T02:18:06Z",
-    "to": "2026-12-30T23:19:24Z",
+    "from": "2026-12-01T03:13:58Z",
+    "to": "2026-12-31T02:22:19Z",
     "posts": 1300
   },
   "windowDays": 30,
@@ -42,6 +42,37 @@
   },
   "posts": [
     {
+      "id": "1yxsfc0",
+      "title": "Currently on FW 22.5.0 with nag, wondering if I can and should update still to 23.0.1?",
+      "authorHash": "758a95f7557d83ec",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxsfc0/currently_on_fw_2250_with_nag_wondering_if_i_can/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T02:22:19Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yxsc5k",
+      "title": "FC 27 patch v1.0.0: 60 FPS, 4K, DLSS and a real-time overlay menu",
+      "authorHash": "a8551a170402ae4a",
+      "sourceLinks": [
+        "https://github.com/dancarvajc/fc27-switch2-60fps"
+      ],
+      "externalUrl": null,
+      "body": "Hello! I just released version 1.0.0 of the patch I made for FC 27, with new features like 4K resolution, DLSS (it's in the game but disabled by default!), and an overlay to change the options in real time. Performance - Docked: 60 fps with 1080p or 1440p output, but with Internal res. on Auto. - Handheld: 60 fps with Internal res. on Auto. You can also play at 1080p with 40 fps, 120 Hz and VRR. My impression is that it looks sharper, but less smooth than at 60. To hold 60 fps when Internal res. is on Auto, the game lowers the internal resolution in demanding moments. Repo: https://github.com/dancarvajc/fc27-switch2-60fps Cheers",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxsc5k/fc_27_patch_v100_60_fps_4k_dlss_and_a_realtime/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T02:17:58Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yxogdu",
       "title": "I got Android 17 (LineageOS 24.0) running natively with GPU acceleration on the Nintendo Switch 2! (NX2Phone 0.1.0)",
       "authorHash": "c8587f6f2a69baae",
@@ -50,8 +81,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 129,
-      "comments": 23,
+      "score": 143,
+      "comments": 24,
       "topReplies": [],
       "depth": "full"
     },
@@ -3937,16 +3968,16 @@
       "comments": 8,
       "topReplies": [
         {
-          "score": 2,
-          "body": "I think you need to press the button on the esp board while in the lobby."
+          "score": 4,
+          "body": "Thank you so much making a new user profile solved the issue you are a GOAT"
         },
         {
-          "score": 2,
+          "score": 3,
           "body": "I have a similar setup. Except my sd card is formatted to fat32. I deleted the old save, created a new profile and it worked on the second or third attempt"
         },
         {
-          "score": 2,
-          "body": "Thank you so much making a new user profile solved the issue you are a GOAT"
+          "score": 3,
+          "body": "hey I followed this video and got things working. https://youtu.be/hW65G1c3F9o?si=VWA6BFJjIfi42oGc"
         }
       ],
       "depth": "full"
@@ -22085,34 +22116,6 @@
       "createdAt": "2026-12-01T03:13:58Z",
       "score": 1,
       "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9r77i",
-      "title": "Mario Kart Rom",
-      "authorHash": "699c89f56d4a9179",
-      "externalUrl": null,
-      "body": "melhor site pra baixar roms",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9r77i/mario_kart_rom/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T02:22:27Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9r3ny",
-      "title": "Anyone else have this issue?",
-      "authorHash": "f77878b7f971ea08",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9r3ny/anyone_else_have_this_issue/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T02:18:06Z",
-      "score": 1,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }

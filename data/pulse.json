@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-31T02:13:59Z",
+  "updatedAt": "2026-12-31T02:44:03Z",
   "sourceTimes": {
-    "community": "2026-12-31T02:05:02Z",
+    "community": "2026-12-31T02:35:01Z",
     "gbatemp": "2026-12-30T21:13:36Z",
-    "discords": "2026-12-31T02:13:50Z"
+    "discords": "2026-12-31T02:43:54Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-01T02:18:06Z",
-    "to": "2026-12-30T23:19:24Z"
+    "from": "2026-12-01T03:13:58Z",
+    "to": "2026-12-31T02:22:19Z"
   },
   "stats": {
     "posts": 1300,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338107,
-    "online": 73949
+    "members": 338104,
+    "online": 73147
   },
   "lead": {
     "name": "Longshot",
@@ -108,11 +108,11 @@
     {
       "key": "fps",
       "name": "FPS",
-      "mentions": 49,
-      "score": 6227,
-      "comments": 1282,
+      "mentions": 50,
+      "score": 6229,
+      "comments": 1283,
       "firstSeen": "2026-12-01T07:13:05Z",
-      "lastSeen": "2026-12-30T23:07:19Z",
+      "lastSeen": "2026-12-31T02:17:58Z",
       "sample": {
         "id": "1ye3xic",
         "title": "Longshot v4.0 is out 🎉 Rebuilt in Rust, 3.5x faster builds, up to +18 % fps, and mods that reload while you play",
@@ -261,31 +261,6 @@
       "theme": false
     },
     {
-      "key": "mario",
-      "name": "Mario",
-      "mentions": 26,
-      "score": 1251,
-      "comments": 387,
-      "firstSeen": "2026-12-01T02:22:27Z",
-      "lastSeen": "2026-12-30T04:06:31Z",
-      "sample": {
-        "id": "1yayf6l",
-        "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/sooo_apparently_the_mario_kart_190_version_has/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-02",
-        "score": 655,
-        "comments": 160
-      },
-      "match": {
-        "type": "game",
-        "slug": "mario-kart-world",
-        "name": "Mario Kart World",
-        "href": "/games/mario-kart-world/"
-      },
-      "theme": false
-    },
-    {
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 26,
@@ -304,6 +279,31 @@
       },
       "match": null,
       "theme": true
+    },
+    {
+      "key": "mario",
+      "name": "Mario",
+      "mentions": 25,
+      "score": 1251,
+      "comments": 382,
+      "firstSeen": "2026-12-02T07:33:01Z",
+      "lastSeen": "2026-12-30T04:06:31Z",
+      "sample": {
+        "id": "1yayf6l",
+        "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/sooo_apparently_the_mario_kart_190_version_has/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-02",
+        "score": 655,
+        "comments": 160
+      },
+      "match": {
+        "type": "game",
+        "slug": "mario-kart-world",
+        "name": "Mario Kart World",
+        "href": "/games/mario-kart-world/"
+      },
+      "theme": false
     }
   ],
   "hot": [
@@ -1658,28 +1658,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-31T02:13:50Z",
+    "updatedAt": "2026-12-31T02:43:54Z",
     "servers": 6,
-    "members": 338107,
-    "online": 73949,
+    "members": 338104,
+    "online": 73147,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277659,
-        "online": 60137,
-        "change7d": 0.0024840145719226925
+        "members": 277657,
+        "online": 59522,
+        "change7d": 0.0024767935993298936
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19580,
-        "online": 4879,
-        "change7d": 0.005959720509658858
+        "members": 19579,
+        "online": 4785,
+        "change7d": 0.005908343608713522
       },
       {
         "name": "ReSwitched",
@@ -1687,7 +1687,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15799,
-        "online": 4364,
+        "online": 4324,
         "change7d": 0.0036846451940791562
       },
       {
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13523,
-        "online": 2471,
+        "online": 2436,
         "change7d": 0.004307463795024137
       },
       {
@@ -1704,18 +1704,18 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5927,
-        "online": 1082,
-        "change7d": 0.002537212449255751
+        "members": 5926,
+        "online": 1077,
+        "change7d": 0.002368064952638701
       },
       {
         "name": "r/NintendoSwitch2",
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5619,
-        "online": 1016,
-        "change7d": 0.014443040259974725
+        "members": 5620,
+        "online": 1003,
+        "change7d": 0.01462357826322441
       }
     ],
     "announcements": []
