@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T22:15:38Z",
-  "collectedAt": "2026-12-31T22:05:03Z",
+  "updatedAt": "2026-12-31T22:51:55Z",
+  "collectedAt": "2026-12-31T22:37:38Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 787
+      "posts": 786
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 342
+      "posts": 340
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T22:28:05Z",
-    "to": "2026-12-31T20:45:24Z",
-    "posts": 1247
+    "from": "2026-12-01T23:01:01Z",
+    "to": "2026-12-31T22:28:19Z",
+    "posts": 1244
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1247,
+    "posts": 1244,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yyfr4a",
+      "title": "Any news on the Pokemon Scarlet/Violet jailbreak path?",
+      "authorHash": "7807c7265f8d175b",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyfr4a/any_news_on_the_pokemon_scarletviolet_jailbreak/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T22:28:19Z",
+      "score": 1,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yydorq",
       "title": "Am i doing this right",
@@ -92,7 +106,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
       "score": 14,
-      "comments": 7,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -21376,65 +21390,6 @@
           "body": "I have a Compaq Portable, runs the game at 8k, that's both in resolution and fps."
         }
       ],
-      "depth": "full"
-    },
-    {
-      "id": "1yahmfb",
-      "title": "Best way to play switch 1 dumps?",
-      "authorHash": "1044555b28412943",
-      "externalUrl": null,
-      "body": "Basically the question in the tittle I tried the eden-nx2 port a works well for some games and for other it does not boot. Same with nx2-flow, is there any way to play my dumps without replacing an existing game in the console and has good compatibility with most games?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yahmfb/best_way_to_play_switch_1_dumps/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T22:45:24Z",
-      "score": 8,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yahj8p",
-      "title": "Re9?",
-      "authorHash": "0b018376fcbf00b9",
-      "externalUrl": null,
-      "body": "Why there is none i mean NONE of a re9 ( file game thingy) on any of the websites i mean bro we hacked the switch 2 cant we just get the game😭the thing that drives me crazy is that they ported all the Nintendo exclusive game except re9 ??? Wth is going on",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yahj8p/re9/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T22:41:40Z",
-      "score": 0,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yahep7",
-      "title": "Kaihen and Civ-autoloader experience",
-      "authorHash": "852429f7aabbc2e4",
-      "sourceLinks": [
-        "https://github.com/SeanHeuc/Civ-Autoloader"
-      ],
-      "externalUrl": null,
-      "body": "Sharing my experience in case it helps anyone stuck where I was. I could not get Kaihen working at first. CivSwitch ran fine, and I tried mac2jb and all of the civswitchfs-Kaihen forks, but after dozens of hours I never found the conditions for a successful run. What finally worked: - Loaded Civ-Autoloader (https://github.com/SeanHeuc/Civ-Autoloader) on a modded Switch 1, with a Pico 2W as the bridge. - Kaihen worked a couple of times with that setup. - I used those runs to do the exFAT upgrade on the Switch 2 (Kaihen with the Switch 1 and Pico 2W), so its firmware now supports exFAT. I had been on FAT32 before. - Since the exFAT upgrade, Kaihen works on every hit from Civ-Autoloader. If you're stuck on the civswitchfs forks, the Civ-Autoloader route plus moving to exFAT is what made it reliable for me.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yahep7/kaihen_and_civautoloader_experience/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T22:36:22Z",
-      "score": 17,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yah7lv",
-      "title": "im using longshot, and all my save files for the past 4 days are GONE",
-      "authorHash": "f1fb0afbf4d481d3",
-      "externalUrl": null,
-      "body": "i lost my bigoron sword, and now i have to make water,shadow, and spirit tample AGAIN",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yah7lv/im_using_longshot_and_all_my_save_files_for_the/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T22:28:05Z",
-      "score": 8,
-      "comments": 17,
-      "topReplies": [],
       "depth": "full"
     }
   ]
