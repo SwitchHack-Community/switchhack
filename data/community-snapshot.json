@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T17:13:17Z",
-  "collectedAt": "2026-12-31T17:05:04Z",
+  "updatedAt": "2026-12-31T17:43:21Z",
+  "collectedAt": "2026-12-31T17:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 793
+      "posts": 794
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 358
+      "posts": 357
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,37 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 120
+      "posts": 119
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T17:29:19Z",
-    "to": "2026-12-31T15:47:07Z",
-    "posts": 1271
+    "from": "2026-12-01T17:45:04Z",
+    "to": "2026-12-31T17:28:29Z",
+    "posts": 1270
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1271,
+    "posts": 1270,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yy9e2k",
+      "title": "Update 2: I finally managed to jailbreak my Switch 2!",
+      "authorHash": "c9f8e0e9c27c375e",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T17:28:29Z",
+      "score": 1,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yy717i",
       "title": "Switch 1 games and software updates",
@@ -118,7 +132,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy39ia/kaidockperf_050_docked_performance_and_quality_in/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:47:51Z",
-      "score": 14,
+      "score": 15,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -132,8 +146,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy2zbl/has_someone_tested_the_new_civautoloader_v178_beta/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:31:05Z",
-      "score": 6,
-      "comments": 27,
+      "score": 7,
+      "comments": 28,
       "topReplies": [],
       "depth": "full"
     },
@@ -201,8 +215,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 61,
-      "comments": 7,
+      "score": 76,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -247,19 +261,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T06:08:21Z",
       "score": 6,
-      "comments": 9,
+      "comments": 11,
       "topReplies": [
         {
-          "score": 5,
+          "score": 6,
           "body": "Stay offline! Dont use 90dns dont work for everyone. Use MTP to Transfer files 👍"
         },
         {
-          "score": 4,
+          "score": 5,
           "body": "No, you need a local network, not internet access."
         },
         {
           "score": 2,
-          "body": "Bookmark for my references"
+          "body": "you need to connect to a wifi point. a wifi point doesn't need to actually be connected to the internet. it's why the surefire way is typically people use who a microcontroller to setup a hotspot that is not connected to the internet."
         }
       ],
       "depth": "full"
@@ -274,7 +288,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T05:59:53Z",
       "score": 2,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -302,7 +316,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T02:45:55Z",
       "score": 11,
-      "comments": 27,
+      "comments": 30,
       "topReplies": [],
       "depth": "full"
     },
@@ -316,7 +330,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T02:22:19Z",
       "score": 4,
-      "comments": 34,
+      "comments": 35,
       "topReplies": [],
       "depth": "full"
     },
@@ -346,8 +360,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 295,
-      "comments": 84,
+      "score": 318,
+      "comments": 86,
       "topReplies": [],
       "depth": "full"
     },
@@ -360,7 +374,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxo6la/wip_infam2ounce_infamous_2_ps3_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:07:19Z",
-      "score": 28,
+      "score": 29,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -462,19 +476,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
       "score": 3,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [
         {
           "score": 4,
           "body": "If your NSW2 saw internet, even if you didn't allow the update to go through, most probably big N sent the blacklist to the console and it won't let you launch Civ7 without updating to latest FW*. Not sure, but I think there is a way to clear this update by booting into safe mode and removing a pending update. Take this info with a grain of salt as I haven't tried it myself. This is sort of a Catch-22; clearing the nag requires the system to be exploited, and getting exploited requires you to la"
         },
         {
-          "score": 2,
-          "body": "But stay on 23.0.1 as that's your best chance"
+          "score": 3,
+          "body": "I cleared it using bedrop minecraft"
         },
         {
           "score": 2,
-          "body": "I cleared it using bedrop minecraft"
+          "body": "But stay on 23.0.1 as that's your best chance"
         }
       ],
       "depth": "full"
@@ -597,7 +611,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxesfl/just_cause_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:41:08Z",
-      "score": 36,
+      "score": 37,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -625,8 +639,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxds5m/what_does_this_mean/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:01:03Z",
-      "score": 6,
-      "comments": 5,
+      "score": 7,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -666,8 +680,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 98,
-      "comments": 11,
+      "score": 99,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -681,7 +695,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T14:59:15Z",
       "score": 28,
-      "comments": 21,
+      "comments": 26,
       "topReplies": [],
       "depth": "full"
     },
@@ -916,8 +930,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5hny/nx2flow_ux_rewrite/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:54:57Z",
-      "score": 45,
-      "comments": 6,
+      "score": 46,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -990,7 +1004,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
-      "score": 11,
+      "score": 10,
       "comments": 7,
       "topReplies": [
         {
@@ -1040,7 +1054,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx03cc/kaihen_manager_update_kaihen_and_install_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T03:47:54Z",
-      "score": 47,
+      "score": 48,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -1180,7 +1194,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T23:39:49Z",
       "score": 14,
-      "comments": 57,
+      "comments": 58,
       "topReplies": [],
       "depth": "full"
     },
@@ -1390,7 +1404,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T13:57:22Z",
       "score": 0,
-      "comments": 51,
+      "comments": 52,
       "topReplies": [
         {
           "score": 12,
@@ -21774,34 +21788,6 @@
       "comments": 19,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ya9r9d",
-      "title": "Super Smash Bros. Ultimate Update Files",
-      "authorHash": "761ed0b3bf531b6a",
-      "externalUrl": null,
-      "body": "I'm looking for the 13.0.1 Ultimate nsp but have had horrible luck, any suggestions on where to look?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ya9r9d/super_smash_bros_ultimate_update_files/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T17:42:15Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya9f1r",
-      "title": "I ported my own indie game to Nintendo Switch – free homebrew demo",
-      "authorHash": "a5b3f7fa2b8041f0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ya9f1r/i_ported_my_own_indie_game_to_nintendo_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-01T17:29:19Z",
-      "score": 25,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
