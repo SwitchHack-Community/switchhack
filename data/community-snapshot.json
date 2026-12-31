@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T09:05:04Z",
-  "collectedAt": "2026-12-31T09:05:04Z",
+  "updatedAt": "2026-12-31T09:35:00Z",
+  "collectedAt": "2026-12-31T09:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2026-12-31T09:05:06.242Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-31T09:35:03.306Z",
       "newPosts": 1,
       "lastRecentAt": "2026-12-31T09:05:06.242Z",
       "lastOlderAt": "2026-12-31T07:05:04.326Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T09:05:13.520Z",
+      "checkedAt": "2026-12-31T09:35:03.904Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:11.499Z",
       "lastOlderAt": "2026-12-31T07:06:11.499Z",
       "lastReconciledAt": "2026-12-31T07:06:11.499Z",
-      "posts": 371
+      "posts": 370
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T09:05:14.365Z",
+      "checkedAt": "2026-12-31T09:35:04.777Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:42.319Z",
       "lastOlderAt": "2026-12-31T07:06:42.319Z",
@@ -50,18 +50,45 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-01T09:24:08Z",
-    "to": "2026-12-31T08:36:14Z",
-    "posts": 1291
+    "from": "2026-12-01T11:21:20Z",
+    "to": "2026-12-31T09:06:46Z",
+    "posts": 1290
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1291,
-    "gamesTracked": 42,
-    "gamingWorks": 24,
+    "posts": 1290,
+    "gamesTracked": 41,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxzp2k",
+      "title": "Can I hack my switch 2?",
+      "authorHash": "87de5e8eca50af1f",
+      "externalUrl": null,
+      "body": "Hi everyone, I'm pretty much new to the scene and I wanna know if I can hack my switch 2 with what I have: - 23.0.1 switch 2 - smilebasic 4.4.9 - normal microSD (but i dont have the drivers on my switch) I dont need a guide i just wanna know if it's doable or not please! Mainly because i'm seeing lots of fuzz about civilization 7, so idk if smilebasic still works. Thanks in advance!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxzp2k/can_i_hack_my_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T09:06:46Z",
+      "score": 0,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Yes"
+        },
+        {
+          "score": 1,
+          "body": "Yes BUT : You'll have to go through long tutorials where you'll get stuck every few minutes Your heart will skip a beat several times because it'll seem like you're about to brick your Switch 2"
+        },
+        {
+          "score": 1,
+          "body": "Yeah, 23.0.1 works, just don't accidentally update—newer firmwares will kill your setup until devs find a new way"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yxz8i0",
       "title": "What about new titles?",
@@ -72,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T08:36:14Z",
       "score": 0,
-      "comments": 3,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,7 +113,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:48:34Z",
       "score": 0,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -355,7 +382,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -880,7 +907,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -1493,7 +1520,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -22053,51 +22080,10 @@
       "comments": 0,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1y9yyps",
-      "title": "Frame Generation Longshot",
-      "authorHash": "4a81b79d24ddd670",
-      "externalUrl": null,
-      "body": "Using latest version, and I get about 20 fps in critical scenes. 3080, neural rendering on. With activated frame gen of course factor 2 or 3. But why doesn't it smooth the fps? The overlay says base fps 20, actually 60 with x3 for example. But it clearly are 20 stuttering fps displayed on screen. So the frame gen seems to not add anything for real. Settings error, or something else?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9yyps/frame_generation_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T09:27:37Z",
-      "score": 0,
-      "comments": 27,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9ywr6",
-      "title": "Any news on jailbreak through SmileBASIC 4? Or only Civ7 only ATM",
-      "authorHash": "5e59bcf8de0e3c8d",
-      "externalUrl": null,
-      "body": "Hi, I bought SmileBASIC 4 during the initial hacking hype. It seems all the homebrew and jailbreak right now is using the exploit found in Civ7. Is there any news on jailbreak through SmileBASIC 4 I missed?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9ywr6/any_news_on_jailbreak_through_smilebasic_4_or/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T09:24:08Z",
-      "score": 9,
-      "comments": 21,
-      "topReplies": [
-        {
-          "score": 12,
-          "body": "I mean right now the focus is running homebrew via KaiHEN, which you are able to load up with SmileBASIC (correct me if I'm wrong everyone). After that, the entrypoint doesn't really matter anymore "
-        },
-        {
-          "score": 4,
-          "body": "There is a serious potential for bricking the console with the current fs exploit used to make kaihen possible. Where people might advise you to make a local network and bypass any supernag, I and developers advise to not use the current exploit at all."
-        },
-        {
-          "score": 4,
-          "body": "Civ7 is the one that is currently available physically so that’s the one people are most interested in. However, the endpoint is KaiHEN for homebrew loading which SmileBasic still works."
-        }
-      ],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-31T09:05:24Z",
+    "at": "2026-12-31T09:35:07Z",
     "threads": 30,
     "observations": []
   }
