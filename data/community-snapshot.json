@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:13:25Z",
-  "collectedAt": "2026-12-31T20:13:03Z",
+  "updatedAt": "2026-12-31T20:45:44Z",
+  "collectedAt": "2026-12-31T20:45:31Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 792
+      "posts": 789
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 347
+      "posts": 345
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,32 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T20:18:35Z",
-    "to": "2026-12-31T19:42:12Z",
-    "posts": 1258
+    "from": "2026-12-01T21:10:59Z",
+    "to": "2026-12-31T20:45:24Z",
+    "posts": 1253
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1258,
+    "posts": 1253,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yydorq",
+      "title": "Am i doing this right",
+      "authorHash": "22eb8fb66e7a7e36",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yydorq/am_i_doing_this_right/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T20:45:24Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yycctu",
       "title": "my switch 2 is still sealed, i will open this weekend. i want to play pokopia (phyisical with game card) and mario kart world online, is it possible to do to both without updating the firmware?",
@@ -77,8 +91,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyb894/oqb_updater_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
-      "score": 10,
-      "comments": 5,
+      "score": 11,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -21516,90 +21530,6 @@
       "createdAt": "2026-12-01T21:10:59Z",
       "score": 0,
       "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yaeko3",
-      "title": "KaiHEN lower firmware Help",
-      "authorHash": "06a79f0f75fcbf30",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yaeko3/kaihen_lower_firmware_help/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T20:43:13Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yaekao",
-      "title": "Are gamekey-only games dumpable?",
-      "authorHash": "8ae32b82fffe0409",
-      "externalUrl": null,
-      "body": "You need to download them first from the eShop, which means connecting to Nintendo servers... Is it possible right now or is there a chance it will be possible eventually (assuming we eventually find further exploits past 23.0.1)?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yaekao/are_gamekeyonly_games_dumpable/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T20:42:46Z",
-      "score": 4,
-      "comments": 33,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yaegks",
-      "title": "Question :'(",
-      "authorHash": "926dbfe1f0e70a92",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yaegks/question/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T20:38:32Z",
-      "score": 0,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yae44g",
-      "title": "Any possible solution for dkb native banana .Nup",
-      "authorHash": "7a91bcbd42bf4c9f",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yae44g/any_possible_solution_for_dkb_native_banana_nup/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T20:25:00Z",
-      "score": 1,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yae3gf",
-      "title": "Pikmin 4 update 2.0.0",
-      "authorHash": "bc67e0dc0cc15126",
-      "externalUrl": null,
-      "body": "Does anyone know where I can get the 2.0.0 update for Pikmin 4? I was looking for it for the Pikmin 4 port.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yae3gf/pikmin_4_update_200/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T20:24:13Z",
-      "score": 2,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yady4j",
-      "title": "Xenoblade Chronicles 3 NS2 Dump",
-      "authorHash": "b844fc71923b013e",
-      "externalUrl": null,
-      "body": "Anyone knows if XC3 NS2 version can be possible to dump?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yady4j/xenoblade_chronicles_3_ns2_dump/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T20:18:35Z",
-      "score": 4,
-      "comments": 8,
       "topReplies": [],
       "depth": "full"
     }
