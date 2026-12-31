@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T09:13:19Z",
-  "collectedAt": "2026-12-31T09:05:04Z",
+  "updatedAt": "2026-12-31T09:43:21Z",
+  "collectedAt": "2026-12-31T09:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 371
+      "posts": 370
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,45 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T09:24:08Z",
-    "to": "2026-12-31T08:36:14Z",
-    "posts": 1291
+    "from": "2026-12-01T11:21:20Z",
+    "to": "2026-12-31T09:06:46Z",
+    "posts": 1290
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1291,
+    "posts": 1290,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxzp2k",
+      "title": "Can I hack my switch 2?",
+      "authorHash": "87de5e8eca50af1f",
+      "externalUrl": null,
+      "body": "Hi everyone, I'm pretty much new to the scene and I wanna know if I can hack my switch 2 with what I have: - 23.0.1 switch 2 - smilebasic 4.4.9 - normal microSD (but i dont have the drivers on my switch) I dont need a guide i just wanna know if it's doable or not please! Mainly because i'm seeing lots of fuzz about civilization 7, so idk if smilebasic still works. Thanks in advance!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxzp2k/can_i_hack_my_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T09:06:46Z",
+      "score": 0,
+      "comments": 3,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Yes"
+        },
+        {
+          "score": 1,
+          "body": "Yes BUT : You'll have to go through long tutorials where you'll get stuck every few minutes Your heart will skip a beat several times because it'll seem like you're about to brick your Switch 2"
+        },
+        {
+          "score": 1,
+          "body": "Yeah, 23.0.1 works, just don't accidentally update—newer firmwares will kill your setup until devs find a new way"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yxz8i0",
       "title": "What about new titles?",
@@ -51,7 +78,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T08:36:14Z",
       "score": 0,
-      "comments": 3,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,7 +92,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:48:34Z",
       "score": 0,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -22032,47 +22059,6 @@
       "comments": 0,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1y9yyps",
-      "title": "Frame Generation Longshot",
-      "authorHash": "4a81b79d24ddd670",
-      "externalUrl": null,
-      "body": "Using latest version, and I get about 20 fps in critical scenes. 3080, neural rendering on. With activated frame gen of course factor 2 or 3. But why doesn't it smooth the fps? The overlay says base fps 20, actually 60 with x3 for example. But it clearly are 20 stuttering fps displayed on screen. So the frame gen seems to not add anything for real. Settings error, or something else?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9yyps/frame_generation_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T09:27:37Z",
-      "score": 0,
-      "comments": 27,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9ywr6",
-      "title": "Any news on jailbreak through SmileBASIC 4? Or only Civ7 only ATM",
-      "authorHash": "5e59bcf8de0e3c8d",
-      "externalUrl": null,
-      "body": "Hi, I bought SmileBASIC 4 during the initial hacking hype. It seems all the homebrew and jailbreak right now is using the exploit found in Civ7. Is there any news on jailbreak through SmileBASIC 4 I missed?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9ywr6/any_news_on_jailbreak_through_smilebasic_4_or/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T09:24:08Z",
-      "score": 9,
-      "comments": 21,
-      "topReplies": [
-        {
-          "score": 12,
-          "body": "I mean right now the focus is running homebrew via KaiHEN, which you are able to load up with SmileBASIC (correct me if I'm wrong everyone). After that, the entrypoint doesn't really matter anymore "
-        },
-        {
-          "score": 4,
-          "body": "There is a serious potential for bricking the console with the current fs exploit used to make kaihen possible. Where people might advise you to make a local network and bypass any supernag, I and developers advise to not use the current exploit at all."
-        },
-        {
-          "score": 4,
-          "body": "Civ7 is the one that is currently available physically so that’s the one people are most interested in. However, the endpoint is KaiHEN for homebrew loading which SmileBasic still works."
-        }
-      ],
-      "depth": "full"
     }
   ]
 }
