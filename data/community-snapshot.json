@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T15:13:42Z",
-  "collectedAt": "2026-12-31T15:05:06Z",
+  "updatedAt": "2026-12-31T15:43:19Z",
+  "collectedAt": "2026-12-31T15:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 797
+      "posts": 796
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 363
+      "posts": 361
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,37 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 121
+      "posts": 120
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T15:15:00Z",
-    "to": "2026-12-31T13:29:31Z",
-    "posts": 1281
+    "from": "2026-12-01T15:46:13Z",
+    "to": "2026-12-31T15:29:53Z",
+    "posts": 1277
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1281,
+    "posts": 1277,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yy6n6g",
+      "title": "I have a switch 2 on 23.00 so what should I do now? Wait or jailbreak It?",
+      "authorHash": "b7cab35ddecd1aff",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yy6n6g/i_have_a_switch_2_on_2300_so_what_should_i_do_now/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T15:29:53Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yy42br",
       "title": "Should I get a Switch 2 and mod it?",
@@ -51,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T13:29:31Z",
       "score": 0,
-      "comments": 8,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -21866,76 +21880,6 @@
       "comments": 12,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ya6dlr",
-      "title": "Chat buttom remap is possible?",
-      "authorHash": "31b395c1f2f06c10",
-      "externalUrl": null,
-      "body": "So with fs access remapping the damn useless chat button is totally doable. Is there any active project?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ya6dlr/chat_buttom_remap_is_possible/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T15:34:52Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya6b6n",
-      "title": "please help me",
-      "authorHash": "26b5608ed05af005",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ya6b6n/please_help_me/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T15:32:16Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya6axn",
-      "title": "please help me",
-      "authorHash": "26b5608ed05af005",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ya6axn/please_help_me/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T15:31:58Z",
-      "score": 0,
-      "comments": 31,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya5yts",
-      "title": "A alguien mas le pasa esto?? Longshot",
-      "authorHash": "1ade5f1016dc0d72",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ya5yts/a_alguien_mas_le_pasa_esto_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T15:18:54Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya5v43",
-      "title": "JoyLauncher, a Simple Frontend for Modded Switch!",
-      "authorHash": "3296c9f2bf7e21b9",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ya5v43/joylauncher_a_simple_frontend_for_modded_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-01T15:15:00Z",
-      "score": 5,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
