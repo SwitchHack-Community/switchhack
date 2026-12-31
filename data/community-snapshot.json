@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-31T00:05:01Z",
-  "collectedAt": "2026-12-31T00:05:01Z",
+  "updatedAt": "2026-12-31T00:35:03Z",
+  "collectedAt": "2026-12-31T00:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2026-12-31T00:05:03.446Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-31T00:35:05.896Z",
+      "newPosts": 0,
       "lastRecentAt": "2026-12-31T00:05:03.446Z",
       "lastOlderAt": "2026-12-30T19:35:05.644Z",
       "lastReconciledAt": "2026-12-30T07:05:04.912Z",
-      "posts": 797
+      "posts": 796
     },
     {
       "name": "SwitchPirates2",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T00:05:10.856Z",
+      "checkedAt": "2026-12-31T00:35:06.488Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-30T07:06:10.840Z",
       "lastOlderAt": "2026-12-30T07:06:10.840Z",
       "lastReconciledAt": "2026-12-30T07:06:10.840Z",
-      "posts": 387
+      "posts": 386
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2026-12-31T00:05:11.726Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2026-12-31T00:35:07.436Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T00:05:11.726Z",
       "lastOlderAt": "2026-12-30T19:35:24.351Z",
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-01T00:11:36Z",
+    "from": "2026-12-01T00:38:38Z",
     "to": "2026-12-30T23:19:24Z",
-    "posts": 1306
+    "posts": 1304
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1306,
-    "gamesTracked": 42,
-    "gamingWorks": 24,
+    "posts": 1304,
+    "gamesTracked": 41,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 51,
-      "comments": 10,
+      "score": 65,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxo6la/wip_infam2ounce_infamous_2_ps3_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:07:19Z",
-      "score": 7,
-      "comments": 9,
+      "score": 8,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -174,7 +174,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -695,7 +695,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -1304,7 +1304,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -22201,38 +22201,10 @@
       "comments": 5,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y9oiw8",
-      "title": "Is it possible to downgrade to 1.0, or is it even possible to dump a 1.0",
-      "authorHash": "85d79e6cf2d59c38",
-      "externalUrl": null,
-      "body": "Or is there a 1.0 ootr out there? Im at my wits end, i wanna speedrun but my version is eshop so its 1.1. Recomps and emu are my only hope but i cant dump or find a true 1.0 nup file. I dont think theres one out there. A tool to downgrade would be insane for this, i cant be the only one",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9oiw8/is_it_possible_to_downgrade_to_10_or_is_it_even/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T00:17:09Z",
-      "score": 2,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9oeaf",
-      "title": "Setting Offline Router for Switch2",
-      "authorHash": "e97239029a24e047",
-      "externalUrl": null,
-      "body": "Morning Guys, im trying to setup a offline router to connect my switch2 and pc. I did finish setup the router but switch unable to connect due to no internet on the router, any method to make the switch join the router with no internet access? I aware i can use the pico/ esp32 for switchbridge but the data transfer is very slow. So im planing to use the tplink wifi6 router. Thanks",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9oeaf/setting_offline_router_for_switch2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T00:11:36Z",
-      "score": 11,
-      "comments": 22,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-31T00:05:22Z",
+    "at": "2026-12-31T00:35:07Z",
     "threads": 30,
     "observations": []
   }
