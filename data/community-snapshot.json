@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T23:20:47Z",
-  "collectedAt": "2026-12-31T23:10:03Z",
+  "updatedAt": "2026-12-31T23:43:22Z",
+  "collectedAt": "2026-12-31T23:42:28Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 788
+      "posts": 787
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 339
+      "posts": 338
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T23:35:55Z",
+    "from": "2026-12-01T23:44:33Z",
     "to": "2026-12-31T23:07:15Z",
-    "posts": 1245
+    "posts": 1243
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1245,
+    "posts": 1243,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -50,9 +50,22 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyggm1/switch_2_on_firmware_2301_civ_vii_asks_for_a/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:07:15Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "score": 0,
+      "comments": 31,
+      "topReplies": [
+        {
+          "score": 11,
+          "body": "Wait for other exploits, what can I say"
+        },
+        {
+          "score": 4,
+          "body": "It’s called a blacklist/supernag, Nintendo pushed this \"block\" so that Civ7 and SmileBasic 4 cannot be opened without an update, even if you have the correct firmware, you still can't use them. Any sw2 that connected to the internet after November 10th has this block. I see that you have accounts added, if you have at least one friend on your list, you can use the bedrop (Minecraft) method to perform a jailbreak. If you don’t have any friends added, you’ll have to wait for a different entry poin"
+        },
+        {
+          "score": 3,
+          "body": "Your system is nagged. Use a different entry point to load kaihen, and modify your blacklist."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -64,9 +77,18 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyggaj/question_regarding_save_files_in_kaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:06:46Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "score": 2,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "If your ‘native’ save doesn’t autoload you should be able to back it up with one of the apps (checkpoint etc) and move it to the appropriate folder. That being said, I’ve actually only just gotten around to setting up KaiHEN now after having seedsow sitting there since artemis first came out so I’m happy to be corrected!"
+        },
+        {
+          "score": 1,
+          "body": "Thanks; I don’t feel comfortable using KaiHEN just yet, but I do have the entry point. The reason I’m looking into this is that the expansion pass isn’t included on the game cartridge, but there is already an NUP version that contains it."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -79,7 +101,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T22:28:19Z",
       "score": 3,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -134,7 +156,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
       "score": 14,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -165,8 +187,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyae56/huge_thanks_to_the_community/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:13:07Z",
-      "score": 7,
-      "comments": 3,
+      "score": 9,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -179,8 +201,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 29,
-      "comments": 29,
+      "score": 38,
+      "comments": 32,
       "topReplies": [],
       "depth": "full"
     },
@@ -279,7 +301,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy2zbl/has_someone_tested_the_new_civautoloader_v178_beta/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:31:05Z",
-      "score": 5,
+      "score": 6,
       "comments": 32,
       "topReplies": [],
       "depth": "full"
@@ -348,7 +370,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 83,
+      "score": 86,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -493,8 +515,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 337,
-      "comments": 88,
+      "score": 342,
+      "comments": 89,
       "topReplies": [],
       "depth": "full"
     },
@@ -507,8 +529,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxo6la/wip_infam2ounce_infamous_2_ps3_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:07:19Z",
-      "score": 32,
-      "comments": 11,
+      "score": 33,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -773,7 +795,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:01:03Z",
       "score": 7,
-      "comments": 8,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -786,7 +808,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxd28b/n_launcher_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:32:30Z",
-      "score": 9,
+      "score": 8,
       "comments": 7,
       "topReplies": [
         {
@@ -813,7 +835,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 100,
+      "score": 102,
       "comments": 16,
       "topReplies": [],
       "depth": "full"
@@ -1237,7 +1259,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T02:38:16Z",
       "score": 7,
-      "comments": 4,
+      "comments": 6,
       "topReplies": [
         {
           "score": 3,
@@ -1248,8 +1270,8 @@
           "body": "OMG thank you for this, I have been so annoyed on EA’s laziness on these ports to cap them at 30fps on switch 2 especially compared to the last gen versions being at 60"
         },
         {
-          "score": 1,
-          "body": "Is there any improvement on graphic or only fps ?"
+          "score": 2,
+          "body": "Yes, you can change the TV output resolution and the internal resolution, VRR, 120 hz etc"
         }
       ],
       "depth": "full"
@@ -21366,34 +21388,6 @@
       "createdAt": "2026-12-01T23:44:33Z",
       "score": 36,
       "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yaiwpi",
-      "title": "Update to 23.0.1 successful! No Switch 1 Needed - Only Linux",
-      "authorHash": "611e7c4695185cce",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yaiwpi/update_to_2301_successful_no_switch_1_needed_only/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T23:40:28Z",
-      "score": 171,
-      "comments": 43,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yait0k",
-      "title": "Can someone help with this?",
-      "authorHash": "c21ab53af685f4ce",
-      "externalUrl": null,
-      "body": "Can someone help me figure this out, I’ve been wanting to play some mods and don’t know what I’m missing or what this means, I’d really appreciate if you can send a video, or link to a site",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yait0k/can_someone_help_with_this/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T23:35:55Z",
-      "score": 1,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
