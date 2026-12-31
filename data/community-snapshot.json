@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T07:13:19Z",
-  "collectedAt": "2026-12-31T07:05:02Z",
+  "updatedAt": "2026-12-31T07:43:17Z",
+  "collectedAt": "2026-12-31T07:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 795
+      "posts": 794
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 373
+      "posts": 372
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T07:15:52Z",
+    "from": "2026-12-01T08:50:37Z",
     "to": "2026-12-31T06:08:21Z",
-    "posts": 1290
+    "posts": 1288
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1290,
+    "posts": 1288,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -51,11 +51,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T06:08:21Z",
       "score": 3,
-      "comments": 1,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
           "body": "https://gbatemp.net/threads/90dns-dns-server-for-blocking-all-nintendo-servers.516234/ make sure to check your isp does not hijack dns requests multiple ways to test are available here including info you really really should read if you use it: https://gitlab.com/a/90dns/ if they do or you dont trust 90dns you can setup something like switchnest https://www.reddit.com/r/switch2hacks/comments/1y40nvy/betawindowsswitchnest_aio_portable_v100/ or other similar tools for keeping it offline"
+        },
+        {
+          "score": 1,
+          "body": "Stay offline! Dont use 90dns dont work for everyone. Use MTP to Transfer files 👍"
+        },
+        {
+          "score": 1,
+          "body": "But I need an internet connection to do the jailbreak in the first place, apparently?"
         }
       ],
       "depth": "full"
@@ -11644,7 +11652,7 @@
       "comments": 60,
       "topReplies": [
         {
-          "score": 59,
+          "score": 60,
           "body": "What about Savage Winds ?"
         },
         {
@@ -21965,34 +21973,6 @@
       "createdAt": "2026-12-01T08:50:37Z",
       "score": 33,
       "comments": 25,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9x9dq",
-      "title": "best fork or recomp to play orbitals ?",
-      "authorHash": "d250cfbcc59fef8c",
-      "externalUrl": null,
-      "body": "tried lift off but meh",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9x9dq/best_fork_or_recomp_to_play_orbitals/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T07:40:11Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1y9wv57",
-      "title": "Report: I bricked my switch",
-      "authorHash": "b8a5d0494aa0f803",
-      "externalUrl": null,
-      "body": "[UPDATE]I got the switch 2 back from warranty, they put a new board in it and updated to 23.5.0. At least it was a free repair 🙂 Might as well go buy some games now. [ORIGINAL]Big warning: HIGH BRICK RISK WITH OLD NON-EXPRESS SD CARDS. Use at your own risk. Before anything else, I knew the risks, so I’m not mad, still went for it. Console bought at launch, played Bananza then put it back in the box. Yesterday took it out, set up 90dns, updated to 23.0.1 via local match, put Civ7, ran the exploit with Pico2, all good. Took the card out of my modded switch 1, formatted it exfat then copied the files from CivSwitchFS-kaiHen repo on it, plugged it in and ran the persistent chain from my pc. Took about 20 game restarts until I managed to get kaiHEN to load, but it crash because I didn’t realise I don’t have exfat activated. Formatted to fat32, tried again about 30 more times. Everytime it said state is safe, restart game. At one point I restarted the console normally and it went into the infinite switch 2 loading logo. Tried reset to factory settings and ultimately update firmware from recovery, still doesn’t start anymore. I’m going to sent it to warranty since besides the Civ7 save t",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1y9wv57/report_i_bricked_my_switch/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T07:15:52Z",
-      "score": 169,
-      "comments": 82,
       "topReplies": [],
       "depth": "full"
     }
