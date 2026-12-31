@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T18:05:01Z",
-  "collectedAt": "2026-12-31T18:05:01Z",
+  "updatedAt": "2026-12-31T18:35:06Z",
+  "collectedAt": "2026-12-31T18:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T18:05:04.381Z",
-      "newPosts": 0,
+      "checkedAt": "2026-12-31T18:35:11.042Z",
+      "newPosts": 2,
       "lastRecentAt": "2026-12-31T17:35:09.798Z",
       "lastOlderAt": "2026-12-31T13:05:07.829Z",
       "lastReconciledAt": "2026-12-31T07:05:04.326Z",
-      "posts": 792
+      "posts": 793
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T18:05:05.038Z",
+      "checkedAt": "2026-12-31T18:35:11.784Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:11.499Z",
       "lastOlderAt": "2026-12-31T07:06:11.499Z",
       "lastReconciledAt": "2026-12-31T07:06:11.499Z",
-      "posts": 357
+      "posts": 355
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T18:05:05.890Z",
+      "checkedAt": "2026-12-31T18:35:13.167Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:42.319Z",
       "lastOlderAt": "2026-12-31T07:06:42.319Z",
@@ -50,18 +50,50 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-01T18:08:58Z",
-    "to": "2026-12-31T17:28:29Z",
-    "posts": 1268
+    "from": "2026-12-01T18:37:37Z",
+    "to": "2026-12-31T18:24:29Z",
+    "posts": 1267
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1268,
+    "posts": 1267,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yyan5j",
+      "title": "Gravity Rush Remastered Switch 2 Port",
+      "authorHash": "5c26f5b496e38f22",
+      "sourceLinks": [
+        "https://github.com/BlackDes1/GRRport-NX2",
+        "https://github.com/junminlee2004/GRRport"
+      ],
+      "externalUrl": null,
+      "body": "I ported **Gravity Rush Remastered** to the Nintendo Switch 2 as homebrew. It is not an emulator: the game's PS4 code is translated and compiled for the console ahead of time, and the graphics run on a native Vulkan renderer. **What works** * 60 FPS in handheld mode, with dynamic resolution between 648p and 1080p * Motion aiming, touch and rumble * Switch button symbols, also with A and B swapped * In-game settings and a performance overlay * Saves on the SD card **What you need** * A Switch 2 that runs homebrew * Your own copy of the game (CUSA01113, version 01.00), as a decrypted folder or a homebrew .pkg made from it * About 10 GB on the SD card **How it works** There are no game files in the download. You start the builder on your PC, choose your copy, and it makes the port for you in about 15 to 60 minutes. Nothing has to be installed. Then you copy one folder to the SD card. Please don't share the finished build, because it contains parts of the game. **Testers wanted** * I've tested the game up to Episode 3 so far, so reports from later missions help a lot. * The Windows and Linux builders are tested. The macOS builder has never run on a real Mac. * I haven't tested docked m",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyan5j/gravity_rush_remastered_switch_2_port/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T18:24:29Z",
+      "score": 1,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yyae56",
+      "title": "Huge thanks to the community",
+      "authorHash": "f3800e74593650b3",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyae56/huge_thanks_to_the_community/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T18:13:07Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yy9e2k",
       "title": "Update 2: I finally managed to jailbreak my Switch 2!",
@@ -71,8 +103,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 8,
-      "comments": 14,
+      "score": 12,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -21726,65 +21758,10 @@
       "comments": 66,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yab6m2",
-      "title": "Idea for removing Civ 7 from the blacklist",
-      "authorHash": "17b23b62f5108fde",
-      "externalUrl": null,
-      "body": "It is possible to modify the firmware sent from SW1 to SW2 to create a version of the FunctionBlackList (blacklist.json) for removes the CIV7 ID. Alternatively, could use an ESP32-S3 to send a new BCAT blacklist.json file (040000000000102E). Do you think this is posible?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yab6m2/idea_for_removing_civ_7_from_the_blacklist/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T18:34:37Z",
-      "score": 15,
-      "comments": 15,
-      "topReplies": [
-        {
-          "score": 12,
-          "body": "No. Switch 2 will check the digital signature of any firmware before installing. If it has been modified, the signature check will fail, and it will not install it. If it were that easy to make changes to the firmware, hackers would be having a field day."
-        },
-        {
-          "score": 6,
-          "body": "Dijeron que habian mas juegos de entrada. Sigo en la 23.0.1 con supernag ya va siendo hora de que ayuden a la gente con supernag smilebasic y civ7 son inutiles para mi fuck nintendo"
-        },
-        {
-          "score": 1,
-          "body": "No. The entire system firmware package is signed by a private key that only Nintendo has, and the way the math works is that if you change anything inside that package, the signature is invalid and the Switch will refuse to install it. If you could find a way around this, you wouldn't have to worry about modifying the blacklist - you could just directly install a custom operating system."
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1yaajas",
-      "title": "Whenever I try to open the homebrew menu it crashes",
-      "authorHash": "c105f8b367f40860",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yaajas/whenever_i_try_to_open_the_homebrew_menu_it/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T18:10:45Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yaahlj",
-      "title": "9070 XT Longshot Frametimes",
-      "authorHash": "d9c5effec0567524",
-      "externalUrl": null,
-      "body": "Hi all, Just wanted to ask about my frametimes on the latest nightly build of Longshot (or any Longshot build, really) to see if what I'm getting is normal. I can set my frame rate limit to 120 and pretty much fully saturate that in the vast majority of the areas in the game, perhaps with some fluctuations down to 110, but the performance from purely a frame rate perspective is really good with my 9070 XT; that part's not the issue. I've noticed that, while my frametimes average at about 8.3ms, I keep getting spikes of up to 16ms every 20 seconds or so, which is very noticeable in-game, while with 60FPS native + frame gen at 2X I get a consistent 16.6ms, with very few spikes, if any. This is promising, but the visual quality and latency are obviously impacted slightly. Is this something to be concerned about, or are the Longshot team still working on optimisations for more than 60 native FPS on AMD hardware? I'm using Bazzite 45 and the latest amdgpu Mesa driver. Thanks! Edit: SOLVED - It was my monitor, not Longshot 🤦... I had adaptive sync enabled and Vsync disabled, meaning that my refresh rate was rapidly fluctuating by about 1-4Hz, causing my frame rates to stutter. I disable",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yaahlj/9070_xt_longshot_frametimes/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T18:08:58Z",
-      "score": 1,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-31T18:05:06Z",
+    "at": "2026-12-31T18:35:13Z",
     "threads": 30,
     "observations": []
   }
