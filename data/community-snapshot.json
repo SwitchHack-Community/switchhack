@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T17:43:21Z",
-  "collectedAt": "2026-12-31T17:35:05Z",
+  "updatedAt": "2026-12-31T18:13:23Z",
+  "collectedAt": "2026-12-31T18:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 794
+      "posts": 792
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 357
+      "posts": 355
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-01T17:45:04Z",
+    "from": "2026-12-01T18:34:37Z",
     "to": "2026-12-31T17:28:29Z",
-    "posts": 1270
+    "posts": 1266
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1270,
+    "posts": 1266,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -50,8 +50,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 1,
-      "comments": 2,
+      "score": 8,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy717i/switch_1_games_and_software_updates/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T15:47:07Z",
-      "score": 1,
+      "score": 0,
       "comments": 3,
       "topReplies": [
         {
@@ -21731,62 +21731,6 @@
           "body": "No. The entire system firmware package is signed by a private key that only Nintendo has, and the way the math works is that if you change anything inside that package, the signature is invalid and the Switch will refuse to install it. If you could find a way around this, you wouldn't have to worry about modifying the blacklist - you could just directly install a custom operating system."
         }
       ],
-      "depth": "full"
-    },
-    {
-      "id": "1yaajas",
-      "title": "Whenever I try to open the homebrew menu it crashes",
-      "authorHash": "c105f8b367f40860",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yaajas/whenever_i_try_to_open_the_homebrew_menu_it/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T18:10:45Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yaahlj",
-      "title": "9070 XT Longshot Frametimes",
-      "authorHash": "d9c5effec0567524",
-      "externalUrl": null,
-      "body": "Hi all, Just wanted to ask about my frametimes on the latest nightly build of Longshot (or any Longshot build, really) to see if what I'm getting is normal. I can set my frame rate limit to 120 and pretty much fully saturate that in the vast majority of the areas in the game, perhaps with some fluctuations down to 110, but the performance from purely a frame rate perspective is really good with my 9070 XT; that part's not the issue. I've noticed that, while my frametimes average at about 8.3ms, I keep getting spikes of up to 16ms every 20 seconds or so, which is very noticeable in-game, while with 60FPS native + frame gen at 2X I get a consistent 16.6ms, with very few spikes, if any. This is promising, but the visual quality and latency are obviously impacted slightly. Is this something to be concerned about, or are the Longshot team still working on optimisations for more than 60 native FPS on AMD hardware? I'm using Bazzite 45 and the latest amdgpu Mesa driver. Thanks! Edit: SOLVED - It was my monitor, not Longshot 🤦... I had adaptive sync enabled and Vsync disabled, meaning that my refresh rate was rapidly fluctuating by about 1-4Hz, causing my frame rates to stutter. I disable",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yaahlj/9070_xt_longshot_frametimes/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T18:08:58Z",
-      "score": 1,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yaa3cj",
-      "title": "Does the Switch 1 have the same firmware as the Switch 2?",
-      "authorHash": "d97c4b056c8a48ec",
-      "externalUrl": null,
-      "body": "Are the Switch 2 and Switch 1 are close enough in how they're designed that if one had a kernel exploit, could the other have the exact same one as well?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yaa3cj/does_the_switch_1_have_the_same_firmware_as_the/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T17:54:47Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ya9tys",
-      "title": "So guys what is the chance we can play the new kirby on 23.0.1?",
-      "authorHash": "41b3ce31131f70a4",
-      "externalUrl": null,
-      "body": "Won’t be a real homebrew unless we manage to do that",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ya9tys/so_guys_what_is_the_chance_we_can_play_the_new/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-01T17:45:04Z",
-      "score": 0,
-      "comments": 19,
-      "topReplies": [],
       "depth": "full"
     }
   ]
