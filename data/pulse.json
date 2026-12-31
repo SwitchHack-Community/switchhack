@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T08:14:23Z",
+  "updatedAt": "2026-12-31T08:43:54Z",
   "sourceTimes": {
-    "community": "2026-12-31T08:05:01Z",
+    "community": "2026-12-31T08:35:06Z",
     "gbatemp": "2026-12-31T08:13:44Z",
-    "discords": "2026-12-31T08:14:14Z"
+    "discords": "2026-12-31T08:43:47Z"
   },
   "window": {
     "days": 30,
@@ -15,8 +15,8 @@
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338148,
-    "online": 52832
+    "members": 338145,
+    "online": 50582
   },
   "lead": {
     "name": "Longshot",
@@ -1243,6 +1243,35 @@
       ]
     },
     {
+      "slug": "hyrule-warriors-age-of-imprisonment",
+      "name": "Hyrule Warriors: Age of Imprisonment",
+      "signal": "works",
+      "mentions": 2,
+      "works": 1,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1yat0w9",
+          "title": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builde",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat0w9/release_hyrule_warriors_age_of_imprisonment/",
+          "createdAt": "2026-12-02T08:10:00Z",
+          "score": 41,
+          "verdict": "works",
+          "quote": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builder AppImage)"
+        },
+        {
+          "id": "1yagnnc",
+          "title": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yagnnc/wip_hyrule_warriors_age_of_imprisonment_native/",
+          "createdAt": "2026-12-01T22:05:25Z",
+          "score": 14,
+          "verdict": "asked",
+          "quote": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)"
+        }
+      ]
+    },
+    {
       "slug": "star-fox",
       "name": "Star Fox",
       "signal": "works",
@@ -1448,35 +1477,6 @@
       ]
     },
     {
-      "slug": "hyrule-warriors-age-of-imprisonment",
-      "name": "Hyrule Warriors: Age of Imprisonment",
-      "signal": "asked",
-      "mentions": 2,
-      "works": 0,
-      "issues": 0,
-      "asks": 2,
-      "samples": [
-        {
-          "id": "1yat0w9",
-          "title": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builde",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat0w9/release_hyrule_warriors_age_of_imprisonment/",
-          "createdAt": "2026-12-02T08:10:00Z",
-          "score": 41,
-          "verdict": "asked",
-          "quote": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builder AppImage)"
-        },
-        {
-          "id": "1yagnnc",
-          "title": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yagnnc/wip_hyrule_warriors_age_of_imprisonment_native/",
-          "createdAt": "2026-12-01T22:05:25Z",
-          "score": 14,
-          "verdict": "asked",
-          "quote": "[WIP] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS)"
-        }
-      ]
-    },
-    {
       "slug": "cyberpunk-2077-ultimate",
       "name": "Cyberpunk 2077: Ultimate Edition",
       "signal": "asked",
@@ -1658,19 +1658,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-31T08:14:14Z",
+    "updatedAt": "2026-12-31T08:43:47Z",
     "servers": 6,
-    "members": 338148,
-    "online": 52832,
+    "members": 338145,
+    "online": 50582,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277682,
-        "online": 42287,
-        "change7d": 0.002567055756739875
+        "members": 277679,
+        "online": 40237,
+        "change7d": 0.0025562242978506775
       },
       {
         "name": "r/switch2hacks",
@@ -1678,7 +1678,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19586,
-        "online": 3738,
+        "online": 3680,
         "change7d": 0.006267981915330867
       },
       {
@@ -1687,7 +1687,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15802,
-        "online": 3469,
+        "online": 3444,
         "change7d": 0.00387523029032463
       },
       {
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13528,
-        "online": 1809,
+        "online": 1776,
         "change7d": 0.0046787968808020795
       },
       {
@@ -1705,7 +1705,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5928,
-        "online": 834,
+        "online": 785,
         "change7d": 0.0027063599458728013
       },
       {
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5622,
-        "online": 695,
+        "online": 660,
         "change7d": 0.014984654269723776
       }
     ],

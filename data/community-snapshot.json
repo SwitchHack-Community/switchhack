@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T08:13:44Z",
-  "collectedAt": "2026-12-31T08:05:01Z",
+  "updatedAt": "2026-12-31T08:43:20Z",
+  "collectedAt": "2026-12-31T08:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:48:34Z",
       "score": 0,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 7,
+      "score": 11,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -82,16 +82,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxyal4/news_it_seems_that_nora_princess_2_just_got_an/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:37:05Z",
-      "score": 5,
-      "comments": 2,
+      "score": 9,
+      "comments": 4,
       "topReplies": [
         {
-          "score": 1,
-          "body": "also when i said now i meant i found it now not that it released now i wish i could edit titles"
+          "score": 2,
+          "body": "Yes, I know the dev. I've been using it as my jb method for a few days already. I've also tested KaiHEN 1.0.0 today. It's my main method at the moment."
         },
         {
           "score": 1,
-          "body": "Yes, I know the dev. I've been using it as my jb method for a few days already. I've also tested KaiHEN 1.0.0 today. It's my main method at the moment."
+          "body": "cool, mine is seedsow but plan to also update my nora2 with this (i got basically all the demos when artemis was mentioned, including ones people rumored to being able to being used) i wonder if theyd support the full release as well in the future (even tho the game is now like $150+ as i see it)"
+        },
+        {
+          "score": 1,
+          "body": "also when i said now i meant i found it now not that it released now i wish i could edit titles"
         }
       ],
       "depth": "full"
@@ -20711,13 +20715,26 @@
       "title": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builder AppImage)",
       "authorHash": "5901c702614bf028",
       "externalUrl": null,
-      "body": "",
+      "body": "Legal Notice: This repository and its AppImage release contain ZERO copyrighted game files, Nintendo Switch 2 binaries, encryption keys (prod.keys), pre-built eboot.bin, or pre-translated shaders. You must supply your own legally dumped (decrypted) Update 196608 copy of the game. 15-Minute Real PS5 Hardware Gameplay (YouTube): https://www.youtube.com/watch?v=C5QcrYLld-0GitHub Repository: https://github.com/Cloudiny/hwai-ps5-recomp**First Release (**v0.2.0 — Linux Builder AppImage): https://github.com/Cloudiny/hwai-ps5-recomp/releases/tag/v0.2.0 Following up on my earlier WIP post — hwai-ps5-recomp is now open-source and publicly released! It is a native PlayStation 5 static recompilation port of Hyrule Warriors: Age of Imprisonment (built on top of Alano6678/hwaoi-recomp, GPL-3.0-or-later) running directly on PS5 Mesa RADV + VK_KHR_display (no Linux or emulator needed). What's Included in v0.2.0 Performance (Verified on Real PS5 Fat/Slim): Runs at 1080p @ 60 FPS across menus, 1080p VP9 cutscenes, and 3D gameplay (with zero-copy UMA and 16 KiB hardware write-watch). In heavy areas with large enemy hordes, framerate can dip to ~40 FPS and recovers cleanly back to 60 FPS. Native PlayS",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat0w9/release_hyrule_warriors_age_of_imprisonment/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-02T08:10:00Z",
       "score": 41,
       "comments": 23,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 5,
+          "body": "People should stop calling these things “Recomp”. They are basically fully emulated GPU side. They are not realy native by any means."
+        },
+        {
+          "score": 4,
+          "body": "If they convert the arm instructions into x86 instructions before run time that is a recomp."
+        },
+        {
+          "score": 2,
+          "body": "no. The gpu isnt emulated at all. its the same instructions. the gpu is nvidia. Same as a pc."
+        }
+      ],
       "depth": "full"
     },
     {
