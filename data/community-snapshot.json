@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-31T07:35:05Z",
-  "collectedAt": "2026-12-31T07:35:05Z",
+  "updatedAt": "2026-12-31T08:05:01Z",
+  "collectedAt": "2026-12-31T08:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
+      "fresh": 27,
       "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2026-12-31T07:35:07.334Z",
-      "newPosts": 0,
+      "pages": 2,
+      "checkedAt": "2026-12-31T08:05:03.906Z",
+      "newPosts": 3,
       "lastRecentAt": "2026-12-31T07:05:04.326Z",
       "lastOlderAt": "2026-12-31T07:05:04.326Z",
       "lastReconciledAt": "2026-12-31T07:05:04.326Z",
-      "posts": 794
+      "posts": 797
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T07:35:07.930Z",
+      "checkedAt": "2026-12-31T08:05:06.843Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:11.499Z",
       "lastOlderAt": "2026-12-31T07:06:11.499Z",
       "lastReconciledAt": "2026-12-31T07:06:11.499Z",
-      "posts": 373
+      "posts": 372
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2026-12-31T07:35:09.271Z",
+      "checkedAt": "2026-12-31T08:05:07.939Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:42.319Z",
       "lastOlderAt": "2026-12-31T07:06:42.319Z",
@@ -50,18 +50,73 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-01T07:40:11Z",
-    "to": "2026-12-31T06:08:21Z",
-    "posts": 1289
+    "from": "2026-12-01T08:50:37Z",
+    "to": "2026-12-31T07:48:34Z",
+    "posts": 1291
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1289,
+    "posts": 1291,
     "gamesTracked": 41,
-    "gamingWorks": 19,
+    "gamingWorks": 21,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yxyh4d",
+      "title": "Anything for Switch 1?",
+      "authorHash": "c1223b1c3e3bb529",
+      "externalUrl": null,
+      "body": "I know this is about switch 2 but is there anything for the switch 1? The modchip part is sooo insufferable. I have both switch 2 and 1 but i dont want to try to modchip on my own and letting others do the modding in germany is like around 100€ which is hella expensive and risky. I know about the old v1 switches, but by now with all the different ways to exploit the switch 2 there should be something new for the switch 1 aswell or not?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxyh4d/anything_for_switch_1/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T07:48:34Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yxycbx",
+      "title": "bg3-nx2 - Baldur's Gate 3 for Switch 2",
+      "authorHash": "d41fa27821bb20ea",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T07:40:02Z",
+      "score": 7,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yxyal4",
+      "title": "[news] it seems that nora princess 2 just got an untethered now",
+      "authorHash": "5dabb959299168c3",
+      "sourceLinks": [
+        "https://github.com/gqqcsu/nora2-semi-untethered",
+        "https://github.com/alula/switch-artemis-launcher"
+      ],
+      "externalUrl": null,
+      "body": "repo is available here: https://github.com/gqqcsu/nora2-semi-untethered course youll need alula's artemis launcher setup first: https://github.com/alula/switch-artemis-launcher if you already have an entrypoint you can just restore the save using your favorite save manager instead for those of you with nora princess 2 here you are (tho most people go with seedsow i think having more entrypoints is nice) it apparently came out a couple days ago",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yxyal4/news_it_seems_that_nora_princess_2_just_got_an/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2026-12-31T07:37:05Z",
+      "score": 5,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "also when i said now i meant i found it now not that it released now i wish i could edit titles"
+        },
+        {
+          "score": 1,
+          "body": "Yes, I know the dev. I've been using it as my jb method for a few days already. I've also tested KaiHEN 1.0.0 today. It's my main method at the moment."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yxws92",
       "title": "How to avoid supernag while jailbreaking?",
@@ -71,20 +126,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxws92/how_to_avoid_supernag_while_jailbreaking/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T06:08:21Z",
-      "score": 3,
-      "comments": 3,
+      "score": 2,
+      "comments": 5,
       "topReplies": [
         {
-          "score": 1,
-          "body": "https://gbatemp.net/threads/90dns-dns-server-for-blocking-all-nintendo-servers.516234/ make sure to check your isp does not hijack dns requests multiple ways to test are available here including info you really really should read if you use it: https://gitlab.com/a/90dns/ if they do or you dont trust 90dns you can setup something like switchnest https://www.reddit.com/r/switch2hacks/comments/1y40nvy/betawindowsswitchnest_aio_portable_v100/ or other similar tools for keeping it offline"
-        },
-        {
-          "score": 1,
+          "score": 3,
           "body": "Stay offline! Dont use 90dns dont work for everyone. Use MTP to Transfer files 👍"
         },
         {
           "score": 1,
-          "body": "But I need an internet connection to do the jailbreak in the first place, apparently?"
+          "body": "No, you need a local network, not internet access."
+        },
+        {
+          "score": 1,
+          "body": "https://gbatemp.net/threads/90dns-dns-server-for-blocking-all-nintendo-servers.516234/ make sure to check your isp does not hijack dns requests multiple ways to test are available here including info you really really should read if you use it: https://gitlab.com/a/90dns/ if they do or you dont trust 90dns you can setup something like switchnest https://www.reddit.com/r/switch2hacks/comments/1y40nvy/betawindowsswitchnest_aio_portable_v100/ or other similar tools for keeping it offline"
         }
       ],
       "depth": "full"
@@ -126,8 +181,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxswbm/trying_to_update_to_2301/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T02:45:55Z",
-      "score": 6,
-      "comments": 13,
+      "score": 7,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -140,8 +195,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxsfc0/currently_on_fw_2250_with_nag_wondering_if_i_can/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T02:22:19Z",
-      "score": 6,
-      "comments": 21,
+      "score": 4,
+      "comments": 22,
       "topReplies": [],
       "depth": "full"
     },
@@ -171,8 +226,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 202,
-      "comments": 41,
+      "score": 212,
+      "comments": 43,
       "topReplies": [],
       "depth": "full"
     },
@@ -282,7 +337,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -378,7 +433,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:55:14Z",
       "score": 2,
-      "comments": 14,
+      "comments": 15,
       "topReplies": [
         {
           "score": 2,
@@ -487,7 +542,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 89,
+      "score": 91,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -838,7 +893,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx0geb/showcase_mario_luigi_dream_team_3ds_running/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T04:06:31Z",
-      "score": 9,
+      "score": 10,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -13917,7 +13972,7 @@
       "title": "Mario Kart World PC Multiplayer FULL SETUP GUIDE | MKW Recomp Online | Windows or Linux",
       "authorHash": "883bf69a8354f179",
       "externalUrl": null,
-      "body": "Updated YouTube Link: https://www.youtube.com/shorts/lHSiou5txPA The guide covers: Downloading the recomp for your OS and a quick note on the link handling for the 1.9.0 game files Unzip plus the first install (yes, 15 to 30 minutes is normal, especially shaders.) Importing the MKWMP mod zip in the launcher and switching it on Quick tip: enabling the new interface is very worth it Infinity server setup: gamertag + PIN (write the PIN down) Nextendo Network setup: account + Discord verification. This is the one I recommend, since it usually has more players Switching between Infinity and Nextendo anytime in settings, plus the first-launch wait (also normal) It needs your own copy of Mario Kart World (the guide uses the 1.9.0 files). All the project links are in the video description. I am not affiliated with either GitHub project. I just love what they have built and want more people in the lobbies. Full disclosure: the narration and editing were AI-assisted, which my channel description also says. To everyone complaining about me using AI: I'm glad it bothered you enough to leave a reply and give this post more engagement, mission accomplished. I have no stake in the development of ",
+      "body": "Updated YouTube Link: https://www.youtube.com/shorts/lHSiou5txPA The guide covers: Downloading the recomp for your OS and a quick note on the link handling for the 1.9.0 game files Unzip plus the first install (yes, 15 to 30 minutes is normal, especially shaders.) Importing the MKWMP mod zip in the launcher and switching it on Quick tip: enabling the new interface is very worth it Infinity server setup: gamertag + PIN (write the PIN down) Nextendo Network setup: account + Discord verification. This is the one I recommend, since it usually has more players Switching between Infinity and Nextendo anytime in settings, plus the first-launch wait (also normal) It needs your own copy of Mario Kart World (the guide uses the 1.9.0 files). All the project links are in the video description. I am not affiliated with either GitHub project. I just love what they have built and want more people in the lobbies. Full disclosure: the narration and editing were AI-assisted, which my channel description also says. To everyone complaining about me using AI: I'm glad it bothered you enough to leave a reply and give this post more engagement, mission accomplished. I have no stake in the development of",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfh57d/mario_kart_world_pc_multiplayer_full_setup_guide/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T22:53:58Z",
@@ -17766,7 +17821,20 @@
       "createdAt": "2026-12-04T18:56:53Z",
       "score": 1,
       "comments": 10,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Its on the RT menu inside a bottle no"
+        },
+        {
+          "score": 1,
+          "body": "No I checked isn't there :/"
+        },
+        {
+          "score": 1,
+          "body": "im not sure but you can try taking an empty bottle w you and see"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -18139,13 +18207,26 @@
       "title": "Am I dumb? How do I install the dlc and update to dkb recomp?",
       "authorHash": "1de898b665295118",
       "externalUrl": null,
-      "body": "",
+      "body": "The latest changelog says that update and dlc can be installed via individual nups, but I'm not seeing that as an option. It looks like nothing has changed actually.",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ycppt7/am_i_dumb_how_do_i_install_the_dlc_and_update_to/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-04T14:37:04Z",
       "score": 2,
       "comments": 13,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 6,
+          "body": "My .nup had both the update and the DLC built-in and the recomp found it all"
+        },
+        {
+          "score": 2,
+          "body": "Yes it's automatic if the nup contains update and dlc it will build with them"
+        },
+        {
+          "score": 2,
+          "body": "I spent hours yesterday trying to do this, and did not help that the version of the game i had was extracted and not a .nup, i had to go get a tool that does it, and i had to use recomp launcher because it had an easy setup where you chose your base game or updated game and dlc .nup and it builds from it, so my advice is to use recomp launcher."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -19538,7 +19619,7 @@
       "comments": 40,
       "topReplies": [
         {
-          "score": 11,
+          "score": 10,
           "body": "here bro https://buzzheavier.com/fc5eba9vrlxm"
         },
         {
@@ -21996,24 +22077,10 @@
       "comments": 25,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1y9x9dq",
-      "title": "best fork or recomp to play orbitals ?",
-      "authorHash": "d250cfbcc59fef8c",
-      "externalUrl": null,
-      "body": "tried lift off but meh",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1y9x9dq/best_fork_or_recomp_to_play_orbitals/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-01T07:40:11Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2026-12-31T07:35:21Z",
+    "at": "2026-12-31T08:05:19Z",
     "threads": 30,
     "observations": []
   }
