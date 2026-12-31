@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-31T06:44:10Z",
+  "updatedAt": "2026-12-31T07:14:00Z",
   "sourceTimes": {
-    "community": "2026-12-31T06:35:02Z",
+    "community": "2026-12-31T07:05:02Z",
     "gbatemp": "2026-12-30T21:13:36Z",
-    "discords": "2026-12-31T06:44:01Z"
+    "discords": "2026-12-31T07:13:51Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-01T07:10:32Z",
+    "from": "2026-12-01T07:15:52Z",
     "to": "2026-12-31T06:08:21Z"
   },
   "stats": {
-    "posts": 1292,
+    "posts": 1290,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338142,
-    "online": 59750
+    "members": 338141,
+    "online": 56935
   },
   "lead": {
     "name": "Longshot",
@@ -27,8 +27,8 @@
       "href": "/projects/longshot/"
     },
     "mentions": 113,
-    "score": 10990,
-    "weightedScore": 5495,
+    "score": 11000,
+    "weightedScore": 5500,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -39,8 +39,8 @@
       "key": "longshot",
       "name": "Longshot",
       "mentions": 113,
-      "score": 10990,
-      "comments": 3229,
+      "score": 11000,
+      "comments": 3231,
       "firstSeen": "2026-12-01T08:50:37Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
@@ -49,7 +49,7 @@
         "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
         "where": "r/SwitchPirates2",
         "date": "2026-12-06",
-        "score": 2545,
+        "score": 2544,
         "comments": 472
       },
       "match": {
@@ -64,8 +64,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 74,
-      "score": 1825,
-      "comments": 1080,
+      "score": 1829,
+      "comments": 1081,
       "firstSeen": "2026-12-01T14:15:29Z",
       "lastSeen": "2026-12-31T03:57:41Z",
       "sample": {
@@ -88,10 +88,10 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 60,
-      "score": 1815,
-      "comments": 346,
-      "firstSeen": "2026-12-01T07:13:05Z",
+      "mentions": 59,
+      "score": 1749,
+      "comments": 322,
+      "firstSeen": "2026-12-01T15:10:55Z",
       "lastSeen": "2026-12-31T05:59:53Z",
       "sample": {
         "id": "1ykygt4",
@@ -108,10 +108,10 @@
     {
       "key": "fps",
       "name": "FPS",
-      "mentions": 50,
-      "score": 6237,
-      "comments": 1283,
-      "firstSeen": "2026-12-01T07:13:05Z",
+      "mentions": 49,
+      "score": 6165,
+      "comments": 1262,
+      "firstSeen": "2026-12-01T08:50:37Z",
       "lastSeen": "2026-12-31T02:17:58Z",
       "sample": {
         "id": "1ye3xic",
@@ -119,28 +119,8 @@
         "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
         "where": "r/SwitchPirates2",
         "date": "2026-12-06",
-        "score": 2545,
+        "score": 2544,
         "comments": 472
-      },
-      "match": null,
-      "theme": true
-    },
-    {
-      "key": "native",
-      "name": "native",
-      "mentions": 40,
-      "score": 1282,
-      "comments": 297,
-      "firstSeen": "2026-12-01T07:13:05Z",
-      "lastSeen": "2026-12-30T03:29:38Z",
-      "sample": {
-        "id": "1yhrbzv",
-        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
-        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
-        "where": "r/SwitchHacks",
-        "date": "2026-12-10",
-        "score": 218,
-        "comments": 14
       },
       "match": null,
       "theme": true
@@ -149,7 +129,7 @@
       "key": "oot",
       "name": "OOT",
       "mentions": 40,
-      "score": 1066,
+      "score": 1067,
       "comments": 869,
       "firstSeen": "2026-12-01T11:38:53Z",
       "lastSeen": "2026-12-24T04:37:41Z",
@@ -171,11 +151,31 @@
       "theme": false
     },
     {
+      "key": "native",
+      "name": "native",
+      "mentions": 39,
+      "score": 1197,
+      "comments": 273,
+      "firstSeen": "2026-12-01T19:48:18Z",
+      "lastSeen": "2026-12-30T03:29:38Z",
+      "sample": {
+        "id": "1yhrbzv",
+        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
+        "where": "r/SwitchHacks",
+        "date": "2026-12-10",
+        "score": 218,
+        "comments": 14
+      },
+      "match": null,
+      "theme": true
+    },
+    {
       "key": "exploit",
       "name": "exploit",
       "mentions": 37,
-      "score": 1929,
-      "comments": 1042,
+      "score": 1934,
+      "comments": 1043,
       "firstSeen": "2026-12-01T23:55:27Z",
       "lastSeen": "2026-12-30T19:03:58Z",
       "sample": {
@@ -184,7 +184,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
         "where": "r/switch2hacks",
         "date": "2026-12-25",
-        "score": 702,
+        "score": 703,
         "comments": 85
       },
       "match": null,
@@ -194,8 +194,8 @@
       "key": "recomp",
       "name": "Recomp",
       "mentions": 36,
-      "score": 2696,
-      "comments": 1008,
+      "score": 2701,
+      "comments": 1012,
       "firstSeen": "2026-12-01T07:40:11Z",
       "lastSeen": "2026-12-29T07:53:30Z",
       "sample": {
@@ -214,7 +214,7 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 33,
-      "score": 392,
+      "score": 391,
       "comments": 510,
       "firstSeen": "2026-12-01T18:34:37Z",
       "lastSeen": "2026-12-30T19:03:58Z",
@@ -284,8 +284,8 @@
       "key": "mario",
       "name": "Mario",
       "mentions": 25,
-      "score": 1250,
-      "comments": 382,
+      "score": 1253,
+      "comments": 385,
       "firstSeen": "2026-12-02T07:33:01Z",
       "lastSeen": "2026-12-30T04:06:31Z",
       "sample": {
@@ -294,7 +294,7 @@
         "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/sooo_apparently_the_mario_kart_190_version_has/",
         "where": "r/SwitchPirates2",
         "date": "2026-12-02",
-        "score": 655,
+        "score": 656,
         "comments": 160
       },
       "match": {
@@ -313,7 +313,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye3xic/longshot_v40_is_out_rebuilt_in_rust_35x_faster/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-06",
-      "score": 2545,
+      "score": 2544,
       "comments": 472,
       "topic": "Longshot",
       "theme": false,
@@ -330,7 +330,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "where": "r/switch2hacks",
       "date": "2026-12-21",
-      "score": 1625,
+      "score": 1627,
       "comments": 54,
       "topic": "Xbox",
       "theme": false,
@@ -359,7 +359,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfpbld/longshot_v41_is_out_over_100_fixes_and_changes_up/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-08",
-      "score": 1487,
+      "score": 1488,
       "comments": 270,
       "topic": "Longshot",
       "theme": false,
@@ -406,7 +406,7 @@
       "where": "r/switch2hacks",
       "date": "2026-12-17",
       "score": 744,
-      "comments": 85,
+      "comments": 86,
       "topic": "Wish",
       "theme": false,
       "match": null
@@ -417,7 +417,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "where": "r/switch2hacks",
       "date": "2026-12-25",
-      "score": 702,
+      "score": 703,
       "comments": 85,
       "topic": "exploit",
       "theme": true,
@@ -429,7 +429,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybcz1r/decisions_decisions/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-02",
-      "score": 662,
+      "score": 663,
       "comments": 123,
       "topic": "Decisions",
       "theme": false,
@@ -441,7 +441,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/sooo_apparently_the_mario_kart_190_version_has/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-02",
-      "score": 655,
+      "score": 656,
       "comments": 160,
       "topic": "Mario",
       "theme": false,
@@ -470,29 +470,12 @@
       }
     },
     {
-      "id": "1yk33q3",
-      "title": "Hey everyone, I’ve got SmileBASIC now—what’s next?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/hey_everyone_ive_got_smilebasic_nowwhats_next/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-13",
-      "score": 575,
-      "comments": 23,
-      "topic": "SmileBASIC",
-      "theme": false,
-      "match": {
-        "type": "game",
-        "slug": "smilebasic-4-4-9",
-        "name": "SmileBASIC 4.4.9",
-        "href": "/games/smilebasic-4-4-9/"
-      }
-    },
-    {
       "id": "1ygjj80",
       "title": "Thank you, Longshot Team",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygjj80/thank_you_longshot_team/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-09",
-      "score": 575,
+      "score": 583,
       "comments": 144,
       "topic": "Longshot",
       "theme": false,
@@ -501,6 +484,23 @@
         "slug": "longshot",
         "name": "Longshot",
         "href": "/projects/longshot/"
+      }
+    },
+    {
+      "id": "1yk33q3",
+      "title": "Hey everyone, I’ve got SmileBASIC now—what’s next?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yk33q3/hey_everyone_ive_got_smilebasic_nowwhats_next/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-13",
+      "score": 576,
+      "comments": 23,
+      "topic": "SmileBASIC",
+      "theme": false,
+      "match": {
+        "type": "game",
+        "slug": "smilebasic-4-4-9",
+        "name": "SmileBASIC 4.4.9",
+        "href": "/games/smilebasic-4-4-9/"
       }
     },
     {
@@ -538,7 +538,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
       "where": "r/switch2hacks",
       "date": "2026-12-10",
-      "score": 467,
+      "score": 470,
       "comments": 113,
       "topic": "exploit",
       "theme": true,
@@ -562,7 +562,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
       "where": "r/switch2hacks",
       "date": "2026-12-26",
-      "score": 451,
+      "score": 452,
       "comments": 168,
       "topic": "exploit",
       "theme": true,
@@ -591,8 +591,8 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg45bu/longshot_devs_are_absolutely_cracked/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-08",
-      "score": 427,
-      "comments": 124,
+      "score": 428,
+      "comments": 125,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -782,7 +782,7 @@
           "title": "Ultimate review of OOT recomp projects and recommendations",
           "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfba1v/ultimate_review_of_oot_recomp_projects_and/",
           "createdAt": "2026-12-07T18:53:05Z",
-          "score": 112,
+          "score": 113,
           "verdict": "mixed",
           "quote": "I tested a lot of different ways of playing Ocarina of Time Remake on PC, joined some project Discord servers, opened issues on Github repos, wandered through most areas, dungeons and quests in Hyrule, and now I finally have a bigger pictur"
         },
@@ -1033,44 +1033,6 @@
       ]
     },
     {
-      "slug": "donkey-kong-bananza",
-      "name": "Donkey Kong Bananza",
-      "signal": "works",
-      "mentions": 6,
-      "works": 2,
-      "issues": 1,
-      "asks": 4,
-      "samples": [
-        {
-          "id": "1yfiep5",
-          "title": "Donkey Kong Bananza Recomp run awesome.",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfiep5/donkey_kong_bananza_recomp_run_awesome/",
-          "createdAt": "2026-12-07T23:51:02Z",
-          "score": 339,
-          "verdict": "works",
-          "quote": "Donkey Kong Bananza Recomp run awesome."
-        },
-        {
-          "id": "1yg0doh",
-          "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
-          "createdAt": "2026-12-08T15:43:45Z",
-          "score": 291,
-          "verdict": "asked",
-          "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
-        },
-        {
-          "id": "1yea19z",
-          "title": "Donkey Kong Bananza Recomp v0.57 - RTX 3070 4K60",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yea19z/donkey_kong_bananza_recomp_v057_rtx_3070_4k60/",
-          "createdAt": "2026-12-06T13:25:09Z",
-          "score": 275,
-          "verdict": "mixed",
-          "quote": "Actual link: [https://github.com/Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) Unless you have a very high end PC, it gets much worse as you get to later stages. I also had locked 60 in the starting cave but"
-        }
-      ]
-    },
-    {
       "slug": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
       "name": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
       "signal": "works",
@@ -1105,6 +1067,44 @@
           "score": 1,
           "verdict": "mixed",
           "quote": "Some reason they don't want to uplod cause this version ? Mods from gamebanana Anyone encountered this problem before ? Trying to run linkle mod where it replaces link with a female version and unbreakable weapons too."
+        }
+      ]
+    },
+    {
+      "slug": "donkey-kong-bananza",
+      "name": "Donkey Kong Bananza",
+      "signal": "works",
+      "mentions": 5,
+      "works": 2,
+      "issues": 1,
+      "asks": 3,
+      "samples": [
+        {
+          "id": "1yfiep5",
+          "title": "Donkey Kong Bananza Recomp run awesome.",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfiep5/donkey_kong_bananza_recomp_run_awesome/",
+          "createdAt": "2026-12-07T23:51:02Z",
+          "score": 341,
+          "verdict": "works",
+          "quote": "Donkey Kong Bananza Recomp run awesome."
+        },
+        {
+          "id": "1yg0doh",
+          "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
+          "createdAt": "2026-12-08T15:43:45Z",
+          "score": 291,
+          "verdict": "asked",
+          "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
+        },
+        {
+          "id": "1yea19z",
+          "title": "Donkey Kong Bananza Recomp v0.57 - RTX 3070 4K60",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yea19z/donkey_kong_bananza_recomp_v057_rtx_3070_4k60/",
+          "createdAt": "2026-12-06T13:25:09Z",
+          "score": 275,
+          "verdict": "mixed",
+          "quote": "Actual link: [https://github.com/Lucas-blip-png/dkb-pc-recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) Unless you have a very high end PC, it gets much worse as you get to later stages. I also had locked 60 in the starting cave but"
         }
       ]
     },
@@ -1403,7 +1403,7 @@
           "title": "With the current exploits available, is it possible to dump the new Fire Emblem Fortune's Weave DLC and update?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
           "createdAt": "2026-12-17T22:10:39Z",
-          "score": 17,
+          "score": 18,
           "verdict": "asked",
           "quote": "I hope so. We got the Pokopia 3.0 update + dlc dumped but thats running on 23.5.0 which dropped a literal day before 23.6.0 came out. All i can say is to play the waiting game. Wave 1 maybe, but later DLCs and update are released when 23.0."
         },
@@ -1658,37 +1658,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2026-12-31T06:44:01Z",
+    "updatedAt": "2026-12-31T07:13:51Z",
     "servers": 6,
-    "members": 338142,
-    "online": 59750,
+    "members": 338141,
+    "online": 56935,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277680,
-        "online": 48386,
-        "change7d": 0.0025598347841470767
+        "members": 277679,
+        "online": 45933,
+        "change7d": 0.0025562242978506775
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19583,
-        "online": 3973,
-        "change7d": 0.006113851212494862
+        "members": 19584,
+        "online": 3880,
+        "change7d": 0.006165228113440197
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15802,
-        "online": 3713,
-        "change7d": 0.00387523029032463
+        "members": 15801,
+        "online": 3601,
+        "change7d": 0.003811701924909472
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1696,7 +1696,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13528,
-        "online": 1983,
+        "online": 1937,
         "change7d": 0.0046787968808020795
       },
       {
@@ -1705,7 +1705,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5928,
-        "online": 916,
+        "online": 862,
         "change7d": 0.0027063599458728013
       },
       {
@@ -1714,7 +1714,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5621,
-        "online": 779,
+        "online": 722,
         "change7d": 0.014804116266474094
       }
     ],
