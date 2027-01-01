@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2027-01-01T06:53:50Z",
+    "verifiedAt": "2027-01-01T07:24:19Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2027-01-01T06:54:06Z",
+    "verifiedAt": "2027-01-01T07:24:35Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -2569,9 +2569,12 @@
   ],
   "feeds": {
     "reddit": "2027-01-01T06:39:10Z",
-    "forum": "2027-01-01T06:53:28Z",
-    "forumViaCollector": false,
+    "forum": "2027-01-01T06:39:33.000Z",
+    "forumViaCollector": true,
     "discord": false,
-    "degraded": []
+    "degraded": [
+      "community",
+      "gbatempRss"
+    ]
   }
 }

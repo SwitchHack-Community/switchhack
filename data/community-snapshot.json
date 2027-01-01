@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T06:53:28Z",
+  "updatedAt": "2027-01-01T07:23:47Z",
   "collectedAt": "2027-01-01T06:39:10Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 791
     },
@@ -14,28 +14,28 @@
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 327
+      "posts": 326
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 116
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-12-02T07:07:06Z",
+    "from": "2026-12-02T07:33:01Z",
     "to": "2027-01-01T05:25:58Z",
-    "posts": 1234
+    "posts": 1233
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1234,
+    "posts": 1233,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -21276,20 +21276,6 @@
       "createdAt": "2026-12-02T07:33:01Z",
       "score": 1,
       "comments": 17,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yas074",
-      "title": "PC, Android, Switch 1 & 2 Online proof of concept",
-      "authorHash": "75064ac1f33fc5f0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yas074/pc_android_switch_1_2_online_proof_of_concept/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T07:07:06Z",
-      "score": 2,
-      "comments": 0,
       "topReplies": [],
       "depth": "full"
     }
