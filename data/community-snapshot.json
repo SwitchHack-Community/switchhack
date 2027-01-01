@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2027-01-01T16:53:41Z",
+  "updatedAt": "2027-01-01T17:26:37Z",
   "collectedAt": "2027-01-01T16:35:50Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 787
+      "posts": 786
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 309
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 118
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-12-02T17:24:19Z",
+    "from": "2026-12-02T17:49:50Z",
     "to": "2027-01-01T15:38:02Z",
-    "posts": 1214
+    "posts": 1213
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1214,
+    "posts": 1213,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
@@ -20983,20 +20983,6 @@
       "createdAt": "2026-12-02T17:49:50Z",
       "score": 0,
       "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb4nxp",
-      "title": "How hard is it to find a 23.0.1 ns2 in stores ?",
-      "authorHash": "c8cf68fd9d7e9cab",
-      "externalUrl": null,
-      "body": "How hard is it to find a 23.0.1 switch 2 in stores ? Any serial numbers on box to pick a good one ? Merci Bisous 😘",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yb4nxp/how_hard_is_it_to_find_a_2301_ns2_in_stores/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T17:24:19Z",
-      "score": 0,
-      "comments": 8,
       "topReplies": [],
       "depth": "full"
     }
