@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T14:44:38Z",
-  "collectedAt": "2027-01-01T14:44:38Z",
+  "updatedAt": "2027-01-01T15:15:21Z",
+  "collectedAt": "2027-01-01T15:15:21Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T14:44:41.730Z",
-      "newPosts": 1,
+      "checkedAt": "2027-01-01T15:15:24.332Z",
+      "newPosts": 0,
       "lastRecentAt": "2027-01-01T13:45:48.919Z",
       "lastOlderAt": "2027-01-01T13:45:48.919Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
-      "posts": 786
+      "posts": 785
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T14:44:42.372Z",
+      "checkedAt": "2027-01-01T15:15:24.947Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
       "lastReconciledAt": "2027-01-01T07:23:35.522Z",
-      "posts": 314
+      "posts": 311
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T14:44:43.217Z",
+      "checkedAt": "2027-01-01T15:15:25.806Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T13:46:06.978Z",
       "lastOlderAt": "2027-01-01T13:46:06.978Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T14:53:59Z",
+    "from": "2026-12-02T15:25:54Z",
     "to": "2027-01-01T14:18:58Z",
-    "posts": 1219
+    "posts": 1215
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1219,
+    "posts": 1215,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
@@ -71,12 +71,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyvdzg/how_to_update_civ_autoloader_and_kaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T14:18:58Z",
-      "score": 3,
-      "comments": 1,
+      "score": 4,
+      "comments": 3,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "Yes, you basically have the right idea! Here is the exact step-by-step process to update both safely: Update Civ-Autoloader: Go to the GitHub repository and download the latest release (which already supports kaiHEN 1.0.0). You can use the Switch 1 NRO on your modded Switch, or even easier since you still have kaiHEN active, just grab the Switch 2 NRO. Copy it over via MTP, open the Homebrew Menu, and run it. This will update your save file to the latest version. Once it's done, close the app. U"
+        },
+        {
+          "score": 1,
+          "body": "I have MIG switch , sholud i update to newest version? Im worry that new version will be not so stabil on MIG"
+        },
+        {
+          "score": 1,
+          "body": "I'm not completely sure about the MIG Switch—I think someone made a separate fork/build specifically to improve the success rate on those, though I don't know if there are any version mismatch issues with the new release. I personally use the original cartridge, and even then, changing the size or brand of the microSD card changes the timing, so you have to adjust how long you wait before triggering it. In fact, my regular (non-Express) SD card never managed to trigger it at all, even after more"
         }
       ],
       "depth": "full"
@@ -91,7 +99,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T13:43:13Z",
       "score": 0,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -105,7 +113,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
       "score": 5,
-      "comments": 8,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -945,7 +953,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
       "score": 61,
-      "comments": 8,
+      "comments": 10,
       "topReplies": [],
       "depth": "body"
     },
@@ -21037,66 +21045,10 @@
       "comments": 37,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yb116b",
-      "title": "Zelda OOT on NX2Apple in slow motion",
-      "authorHash": "ab16cd916dd9e630",
-      "externalUrl": null,
-      "body": "Hi everyone, I’m playing *Zelda: Ocarina of Time* on NX2Apple v1.5.2. Since this weekend, the game has been running in slow motion, even though everything was working perfectly last week. The issue persists regardless of whether MetalFX is enabled or not. I’m playing on an M2 MacBook; I haven’t changed any specific settings—I simply installed the latest updates. Thanks for your help!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb116b/zelda_oot_on_nx2apple_in_slow_motion/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T15:09:39Z",
-      "score": 2,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb0xpn",
-      "title": "Longshot Ocarina of Time remake v3.2.0 flickering issue",
-      "authorHash": "67729ce22a7baaa7",
-      "externalUrl": null,
-      "body": "I recently left my game open for 3 hours inside the inventory. My game now keeps flickering the same picture of the inventory on my monitor. Im sure its not burnt it i checked, even cleant my monitor with a video. Can someone help me?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb0xpn/longshot_ocarina_of_time_remake_v320_flickering/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T15:05:57Z",
-      "score": 2,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb0otm",
-      "title": "For the 23.5.0 users: next week",
-      "authorHash": "946be85e3e6047f4",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yb0otm/for_the_2350_users_next_week/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T14:56:39Z",
-      "score": 137,
-      "comments": 86,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb0mgv",
-      "title": "Can someone help me get the OOT nup file for Longshot?",
-      "authorHash": "3f8c3088188ce7bb",
-      "externalUrl": null,
-      "body": "I cant find any files online and I legally own the game",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb0mgv/can_someone_help_me_get_the_oot_nup_file_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T14:53:59Z",
-      "score": 0,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T14:44:45Z",
+    "at": "2027-01-01T15:15:28Z",
     "threads": 30,
     "observations": []
   }
