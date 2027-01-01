@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T10:17:44Z",
+  "updatedAt": "2027-01-01T10:44:47Z",
   "sourceTimes": {
-    "community": "2027-01-01T10:10:19Z",
+    "community": "2027-01-01T10:43:55Z",
     "gbatemp": "2027-01-01T06:53:28Z",
-    "discords": "2027-01-01T10:17:35Z"
+    "discords": "2027-01-01T10:44:38Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T10:17:03Z",
-    "to": "2027-01-01T05:25:58Z"
+    "from": "2026-12-02T11:39:57Z",
+    "to": "2027-01-01T10:30:04Z"
   },
   "stats": {
-    "posts": 1225,
+    "posts": 1224,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338266,
-    "online": 47605
+    "members": 338263,
+    "online": 47188
   },
   "lead": {
     "name": "Longshot",
@@ -88,11 +88,11 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 60,
-      "score": 1763,
+      "mentions": 61,
+      "score": 1768,
       "comments": 296,
       "firstSeen": "2026-12-02T16:11:34Z",
-      "lastSeen": "2027-01-01T03:42:46Z",
+      "lastSeen": "2027-01-01T10:30:04Z",
       "sample": {
         "id": "1ykygt4",
         "title": "Twilight Princess (Dusklight) Switch 2 port",
@@ -126,29 +126,24 @@
       "theme": true
     },
     {
-      "key": "oot",
-      "name": "OOT",
+      "key": "native",
+      "name": "native",
       "mentions": 37,
-      "score": 905,
-      "comments": 798,
-      "firstSeen": "2026-12-02T10:36:40Z",
-      "lastSeen": "2026-12-24T04:37:41Z",
+      "score": 1131,
+      "comments": 220,
+      "firstSeen": "2026-12-02T16:11:34Z",
+      "lastSeen": "2027-01-01T10:30:04Z",
       "sample": {
-        "id": "1yg0doh",
-        "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there just not enough interest? Or is that much m",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-08",
-        "score": 292,
-        "comments": 257
+        "id": "1yhrbzv",
+        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
+        "where": "r/SwitchHacks",
+        "date": "2026-12-10",
+        "score": 219,
+        "comments": 14
       },
-      "match": {
-        "type": "game",
-        "slug": "the-legend-of-zelda-ocarina-of-time",
-        "name": "The Legend of Zelda: Ocarina of Time",
-        "href": "/games/the-legend-of-zelda-ocarina-of-time/"
-      },
-      "theme": false
+      "match": null,
+      "theme": true
     },
     {
       "key": "exploit",
@@ -171,24 +166,29 @@
       "theme": true
     },
     {
-      "key": "native",
-      "name": "native",
+      "key": "oot",
+      "name": "OOT",
       "mentions": 36,
-      "score": 1127,
-      "comments": 220,
-      "firstSeen": "2026-12-02T16:11:34Z",
-      "lastSeen": "2026-12-30T22:00:46Z",
+      "score": 905,
+      "comments": 785,
+      "firstSeen": "2026-12-02T14:26:35Z",
+      "lastSeen": "2026-12-24T04:37:41Z",
       "sample": {
-        "id": "1yhrbzv",
-        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
-        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
-        "where": "r/SwitchHacks",
-        "date": "2026-12-10",
-        "score": 219,
-        "comments": 14
+        "id": "1yg0doh",
+        "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there just not enough interest? Or is that much m",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-08",
+        "score": 292,
+        "comments": 257
       },
-      "match": null,
-      "theme": true
+      "match": {
+        "type": "game",
+        "slug": "the-legend-of-zelda-ocarina-of-time",
+        "name": "The Legend of Zelda: Ocarina of Time",
+        "href": "/games/the-legend-of-zelda-ocarina-of-time/"
+      },
+      "theme": false
     },
     {
       "key": "civ",
@@ -1242,7 +1242,7 @@
           "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
           "createdAt": "2027-01-01T03:42:46Z",
-          "score": 4,
+          "score": 5,
           "verdict": "asked",
           "quote": "eX's rules, on the console with no PC needed * Make legal: suggests a legal version and shows every change first * PKHeX's event collection, plus bag and trainer editing * FlagBrew's scripts for the older games **Games** * Edit: Scarlet/Vio"
         },
@@ -1604,19 +1604,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T10:17:35Z",
+    "updatedAt": "2027-01-01T10:44:38Z",
     "servers": 6,
-    "members": 338266,
-    "online": 47605,
+    "members": 338263,
+    "online": 47188,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277756,
-        "online": 37535,
-        "change7d": 0.002360141752856349
+        "members": 277753,
+        "online": 37081,
+        "change7d": 0.002349315414540494
       },
       {
         "name": "r/switch2hacks",
@@ -1624,7 +1624,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19606,
-        "online": 3539,
+        "online": 3592,
         "change7d": 0.006726572528883184
       },
       {
@@ -1633,7 +1633,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15815,
-        "online": 3390,
+        "online": 3372,
         "change7d": 0.004126984126984127
       },
       {
@@ -1642,7 +1642,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13534,
-        "online": 1689,
+        "online": 1702,
         "change7d": 0.00445302063232893
       },
       {
@@ -1651,7 +1651,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5929,
-        "online": 780,
+        "online": 757,
         "change7d": 0.002536354413256679
       },
       {
@@ -1660,7 +1660,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5626,
-        "online": 672,
+        "online": 684,
         "change7d": 0.013146047181703584
       }
     ],
