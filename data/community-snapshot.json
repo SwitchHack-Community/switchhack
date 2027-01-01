@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T04:35:06Z",
-  "collectedAt": "2027-01-01T04:35:06Z",
+  "updatedAt": "2027-01-01T05:05:05Z",
+  "collectedAt": "2027-01-01T05:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2027-01-01T04:35:09.032Z",
-      "newPosts": 2,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-01T05:05:07.366Z",
+      "newPosts": 0,
       "lastRecentAt": "2027-01-01T04:35:09.032Z",
       "lastOlderAt": "2027-01-01T02:08:57.537Z",
       "lastReconciledAt": "2026-12-31T07:05:04.326Z",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T04:35:16.509Z",
+      "checkedAt": "2027-01-01T05:05:07.965Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:11.499Z",
       "lastOlderAt": "2026-12-31T07:06:11.499Z",
       "lastReconciledAt": "2026-12-31T07:06:11.499Z",
-      "posts": 332
+      "posts": 329
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T04:35:17.369Z",
+      "checkedAt": "2027-01-01T05:05:08.830Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:42.319Z",
       "lastOlderAt": "2026-12-31T07:06:42.319Z",
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T04:37:08Z",
+    "from": "2026-12-02T05:54:31Z",
     "to": "2027-01-01T04:28:18Z",
-    "posts": 1240
+    "posts": 1237
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1240,
-    "gamesTracked": 42,
-    "gamingWorks": 25,
+    "posts": 1237,
+    "gamesTracked": 41,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
@@ -71,7 +71,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 1,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -833,7 +833,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -1362,7 +1362,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -1975,7 +1975,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -21351,52 +21351,10 @@
       "comments": 9,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yapmoo",
-      "title": "Ocarina Verdict",
-      "authorHash": "e13cf46ef21192ee",
-      "externalUrl": null,
-      "body": "this was the beginning https://www.reddit.com/r/SwitchPirates2/s/D5jB8bKz2m So i posted yesterday about my experience using Longshot as a recomp for my OOT copy from jb s2, and after playing for a couple of hours and tweaking i observe of whats going on during gameplay to cutscenes and after a while tried installing another recomp which is rekarina, which i also played and tweak it for another hour or two and heres what i understand from my unit. longshot 3.2.0 (restarted and rebuild it couple of times) pros -dualsense haptics is very responsive -dualsense speaker sfx and other voices is accurate -tools menu from recomp is way many options like (free camera) this helps to compile surroundings better since it has challenges from challenging areas within the forest cons -stutter from every cinematic scene -opening menu with cutscene (link on horse) stutter also for .5 mili to 1 second. rekarina (only able to play one play through no restart) pro -stutter a bit on water scene, but won't repeat even you go out of the map and comeback -cutscene never stutter (compiled better i guess) cons -haptic is also in it like longshot has but not same at all -no sound from dualsense with longshot",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yapmoo/ocarina_verdict/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T04:55:26Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yapf6u",
-      "title": "+1000fps Kokiri Forest in OoT. Thanks to Longshot!",
-      "authorHash": "4fcf0bb0e378acc0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yapf6u/1000fps_kokiri_forest_in_oot_thanks_to_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T04:44:40Z",
-      "score": 0,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yap9wm",
-      "title": "How can I make Rivatuner recognize Longshot?",
-      "authorHash": "e579a65478d7e585",
-      "externalUrl": null,
-      "body": "I want to limit it to 45 FPS since that's the average for most of the game (excluding dungeons around 60fps) but it doesn't activate.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yap9wm/how_can_i_make_rivatuner_recognize_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T04:37:08Z",
-      "score": 1,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T04:35:30Z",
+    "at": "2027-01-01T05:05:11Z",
     "threads": 30,
     "observations": []
   }
