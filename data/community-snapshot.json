@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T16:35:50Z",
-  "collectedAt": "2027-01-01T16:35:50Z",
+  "updatedAt": "2027-01-01T17:43:17Z",
+  "collectedAt": "2027-01-01T17:43:17Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T16:35:54.403Z",
-      "newPosts": 0,
+      "checkedAt": "2027-01-01T17:43:20.615Z",
+      "newPosts": 2,
       "lastRecentAt": "2027-01-01T16:05:09.504Z",
       "lastOlderAt": "2027-01-01T13:45:48.919Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
-      "posts": 787
+      "posts": 790
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T16:35:55.011Z",
+      "checkedAt": "2027-01-01T17:43:21.510Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T16:35:55.857Z",
+      "checkedAt": "2027-01-01T17:43:22.362Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T16:05:15.691Z",
       "lastOlderAt": "2027-01-01T13:46:06.978Z",
@@ -50,18 +50,74 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T17:24:19Z",
-    "to": "2027-01-01T15:38:02Z",
-    "posts": 1214
+    "from": "2026-12-02T17:49:50Z",
+    "to": "2027-01-01T17:37:30Z",
+    "posts": 1217
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1214,
+    "posts": 1217,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yyzv81",
+      "title": "Sold my switch 2, is there any hope of modding another one in the future?",
+      "authorHash": "c0b3bd82555ec315",
+      "externalUrl": null,
+      "body": "Have sellers remorse 2 months after selling it for the steam machine lol",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyzv81/sold_my_switch_2_is_there_any_hope_of_modding/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T17:37:30Z",
+      "score": 2,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yyzdkw",
+      "title": "bedroo windows esp32 persistence issue",
+      "authorHash": "3bd82875ee47dbfb",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyzdkw/bedroo_windows_esp32_persistence_issue/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T17:16:54Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yyywfz",
+      "title": "why did everyone give up on a fs exploit for 23.5.0",
+      "authorHash": "6cf2cdaa8d80d508",
+      "externalUrl": null,
+      "body": "i understand that like everyone is super excited over this exploit, but why did we just give up on looking for anything else. like why can’t we have a variety of exploits for different firmwares instead of just making shitty vibecoded apps that will brick the switch 🫰",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyywfz/why_did_everyone_give_up_on_a_fs_exploit_for_2350/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T16:57:25Z",
+      "score": 0,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yyympa",
+      "title": "How is it? Has anyone tried it or does anyone have it🤔",
+      "authorHash": "d2deefdfce4cb93a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyympa/how_is_it_has_anyone_tried_it_or_does_anyone_have/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T16:46:01Z",
+      "score": 1,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yyx286",
       "title": "Buying a new Switch 2 with homebrew in mind, what are my best options right now?",
@@ -71,12 +127,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyx286/buying_a_new_switch_2_with_homebrew_in_mind_what/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T15:38:02Z",
-      "score": 1,
-      "comments": 1,
+      "score": 2,
+      "comments": 9,
       "topReplies": [
         {
           "score": 2,
           "body": "Addings friends wont work because you need to Connect too Nintendo Servers for that. As soon your S2 is calling home its over. But Civ7 dont need any friends in your Profil so as long you stay offline with your s2 you are fine."
+        },
+        {
+          "score": 2,
+          "body": "there is no switch 2 currently wich comes with latest firmware out of the box as long you buy it sealed."
+        },
+        {
+          "score": 2,
+          "body": "100 % it will be under 23.0.1 as long noone opend it"
         }
       ],
       "depth": "full"
@@ -301,12 +365,15 @@
       "id": "1yyl8e3",
       "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
       "authorHash": "4b38d15e32d4af32",
+      "sourceLinks": [
+        "https://github.com/technicalferdy/pksm-switch"
+      ],
       "externalUrl": null,
-      "body": "I loved PKSM on the 3DS, so I've been working on bringing it to the Switch. **PKSM-NX** is an unofficial port that puts PKSM's two screens onto one and opens your Switch Pokémon saves directly. **This is an early beta. Back up your saves with JKSV or similar first.** Opening and checking a real Violet save works on my Switch, but writing saves has mostly been tested on made-up ones. The app makes its own backup and checks its work each time, but please keep your own too. **What it does** * Storage: move, copy, sort and filter Pokémon between your boxes and a bank * Editor: stats, moves, items, ribbons, Tera types, met info and more * Legality checks by PKHeX's rules, on the console with no PC needed * Make legal: suggests a legal version and shows every change first * PKHeX's event collection, plus bag and trainer editing * FlagBrew's scripts for the older games **Games** * Edit: Scarlet/Violet, Sword/Shield, Legends: Arceus, Legends: Z-A, Let's Go, and the Switch versions of FireRed/LeafGreen * Edit, from save files on your SD card: Gen 3 to 7 * View only for now: Brilliant Diamond/Shining Pearl, Gen 1 and 2 Most of these have only been tested with made-up saves, so reports are ve",
+      "body": "I loved PKSM on the 3DS, so I've been working on bringing it to the Switch. PKSM-NX is an unofficial port that puts PKSM's two screens onto one and opens your Switch Pokémon saves directly. This is an early beta. Back up your saves with JKSV or similar first. Opening and checking a real Violet save works on my Switch, but writing saves has mostly been tested on made-up ones. The app makes its own backup and checks its work each time, but please keep your own too. What it does * Storage: move, copy, sort and filter Pokémon between your boxes and a bank* Editor: stats, moves, items, ribbons, Tera types, met info and more* Legality checks by PKHeX's rules, on the console with no PC needed* Make legal: suggests a legal version and shows every change first* PKHeX's event collection, plus bag and trainer editing* FlagBrew's scripts for the older games Games * Edit: Scarlet/Violet, Sword/Shield, Legends: Arceus, Legends: Z-A, Let's Go, and the Switch versions of FireRed/LeafGreen* Edit, from save files on your SD card: Gen 3 to 7* View only for now: Brilliant Diamond/Shining Pearl, Gen 1 and 2 Most of these have only been tested with made-up saves, so reports are very welcome. Planned: ed",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 10,
+      "score": 11,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -999,8 +1066,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 65,
-      "comments": 11,
+      "score": 73,
+      "comments": 14,
       "topReplies": [],
       "depth": "body"
     },
@@ -21006,24 +21073,10 @@
       "comments": 4,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yb4nxp",
-      "title": "How hard is it to find a 23.0.1 ns2 in stores ?",
-      "authorHash": "c8cf68fd9d7e9cab",
-      "externalUrl": null,
-      "body": "How hard is it to find a 23.0.1 switch 2 in stores ? Any serial numbers on box to pick a good one ? Merci Bisous 😘",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yb4nxp/how_hard_is_it_to_find_a_2301_ns2_in_stores/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T17:24:19Z",
-      "score": 0,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T16:36:00Z",
+    "at": "2027-01-01T17:43:25Z",
     "threads": 30,
     "observations": []
   }
