@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T07:39:45Z",
-  "collectedAt": "2027-01-01T07:39:45Z",
+  "updatedAt": "2027-01-01T08:08:19Z",
+  "collectedAt": "2027-01-01T08:08:19Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 727,
-      "mode": "deep",
-      "pages": 30,
-      "checkedAt": "2027-01-01T07:39:48.928Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-01T08:08:23.596Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:39:48.928Z",
       "lastOlderAt": "2027-01-01T07:39:48.928Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T07:41:32.646Z",
+      "checkedAt": "2027-01-01T08:08:24.527Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
@@ -40,25 +40,25 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T07:41:33.797Z",
+      "checkedAt": "2027-01-01T08:08:25.384Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:24:03.574Z",
       "lastOlderAt": "2027-01-01T07:24:03.574Z",
       "lastReconciledAt": "2027-01-01T07:24:03.574Z",
-      "posts": 121
+      "posts": 120
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T08:02:17Z",
+    "from": "2026-12-02T08:10:00Z",
     "to": "2027-01-01T05:25:58Z",
-    "posts": 1237
+    "posts": 1236
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1237,
-    "gamesTracked": 42,
-    "gamingWorks": 24,
+    "posts": 1236,
+    "gamesTracked": 41,
+    "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
@@ -85,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 14,
+      "score": 17,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -163,7 +163,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -852,7 +852,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -893,7 +893,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -1450,7 +1450,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -2063,7 +2063,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -3401,7 +3401,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -5804,7 +5804,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -13136,7 +13136,7 @@
         "https://gitlab.com/YetAnotherOunceUser/ns2bridge"
       ],
       "externalUrl": null,
-      "body": "I've been running this at home for a while. After this thread I cleaned it up, translated it to English and put it on GitLab. What it is ns2bridge turns a Raspberry Pi into the gateway and DNS server for your Switch 2: The Pi answers the connectivity check itself, so the console thinks it's online and shows no captive-portal popup. Nintendo sign-in (dauth) stays blocked. Everything is blocked unless you allow it. DNS only resolves allowed domains (dnsmasq). The firewall only forwards to IPs those domains resolved to (ipset + iptables). Everything else is refused or dropped, and logged. You see what the console tries to reach. The web UI lists blocked DNS requests and dropped connections, and you can allow any of them with one click. Nintendo hosts are shown separately, with a warning. Groups and timed access. Put domains into groups and switch a group on permanently or for 1 h / 4 h / 1 day. It switches itself off afterwards. Web UI on your phone at http://ns2bridge.local:8080, password protected, in English or German. Fallback hotspot if the Pi loses Wi-Fi, so you can set a new network from your phone. Only the Switch uses the Pi as gateway. The rest of your network is untouched. ",
+      "body": "I've been running this at home for a while. After this thread I cleaned it up, translated it to English and put it on GitLab. What it is ns2bridge turns a Raspberry Pi into the gateway and DNS server for your Switch 2: The Pi answers the connectivity check itself, so the console thinks it's online and shows no captive-portal popup. Nintendo sign-in (dauth) stays blocked. Everything is blocked unless you allow it. DNS only resolves allowed domains (dnsmasq). The firewall only forwards to IPs those domains resolved to (ipset + iptables). Everything else is refused or dropped, and logged. You see what the console tries to reach. The web UI lists blocked DNS requests and dropped connections, and you can allow any of them with one click. Nintendo hosts are shown separately, with a warning. Groups and timed access. Put domains into groups and switch a group on permanently or for 1 h / 4 h / 1 day. It switches itself off afterwards. Web UI on your phone at http://ns2bridge.local:8080, password protected, in English or German. Fallback hotspot if the Pi loses Wi-Fi, so you can set a new network from your phone. Only the Switch uses the Pi as gateway. The rest of your network is untouched.",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yg7ipz/ns2bridge_a_raspberry_pi_gateway_that_lets_your/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-08T20:31:06Z",
@@ -14560,7 +14560,7 @@
       "title": "Mario Kart World PC Multiplayer FULL SETUP GUIDE | MKW Recomp Online | Windows or Linux",
       "authorHash": "883bf69a8354f179",
       "externalUrl": null,
-      "body": "Updated YouTube Link: https://www.youtube.com/shorts/lHSiou5txPA The guide covers: Downloading the recomp for your OS and a quick note on the link handling for the 1.9.0 game files Unzip plus the first install (yes, 15 to 30 minutes is normal, especially shaders.) Importing the MKWMP mod zip in the launcher and switching it on Quick tip: enabling the new interface is very worth it Infinity server setup: gamertag + PIN (write the PIN down) Nextendo Network setup: account + Discord verification. This is the one I recommend, since it usually has more players Switching between Infinity and Nextendo anytime in settings, plus the first-launch wait (also normal) It needs your own copy of Mario Kart World (the guide uses the 1.9.0 files). All the project links are in the video description. I am not affiliated with either GitHub project. I just love what they have built and want more people in the lobbies. Full disclosure: the narration and editing were AI-assisted, which my channel description also says. To everyone complaining about me using AI: I'm glad it bothered you enough to leave a reply and give this post more engagement, mission accomplished. I have no stake in the development of",
+      "body": "Updated YouTube Link: https://www.youtube.com/shorts/lHSiou5txPA The guide covers: Downloading the recomp for your OS and a quick note on the link handling for the 1.9.0 game files Unzip plus the first install (yes, 15 to 30 minutes is normal, especially shaders.) Importing the MKWMP mod zip in the launcher and switching it on Quick tip: enabling the new interface is very worth it Infinity server setup: gamertag + PIN (write the PIN down) Nextendo Network setup: account + Discord verification. This is the one I recommend, since it usually has more players Switching between Infinity and Nextendo anytime in settings, plus the first-launch wait (also normal) It needs your own copy of Mario Kart World (the guide uses the 1.9.0 files). All the project links are in the video description. I am not affiliated with either GitHub project. I just love what they have built and want more people in the lobbies. Full disclosure: the narration and editing were AI-assisted, which my channel description also says. To everyone complaining about me using AI: I'm glad it bothered you enough to leave a reply and give this post more engagement, mission accomplished. I have no stake in the development of ",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfh57d/mario_kart_world_pc_multiplayer_full_setup_guide/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T22:53:58Z",
@@ -14968,7 +14968,7 @@
       "title": "Ultimate review of OOT recomp projects and recommendations",
       "authorHash": "2f200778af8f70f2",
       "externalUrl": null,
-      "body": "I tested a lot of different ways of playing Ocarina of Time Remake on PC, joined some project Discord servers, opened issues on Github repos, wandered through most areas, dungeons and quests in Hyrule, and now I finally have a bigger picture view that could maybe help someone else make their choice. MY SPECS RX 9060 XT 16 GB | Ryzen 5 3600X | 16 GB 3200 Mhz RAM | SSD NVME M2 1 TB Kingston Systems tested: Windows 11, Arch Linux LIST OF RECOMPS I TESTED ALONG WITH TRUSTABLE DOWNLOAD SOURCES Longshot (Last version: 4.0) Site/repo: https[:]//longshot.magicbean.dev/ Platforms (tested): Windows 11, Linux Review: The best in stability and now, after 4.0 release, also performance. I tried different releases of this recomp in Linux and Windows, didn't get very good results before 4.0. Linux performance is just ok, FSR 4 support was not out of the box then (I don't know how it is now). In Windows this is the absolute best way possible now: selected the \"Auto (this PC)\" quality preset in the in-game recomp menu and never looked back, got steady 60 FPS in all areas (1080p, FSR 4.1 upscaler in Quality mode, no frame generation) with virtually no stutters besides some ~5 FPS drops when entering",
+      "body": "I tested a lot of different ways of playing Ocarina of Time Remake on PC, joined some project Discord servers, opened issues on Github repos, wandered through most areas, dungeons and quests in Hyrule, and now I finally have a bigger picture view that could maybe help someone else make their choice. MY SPECS RX 9060 XT 16 GB | Ryzen 5 3600X | 16 GB 3200 Mhz RAM | SSD NVME M2 1 TB Kingston Systems tested: Windows 11, Arch Linux LIST OF RECOMPS I TESTED ALONG WITH TRUSTABLE DOWNLOAD SOURCES Longshot (Last version: 4.0) Site/repo: https[:]//longshot.magicbean.dev/ Platforms (tested): Windows 11, Linux Review: The best in stability and now, after 4.0 release, also performance. I tried different releases of this recomp in Linux and Windows, didn't get very good results before 4.0. Linux performance is just ok, FSR 4 support was not out of the box then (I don't know how it is now). In Windows this is the absolute best way possible now: selected the \"Auto (this PC)\" quality preset in the in-game recomp menu and never looked back, got steady 60 FPS in all areas (1080p, FSR 4.1 upscaler in Quality mode, no frame generation) with virtually no stutters besides some ~5 FPS drops when entering ",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfba1v/ultimate_review_of_oot_recomp_projects_and/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T18:53:05Z",
@@ -14981,11 +14981,11 @@
         },
         {
           "score": 5,
-          "body": "Do you have numbers for Linux vs windows on longshot?"
+          "body": "Do you have numbers for Linux vs windows on longshot ?"
         },
         {
           "score": 5,
-          "body": "Apart from some rare stutters, I actually think Longshot is there now. Upscaling in it is also really good (native support for FSR 4.1!) and accuracy (you mean visual?) is perfect or as close as it gets. I didn't notice any glitch, missing or distorted texture or any other problem visually in Longshot. And if by shimmering you mean the alias on the edges, there is some negligeable minor alias in upscaled 1080p, but if you go 2K (native or upscaled) or even FSR 4 Native AA 1080p they mainly go aw"
+          "body": "Apart from some rare stutters, I actually think Longshot is there now. Upscaling in it is also really good (native support for FSR 4.1 !) and accuracy (you mean visual?) is perfect or as close as it gets. I didn't notice any glitch, missing or distorted texture or any other problem visually in Longshot. And if by shimmering you mean the alias on the edges, there is some negligeable minor alias in upscaled 1080p, but if you go 2K (native or upscaled) or even FSR 4 Native AA 1080p they mainly go a"
         }
       ],
       "depth": "full"
@@ -18378,8 +18378,8 @@
           "body": "Yup almost finished the game on the last quest!"
         },
         {
-          "score": 1,
-          "body": "Si también a mí si lo tienes porfavor"
+          "score": 3,
+          "body": "Yes"
         }
       ],
       "depth": "full"
@@ -19383,7 +19383,7 @@
         "https://github.com/Sank-kab/Kai-MTP"
       ],
       "externalUrl": null,
-      "body": "Hey everyone, I've been working on a fork and heavy overhaul of OunceMTP (huge credit to @venustrikes for the original project) and just pushed the first release of Kai-MTP v3.0 for Switch 2. The main goal was to stop dealing with slow transfers, broken USB 3.0 enumeration, or Zadig/driver headaches. You just drop kai-mtp.nro on your SD card, open the portable Windows app (Kai-MTP_PC.exe), and drag & drop your files or folders. Real speeds I measured on my Switch 2 (256 MiB test, SHA-256 verified): USB 3.0 + Net (Hybrid): 220.4 MiB/s upload / 193.2 MiB/s download USB 3.0 Only: 201.0 MiB/s upload / 168.5 MiB/s download Wi-Fi Only: 28.8 MiB/s upload / 27.1 MiB/s download (I have slow wi-fi/ethernet) What's new under the hood: True Hybrid mode: combines your USB 3.0 cable and 4 parallel Wi-Fi/LAN streams on the exact same file automatically. Native Horizon OS FsFile I/O + 8 MiB USB 3.0 ping-pong DMA buffers: this is what pushed USB 3.0 writes past 200 MiB/s instead of stalling around ~60 MiB/s. Zero drivers / zero dependencies on Windows: uses Windows' built-in MTP driver (WPD) with a portable dark-mode desktop app, auto-discovery, overwrite prompts, recursive folder transfers, and a ",
+      "body": "Hey everyone, I've been working on a fork and heavy overhaul of OunceMTP (huge credit to @venustrikes for the original project) and just pushed the first release of Kai-MTP v3.0 for Switch 2. The main goal was to stop dealing with slow transfers, broken USB 3.0 enumeration, or Zadig/driver headaches. You just drop kai-mtp.nro on your SD card, open the portable Windows app (Kai-MTP_PC.exe), and drag & drop your files or folders. Real speeds I measured on my Switch 2 (256 MiB test, SHA-256 verified): USB 3.0 + Net (Hybrid): 220.4 MiB/s upload / 193.2 MiB/s download USB 3.0 Only: 201.0 MiB/s upload / 168.5 MiB/s download Wi-Fi Only: 28.8 MiB/s upload / 27.1 MiB/s download (I have slow wi-fi/ethernet) What's new under the hood: True Hybrid mode: combines your USB 3.0 cable and 4 parallel Wi-Fi/LAN streams on the exact same file automatically. Native Horizon OS FsFile I/O + 8 MiB USB 3.0 ping-pong DMA buffers: this is what pushed USB 3.0 writes past 200 MiB/s instead of stalling around ~60 MiB/s. Zero drivers / zero dependencies on Windows: uses Windows' built-in MTP driver (WPD) with a portable dark-mode desktop app, auto-discovery, overwrite prompts, recursive folder transfers, and a",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yc87w0/release_kaimtp_v30_for_switch_2_200_mibs_over_usb/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-03T23:04:15Z",
@@ -21341,24 +21341,10 @@
         }
       ],
       "depth": "full"
-    },
-    {
-      "id": "1yasweg",
-      "title": "PS Vita Games Now Run Natively on Switch – Vista 1.0 (16 Games Tested)",
-      "authorHash": "4f8ced493f2083ce",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yasweg/ps_vita_games_now_run_natively_on_switch_vista_10/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-02T08:02:17Z",
-      "score": 83,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "body"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T07:41:46Z",
+    "at": "2027-01-01T08:08:33Z",
     "threads": 30,
     "observations": []
   }
