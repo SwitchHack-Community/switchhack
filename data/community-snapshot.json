@@ -1,46 +1,128 @@
 {
-  "updatedAt": "2027-01-01T22:43:29Z",
-  "collectedAt": "2027-01-01T22:09:54Z",
+  "updatedAt": "2027-01-01T23:16:25Z",
+  "collectedAt": "2027-01-01T23:16:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 791
+      "posts": 790
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 301
+      "posts": 297
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 117
+      "posts": 116
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T22:44:02Z",
-    "to": "2027-01-01T21:58:13Z",
-    "posts": 1209
+    "from": "2026-12-02T23:19:19Z",
+    "to": "2027-01-01T22:57:10Z",
+    "posts": 1203
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1209,
+    "posts": 1203,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yz7bq8",
+      "title": "Introducing QuickROP, democratizing BedROP for everyone with a modded Switch 1 and a Minecraft cartridge",
+      "authorHash": "023d20d424fe3739",
+      "sourceLinks": [
+        "https://github.com/Luminger/QuickROP",
+        "https://github.com/falsidge/bedROP",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "externalUrl": null,
+      "body": "Releasing QuickROP, a Switch 1 homebrew app that gets BedROP and kaiHEN onto a Switch 2 without the Nintendo friends relationship BedROP normally requires, making this the easiest and most abundantly available entrypoint to homebrewing a Switch 2. It connects to the target Switch 2 over local wireless, pushes Minecraft 1.18.12 through Match Version, exploits the QuickJS Behavior Pack debugger to write bedROP's resource pack into the save, then pushes 1.26.62 where bedROP fires. The app walks you through every stage with a checklist UI so you know what's happening and what to do next. What you need: A target Switch 2 with the Switch 1 Minecraft cartridge (0100D71004694000). The Switch 2 cartridge is a different game and DOES NOT work. The eShop version of the Switch 1 game does work too, but only if you can downgrade it, which requires a Switch 2 that's already homebrewed. A homebrew-capable Switch 1 as the sender, with a microSD card. A microSD card for the target. Minecraft update NSPs for 1.18.12 and 1.26.62. You need to get these yourself, they aren't shipped with QuickROP. Follow the setup and usage instructions in the README. Source is GPL-3.0: https://github.com/Luminger/Quic",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T22:57:10Z",
+      "score": 13,
+      "comments": 8,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Thnks !!"
+        },
+        {
+          "score": 1,
+          "body": "Wait, no friend required anymore on the Switch2? So we just need a Minecraft Switch 1 cartridge and a modded Switch with CFW? Is that real?"
+        },
+        {
+          "score": 1,
+          "body": "Yes, it's real. It's has been in the works for the past few weeks"
+        }
+      ],
+      "depth": "full"
+    },
+    {
+      "id": "1yz6zfw",
+      "title": "[Release] KaiHEN Reload: reload kaiHEN from an Ultrahand overlay, without restarting the console",
+      "authorHash": "957362f9bd116f7e",
+      "sourceLinks": [
+        "https://github.com/stevSTANY/kaihen-reload-overlay"
+      ],
+      "externalUrl": "https://github.com/stevSTANY/kaihen-reload-overlay",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6zfw/release_kaihen_reload_reload_kaihen_from_an/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T22:41:52Z",
+      "score": 17,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yz6o3w",
+      "title": "Surely im missing something dumb.",
+      "authorHash": "56d88737073c4dc5",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6o3w/surely_im_missing_something_dumb/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T22:27:25Z",
+      "score": 2,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yz6lcy",
+      "title": "When was Pokémon S/V added to the FunctionBlackList?",
+      "authorHash": "963d7f001870f180",
+      "externalUrl": null,
+      "body": "I went offline on my console on Nov 12. I have Civ 7 but it’s super nagged. Since then we had BedROP exploit that I can’t do since I don’t own a modded Switch (but yes I have whole friends list on my offline Switch 2 that I could use) Now i heard Pokémon S/V exploit is out;Apparently also super nagged for people who went online; Before I buy it, I need to know, was it already nagged before Nov 12? Or since when?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6lcy/when_was_pokémon_sv_added_to_the_functionblacklist/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T22:23:58Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "If you have friends added, you don’t need a Switch1 for Bedrop. A PC can impersonate your friend’s ID and host the Minecraft world."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yz60li",
       "title": "Updating to 23.6.0 after using CivAutoloader + kaiHAN",
@@ -51,7 +133,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:58:13Z",
       "score": 0,
-      "comments": 5,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,7 +146,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz5ujp/sw2xbox_xbox_emulation_on_switch_2_early_alpha/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:50:36Z",
-      "score": 10,
+      "score": 13,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -106,20 +188,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2bo1/civ7_question/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:18:38Z",
-      "score": 10,
-      "comments": 5,
+      "score": 11,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 2,
+          "score": 6,
           "body": "Start to read through Sean's Autoloader instructions. U need an SD Card aswell. Express Card would be my recommendation. But reading is key."
+        },
+        {
+          "score": 2,
+          "body": "yes"
         },
         {
           "score": 1,
           "body": "I have one for switch 2 already in console."
-        },
-        {
-          "score": 1,
-          "body": "Is civ 7 autoloader relatively safe? I've been holding off due to brick risks"
         }
       ],
       "depth": "full"
@@ -161,7 +243,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:35:42Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [
         {
           "score": 1,
@@ -173,7 +255,7 @@
         },
         {
           "score": 1,
-          "body": "You can try to use a demo if You have one allready instaled"
+          "body": "Use the add to home feature instead of using a donor. That way you won’t need a cartridge at all"
         }
       ],
       "depth": "full"
@@ -284,7 +366,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyx286/buying_a_new_switch_2_with_homebrew_in_mind_what/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T15:38:02Z",
-      "score": 2,
+      "score": 1,
       "comments": 10,
       "topReplies": [
         {
@@ -398,7 +480,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyszj8/prevent_transfer_interruptions_when_using_mtp/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
-      "score": 6,
+      "score": 7,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -439,8 +521,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 98,
-      "comments": 19,
+      "score": 99,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -629,7 +711,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 166,
+      "score": 170,
       "comments": 54,
       "topReplies": [],
       "depth": "full"
@@ -1199,7 +1281,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxmo2h/i_made_a_native_switch_port_of_freekstyle_the_ps2/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T22:00:46Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1241,7 +1323,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 98,
+      "score": 105,
       "comments": 18,
       "topReplies": [],
       "depth": "body"
@@ -20814,146 +20896,6 @@
       "createdAt": "2026-12-02T23:19:19Z",
       "score": 3,
       "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybdwrt",
-      "title": "White graphics errors in LongShot PC",
-      "authorHash": "2901ecc732d8dc3c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybdwrt/white_graphics_errors_in_longshot_pc/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T23:15:46Z",
-      "score": 1,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybdr1n",
-      "title": "Emummcs",
-      "authorHash": "b4eec81bf1d025cf",
-      "externalUrl": null,
-      "body": "Did anyone find a way to install emummcs to negate the perma ban and having to stay offline?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybdr1n/emummcs/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T23:09:07Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybdqk8",
-      "title": "Factory Reset Switch 2 Without Wi-Fi 22.5.0 No NAG",
-      "authorHash": "de59003e08a48565",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybdqk8/factory_reset_switch_2_without_wifi_2250_no_nag/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T23:08:30Z",
-      "score": 3,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybdmkk",
-      "title": "Future backups/ Keycard situation",
-      "authorHash": null,
-      "externalUrl": null,
-      "body": "If Nintendo switches over to a 'Keycard only' ✌️\"physical\"✌️ model, will this effect our ability to create and play our own backup copies on modded switch 2?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybdmkk/future_backups_keycard_situation/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T23:03:55Z",
-      "score": 4,
-      "comments": 26,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybdlhl",
-      "title": "KaiHEN “forks”",
-      "authorHash": "4494369a994d9cb7",
-      "externalUrl": null,
-      "body": "i have found that exist many KaiHEN forks but not sure which are better what they do",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybdlhl/kaihen_forks/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T23:02:36Z",
-      "score": 1,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybdgz9",
-      "title": "LocalSendNX: AirDrop-like quick file transfers between PC/phone and Switch",
-      "authorHash": "6137ed7daff959c2",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ybdgz9/localsendnx_airdroplike_quick_file_transfers/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-02T22:57:43Z",
-      "score": 189,
-      "comments": 14,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1ybdc3p",
-      "title": "Finally beat this masterpiece, played it on a 4600G with no graphics card, using nx2saria",
-      "authorHash": "9596c0521b9212bd",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybdc3p/finally_beat_this_masterpiece_played_it_on_a/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T22:52:08Z",
-      "score": 43,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybd6xm",
-      "title": "Hades 2 and final fantasy 7 rebirth nups?",
-      "authorHash": "d2cd53b97a992259",
-      "externalUrl": null,
-      "body": "Is there some web to get those?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybd6xm/hades_2_and_final_fantasy_7_rebirth_nups/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T22:46:19Z",
-      "score": 0,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybd5hz",
-      "title": "Loading of Overlays over Switch2 Games",
-      "authorHash": "ebf0acd6c864ba63",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybd5hz/loading_of_overlays_over_switch2_games/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T22:44:40Z",
-      "score": 22,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybd4wk",
-      "title": "How to play Zelda BOTW on Mac?",
-      "authorHash": "20695f74269832f4",
-      "externalUrl": null,
-      "body": "Hi guys, First Sorry for my ignorance, i want to known how to play botw in my Mac m1 8gb, the base model. I dont have a switch; Ive tried to install nx2apple (app based on nxnative), got a Nin1 version of BOTW and a prod keys for yuzu in prodkeys Net, and recomp It , the proccess generate a dmg(app) that didnt work I Just want to play this game in my Mac, is the only thing that i have to play; Any Help would be Nice",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybd4wk/how_to_play_zelda_botw_on_mac/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T22:44:02Z",
-      "score": 0,
-      "comments": 2,
       "topReplies": [],
       "depth": "full"
     }

@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T22:44:31Z",
+  "updatedAt": "2027-01-01T23:17:00Z",
   "sourceTimes": {
-    "community": "2027-01-01T22:09:54Z",
+    "community": "2027-01-01T23:16:05Z",
     "gbatemp": "2027-01-01T19:13:38Z",
-    "discords": "2027-01-01T22:44:21Z"
+    "discords": "2027-01-01T23:16:51Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T22:44:02Z",
-    "to": "2027-01-01T21:58:13Z"
+    "from": "2026-12-02T23:19:19Z",
+    "to": "2027-01-01T22:57:10Z"
   },
   "stats": {
-    "posts": 1209,
+    "posts": 1203,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338279,
-    "online": 80107
+    "members": 338285,
+    "online": 79867
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 91,
-    "score": 10587,
-    "weightedScore": 5293.5,
+    "mentions": 90,
+    "score": 10586,
+    "weightedScore": 5293,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 91,
-      "score": 10587,
-      "comments": 2937,
-      "firstSeen": "2026-12-02T23:15:46Z",
+      "mentions": 90,
+      "score": 10586,
+      "comments": 2935,
+      "firstSeen": "2026-12-03T09:44:37Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1ye3xic",
@@ -64,10 +64,10 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 69,
-      "score": 1808,
-      "comments": 913,
-      "firstSeen": "2026-12-02T23:02:36Z",
-      "lastSeen": "2027-01-01T14:18:58Z",
+      "score": 1824,
+      "comments": 908,
+      "firstSeen": "2026-12-02T23:19:19Z",
+      "lastSeen": "2027-01-01T22:41:52Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -89,8 +89,8 @@
       "key": "port",
       "name": "port",
       "mentions": 60,
-      "score": 1885,
-      "comments": 300,
+      "score": 1887,
+      "comments": 301,
       "firstSeen": "2026-12-03T21:08:15Z",
       "lastSeen": "2027-01-01T10:30:04Z",
       "sample": {
@@ -109,7 +109,7 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 44,
-      "score": 6090,
+      "score": 6091,
       "comments": 1203,
       "firstSeen": "2026-12-03T06:30:31Z",
       "lastSeen": "2026-12-31T02:17:58Z",
@@ -149,8 +149,8 @@
       "key": "native",
       "name": "native",
       "mentions": 36,
-      "score": 1187,
-      "comments": 217,
+      "score": 1189,
+      "comments": 218,
       "firstSeen": "2026-12-03T00:03:45Z",
       "lastSeen": "2027-01-01T10:30:04Z",
       "sample": {
@@ -237,12 +237,12 @@
     },
     {
       "key": "bedrop",
-      "name": "bedrop",
-      "mentions": 27,
-      "score": 987,
-      "comments": 683,
+      "name": "BedROP",
+      "mentions": 28,
+      "score": 1000,
+      "comments": 691,
       "firstSeen": "2026-12-09T17:10:37Z",
-      "lastSeen": "2026-12-30T09:17:48Z",
+      "lastSeen": "2027-01-01T22:57:10Z",
       "sample": {
         "id": "1ygv7ht",
         "title": "BedROP - A Minecraft Bedrock Switch 1 Edition Entrypoint",
@@ -264,7 +264,7 @@
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 26,
-      "score": 835,
+      "score": 838,
       "comments": 308,
       "firstSeen": "2026-12-03T15:29:05Z",
       "lastSeen": "2027-01-01T21:46:32Z",
@@ -620,7 +620,7 @@
     },
     {
       "name": "bedrop",
-      "mentions": 33,
+      "mentions": 35,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1595,37 +1595,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T22:44:21Z",
+    "updatedAt": "2027-01-01T23:16:51Z",
     "servers": 6,
-    "members": 338279,
-    "online": 80107,
+    "members": 338285,
+    "online": 79867,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277763,
-        "online": 64749,
-        "change7d": 0.0023854032089266767
+        "members": 277768,
+        "online": 64680,
+        "change7d": 0.0024034471061197683
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19612,
-        "online": 5526,
-        "change7d": 0.007034659820282414
+        "members": 19613,
+        "online": 5445,
+        "change7d": 0.007086007702182285
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15812,
-        "online": 4965,
-        "change7d": 0.003936507936507937
+        "members": 15811,
+        "online": 4909,
+        "change7d": 0.003873015873015873
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1633,7 +1633,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13535,
-        "online": 2673,
+        "online": 2661,
         "change7d": 0.004527237642867745
       },
       {
@@ -1642,7 +1642,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5928,
-        "online": 1129,
+        "online": 1115,
         "change7d": 0.0023672641190395673
       },
       {
@@ -1650,9 +1650,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5629,
-        "online": 1065,
-        "change7d": 0.01368629569602017
+        "members": 5630,
+        "online": 1057,
+        "change7d": 0.013866378534125697
       }
     ],
     "announcements": []
