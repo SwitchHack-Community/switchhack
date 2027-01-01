@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T18:18:56Z",
+  "updatedAt": "2027-01-01T18:51:17Z",
   "sourceTimes": {
-    "community": "2027-01-01T16:35:50Z",
+    "community": "2027-01-01T18:40:48Z",
     "gbatemp": "2027-01-01T14:45:14Z",
-    "discords": "2027-01-01T18:18:47Z"
+    "discords": "2027-01-01T18:51:08Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T18:26:17Z",
-    "to": "2027-01-01T15:38:02Z"
+    "from": "2026-12-02T19:16:38Z",
+    "to": "2027-01-01T18:35:42Z"
   },
   "stats": {
-    "posts": 1211,
+    "posts": 1215,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338277,
-    "online": 68983
+    "members": 338279,
+    "online": 70896
   },
   "lead": {
     "name": "Longshot",
@@ -64,8 +64,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 69,
-      "score": 1793,
-      "comments": 905,
+      "score": 1805,
+      "comments": 909,
       "firstSeen": "2026-12-02T23:02:36Z",
       "lastSeen": "2027-01-01T14:18:58Z",
       "sample": {
@@ -89,8 +89,8 @@
       "key": "port",
       "name": "port",
       "mentions": 60,
-      "score": 1828,
-      "comments": 293,
+      "score": 1861,
+      "comments": 298,
       "firstSeen": "2026-12-03T21:08:15Z",
       "lastSeen": "2027-01-01T10:30:04Z",
       "sample": {
@@ -128,11 +128,11 @@
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 38,
+      "mentions": 39,
       "score": 1946,
-      "comments": 1051,
+      "comments": 1064,
       "firstSeen": "2026-12-02T20:39:16Z",
-      "lastSeen": "2027-01-01T15:29:56Z",
+      "lastSeen": "2027-01-01T16:57:25Z",
       "sample": {
         "id": "1yt1a3a",
         "title": "Apparently, someone has found a kernel exploit",
@@ -149,8 +149,8 @@
       "key": "native",
       "name": "native",
       "mentions": 36,
-      "score": 1150,
-      "comments": 213,
+      "score": 1170,
+      "comments": 216,
       "firstSeen": "2026-12-03T00:03:45Z",
       "lastSeen": "2027-01-01T10:30:04Z",
       "sample": {
@@ -194,8 +194,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 31,
-      "score": 294,
-      "comments": 490,
+      "score": 295,
+      "comments": 496,
       "firstSeen": "2026-12-02T21:10:21Z",
       "lastSeen": "2027-01-01T14:18:58Z",
       "sample": {
@@ -264,8 +264,8 @@
       "key": "jailbreak",
       "name": "jailbreak",
       "mentions": 26,
-      "score": 384,
-      "comments": 439,
+      "score": 386,
+      "comments": 440,
       "firstSeen": "2026-12-02T21:10:21Z",
       "lastSeen": "2026-12-31T22:28:19Z",
       "sample": {
@@ -284,8 +284,8 @@
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 25,
-      "score": 786,
-      "comments": 292,
+      "score": 804,
+      "comments": 301,
       "firstSeen": "2026-12-03T15:29:05Z",
       "lastSeen": "2027-01-01T15:38:02Z",
       "sample": {
@@ -653,7 +653,7 @@
     },
     {
       "name": "n launcher",
-      "mentions": 14,
+      "mentions": 15,
       "tracked": true,
       "match": {
         "type": "project",
@@ -691,7 +691,7 @@
     },
     {
       "name": "kanso",
-      "mentions": 7,
+      "mentions": 8,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1228,9 +1228,9 @@
           "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
           "createdAt": "2027-01-01T03:42:46Z",
-          "score": 10,
+          "score": 13,
           "verdict": "asked",
-          "quote": "eX's rules, on the console with no PC needed * Make legal: suggests a legal version and shows every change first * PKHeX's event collection, plus bag and trainer editing * FlagBrew's scripts for the older games **Games** * Edit: Scarlet/Vio"
+          "quote": " the console with no PC needed* Make legal: suggests a legal version and shows every change first* PKHeX's event collection, plus bag and trainer editing* FlagBrew's scripts for the older games Games * Edit: Scarlet/Violet, Sword/Shield, Le"
         },
         {
           "id": "1yfeczg",
@@ -1590,19 +1590,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T18:18:47Z",
+    "updatedAt": "2027-01-01T18:51:08Z",
     "servers": 6,
-    "members": 338277,
-    "online": 68983,
+    "members": 338279,
+    "online": 70896,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277768,
-        "online": 55024,
-        "change7d": 0.0024034471061197683
+        "members": 277769,
+        "online": 56684,
+        "change7d": 0.0024070558855583866
       },
       {
         "name": "r/switch2hacks",
@@ -1610,7 +1610,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19605,
-        "online": 5069,
+        "online": 5126,
         "change7d": 0.006675224646983312
       },
       {
@@ -1619,7 +1619,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15813,
-        "online": 4515,
+        "online": 4616,
         "change7d": 0.004
       },
       {
@@ -1628,7 +1628,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13533,
-        "online": 2386,
+        "online": 2431,
         "change7d": 0.004378803621790114
       },
       {
@@ -1637,7 +1637,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5930,
-        "online": 1011,
+        "online": 1040,
         "change7d": 0.002705444707473791
       },
       {
@@ -1645,9 +1645,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5628,
-        "online": 978,
-        "change7d": 0.01350621285791464
+        "members": 5629,
+        "online": 999,
+        "change7d": 0.01368629569602017
       }
     ],
     "announcements": []
