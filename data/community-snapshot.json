@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T05:53:38Z",
-  "collectedAt": "2027-01-01T05:38:31Z",
+  "updatedAt": "2027-01-01T06:15:40Z",
+  "collectedAt": "2027-01-01T06:11:59Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 793
+      "posts": 792
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 329
+      "posts": 328
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T05:54:31Z",
+    "from": "2026-12-02T06:27:36Z",
     "to": "2027-01-01T05:25:58Z",
-    "posts": 1238
+    "posts": 1236
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1238,
+    "posts": 1236,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -51,7 +51,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T05:25:58Z",
       "score": 1,
-      "comments": 0,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 5,
+      "score": 6,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -21314,34 +21314,6 @@
       "createdAt": "2026-12-02T06:27:36Z",
       "score": 7,
       "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yar3d5",
-      "title": "Best way to play Ocarina of time remake on Rtx 3060",
-      "authorHash": "7b3f9c9dc469ecf1",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yar3d5/best_way_to_play_ocarina_of_time_remake_on_rtx/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T06:14:07Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yaqqye",
-      "title": "ELI5 why switch emulation needs prod keys and switch 2 doesn't",
-      "authorHash": "7a305900c6ec2016",
-      "externalUrl": null,
-      "body": "i can't understand why the emulation of a newer console is less troublesome to emulate than the gen before. We had more time to have the switch emulator more mature and make the emulation running smoothly. I know ai has a huge part of this for switch 2 and i know switch 2 emulators runs switch 1 as well. The same happens with 3ds, it. uses a decrypted version of the rom to be played on citra. what's the contraint of switch 1 that doesn't allow us to do the same as switch 2 and 3ds?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yaqqye/eli5_why_switch_emulation_needs_prod_keys_and/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T05:54:31Z",
-      "score": 24,
-      "comments": 9,
       "topReplies": [],
       "depth": "full"
     }
