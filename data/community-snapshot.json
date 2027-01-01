@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T12:10:22Z",
-  "collectedAt": "2027-01-01T12:10:22Z",
+  "updatedAt": "2027-01-01T12:35:06Z",
+  "collectedAt": "2027-01-01T12:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2027-01-01T12:10:25.979Z",
-      "newPosts": 2,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-01T12:35:08.304Z",
+      "newPosts": 0,
       "lastRecentAt": "2027-01-01T12:10:25.979Z",
       "lastOlderAt": "2027-01-01T07:39:48.928Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T12:10:31.040Z",
+      "checkedAt": "2027-01-01T12:35:09.178Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
       "lastReconciledAt": "2027-01-01T07:23:35.522Z",
-      "posts": 318
+      "posts": 317
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2027-01-01T12:10:32.183Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-01T12:35:10.017Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T12:10:32.183Z",
       "lastOlderAt": "2027-01-01T07:24:03.574Z",
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T12:12:27Z",
+    "from": "2026-12-02T13:18:06Z",
     "to": "2027-01-01T12:05:49Z",
-    "posts": 1224
+    "posts": 1223
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1224,
+    "posts": 1223,
     "gamesTracked": 41,
-    "gamingWorks": 23,
+    "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyszj8/prevent_transfer_interruptions_when_using_mtp/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
-      "score": 1,
-      "comments": 0,
+      "score": 3,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,19 +86,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T11:47:08Z",
       "score": 2,
-      "comments": 4,
+      "comments": 11,
       "topReplies": [
         {
-          "score": 2,
+          "score": 5,
           "body": "Picture is very blurry unfortunately to make out what the error is"
+        },
+        {
+          "score": 3,
+          "body": "I'm the author of civ autoloader, all 1.6.0+ works with kaihen 1.0"
         },
         {
           "score": 2,
           "body": "Download kaihen 1.0.0, delete all save data for Civ 7 and retry. Also CivAutoloader v.1.6.1 worked better than 1.7.0 for me."
-        },
-        {
-          "score": 1,
-          "body": "Same for me 👍👍👍"
         }
       ],
       "depth": "full"
@@ -112,7 +112,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 20,
+      "score": 24,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -218,7 +218,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 7,
+      "score": 8,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -911,8 +911,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 41,
-      "comments": 4,
+      "score": 44,
+      "comments": 5,
       "topReplies": [],
       "depth": "body"
     },
@@ -952,7 +952,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -21160,24 +21160,10 @@
       "comments": 34,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yax1cn",
-      "title": "TOTK recomp 0.5.1 & game 1.4.3 modds",
-      "authorHash": "d9c9c474df4b8b04",
-      "externalUrl": null,
-      "body": "Some reason they don't want to uplod cause this version ? Mods from gamebanana Anyone encountered this problem before ? Trying to run linkle mod where it replaces link with a female version and unbreakable weapons too.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yax1cn/totk_recomp_051_game_143_modds/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T12:12:27Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T12:10:44Z",
+    "at": "2027-01-01T12:35:12Z",
     "threads": 30,
     "observations": []
   }
