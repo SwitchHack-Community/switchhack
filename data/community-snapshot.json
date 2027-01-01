@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:13:16Z",
-  "collectedAt": "2027-01-01T20:05:03Z",
+  "updatedAt": "2027-01-01T20:43:17Z",
+  "collectedAt": "2027-01-01T20:36:11Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 794
+      "posts": 793
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 305
+      "posts": 304
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T20:31:45Z",
+    "from": "2026-12-02T21:07:29Z",
     "to": "2027-01-01T19:29:42Z",
-    "posts": 1216
+    "posts": 1214
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1216,
+    "posts": 1214,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
@@ -50,7 +50,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2l40/smile_basic_4_demo_jp_error/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:29:42Z",
-      "score": 1,
+      "score": 0,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -65,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:18:38Z",
       "score": 6,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [
         {
           "score": 2,
@@ -73,11 +73,11 @@
         },
         {
           "score": 1,
-          "body": "https://github.com/Simonko-912/CivSwitchFS-kaiHEN/tree/slop Thats a way as far as I know, never have done it myself Just following what options I would have since I have the same setup as you have"
+          "body": "I have one for switch 2 already in console."
         },
         {
-          "score": 1,
-          "body": "Better/safer than Smilebasic now?"
+          "score": 0,
+          "body": "https://github.com/Simonko-912/CivSwitchFS-kaiHEN/tree/slop Thats a way as far as I know, never have done it myself Just following what options I would have since I have the same setup as you have"
         }
       ],
       "depth": "full"
@@ -91,20 +91,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz1tg3/civautoloader_178_beta_works_great/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:57:53Z",
-      "score": 5,
-      "comments": 5,
+      "score": 4,
+      "comments": 6,
       "topReplies": [
+        {
+          "score": 2,
+          "body": "Hold power button while in the game. Do not close the game like normal, do not shut down or restart like normal. Only hold power button until backlight turns off and you hear speaker pop."
+        },
         {
           "score": 1,
           "body": "*Grumble* I have the same card bought at launch with the NSW2 and was about to try try the jailbreak now that it feels like things are starting to mature, but it sounds like it might not work with this type of microSD card :-( Does anyone have any positive stories of using this micro sd card successfully?"
         },
         {
           "score": 1,
-          "body": "Non-Express didn’t work for me at all for ‘load game’ after the Civ Autoloader custom save injection (which writes to internal memory). I kept getting errors to do with ‘canary not flipping’ or ‘user storage access’ when using a microSDHC (not Express) 32GB formatted to FAT32 with 32kb allocation size. I tried 1.7.8, 1.6.1, 1.6.0. So instead I used FAT32 formatted microSD Express, then installed exFAT driver, then I did the following: in your exFAT formatted card (128kb allocation size), make su"
-        },
-        {
-          "score": 1,
-          "body": "So just making sure... to retry, fully power off the system while the game is open, or do i menu out and close the game then power off to retry?"
+          "body": "I'm using official Nintendo 256gb express micro sd civ 7 autoloader 1.7.8 kaihen 1.0 and have never had a boot failure yet"
         }
       ],
       "depth": "full"
@@ -1195,7 +1195,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 89,
+      "score": 93,
       "comments": 16,
       "topReplies": [],
       "depth": "body"
@@ -21046,34 +21046,6 @@
       "createdAt": "2026-12-02T21:07:29Z",
       "score": 0,
       "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb9z90",
-      "title": "So I have my NS2 ready with Lullaby exploit and the SB4 full game since weeks but it has been radio silent for a long time now.",
-      "authorHash": "df3ca63f0d48a2b6",
-      "externalUrl": null,
-      "body": "I have my NS2 in airplane mode and all ready for a future jailbreak but there has been no big progression so far after the exploit. I am actually wondering if its still recommended to wait for future development or just go online again and play games ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yb9z90/so_i_have_my_ns2_ready_with_lullaby_exploit_and/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T20:39:16Z",
-      "score": 0,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb9rxv",
-      "title": "Longshot v.3.2.0 problemas de memoria virtual",
-      "authorHash": "f8bcab688f447a37",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb9rxv/longshot_v320_problemas_de_memoria_virtual/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T20:31:45Z",
-      "score": 0,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
