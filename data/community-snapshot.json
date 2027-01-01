@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T13:45:59Z",
-  "collectedAt": "2027-01-01T13:07:21Z",
+  "updatedAt": "2027-01-01T14:14:34Z",
+  "collectedAt": "2027-01-01T14:14:19Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 785
     },
@@ -14,7 +14,7 @@
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 315
     },
@@ -22,15 +22,15 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 120
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T14:13:54Z",
-    "to": "2027-01-01T12:05:49Z",
+    "from": "2026-12-02T14:26:35Z",
+    "to": "2027-01-01T13:43:13Z",
     "posts": 1220
   },
   "windowDays": 30,
@@ -42,6 +42,20 @@
   },
   "posts": [
     {
+      "id": "1yyuo8z",
+      "title": "Confused about which bootstrap file to replace",
+      "authorHash": "984027312a867236",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyuo8z/confused_about_which_bootstrap_file_to_replace/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T13:43:13Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yyszj8",
       "title": "Prevent transfer interruptions when using MTP",
       "authorHash": "153e1e65e8ba5249",
@@ -50,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyszj8/prevent_transfer_interruptions_when_using_mtp/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
-      "score": 4,
-      "comments": 5,
+      "score": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,19 +79,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T11:47:08Z",
       "score": 2,
-      "comments": 12,
+      "comments": 15,
       "topReplies": [
         {
-          "score": 5,
+          "score": 6,
           "body": "Picture is very blurry unfortunately to make out what the error is"
         },
         {
           "score": 3,
-          "body": "I'm the author of civ autoloader, all 1.6.0+ works with kaihen 1.0"
+          "body": "Download kaihen 1.0.0, delete all save data for Civ 7 and retry. Also CivAutoloader v.1.6.1 worked better than 1.7.0 for me."
         },
         {
-          "score": 2,
-          "body": "Download kaihen 1.0.0, delete all save data for Civ 7 and retry. Also CivAutoloader v.1.6.1 worked better than 1.7.0 for me."
+          "score": 3,
+          "body": "I'm the author of civ autoloader, all 1.6.0+ works with kaihen 1.0"
         }
       ],
       "depth": "full"
@@ -91,8 +105,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 29,
-      "comments": 2,
+      "score": 40,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -119,8 +133,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 32,
-      "comments": 0,
+      "score": 37,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -133,7 +147,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylshz/tanks_wii_play/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:17:30Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -197,7 +211,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 8,
+      "score": 9,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -237,8 +251,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyka81/anyone_tried_the_new_scarletviolet_entry_point/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:45:17Z",
-      "score": 18,
-      "comments": 14,
+      "score": 22,
+      "comments": 16,
       "topReplies": [
         {
           "score": 5,
@@ -249,7 +263,7 @@
           "body": "just did, 5 tries latter got a \":3\" which means it succeeded"
         },
         {
-          "score": 3,
+          "score": 4,
           "body": "i plan to in a little bit i just need to play through the game a bit"
         }
       ],
@@ -278,8 +292,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 89,
-      "comments": 36,
+      "score": 101,
+      "comments": 45,
       "topReplies": [],
       "depth": "full"
     },
@@ -295,8 +309,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyig9j/svchain_load_kaihen_through_pokemon_scarlet_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
-      "score": 93,
-      "comments": 33,
+      "score": 97,
+      "comments": 35,
       "topReplies": [],
       "depth": "full"
     },
@@ -351,7 +365,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:06:46Z",
       "score": 4,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [
         {
           "score": 1,
@@ -377,7 +391,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyfr4a/any_news_on_the_pokemon_scarletviolet_jailbreak/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T22:28:19Z",
-      "score": 12,
+      "score": 14,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -432,8 +446,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyb894/oqb_updater_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
-      "score": 22,
-      "comments": 34,
+      "score": 23,
+      "comments": 36,
       "topReplies": [],
       "depth": "full"
     },
@@ -478,7 +492,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 55,
+      "score": 57,
       "comments": 38,
       "topReplies": [],
       "depth": "full"
@@ -564,7 +578,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy39ia/kaidockperf_050_docked_performance_and_quality_in/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:47:51Z",
-      "score": 25,
+      "score": 26,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -647,7 +661,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 96,
+      "score": 97,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -792,8 +806,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 373,
-      "comments": 94,
+      "score": 376,
+      "comments": 101,
       "topReplies": [],
       "depth": "full"
     },
@@ -890,8 +904,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 50,
-      "comments": 6,
+      "score": 54,
+      "comments": 8,
       "topReplies": [],
       "depth": "body"
     },
@@ -1209,7 +1223,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T14:45:42Z",
-      "score": 11,
+      "score": 17,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1361,7 +1375,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T09:17:48Z",
       "score": 2,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [
         {
           "score": 3,
@@ -1445,7 +1459,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T06:27:49Z",
-      "score": 20,
+      "score": 29,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1698,7 +1712,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywu6gj/animal_crossing_new_leaf_port_to_ns/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T23:10:22Z",
-      "score": 39,
+      "score": 40,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -2017,7 +2031,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 133,
+      "score": 134,
       "comments": 16,
       "topReplies": [],
       "depth": "body"
@@ -2349,7 +2363,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvr0s3/do_you_still_feel_like_you_need_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:11:24Z",
-      "score": 3,
+      "score": 4,
       "comments": 85,
       "topReplies": [],
       "depth": "full"
@@ -2481,7 +2495,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yviqgt/i_just_ported_driver2_to_the_switch_1/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T10:49:00Z",
-      "score": 16,
+      "score": 17,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2549,7 +2563,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T08:28:32Z",
-      "score": 129,
+      "score": 130,
       "comments": 20,
       "topReplies": [],
       "depth": "full"
@@ -3360,7 +3374,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7uaq/steamgrator_a_homebrew_steam_client_for_switch_2/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T19:05:32Z",
-      "score": 40,
+      "score": 41,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -3374,7 +3388,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 385,
+      "score": 387,
       "comments": 62,
       "topReplies": [],
       "depth": "body"
@@ -3470,8 +3484,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu4bj3/why_a_modded_switch_2_could_change_handheld/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T16:32:44Z",
-      "score": 55,
-      "comments": 25,
+      "score": 57,
+      "comments": 27,
       "topReplies": [],
       "depth": "full"
     },
@@ -4019,7 +4033,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:29:08Z",
-      "score": 67,
+      "score": 68,
       "comments": 100,
       "topReplies": [
         {
@@ -11961,7 +11975,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 166,
-      "comments": 261,
+      "comments": 262,
       "topReplies": [
         {
           "score": 54,
@@ -21079,23 +21093,6 @@
           "body": "Hyrule field 20-25fps without framegen,other place and dungeon 30fps+ without framegen or sable 60fps+lsfg 2x"
         }
       ],
-      "depth": "full"
-    },
-    {
-      "id": "1yazmps",
-      "title": "Nx-Flow latest update, has anyone tried the KaiHen folk who used the Civ7 slop rather than Civ autoloader 1.5?",
-      "authorHash": "618a7e4eab26c57d",
-      "sourceLinks": [
-        "https://github.com/Olmectron/nx2-flow"
-      ],
-      "externalUrl": null,
-      "body": "Hey! So on the GitHub https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.4 it states we need to replace one of the KaiHen files in KaiHen/bin/hex (main file) with the one included to use the new save saves to SD feature. They only used autoloader 1.5 to load KaiHen but says this should work but is untested but include the file. Have anyone tried this by simply ejecting the sd card and transferring the file over? Be great to hear your thought :) Thanks",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yazmps/nxflow_latest_update_has_anyone_tried_the_kaihen/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T14:13:54Z",
-      "score": 8,
-      "comments": 0,
-      "topReplies": [],
       "depth": "full"
     }
   ]
