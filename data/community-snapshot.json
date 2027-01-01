@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T03:14:20Z",
-  "collectedAt": "2027-01-01T03:07:02Z",
+  "updatedAt": "2027-01-01T03:44:30Z",
+  "collectedAt": "2027-01-01T03:44:17Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -24,18 +24,18 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 117
+      "posts": 116
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T03:35:47Z",
+    "from": "2026-12-02T03:51:48Z",
     "to": "2027-01-01T03:06:31Z",
-    "posts": 1238
+    "posts": 1237
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1238,
+    "posts": 1237,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -67,9 +67,13 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyka81/anyone_tried_the_new_scarletviolet_entry_point/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:45:17Z",
-      "score": 5,
-      "comments": 2,
+      "score": 7,
+      "comments": 3,
       "topReplies": [
+        {
+          "score": 2,
+          "body": "23.0.1"
+        },
         {
           "score": 1,
           "body": "Run?"
@@ -21303,23 +21307,6 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yao1ur",
-      "title": "I made AI1 Emu – an all-in-one emulator frontend for Switch that's actually easy to use",
-      "authorHash": "d965cee79f9b2857",
-      "sourceLinks": [
-        "https://github.com/BigBubbaLewis/AI1-Emu"
-      ],
-      "externalUrl": null,
-      "body": "Hey all, I've been working on a homebrew frontend called AI1 Emu and figured it's in good enough shape to share. The whole point was to make it dead simple. I got tired of juggling different emulators and menus, so it's basically one app for your whole retro library: Drop your ROMs in and go. It makes the console folders for you on first launch. Put your games in switch/ai1emu/roms/<console>/ and they show up. Home screen picks up where you left off. \"Save and quit\" makes an automatic save, and Resume puts you right back in. Searchable library with favourites. Switch consoles with ZL/ZR, search with X, favourite with Y. Touch works too. Box art downloads itself when you're on Wi-Fi (from libretro-thumbnails), or you can add your own covers. One in-game menu for everything: save slots with screenshots, rewind, fast forward, cheats. Press + and − together, or tap the top-right corner. Themes so you can make it look how you want. Fully offline. No accounts, no analytics. Systems: GBA, GB/GBC, NES, SNES, Genesis, Master System and Game Gear, plus DS. N64 and DSi are experimental. Install: grab the complete package, merge the switch folder onto your SD card, add your own legally dumped",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yao1ur/i_made_ai1_emu_an_allinone_emulator_frontend_for/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-02T03:35:47Z",
-      "score": 4,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
