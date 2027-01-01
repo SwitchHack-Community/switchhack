@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T07:24:35Z",
+  "updatedAt": "2027-01-01T07:58:09Z",
   "sourceTimes": {
-    "community": "2027-01-01T06:39:10Z",
+    "community": "2027-01-01T07:39:45Z",
     "gbatemp": "2027-01-01T06:53:28Z",
-    "discords": "2027-01-01T07:24:26Z"
+    "discords": "2027-01-01T07:58:01Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T07:33:01Z",
+    "from": "2026-12-02T08:02:17Z",
     "to": "2027-01-01T05:25:58Z"
   },
   "stats": {
-    "posts": 1233,
+    "posts": 1237,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 338260,
-    "online": 56866
+    "online": 54719
   },
   "lead": {
     "name": "Longshot",
@@ -27,8 +27,8 @@
       "href": "/projects/longshot/"
     },
     "mentions": 99,
-    "score": 10725,
-    "weightedScore": 5362.5,
+    "score": 10732,
+    "weightedScore": 5366,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -39,8 +39,8 @@
       "key": "longshot",
       "name": "Longshot",
       "mentions": 99,
-      "score": 10725,
-      "comments": 3059,
+      "score": 10732,
+      "comments": 3061,
       "firstSeen": "2026-12-02T09:25:29Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
@@ -64,8 +64,8 @@
       "key": "kaihen",
       "name": "kaihen",
       "mentions": 71,
-      "score": 1831,
-      "comments": 965,
+      "score": 1835,
+      "comments": 968,
       "firstSeen": "2026-12-02T08:33:47Z",
       "lastSeen": "2027-01-01T03:06:31Z",
       "sample": {
@@ -88,11 +88,11 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 58,
-      "score": 1748,
-      "comments": 311,
+      "mentions": 61,
+      "score": 1795,
+      "comments": 317,
       "firstSeen": "2026-12-02T08:10:00Z",
-      "lastSeen": "2026-12-31T18:24:29Z",
+      "lastSeen": "2027-01-01T03:42:46Z",
       "sample": {
         "id": "1ykygt4",
         "title": "Twilight Princess (Dusklight) Switch 2 port",
@@ -108,9 +108,9 @@
     {
       "key": "fps",
       "name": "FPS",
-      "mentions": 44,
-      "score": 6121,
-      "comments": 1223,
+      "mentions": 45,
+      "score": 6128,
+      "comments": 1225,
       "firstSeen": "2026-12-02T08:10:00Z",
       "lastSeen": "2026-12-31T02:17:58Z",
       "sample": {
@@ -126,11 +126,31 @@
       "theme": true
     },
     {
+      "key": "native",
+      "name": "native",
+      "mentions": 37,
+      "score": 1167,
+      "comments": 243,
+      "firstSeen": "2026-12-02T08:10:00Z",
+      "lastSeen": "2026-12-30T22:00:46Z",
+      "sample": {
+        "id": "1yhrbzv",
+        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
+        "where": "r/SwitchHacks",
+        "date": "2026-12-10",
+        "score": 219,
+        "comments": 14
+      },
+      "match": null,
+      "theme": true
+    },
+    {
       "key": "oot",
       "name": "OOT",
       "mentions": 37,
-      "score": 904,
-      "comments": 795,
+      "score": 905,
+      "comments": 798,
       "firstSeen": "2026-12-02T10:36:40Z",
       "lastSeen": "2026-12-24T04:37:41Z",
       "sample": {
@@ -139,7 +159,7 @@
         "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
         "where": "r/SwitchPirates2",
         "date": "2026-12-08",
-        "score": 291,
+        "score": 292,
         "comments": 257
       },
       "match": {
@@ -154,8 +174,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 36,
-      "score": 1943,
-      "comments": 1039,
+      "score": 1945,
+      "comments": 1040,
       "firstSeen": "2026-12-02T20:39:16Z",
       "lastSeen": "2026-12-30T19:03:58Z",
       "sample": {
@@ -171,31 +191,11 @@
       "theme": true
     },
     {
-      "key": "native",
-      "name": "native",
-      "mentions": 36,
-      "score": 1162,
-      "comments": 240,
-      "firstSeen": "2026-12-02T08:10:00Z",
-      "lastSeen": "2026-12-30T03:29:38Z",
-      "sample": {
-        "id": "1yhrbzv",
-        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
-        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
-        "where": "r/SwitchHacks",
-        "date": "2026-12-10",
-        "score": 218,
-        "comments": 14
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "recomp",
       "name": "Recomp",
       "mentions": 32,
-      "score": 2340,
-      "comments": 732,
+      "score": 2342,
+      "comments": 739,
       "firstSeen": "2026-12-02T08:12:28Z",
       "lastSeen": "2026-12-29T07:53:30Z",
       "sample": {
@@ -204,7 +204,7 @@
         "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/star_fox_recomp_ultrawide/",
         "where": "r/SwitchPirates2",
         "date": "2026-12-06",
-        "score": 809,
+        "score": 810,
         "comments": 55
       },
       "match": null,
@@ -214,7 +214,7 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 32,
-      "score": 353,
+      "score": 352,
       "comments": 532,
       "firstSeen": "2026-12-02T11:39:57Z",
       "lastSeen": "2026-12-31T23:07:15Z",
@@ -224,7 +224,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
         "where": "r/switch2hacks",
         "date": "2026-12-05",
-        "score": 66,
+        "score": 65,
         "comments": 31
       },
       "match": {
@@ -261,12 +261,32 @@
       "theme": false
     },
     {
+      "key": "jailbreak",
+      "name": "jailbreak",
+      "mentions": 26,
+      "score": 366,
+      "comments": 437,
+      "firstSeen": "2026-12-02T21:10:21Z",
+      "lastSeen": "2026-12-31T22:28:19Z",
+      "sample": {
+        "id": "1yvghhs",
+        "title": "Run PC Games Directly on Switch 2 Jailbreak (WIP)",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-28",
+        "score": 129,
+        "comments": 20
+      },
+      "match": null,
+      "theme": true
+    },
+    {
       "key": "mario",
       "name": "Mario",
-      "mentions": 26,
-      "score": 1254,
-      "comments": 402,
-      "firstSeen": "2026-12-02T07:33:01Z",
+      "mentions": 25,
+      "score": 1259,
+      "comments": 388,
+      "firstSeen": "2026-12-02T13:21:56Z",
       "lastSeen": "2026-12-31T19:42:12Z",
       "sample": {
         "id": "1yayf6l",
@@ -284,26 +304,6 @@
         "href": "/games/mario-kart-world/"
       },
       "theme": false
-    },
-    {
-      "key": "jailbreak",
-      "name": "jailbreak",
-      "mentions": 26,
-      "score": 366,
-      "comments": 435,
-      "firstSeen": "2026-12-02T21:10:21Z",
-      "lastSeen": "2026-12-31T22:28:19Z",
-      "sample": {
-        "id": "1yvghhs",
-        "title": "Run PC Games Directly on Switch 2 Jailbreak (WIP)",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-28",
-        "score": 129,
-        "comments": 20
-      },
-      "match": null,
-      "theme": true
     }
   ],
   "hot": [
@@ -330,7 +330,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "where": "r/switch2hacks",
       "date": "2026-12-21",
-      "score": 1627,
+      "score": 1628,
       "comments": 54,
       "topic": "Xbox",
       "theme": false,
@@ -359,8 +359,8 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfpbld/longshot_v41_is_out_over_100_fixes_and_changes_up/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-08",
-      "score": 1488,
-      "comments": 270,
+      "score": 1489,
+      "comments": 271,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -393,7 +393,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/star_fox_recomp_ultrawide/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-06",
-      "score": 809,
+      "score": 810,
       "comments": 55,
       "topic": "Recomp",
       "theme": true,
@@ -417,8 +417,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "where": "r/switch2hacks",
       "date": "2026-12-17",
-      "score": 744,
-      "comments": 86,
+      "score": 746,
+      "comments": 87,
       "topic": "Wish",
       "theme": false,
       "match": null
@@ -441,8 +441,8 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybcz1r/decisions_decisions/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-02",
-      "score": 663,
-      "comments": 123,
+      "score": 664,
+      "comments": 122,
       "topic": "Decisions",
       "theme": false,
       "match": null
@@ -487,7 +487,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygjj80/thank_you_longshot_team/",
       "where": "r/SwitchPirates2",
       "date": "2026-12-09",
-      "score": 583,
+      "score": 588,
       "comments": 144,
       "topic": "Longshot",
       "theme": false,
@@ -550,8 +550,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
       "where": "r/switch2hacks",
       "date": "2026-12-10",
-      "score": 470,
-      "comments": 113,
+      "score": 471,
+      "comments": 114,
       "topic": "exploit",
       "theme": true,
       "match": null
@@ -614,7 +614,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
         "where": "Reddit",
         "date": "2026-12-15",
-        "score": 80,
+        "score": 81,
         "comments": 0
       }
     },
@@ -728,7 +728,7 @@
         "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/in_a_spectacular_fashion_i_bricked_my_switch/",
         "where": "Reddit",
         "date": "2026-12-13",
-        "score": 25,
+        "score": 26,
         "comments": 0
       }
     },
@@ -744,8 +744,8 @@
         "tracked": false
       },
       "sample": {
-        "title": "KaiMods 1.0.3: get mods from your phone with one QR code, a simpler dump menu (Switch 2, kaiHEN)",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjiwua/kaimods_103_get_mods_from_your_phone_with_one_qr/",
+        "title": "In a spectacular fashion, I BRICKED my switch attempting the SEEDSOW EXPLOIT SAVE",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/in_a_spectacular_fashion_i_bricked_my_switch/",
         "where": "Reddit",
         "date": "2026-12-13",
         "score": 26,
@@ -1003,7 +1003,7 @@
           "title": "it's been a year and a half since Donkey Kong Bananza released, yet it's recomps are nowhere near as performant as OoT Recomps, is there jus",
           "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
           "createdAt": "2026-12-08T15:43:45Z",
-          "score": 291,
+          "score": 292,
           "verdict": "asked",
           "quote": "for reference it's only been a month and a few days, and I have achieved a locked 60FPS on Ocarina of Time on my modest rig, same can't be said for the DKB Recomp And I think Ocarina of Time looks better graphically but obviously DKB has a "
         },
@@ -1229,6 +1229,35 @@
       ]
     },
     {
+      "slug": "pokemon-legends-z-a",
+      "name": "Pokémon Legends: Z-A",
+      "signal": "works",
+      "mentions": 2,
+      "works": 1,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1yyl8e3",
+          "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
+          "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
+          "createdAt": "2027-01-01T03:42:46Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "eX's rules, on the console with no PC needed * Make legal: suggests a legal version and shows every change first * PKHeX's event collection, plus bag and trainer editing * FlagBrew's scripts for the older games **Games** * Edit: Scarlet/Vio"
+        },
+        {
+          "id": "1yfeczg",
+          "title": "Where can I download a safe ROM for Legends ZA for Recomp Launcher",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfeczg/where_can_i_download_a_safe_rom_for_legends_za/",
+          "createdAt": "2026-12-07T20:54:40Z",
+          "score": 0,
+          "verdict": "works",
+          "quote": "Hey, Have been trying for a few hours now to get Legends ZA running on Recomp Launcher but I am not able to find a safe ROM neither to set it up on Recomp. Does anybody has a safe website and/or any instructions on how I can set it up on Re"
+        }
+      ]
+    },
+    {
       "slug": "star-fox",
       "name": "Star Fox",
       "signal": "works",
@@ -1242,7 +1271,7 @@
           "title": "Star Fox Recomp Ultrawide",
           "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/star_fox_recomp_ultrawide/",
           "createdAt": "2026-12-06T10:30:45Z",
-          "score": 809,
+          "score": 810,
           "verdict": "asked",
           "quote": "Star Fox Recomp Ultrawide"
         },
@@ -1327,26 +1356,6 @@
       ]
     },
     {
-      "slug": "pokemon-legends-z-a",
-      "name": "Pokémon Legends: Z-A",
-      "signal": "works",
-      "mentions": 1,
-      "works": 1,
-      "issues": 0,
-      "asks": 0,
-      "samples": [
-        {
-          "id": "1yfeczg",
-          "title": "Where can I download a safe ROM for Legends ZA for Recomp Launcher",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfeczg/where_can_i_download_a_safe_rom_for_legends_za/",
-          "createdAt": "2026-12-07T20:54:40Z",
-          "score": 0,
-          "verdict": "works",
-          "quote": "Hey, Have been trying for a few hours now to get Legends ZA running on Recomp Launcher but I am not able to find a safe ROM neither to set it up on Recomp. Does anybody has a safe website and/or any instructions on how I can set it up on Re"
-        }
-      ]
-    },
-    {
       "slug": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
       "name": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition",
       "signal": "works",
@@ -1409,7 +1418,7 @@
           "title": "With the current exploits available, is it possible to dump the new Fire Emblem Fortune's Weave DLC and update?",
           "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
           "createdAt": "2026-12-17T22:10:39Z",
-          "score": 18,
+          "score": 19,
           "verdict": "asked",
           "quote": "I hope so. We got the Pokopia 3.0 update + dlc dumped but thats running on 23.5.0 which dropped a literal day before 23.6.0 came out. All i can say is to play the waiting game. Wave 1 maybe, but later DLCs and update are released when 23.0."
         },
@@ -1560,8 +1569,8 @@
       "mentions": 3,
       "score": 26,
       "sample": {
-        "title": "KaiMods 1.0.3: get mods from your phone with one QR code, a simpler dump menu (Switch 2, kaiHEN)",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjiwua/kaimods_103_get_mods_from_your_phone_with_one_qr/",
+        "title": "In a spectacular fashion, I BRICKED my switch attempting the SEEDSOW EXPLOIT SAVE",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/in_a_spectacular_fashion_i_bricked_my_switch/",
         "where": "Reddit",
         "date": "2026-12-13",
         "score": 26,
@@ -1615,10 +1624,10 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T07:24:26Z",
+    "updatedAt": "2027-01-01T07:58:01Z",
     "servers": 6,
     "members": 338260,
-    "online": 56866,
+    "online": 54719,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
@@ -1626,7 +1635,7 @@
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
         "members": 277758,
-        "online": 45813,
+        "online": 44019,
         "change7d": 0.0023673593117335854
       },
       {
@@ -1635,7 +1644,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19602,
-        "online": 3850,
+        "online": 3741,
         "change7d": 0.006521181001283697
       },
       {
@@ -1643,9 +1652,9 @@
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15815,
-        "online": 3631,
-        "change7d": 0.004126984126984127
+        "members": 15814,
+        "online": 3537,
+        "change7d": 0.004063492063492063
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1653,7 +1662,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13533,
-        "online": 1890,
+        "online": 1818,
         "change7d": 0.004378803621790114
       },
       {
@@ -1662,7 +1671,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5929,
-        "online": 881,
+        "online": 844,
         "change7d": 0.002536354413256679
       },
       {
@@ -1670,9 +1679,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5623,
-        "online": 801,
-        "change7d": 0.012605798667386998
+        "members": 5624,
+        "online": 760,
+        "change7d": 0.012785881505492527
       }
     ],
     "announcements": []
