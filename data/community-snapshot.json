@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T19:13:38Z",
-  "collectedAt": "2027-01-01T19:13:12Z",
+  "updatedAt": "2027-01-01T19:43:15Z",
+  "collectedAt": "2027-01-01T19:38:29Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 792
+      "posts": 793
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 307
+      "posts": 306
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T19:16:38Z",
-    "to": "2027-01-01T18:57:53Z",
+    "from": "2026-12-02T20:07:55Z",
+    "to": "2027-01-01T19:29:42Z",
     "posts": 1216
   },
   "windowDays": 30,
@@ -42,6 +42,43 @@
   },
   "posts": [
     {
+      "id": "1yz2l40",
+      "title": "SMILE BASIC 4 DEMO JP - ERROR",
+      "authorHash": "f99e3091b8f08136",
+      "externalUrl": null,
+      "body": "OS: Windows 11 WIFI SHARE from phone, connected to SWITCH2 and PC, \"no internet\". Got the code using APP on Switch1 CFW to Switch2 by USB-C. I got always error \"Boot failed 14\" or \"Boot failed 1\" or Subscript out of range in 0:290(COPY:3) \" PS C:\\Users\\alvar\\Desktop\\ns2jb-main> node run.cjs Waiting for Switch 2 at 192.168.43.85:39380. In a freshly opened SmileBASIC, load the saved bootstrap and enter: RUN REMOVE NSR,&H60000000,&H3FFFFFFF After the expected Out of memory message, enter: V=START(39380,192,168,43,85) If BASIC says Wrong number of arguments, use the older nine-argument form instead: V=START(39380,192,168,43,85,0,0,0,0) Run folder: C:\\Users\\alvar\\Desktop\\ns2jb-main\\runs\\switch2-X I DID THIS ON MY SWITCH 2 BUT.. I got always error \"Boot failed 14\" or \"Boot failed 1\" or Subscript out of range in 0:290(COPY:3) \" SWITCH2: LOAD \"TXT:NS2\" RUN REMOVE NSR,&H60000000,&H3FFFFFFF V=START (39380,192,168,43,85,0,0,0,0) Subscript out of range in 0:290(COPY:3) OK fs-execute.cjs i changed the name to pipeline.cjs to that folder to try something but now i got this error: Subscript out of range in 0:290(COPY:3) \"run.cjs is the host entrypoint. engine/switch2/pipeline.cjs contains the fix",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2l40/smile_basic_4_demo_jp_error/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T19:29:42Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yz2bo1",
+      "title": "Civ7 question",
+      "authorHash": "bba2b57fd3aee9ee",
+      "externalUrl": null,
+      "body": "Hi, happy new year guys I see that Tweet I have switch 2 23.0.1 Civ 7 1.0.0 card Switch 1 v1 jailbroken What i need for jailbroken switch 2 now? Any tutorial ?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2bo1/civ7_question/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T19:18:38Z",
+      "score": 4,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Start to read through Sean's Autoloader instructions. U need an SD Card aswell. Express Card would be my recommendation. But reading is key."
+        },
+        {
+          "score": 1,
+          "body": "https://github.com/Simonko-912/CivSwitchFS-kaiHEN/tree/slop Thats a way as far as I know, never have done it myself Just following what options I would have since I have the same setup as you have"
+        }
+      ],
+      "depth": "full"
+    },
+    {
       "id": "1yz1tg3",
       "title": "Civ-Autoloader 1.7.8 beta works great!*",
       "authorHash": "9643f48593f49935",
@@ -50,12 +87,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz1tg3/civautoloader_178_beta_works_great/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:57:53Z",
-      "score": 3,
-      "comments": 1,
+      "score": 4,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
           "body": "*Grumble* I have the same card bought at launch with the NSW2 and was about to try try the jailbreak now that it feels like things are starting to mature, but it sounds like it might not work with this type of microSD card :-( Does anyone have any positive stories of using this micro sd card successfully?"
+        },
+        {
+          "score": 1,
+          "body": "Non-Express didn’t work for me at all for ‘load game’ after the Civ Autoloader custom save injection (which writes to internal memory). I kept getting errors to do with ‘canary not flipping’ or ‘user storage access’ when using a microSDHC (not Express) 32GB formatted to FAT32 with 32kb allocation size. I tried 1.7.8, 1.6.1, 1.6.0. So instead I used FAT32 formatted microSD Express, then installed exFAT driver, then I did the following: in your exFAT formatted card (128kb allocation size), make su"
         }
       ],
       "depth": "full"
@@ -435,7 +476,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 13,
+      "score": 14,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -1128,7 +1169,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 82,
+      "score": 83,
       "comments": 15,
       "topReplies": [],
       "depth": "body"
@@ -21021,39 +21062,6 @@
       "createdAt": "2026-12-02T20:07:55Z",
       "score": 27,
       "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb7tqa",
-      "title": "Split screen OOT3D on switch",
-      "authorHash": "eb2f175e47f91a63",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb7tqa/split_screen_oot3d_on_switch/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T19:18:19Z",
-      "score": 29,
-      "comments": 5,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb7s4s",
-      "title": "Concise Guide and Resource Compilation for New Console Buyers",
-      "authorHash": "17df43a5fef0d84d",
-      "sourceLinks": [
-        "https://gitlab.com/a/90dns",
-        "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892",
-        "https://github.com/s8n/CivSwitchFS-kaiHEN"
-      ],
-      "externalUrl": null,
-      "body": "- Set up 90DNS in accordance with https://gitlab.com/a/90dns. Pay close attention to the readme instructions. - Follow https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892 so you can get to a hackable version. You need a modded Switch 1 and a dump of Switch 2 firmware 23.0.1 for this. If you don't have a way of doing this then wait for fs exploit to be ported to your current version. - Buy this edition of Civ7: https://www.play-asia.com/en/sid-meiers-civilization-vii-multi-language/13/70hr7j. - Follow the setup instructions at https://github.com/s8n/CivSwitchFS-kaiHEN. - Profit. If you brick that's on you, there's an unavoidable but small risk.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yb7s4s/concise_guide_and_resource_compilation_for_new/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T19:16:38Z",
-      "score": 10,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
