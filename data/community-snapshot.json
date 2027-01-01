@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2027-01-01T01:57:04Z",
-  "collectedAt": "2027-01-01T01:07:56Z",
+  "updatedAt": "2027-01-01T02:17:35Z",
+  "collectedAt": "2027-01-01T02:08:53Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 785
+      "posts": 784
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 334
+      "posts": 333
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 117
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T02:01:51Z",
+    "from": "2026-12-02T03:35:47Z",
     "to": "2027-01-01T00:55:30Z",
-    "posts": 1236
+    "posts": 1234
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1236,
+    "posts": 1234,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -53,8 +53,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyig9j/svchain_load_kaihen_through_pokemon_scarlet_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
-      "score": 9,
-      "comments": 2,
+      "score": 35,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -67,8 +67,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyhail/jksv_bacan_for_switch_2_back_up_and_move_your/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:53:33Z",
-      "score": 6,
-      "comments": 3,
+      "score": 7,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -82,7 +82,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:07:15Z",
       "score": 0,
-      "comments": 46,
+      "comments": 48,
       "topReplies": [
         {
           "score": 17,
@@ -108,7 +108,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyggaj/question_regarding_save_files_in_kaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:06:46Z",
-      "score": 3,
+      "score": 4,
       "comments": 4,
       "topReplies": [
         {
@@ -135,7 +135,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyfr4a/any_news_on_the_pokemon_scarletviolet_jailbreak/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T22:28:19Z",
-      "score": 3,
+      "score": 7,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -164,10 +164,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T19:42:12Z",
       "score": 0,
-      "comments": 15,
+      "comments": 17,
       "topReplies": [
         {
-          "score": 4,
+          "score": 5,
           "body": "Nope, can’t do any of that. Except play MKW offline. Don’t connect to the internet."
         },
         {
@@ -176,7 +176,7 @@
         },
         {
           "score": 2,
-          "body": "That’s not what he’s asking. He’s asking if he can play mkw online and if he can download the GKC from Pokopia. And no, he can’t, not without updating."
+          "body": "you cant play anything online without updating to the latest firmware which will block out your hacks you can however version match pokopia to your console using a second system (but it has to be modded to do this (since you dont already have the icon on your home screen)) you can use https://github.com/Kupie/game-key-card-placeholder-installer to create a blank icon on the home menu that you can use https://github.com/Kupie/local-update-tool to update using a second system you must have the gkc"
         }
       ],
       "depth": "full"
@@ -190,8 +190,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyb894/oqb_updater_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
-      "score": 14,
-      "comments": 11,
+      "score": 17,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -222,7 +222,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyae56/huge_thanks_to_the_community/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:13:07Z",
-      "score": 9,
+      "score": 11,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -236,8 +236,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 38,
-      "comments": 32,
+      "score": 42,
+      "comments": 37,
       "topReplies": [],
       "depth": "full"
     },
@@ -322,7 +322,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy39ia/kaidockperf_050_docked_performance_and_quality_in/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:47:51Z",
-      "score": 20,
+      "score": 24,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -336,8 +336,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy2zbl/has_someone_tested_the_new_civautoloader_v178_beta/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:31:05Z",
-      "score": 6,
-      "comments": 32,
+      "score": 9,
+      "comments": 33,
       "topReplies": [],
       "depth": "full"
     },
@@ -405,7 +405,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 86,
+      "score": 89,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -423,7 +423,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxyal4/news_it_seems_that_nora_princess_2_just_got_an/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:37:05Z",
-      "score": 23,
+      "score": 25,
       "comments": 35,
       "topReplies": [
         {
@@ -450,7 +450,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxws92/how_to_avoid_supernag_while_jailbreaking/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T06:08:21Z",
-      "score": 7,
+      "score": 8,
       "comments": 12,
       "topReplies": [
         {
@@ -506,7 +506,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T02:45:55Z",
       "score": 12,
-      "comments": 30,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -550,7 +550,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 342,
+      "score": 349,
       "comments": 89,
       "topReplies": [],
       "depth": "full"
@@ -815,7 +815,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxehap/nx2flow_problem/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:28:55Z",
-      "score": 5,
+      "score": 6,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -830,7 +830,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:01:03Z",
       "score": 7,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -870,8 +870,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 102,
-      "comments": 16,
+      "score": 103,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -1107,7 +1107,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
       "score": 50,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -1120,7 +1120,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5hny/nx2flow_ux_rewrite/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:54:57Z",
-      "score": 47,
+      "score": 48,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -1244,7 +1244,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx03cc/kaihen_manager_update_kaihen_and_install_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T03:47:54Z",
-      "score": 49,
+      "score": 50,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -1494,7 +1494,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:40:31Z",
       "score": 6,
-      "comments": 25,
+      "comments": 26,
       "topReplies": [
         {
           "score": 25,
@@ -1594,7 +1594,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T13:57:22Z",
       "score": 0,
-      "comments": 52,
+      "comments": 53,
       "topReplies": [
         {
           "score": 12,
@@ -1733,7 +1733,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywauh7/cooking_up_something_good_for_yall/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:28:32Z",
-      "score": 87,
+      "score": 88,
       "comments": 13,
       "topReplies": [],
       "depth": "full"
@@ -1807,7 +1807,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
-      "score": 26,
+      "score": 27,
       "comments": 13,
       "topReplies": [],
       "depth": "full"
@@ -1862,7 +1862,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yw452h/nx2imgui_an_overlay_with_an_fps_counter_cheats/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T02:27:15Z",
-      "score": 30,
+      "score": 31,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -1992,7 +1992,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvwl3y/nx2upload_manage_your_switch_2_from_your_computer/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:53:04Z",
-      "score": 99,
+      "score": 100,
       "comments": 48,
       "topReplies": [],
       "depth": "full"
@@ -2023,7 +2023,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvvxvl/home_tiles_home_menu_brews/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T20:26:35Z",
-      "score": 22,
+      "score": 23,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -2110,7 +2110,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvp9sr/drunken_goddess_reflux_running_at_60_fps_on_a/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:02:55Z",
-      "score": 86,
+      "score": 88,
       "comments": 32,
       "topReplies": [],
       "depth": "full"
@@ -2138,7 +2138,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvlq5f/project_cars_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T13:31:21Z",
-      "score": 21,
+      "score": 22,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -2214,7 +2214,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvi2gs/local_zelda_notes_server_for_the_legend_of_zelda/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T10:08:27Z",
-      "score": 52,
+      "score": 54,
       "comments": 2,
       "topReplies": [
         {
@@ -2251,7 +2251,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T08:28:32Z",
-      "score": 128,
+      "score": 129,
       "comments": 20,
       "topReplies": [],
       "depth": "full"
@@ -2390,7 +2390,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5mc8/rock_band_3_deluxe_recompiled_for_the_nintendo/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:05:40Z",
-      "score": 42,
+      "score": 43,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -3172,8 +3172,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu4bj3/why_a_modded_switch_2_could_change_handheld/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T16:32:44Z",
-      "score": 48,
-      "comments": 24,
+      "score": 53,
+      "comments": 25,
       "topReplies": [],
       "depth": "full"
     },
@@ -3721,7 +3721,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:29:08Z",
-      "score": 64,
+      "score": 66,
       "comments": 100,
       "topReplies": [
         {
@@ -3803,7 +3803,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytca30/exefs_mods_now_running_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:49:46Z",
-      "score": 156,
+      "score": 157,
       "comments": 24,
       "topReplies": [],
       "depth": "full"
@@ -4113,7 +4113,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yt1a3a/apparently_someone_has_found_a_kernel_exploit/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T02:45:49Z",
-      "score": 706,
+      "score": 709,
       "comments": 85,
       "topReplies": [],
       "depth": "full"
@@ -21252,37 +21252,6 @@
       "comments": 1,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1yam5hf",
-      "title": "S2 Loader - Play Your Own Backups (NUP, NSP and XCI)",
-      "authorHash": "d23ec30311fbbd65",
-      "sourceLinks": [
-        "https://github.com/flex36ty/S2-Loader"
-      ],
-      "externalUrl": "https://github.com/flex36ty/S2-Loader",
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yam5hf/s2_loader_play_your_own_backups_nup_nsp_and_xci/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T02:05:38Z",
-      "score": 82,
-      "comments": 34,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yam2n0",
-      "title": "Enough with Ocarina Recomp, give me other game recomps",
-      "authorHash": "6b29d28b0aab8d82",
-      "externalUrl": null,
-      "body": "There are so many discussions about Ocarina recomps - which is the best, which ones had malware, etc. I get it, it’s a new game and all. But let’s change the subject for a minute. Give me your best recomp for other games (based on performance, active development, completeness, etc.): Breath of the Wild: I heard Savage Wind is good Tears of the Kingdom: Valentderah? Super Mario Odyssey: There are too many - which one is the best?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yam2n0/enough_with_ocarina_recomp_give_me_other_game/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T02:01:51Z",
-      "score": 359,
-      "comments": 214,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
