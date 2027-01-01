@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-01T22:09:54Z",
-  "collectedAt": "2027-01-01T22:09:54Z",
+  "updatedAt": "2027-01-01T22:43:14Z",
+  "collectedAt": "2027-01-01T22:43:14Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2027-01-01T22:09:58.482Z",
+      "fresh": 27,
+      "mode": "latest",
+      "pages": 2,
+      "checkedAt": "2027-01-01T22:43:18.250Z",
       "newPosts": 3,
       "lastRecentAt": "2027-01-01T22:09:58.482Z",
       "lastOlderAt": "2027-01-01T20:05:06.883Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
-      "posts": 792
+      "posts": 794
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T22:10:03.795Z",
+      "checkedAt": "2027-01-01T22:43:22.466Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
       "lastReconciledAt": "2027-01-01T07:23:35.522Z",
-      "posts": 302
+      "posts": 301
     },
     {
       "name": "SwitchHacks",
@@ -38,9 +38,9 @@
       "depth": "body",
       "transport": "browser-dom",
       "fresh": 3,
-      "mode": "recent",
+      "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T22:10:05.228Z",
+      "checkedAt": "2027-01-01T22:43:23.568Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T22:10:05.228Z",
       "lastOlderAt": "2027-01-01T20:05:25.416Z",
@@ -50,18 +50,68 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T22:28:50Z",
-    "to": "2027-01-01T21:58:13Z",
-    "posts": 1211
+    "from": "2026-12-02T22:44:02Z",
+    "to": "2027-01-01T22:41:52Z",
+    "posts": 1212
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1211,
+    "posts": 1212,
     "gamesTracked": 41,
-    "gamingWorks": 23,
+    "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yz6zfw",
+      "title": "[Release] KaiHEN Reload: reload kaiHEN from an Ultrahand overlay, without restarting the console",
+      "authorHash": "957362f9bd116f7e",
+      "sourceLinks": [
+        "https://github.com/stevSTANY/kaihen-reload-overlay"
+      ],
+      "externalUrl": "https://github.com/stevSTANY/kaihen-reload-overlay",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6zfw/release_kaihen_reload_reload_kaihen_from_an/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T22:41:52Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yz6o3w",
+      "title": "Surely im missing something dumb.",
+      "authorHash": "56d88737073c4dc5",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6o3w/surely_im_missing_something_dumb/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T22:27:25Z",
+      "score": 2,
+      "comments": 5,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yz6lcy",
+      "title": "When was Pokémon S/V added to the FunctionBlackList?",
+      "authorHash": "963d7f001870f180",
+      "externalUrl": null,
+      "body": "I went offline on my console on Nov 12. I have Civ 7 but it’s super nagged. Since then we had BedROP exploit that I can’t do since I don’t own a modded Switch (but yes I have whole friends list on my offline Switch 2 that I could use) Now i heard Pokémon S/V exploit is out;Apparently also super nagged for people who went online; Before I buy it, I need to know, was it already nagged before Nov 12? Or since when?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6lcy/when_was_pokémon_sv_added_to_the_functionblacklist/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T22:23:58Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "If you have friends added, you don’t need a Switch1 for Bedrop. A PC can impersonate your friend’s ID and host the Minecraft world."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yz60li",
       "title": "Updating to 23.6.0 after using CivAutoloader + kaiHAN",
@@ -72,7 +122,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:58:13Z",
       "score": 0,
-      "comments": 5,
+      "comments": 17,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,7 +135,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz5ujp/sw2xbox_xbox_emulation_on_switch_2_early_alpha/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:50:36Z",
-      "score": 10,
+      "score": 13,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -127,20 +177,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2bo1/civ7_question/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:18:38Z",
-      "score": 10,
-      "comments": 5,
+      "score": 11,
+      "comments": 8,
       "topReplies": [
         {
-          "score": 2,
+          "score": 6,
           "body": "Start to read through Sean's Autoloader instructions. U need an SD Card aswell. Express Card would be my recommendation. But reading is key."
+        },
+        {
+          "score": 2,
+          "body": "yes"
         },
         {
           "score": 1,
           "body": "I have one for switch 2 already in console."
-        },
-        {
-          "score": 1,
-          "body": "Is civ 7 autoloader relatively safe? I've been holding off due to brick risks"
         }
       ],
       "depth": "full"
@@ -182,7 +232,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:35:42Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [
         {
           "score": 1,
@@ -194,7 +244,7 @@
         },
         {
           "score": 1,
-          "body": "You can try to use a demo if You have one allready instaled"
+          "body": "Use the add to home feature instead of using a donor. That way you won’t need a cartridge at all"
         }
       ],
       "depth": "full"
@@ -305,7 +355,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyx286/buying_a_new_switch_2_with_homebrew_in_mind_what/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T15:38:02Z",
-      "score": 2,
+      "score": 1,
       "comments": 10,
       "topReplies": [
         {
@@ -419,7 +469,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyszj8/prevent_transfer_interruptions_when_using_mtp/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
-      "score": 6,
+      "score": 7,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -460,8 +510,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 98,
-      "comments": 19,
+      "score": 99,
+      "comments": 20,
       "topReplies": [],
       "depth": "full"
     },
@@ -650,7 +700,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 166,
+      "score": 170,
       "comments": 54,
       "topReplies": [],
       "depth": "full"
@@ -1262,7 +1312,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 98,
+      "score": 103,
       "comments": 18,
       "topReplies": [],
       "depth": "body"
@@ -1303,7 +1353,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -20977,51 +21027,10 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ybcz1r",
-      "title": "Decisions, decisions...",
-      "authorHash": "51ddc9b25afe07f5",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybcz1r/decisions_decisions/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T22:37:22Z",
-      "score": 664,
-      "comments": 122,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybcrmg",
-      "title": "Seedsow demo \"The software could not be started.\"",
-      "authorHash": "8d1e7d78f54a6a7d",
-      "externalUrl": null,
-      "body": "EDIT: Resolved. It turned out to he corrupted game files. This is happens to my second switch that I use to play online on 23.5.0. I was able to grab Seedsow demo a couple of months ago so I thought wouldn't hurt if I transfer the alula saves. Everything works (eshop, NSO, my other virtual game cards) but I can't get it to start. All other Artimes demos also face the same issue. Anyone experience the same?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybcrmg/seedsow_demo_the_software_could_not_be_started/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T22:28:50Z",
-      "score": 23,
-      "comments": 30,
-      "topReplies": [
-        {
-          "score": 67,
-          "body": "https://preview.redd.it/2k42l58v785i1.jpeg?width=1280&format=pjpg&auto=webp&s=0c9d606b83c51951f1d0d4e7dc6d1ba110c42fdd"
-        },
-        {
-          "score": 15,
-          "body": "Your on 23.5.0 I wouldn't be surprised if Nintendo straight up blacklisted the game from launching."
-        },
-        {
-          "score": 4,
-          "body": "So you have the modified save already set up on this console? It would be interesting to see if it would launch if you wiped the game and save entirely, then reinstalled just the game. Either they blacklisted all lua games, which seems crazy for the devs, or they can detect the modified save and block it from launching."
-        }
-      ],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T22:10:14Z",
+    "at": "2027-01-01T22:43:30Z",
     "threads": 30,
     "observations": []
   }
