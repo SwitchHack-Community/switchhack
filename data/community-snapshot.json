@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2027-01-01T00:43:34Z",
-  "collectedAt": "2027-01-01T00:06:54Z",
+  "updatedAt": "2027-01-01T01:24:20Z",
+  "collectedAt": "2027-01-01T01:07:56Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
-      "posts": 784
+      "posts": 785
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 334
     },
@@ -22,25 +22,42 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "none",
+      "transport": "snapshot",
       "fresh": 0,
       "posts": 117
     }
   ],
-  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
+  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-12-02T02:01:51Z",
-    "to": "2026-12-31T23:53:33Z",
-    "posts": 1235
+    "to": "2027-01-01T00:55:30Z",
+    "posts": 1236
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1235,
+    "posts": 1236,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yyig9j",
+      "title": "sv-chain: load kaiHEN through pokemon Scarlet and Violet",
+      "authorHash": "7f66e55a891ed590",
+      "sourceLinks": [
+        "https://github.com/itsneeku/sv-chain"
+      ],
+      "externalUrl": "https://github.com/itsneeku/sv-chain",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyig9j/svchain_load_kaihen_through_pokemon_scarlet_and/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T00:55:30Z",
+      "score": 9,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yyhail",
       "title": "JKSV BACAN for Switch 2: back up and move your saves, even between launchers",
@@ -50,8 +67,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyhail/jksv_bacan_for_switch_2_back_up_and_move_your/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:53:33Z",
-      "score": 2,
-      "comments": 1,
+      "score": 6,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,10 +82,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:07:15Z",
       "score": 0,
-      "comments": 43,
+      "comments": 46,
       "topReplies": [
         {
-          "score": 15,
+          "score": 17,
           "body": "Wait for other exploits, what can I say"
         },
         {
