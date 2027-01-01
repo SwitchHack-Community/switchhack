@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-01T06:39:10Z",
-  "collectedAt": "2027-01-01T06:39:10Z",
+  "updatedAt": "2027-01-01T07:39:45Z",
+  "collectedAt": "2027-01-01T07:39:45Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2027-01-01T06:39:13.841Z",
+      "fresh": 727,
+      "mode": "deep",
+      "pages": 30,
+      "checkedAt": "2027-01-01T07:39:48.928Z",
       "newPosts": 0,
-      "lastRecentAt": "2027-01-01T06:39:13.841Z",
-      "lastOlderAt": "2027-01-01T02:08:57.537Z",
-      "lastReconciledAt": "2026-12-31T07:05:04.326Z",
-      "posts": 791
+      "lastRecentAt": "2027-01-01T07:39:48.928Z",
+      "lastOlderAt": "2027-01-01T07:39:48.928Z",
+      "lastReconciledAt": "2027-01-01T07:39:48.928Z",
+      "posts": 790
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T06:39:21.818Z",
+      "checkedAt": "2027-01-01T07:41:32.646Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-31T07:06:11.499Z",
-      "lastOlderAt": "2026-12-31T07:06:11.499Z",
-      "lastReconciledAt": "2026-12-31T07:06:11.499Z",
-      "posts": 327
+      "lastRecentAt": "2027-01-01T07:23:35.522Z",
+      "lastOlderAt": "2027-01-01T07:23:35.522Z",
+      "lastReconciledAt": "2027-01-01T07:23:35.522Z",
+      "posts": 326
     },
     {
       "name": "SwitchHacks",
@@ -40,25 +40,25 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T06:39:22.683Z",
+      "checkedAt": "2027-01-01T07:41:33.797Z",
       "newPosts": 0,
-      "lastRecentAt": "2026-12-31T07:06:42.319Z",
-      "lastOlderAt": "2026-12-31T07:06:42.319Z",
-      "lastReconciledAt": "2026-12-31T07:06:42.319Z",
-      "posts": 116
+      "lastRecentAt": "2027-01-01T07:24:03.574Z",
+      "lastOlderAt": "2027-01-01T07:24:03.574Z",
+      "lastReconciledAt": "2027-01-01T07:24:03.574Z",
+      "posts": 121
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T07:07:06Z",
+    "from": "2026-12-02T08:02:17Z",
     "to": "2027-01-01T05:25:58Z",
-    "posts": 1234
+    "posts": 1237
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1234,
+    "posts": 1237,
     "gamesTracked": 42,
-    "gamingWorks": 23,
+    "gamingWorks": 24,
     "gamingIssues": 0
   },
   "posts": [
@@ -71,7 +71,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yymw6d/i_made_a_site_to_check_if_games_play_in_english/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T05:25:58Z",
-      "score": 1,
+      "score": 2,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -85,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 10,
+      "score": 14,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -137,7 +137,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T03:48:40Z",
       "score": 3,
-      "comments": 5,
+      "comments": 7,
       "topReplies": [
         {
           "score": 1,
@@ -153,6 +153,20 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1yyl8e3",
+      "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
+      "authorHash": "4b38d15e32d4af32",
+      "externalUrl": null,
+      "body": "I loved PKSM on the 3DS, so I've been working on bringing it to the Switch. **PKSM-NX** is an unofficial port that puts PKSM's two screens onto one and opens your Switch Pokémon saves directly. **This is an early beta. Back up your saves with JKSV or similar first.** Opening and checking a real Violet save works on my Switch, but writing saves has mostly been tested on made-up ones. The app makes its own backup and checks its work each time, but please keep your own too. **What it does** * Storage: move, copy, sort and filter Pokémon between your boxes and a bank * Editor: stats, moves, items, ribbons, Tera types, met info and more * Legality checks by PKHeX's rules, on the console with no PC needed * Make legal: suggests a legal version and shows every change first * PKHeX's event collection, plus bag and trainer editing * FlagBrew's scripts for the older games **Games** * Edit: Scarlet/Violet, Sword/Shield, Legends: Arceus, Legends: Z-A, Let's Go, and the Switch versions of FireRed/LeafGreen * Edit, from save files on your SD card: Gen 3 to 7 * View only for now: Brilliant Diamond/Shining Pearl, Gen 1 and 2 Most of these have only been tested with made-up saves, so reports are ve",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2027-01-01T03:42:46Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yykmyl",
@@ -186,7 +200,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:45:17Z",
       "score": 12,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [
         {
           "score": 4,
@@ -226,8 +240,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 46,
-      "comments": 17,
+      "score": 51,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -243,7 +257,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyig9j/svchain_load_kaihen_through_pokemon_scarlet_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
-      "score": 75,
+      "score": 80,
       "comments": 25,
       "topReplies": [],
       "depth": "full"
@@ -257,7 +271,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyhail/jksv_bacan_for_switch_2_back_up_and_move_your/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:53:33Z",
-      "score": 10,
+      "score": 11,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -380,8 +394,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyb894/oqb_updater_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
-      "score": 21,
-      "comments": 30,
+      "score": 22,
+      "comments": 31,
       "topReplies": [],
       "depth": "full"
     },
@@ -426,7 +440,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 47,
+      "score": 48,
       "comments": 38,
       "topReplies": [],
       "depth": "full"
@@ -740,7 +754,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 360,
+      "score": 364,
       "comments": 91,
       "topReplies": [],
       "depth": "full"
@@ -788,6 +802,20 @@
       "depth": "full"
     },
     {
+      "id": "1yxmo2h",
+      "title": "I made a native Switch port of Freekstyle, the PS2 motocross game (50 fps in handheld, bring your own PAL disc)",
+      "authorHash": "3144da1ff9d172d6",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxmo2h/i_made_a_native_switch_port_of_freekstyle_the_ps2/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-30T22:00:46Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yxlpf0",
       "title": "Dilema: sell switch 1 with cfw and stay switch 2 with Kaihen?",
       "authorHash": "4494369a994d9cb7",
@@ -814,6 +842,20 @@
       "comments": 2,
       "topReplies": [],
       "depth": "full"
+    },
+    {
+      "id": "1yxk9yh",
+      "title": "Cachalote recompiles GameCube and Wii games right from your Switch",
+      "authorHash": "49ccf42547503de8",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-30T20:17:42Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yxj4wt",
@@ -1060,7 +1102,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 104,
+      "score": 105,
       "comments": 17,
       "topReplies": [],
       "depth": "full"
@@ -1119,6 +1161,20 @@
         }
       ],
       "depth": "full"
+    },
+    {
+      "id": "1yxbxdt",
+      "title": "razorNX - Need For Speed: Most Wanted (2005) Xbox OG for Nintendo Switch",
+      "authorHash": "0b1f2ac0ce646772",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-30T14:45:42Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
     },
     {
       "id": "1yxarzv",
@@ -1343,6 +1399,20 @@
       "depth": "full"
     },
     {
+      "id": "1yx33f6",
+      "title": "[Showcase] Beat Saber Port",
+      "authorHash": "197639a789f945af",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
+      "subreddit": "SwitchHacks",
+      "createdAt": "2026-12-30T06:27:49Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "body"
+    },
+    {
       "id": "1yx1kr1",
       "title": "N Launcher v0.0.53: 57 Confirmed Working Games (36 Switch 2 + 21 Switch 1), Opt-in SW1 Direct 64-bit Boot (No Extraction!), 1080p/4K UI, Custom Covers & SW1+SW2 Language Override!",
       "authorHash": "e01af6d1c8d758d6",
@@ -1559,7 +1629,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywx1zd/rayman_3_hd_now_runs_natively_on_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T01:17:43Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1590,7 +1660,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywu6gj/animal_crossing_new_leaf_port_to_ns/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T23:10:22Z",
-      "score": 31,
+      "score": 37,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -1636,7 +1706,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T22:08:19Z",
       "score": 8,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [],
       "depth": "body"
     },
@@ -1909,8 +1979,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 102,
-      "comments": 14,
+      "score": 133,
+      "comments": 15,
       "topReplies": [],
       "depth": "body"
     },
@@ -1993,7 +2063,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -2137,7 +2207,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yw0691/save_transfers_from_sw1_banned_to_new_sw2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T23:26:14Z",
-      "score": 2,
+      "score": 3,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -2151,7 +2221,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 99,
+      "score": 123,
       "comments": 17,
       "topReplies": [],
       "depth": "body"
@@ -2272,7 +2342,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvq781/plugin_that_automatically_changes_the_language_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:39:51Z",
-      "score": 5,
+      "score": 6,
       "comments": 17,
       "topReplies": [],
       "depth": "full"
@@ -2286,7 +2356,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvpjzv/def_jam_fight_for_ny_remastered_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T16:14:12Z",
-      "score": 24,
+      "score": 28,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -2373,7 +2443,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yviqgt/i_just_ported_driver2_to_the_switch_1/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T10:49:00Z",
-      "score": 14,
+      "score": 16,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2538,7 +2608,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv5zit/my_google_tv_inspired_launcher/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T23:22:24Z",
-      "score": 4,
+      "score": 6,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2708,7 +2778,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv0knj/update_swiscord_120_private_calls_pictures_and/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T19:22:56Z",
-      "score": 36,
+      "score": 37,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -2766,8 +2836,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
-      "score": 24,
-      "comments": 5,
+      "score": 25,
+      "comments": 7,
       "topReplies": [],
       "depth": "body"
     },
@@ -3211,7 +3281,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
       "score": 19,
-      "comments": 5,
+      "comments": 7,
       "topReplies": [],
       "depth": "body"
     },
@@ -3266,8 +3336,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 366,
-      "comments": 56,
+      "score": 382,
+      "comments": 62,
       "topReplies": [],
       "depth": "body"
     },
@@ -3331,7 +3401,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -3362,7 +3432,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu4bj3/why_a_modded_switch_2_could_change_handheld/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T16:32:44Z",
-      "score": 53,
+      "score": 55,
       "comments": 25,
       "topReplies": [],
       "depth": "full"
@@ -3446,7 +3516,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytz8h6/fablenx_fable_lost_chapters_port_for_nintendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T12:17:53Z",
-      "score": 61,
+      "score": 64,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -3474,7 +3544,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytvxhb/release_bakugan_defenders_of_the_core_xbox_360/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T08:38:27Z",
-      "score": 16,
+      "score": 17,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -3692,7 +3762,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytlpsp/silver_blaze_are_coming_to_riders_rebuilt_new/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T22:45:42Z",
-      "score": 6,
+      "score": 7,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -3723,7 +3793,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytligl/release_nx_gage_native_nokia_ngage_emulator_for/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T22:34:43Z",
-      "score": 12,
+      "score": 13,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -3911,7 +3981,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yte7pb/jailbroke_my_switch_2_whats_your_experience_been/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T16:29:08Z",
-      "score": 66,
+      "score": 67,
       "comments": 100,
       "topReplies": [
         {
@@ -3993,7 +4063,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytca30/exefs_mods_now_running_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-25T14:49:46Z",
-      "score": 157,
+      "score": 158,
       "comments": 24,
       "topReplies": [],
       "depth": "full"
@@ -4122,7 +4192,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt9axf/wip_phase_0_wiiunx_experimental_fork_of_3dsnx/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T11:52:13Z",
-      "score": 9,
+      "score": 10,
       "comments": 15,
       "topReplies": [],
       "depth": "body"
@@ -4136,7 +4206,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt77l7/update_acnh_power_pockets_v160_put_your_own/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T09:24:13Z",
-      "score": 9,
+      "score": 10,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -4345,7 +4415,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysyoa1/release_forza_horizon_1_port_for_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T00:02:33Z",
-      "score": 112,
+      "score": 115,
       "comments": 9,
       "topReplies": [],
       "depth": "body"
@@ -4400,7 +4470,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yssmoo/ultimate_spiderman_native_switch_port_60fps_skins/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T18:51:17Z",
-      "score": 71,
+      "score": 72,
       "comments": 7,
       "topReplies": [],
       "depth": "body"
@@ -4442,7 +4512,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysqnx0/8player_split_screen_for_mario_kart_8_deluxe_on/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T17:21:25Z",
-      "score": 141,
+      "score": 147,
       "comments": 6,
       "topReplies": [],
       "depth": "body"
@@ -5402,7 +5472,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-22T11:23:30Z",
       "score": 63,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -5734,7 +5804,7 @@
       "title": "What's everyone actually using to get online safely on kaiHEN? (streaming / Remote Play)",
       "authorHash": "f399d5d974883823",
       "externalUrl": null,
-      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this",
+      "body": "Finally got kaiHEN running on 23.0.1 and now I want to use it online — mainly PS5 Remote Play (OunceChiaki/Akira) and some web streaming (Stremio-type stuff) — without getting the console banned. From what I've read so far: PS Remote Play seems to be LAN-only (no PSN/internet relay), so in theory I could block the internet completely and it still works? For anything that needs real internet, people point to 90DNS to block Nintendo but keep the rest. I keep seeing extra tips thrown around: IPv6 off, set DNS/gateway before the first connect, 0.0.0.0 gateway for full-offline, MTU 1500, even router firewall + proxy whitelists. So I'm trying to figure out what people actually run day to day: For Remote Play — do you keep it fully offline (no gateway) or on 90DNS? Any difference in stability? Is 90DNS reliable enough on Switch 2 specifically, or are the public servers flaky / do you self-host? Anyone here actually caught a ban on a kaiHEN Switch 2 while online with 90DNS? Or is it holding up so far? For web streaming (Stremio etc.) — what's your exact network setup? Is the router-firewall + proxy whitelist overkill, or worth it? Trying to land on the lowest-risk setup before I plug this ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yqcjo1/whats_everyone_actually_using_to_get_online/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T17:27:07Z",
@@ -5838,7 +5908,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yq8n3v/xbox/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T14:48:02Z",
-      "score": 1627,
+      "score": 1628,
       "comments": 54,
       "topReplies": [],
       "depth": "full"
@@ -6044,8 +6114,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ypyxcm/release_orbit_010_browse_a_switch_microsd_in/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-21T05:28:56Z",
-      "score": 87,
-      "comments": 4,
+      "score": 89,
+      "comments": 5,
       "topReplies": [],
       "depth": "body"
     },
@@ -6142,7 +6212,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-21T02:04:18Z",
       "score": 0,
-      "comments": 30,
+      "comments": 32,
       "topReplies": [],
       "depth": "full"
     },
@@ -6777,7 +6847,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T17:08:28Z",
       "score": 12,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "body"
     },
@@ -6960,7 +7030,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yonrdf/horizon_os_booted_natively_on_a_nvidia_jetson/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T13:30:07Z",
-      "score": 308,
+      "score": 310,
       "comments": 26,
       "topReplies": [],
       "depth": "body"
@@ -6991,7 +7061,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yoms8n/runx_network_an_experimental_alternative_online/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-19T12:37:37Z",
-      "score": 56,
+      "score": 57,
       "comments": 6,
       "topReplies": [],
       "depth": "body"
@@ -7550,7 +7620,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yny2g2/request_looking_for_archived_prelude_nro_nextendo/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-18T15:22:18Z",
-      "score": 2,
+      "score": 3,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -7665,7 +7735,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynszv8/its_time_to_begin/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-18T11:09:46Z",
-      "score": 291,
+      "score": 292,
       "comments": 51,
       "topReplies": [],
       "depth": "full"
@@ -7860,8 +7930,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ynf4cf/with_the_current_exploits_available_is_it/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T22:10:39Z",
-      "score": 18,
-      "comments": 50,
+      "score": 19,
+      "comments": 52,
       "topReplies": [
         {
           "score": 7,
@@ -8065,8 +8135,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yn4rca/wish_me_luck_guys/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-17T15:02:58Z",
-      "score": 744,
-      "comments": 86,
+      "score": 746,
+      "comments": 87,
       "topReplies": [],
       "depth": "full"
     },
@@ -8652,7 +8722,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ylu8ts/pokopia_switch_1_edition/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T23:13:16Z",
-      "score": 13,
+      "score": 14,
       "comments": 7,
       "topReplies": [
         {
@@ -8683,8 +8753,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yls0q7/heres_how_i_jailbroke_my_ns2_with_smile_basic/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-15T21:34:33Z",
-      "score": 80,
-      "comments": 65,
+      "score": 81,
+      "comments": 67,
       "topReplies": [
         {
           "score": 3,
@@ -8695,8 +8765,8 @@
           "body": "I’m a total noob; if you’ve made a video tutorial with a step-by-step guide for this jailbreak, I would be eternally grateful to you."
         },
         {
-          "score": 2,
-          "body": "Thanks friend 🙏"
+          "score": 3,
+          "body": "You are good to go !In your case you most likely do not need to delete/comment out the line I mentioned and it should work ! Enjoy"
         }
       ],
       "depth": "full"
@@ -8805,7 +8875,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ylfhxt/nintenddo_switch_music_player/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-15T12:47:26Z",
-      "score": 56,
+      "score": 57,
       "comments": 29,
       "topReplies": [],
       "depth": "body"
@@ -9955,7 +10025,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/in_a_spectacular_fashion_i_bricked_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-13T03:43:47Z",
-      "score": 25,
+      "score": 26,
       "comments": 85,
       "topReplies": [
         {
@@ -10168,7 +10238,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-12T19:41:05Z",
       "score": 15,
-      "comments": 12,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -10314,7 +10384,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-12T14:47:47Z",
       "score": 68,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -10678,7 +10748,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-11T21:43:14Z",
       "score": 69,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "body"
     },
@@ -10887,7 +10957,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yi8jhl/1tb_30_games_with_100gb_available_space/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-11T10:41:52Z",
-      "score": 1578,
+      "score": 1579,
       "comments": 216,
       "topReplies": [],
       "depth": "full"
@@ -11138,7 +11208,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-10T19:30:43Z",
-      "score": 218,
+      "score": 219,
       "comments": 14,
       "topReplies": [],
       "depth": "body"
@@ -11378,8 +11448,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yhkdp5/new_switch_2_exploit_entry_point_discovered/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-10T14:44:26Z",
-      "score": 470,
-      "comments": 113,
+      "score": 471,
+      "comments": 114,
       "topReplies": [],
       "depth": "full"
     },
@@ -12073,7 +12143,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-09T15:27:22Z",
       "score": 132,
-      "comments": 56,
+      "comments": 54,
       "topReplies": [],
       "depth": "full"
     },
@@ -12449,7 +12519,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygjj80/thank_you_longshot_team/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T06:38:14Z",
-      "score": 583,
+      "score": 588,
       "comments": 144,
       "topReplies": [],
       "depth": "full"
@@ -12478,7 +12548,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T06:01:20Z",
       "score": 0,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [
         {
           "score": 2,
@@ -12519,7 +12589,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T05:53:40Z",
       "score": 94,
-      "comments": 98,
+      "comments": 99,
       "topReplies": [
         {
           "score": 49,
@@ -12642,7 +12712,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yge4ja/some_requested_5k2k_shots_latest_longshot_build/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T01:35:26Z",
-      "score": 191,
+      "score": 192,
       "comments": 30,
       "topReplies": [],
       "depth": "full"
@@ -12863,7 +12933,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-08T23:25:39Z",
       "score": 4,
-      "comments": 20,
+      "comments": 21,
       "topReplies": [
         {
           "score": 4,
@@ -13066,7 +13136,7 @@
         "https://gitlab.com/YetAnotherOunceUser/ns2bridge"
       ],
       "externalUrl": null,
-      "body": "I've been running this at home for a while. After this thread I cleaned it up, translated it to English and put it on GitLab. What it is ns2bridge turns a Raspberry Pi into the gateway and DNS server for your Switch 2: The Pi answers the connectivity check itself, so the console thinks it's online and shows no captive-portal popup. Nintendo sign-in (dauth) stays blocked. Everything is blocked unless you allow it. DNS only resolves allowed domains (dnsmasq). The firewall only forwards to IPs those domains resolved to (ipset + iptables). Everything else is refused or dropped, and logged. You see what the console tries to reach. The web UI lists blocked DNS requests and dropped connections, and you can allow any of them with one click. Nintendo hosts are shown separately, with a warning. Groups and timed access. Put domains into groups and switch a group on permanently or for 1 h / 4 h / 1 day. It switches itself off afterwards. Web UI on your phone at http://ns2bridge.local:8080, password protected, in English or German. Fallback hotspot if the Pi loses Wi-Fi, so you can set a new network from your phone. Only the Switch uses the Pi as gateway. The rest of your network is untouched.",
+      "body": "I've been running this at home for a while. After this thread I cleaned it up, translated it to English and put it on GitLab. What it is ns2bridge turns a Raspberry Pi into the gateway and DNS server for your Switch 2: The Pi answers the connectivity check itself, so the console thinks it's online and shows no captive-portal popup. Nintendo sign-in (dauth) stays blocked. Everything is blocked unless you allow it. DNS only resolves allowed domains (dnsmasq). The firewall only forwards to IPs those domains resolved to (ipset + iptables). Everything else is refused or dropped, and logged. You see what the console tries to reach. The web UI lists blocked DNS requests and dropped connections, and you can allow any of them with one click. Nintendo hosts are shown separately, with a warning. Groups and timed access. Put domains into groups and switch a group on permanently or for 1 h / 4 h / 1 day. It switches itself off afterwards. Web UI on your phone at http://ns2bridge.local:8080, password protected, in English or German. Fallback hotspot if the Pi loses Wi-Fi, so you can set a new network from your phone. Only the Switch uses the Pi as gateway. The rest of your network is untouched. ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yg7ipz/ns2bridge_a_raspberry_pi_gateway_that_lets_your/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-08T20:31:06Z",
@@ -13415,7 +13485,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yg0doh/its_been_a_year_and_a_half_since_donkey_kong/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-08T15:43:45Z",
-      "score": 291,
+      "score": 292,
       "comments": 257,
       "topReplies": [
         {
@@ -13625,7 +13695,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-08T12:46:31Z",
       "score": 252,
-      "comments": 33,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -13709,7 +13779,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-08T10:50:59Z",
       "score": 24,
-      "comments": 31,
+      "comments": 32,
       "topReplies": [],
       "depth": "full"
     },
@@ -14106,8 +14176,8 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfpbld/longshot_v41_is_out_over_100_fixes_and_changes_up/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-08T05:31:49Z",
-      "score": 1488,
-      "comments": 270,
+      "score": 1489,
+      "comments": 271,
       "topReplies": [],
       "depth": "full"
     },
@@ -14495,7 +14565,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T22:53:58Z",
       "score": 203,
-      "comments": 52,
+      "comments": 55,
       "topReplies": [
         {
           "score": 9,
@@ -14820,7 +14890,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T19:28:53Z",
       "score": 3,
-      "comments": 17,
+      "comments": 18,
       "topReplies": [],
       "depth": "full"
     },
@@ -14903,7 +14973,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-07T18:53:05Z",
       "score": 113,
-      "comments": 54,
+      "comments": 56,
       "topReplies": [
         {
           "score": 16,
@@ -16541,7 +16611,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/star_fox_recomp_ultrawide/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-06T10:30:45Z",
-      "score": 809,
+      "score": 810,
       "comments": 55,
       "topReplies": [
         {
@@ -17757,7 +17827,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-05T10:04:51Z",
-      "score": 66,
+      "score": 65,
       "comments": 31,
       "topReplies": [
         {
@@ -18297,7 +18367,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-04T19:49:45Z",
       "score": 0,
-      "comments": 36,
+      "comments": 39,
       "topReplies": [
         {
           "score": 4,
@@ -19313,7 +19383,7 @@
         "https://github.com/Sank-kab/Kai-MTP"
       ],
       "externalUrl": null,
-      "body": "Hey everyone, I've been working on a fork and heavy overhaul of OunceMTP (huge credit to @venustrikes for the original project) and just pushed the first release of Kai-MTP v3.0 for Switch 2. The main goal was to stop dealing with slow transfers, broken USB 3.0 enumeration, or Zadig/driver headaches. You just drop kai-mtp.nro on your SD card, open the portable Windows app (Kai-MTP_PC.exe), and drag & drop your files or folders. Real speeds I measured on my Switch 2 (256 MiB test, SHA-256 verified): USB 3.0 + Net (Hybrid): 220.4 MiB/s upload / 193.2 MiB/s download USB 3.0 Only: 201.0 MiB/s upload / 168.5 MiB/s download Wi-Fi Only: 28.8 MiB/s upload / 27.1 MiB/s download (I have slow wi-fi/ethernet) What's new under the hood: True Hybrid mode: combines your USB 3.0 cable and 4 parallel Wi-Fi/LAN streams on the exact same file automatically. Native Horizon OS FsFile I/O + 8 MiB USB 3.0 ping-pong DMA buffers: this is what pushed USB 3.0 writes past 200 MiB/s instead of stalling around ~60 MiB/s. Zero drivers / zero dependencies on Windows: uses Windows' built-in MTP driver (WPD) with a portable dark-mode desktop app, auto-discovery, overwrite prompts, recursive folder transfers, and a",
+      "body": "Hey everyone, I've been working on a fork and heavy overhaul of OunceMTP (huge credit to @venustrikes for the original project) and just pushed the first release of Kai-MTP v3.0 for Switch 2. The main goal was to stop dealing with slow transfers, broken USB 3.0 enumeration, or Zadig/driver headaches. You just drop kai-mtp.nro on your SD card, open the portable Windows app (Kai-MTP_PC.exe), and drag & drop your files or folders. Real speeds I measured on my Switch 2 (256 MiB test, SHA-256 verified): USB 3.0 + Net (Hybrid): 220.4 MiB/s upload / 193.2 MiB/s download USB 3.0 Only: 201.0 MiB/s upload / 168.5 MiB/s download Wi-Fi Only: 28.8 MiB/s upload / 27.1 MiB/s download (I have slow wi-fi/ethernet) What's new under the hood: True Hybrid mode: combines your USB 3.0 cable and 4 parallel Wi-Fi/LAN streams on the exact same file automatically. Native Horizon OS FsFile I/O + 8 MiB USB 3.0 ping-pong DMA buffers: this is what pushed USB 3.0 writes past 200 MiB/s instead of stalling around ~60 MiB/s. Zero drivers / zero dependencies on Windows: uses Windows' built-in MTP driver (WPD) with a portable dark-mode desktop app, auto-discovery, overwrite prompts, recursive folder transfers, and a ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yc87w0/release_kaimtp_v30_for_switch_2_200_mibs_over_usb/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-03T23:04:15Z",
@@ -19358,7 +19428,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yc7f12/firefox_ounce_for_switch_2_with_addons_support/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-03T22:29:15Z",
-      "score": 164,
+      "score": 165,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -20133,7 +20203,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yblwua/xenoblade_chronicles_3_switch_2_nup_where_i_can/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-03T05:32:25Z",
-      "score": 8,
+      "score": 9,
       "comments": 40,
       "topReplies": [
         {
@@ -20507,8 +20577,8 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybcz1r/decisions_decisions/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-02T22:37:22Z",
-      "score": 663,
-      "comments": 123,
+      "score": 664,
+      "comments": 122,
       "topReplies": [],
       "depth": "full"
     },
@@ -21285,38 +21355,10 @@
       "comments": 10,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1yasfdq",
-      "title": "How to bypass update nag to play mario kart 8 nx1",
-      "authorHash": "0bf00afd8f3f85c8",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yasfdq/how_to_bypass_update_nag_to_play_mario_kart_8_nx1/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T07:33:01Z",
-      "score": 1,
-      "comments": 17,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yas074",
-      "title": "PC, Android, Switch 1 & 2 Online proof of concept",
-      "authorHash": "75064ac1f33fc5f0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yas074/pc_android_switch_1_2_online_proof_of_concept/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T07:07:06Z",
-      "score": 2,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T06:39:33Z",
+    "at": "2027-01-01T07:41:46Z",
     "threads": 30,
     "observations": []
   }
