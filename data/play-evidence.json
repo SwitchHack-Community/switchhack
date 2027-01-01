@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2027-01-01T21:13:36Z",
+    "verifiedAt": "2027-01-01T21:49:46Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2027-01-01T21:13:49Z",
+    "verifiedAt": "2027-01-01T21:50:01Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -505,9 +505,16 @@
       ]
     },
     "kirby-air-riders": {
-      "verifiedAt": "2027-01-01T14:45:48Z",
-      "stamp": "https://lichii.zortos.me/games/kirby-air-riders-5483963|2026-12-31T01:23:42.527Z|53|Runs|Runs",
+      "verifiedAt": "2027-01-01T21:50:01Z",
+      "stamp": "https://lichii.zortos.me/games/kirby-air-riders-5483963|2027-01-01T21:49:49.106Z|54|Playable|Runs",
       "rows": [
+        {
+          "id": "8cc2a7de-512e-4a61-8eb8-c648e6627e35",
+          "status": "Playable",
+          "build": null,
+          "date": "2027-01-01",
+          "caution": null
+        },
         {
           "id": "afe4b408-fc3a-4735-b944-c6de4bc65126",
           "status": "Runs",
@@ -710,13 +717,6 @@
           "build": "341",
           "date": "2026-11-19",
           "caution": "stability"
-        },
-        {
-          "id": "4d5b06aa-fa94-4c10-9730-07bc8c3192f4",
-          "status": "Runs",
-          "build": "341",
-          "date": "2026-11-18",
-          "caution": null
         }
       ]
     },
@@ -1153,7 +1153,7 @@
       ]
     },
     "fire-emblem-fortunes-weave": {
-      "verifiedAt": "2027-01-01T09:26:28Z",
+      "verifiedAt": "2027-01-01T21:50:01Z",
       "stamp": "https://lichii.zortos.me/games/fire-emblem-fortune-s-weave-5501959|2026-12-17T00:13:27.085Z|31|Runs|Playable",
       "rows": [
         {
@@ -2207,7 +2207,8 @@
           "date": "2026-11-06",
           "caution": null
         }
-      ]
+      ],
+      "failed": true
     },
     "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition": {
       "verifiedAt": "2027-01-01T15:16:13Z",
@@ -2424,7 +2425,7 @@
       ]
     },
     "star-fox": {
-      "verifiedAt": "2027-01-01T09:26:28Z",
+      "verifiedAt": "2027-01-01T21:50:01Z",
       "stamp": "https://lichii.zortos.me/games/star-fox-5529362|2026-12-20T13:43:41.056Z|6|Unplayable|Playable",
       "rows": [
         {
@@ -2582,8 +2583,8 @@
     }
   ],
   "feeds": {
-    "reddit": "2027-01-01T21:05:05Z",
-    "forum": "2027-01-01T21:05:13.000Z",
+    "reddit": "2027-01-01T21:35:00Z",
+    "forum": "2027-01-01T21:35:05.000Z",
     "forumViaCollector": true,
     "discord": false,
     "degraded": [

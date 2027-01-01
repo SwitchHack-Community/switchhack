@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T21:13:49Z",
+  "updatedAt": "2027-01-01T21:50:01Z",
   "sourceTimes": {
-    "community": "2027-01-01T21:05:05Z",
+    "community": "2027-01-01T21:35:00Z",
     "gbatemp": "2027-01-01T19:13:38Z",
-    "discords": "2027-01-01T21:13:41Z"
+    "discords": "2027-01-01T21:49:52Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T21:17:28Z",
+    "from": "2026-12-02T22:06:19Z",
     "to": "2027-01-01T19:29:42Z"
   },
   "stats": {
-    "posts": 1212,
+    "posts": 1209,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338288,
-    "online": 78417
+    "members": 338289,
+    "online": 79380
   },
   "lead": {
     "name": "Longshot",
@@ -89,7 +89,7 @@
       "key": "port",
       "name": "port",
       "mentions": 60,
-      "score": 1875,
+      "score": 1876,
       "comments": 299,
       "firstSeen": "2026-12-03T21:08:15Z",
       "lastSeen": "2027-01-01T10:30:04Z",
@@ -281,24 +281,29 @@
       "theme": true
     },
     {
-      "key": "jailbreak",
-      "name": "jailbreak",
-      "mentions": 25,
-      "score": 387,
-      "comments": 437,
-      "firstSeen": "2026-12-02T21:47:15Z",
-      "lastSeen": "2026-12-31T22:28:19Z",
+      "key": "mario",
+      "name": "Mario",
+      "mentions": 24,
+      "score": 604,
+      "comments": 228,
+      "firstSeen": "2026-12-03T18:36:07Z",
+      "lastSeen": "2026-12-31T19:42:12Z",
       "sample": {
-        "id": "1yvghhs",
-        "title": "Run PC Games Directly on Switch 2 Jailbreak (WIP)",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-28",
-        "score": 130,
-        "comments": 20
+        "id": "1yfh57d",
+        "title": "Mario Kart World PC Multiplayer FULL SETUP GUIDE | MKW Recomp Online | Windows or Linux",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yfh57d/mario_kart_world_pc_multiplayer_full_setup_guide/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-07",
+        "score": 203,
+        "comments": 55
       },
-      "match": null,
-      "theme": true
+      "match": {
+        "type": "game",
+        "slug": "mario-kart-world",
+        "name": "Mario Kart World",
+        "href": "/games/mario-kart-world/"
+      },
+      "theme": false
     }
   ],
   "hot": [
@@ -596,7 +601,7 @@
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 42,
+      "mentions": 41,
       "tracked": true,
       "match": {
         "type": "project",
@@ -1228,7 +1233,7 @@
           "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
           "createdAt": "2027-01-01T03:42:46Z",
-          "score": 14,
+          "score": 15,
           "verdict": "asked",
           "quote": " the console with no PC needed* Make legal: suggests a legal version and shows every change first* PKHeX's event collection, plus bag and trainer editing* FlagBrew's scripts for the older games Games * Edit: Scarlet/Violet, Sword/Shield, Le"
         },
@@ -1590,28 +1595,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T21:13:41Z",
+    "updatedAt": "2027-01-01T21:49:52Z",
     "servers": 6,
-    "members": 338288,
-    "online": 78417,
+    "members": 338289,
+    "online": 79380,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277773,
-        "online": 63183,
-        "change7d": 0.0024214910033128595
+        "members": 277772,
+        "online": 64059,
+        "change7d": 0.0024178822238742413
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19610,
-        "online": 5466,
-        "change7d": 0.00693196405648267
+        "members": 19612,
+        "online": 5471,
+        "change7d": 0.007034659820282414
       },
       {
         "name": "ReSwitched",
@@ -1619,7 +1624,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15812,
-        "online": 4935,
+        "online": 4995,
         "change7d": 0.003936507936507937
       },
       {
@@ -1628,7 +1633,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13535,
-        "online": 2659,
+        "online": 2701,
         "change7d": 0.004527237642867745
       },
       {
@@ -1637,7 +1642,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5928,
-        "online": 1122,
+        "online": 1114,
         "change7d": 0.0023672641190395673
       },
       {
@@ -1646,7 +1651,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5630,
-        "online": 1052,
+        "online": 1040,
         "change7d": 0.013866378534125697
       }
     ],
