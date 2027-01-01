@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T03:44:17Z",
-  "collectedAt": "2027-01-01T03:44:17Z",
+  "updatedAt": "2027-01-01T04:07:19Z",
+  "collectedAt": "2027-01-01T04:07:19Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T03:44:22.353Z",
-      "newPosts": 0,
+      "checkedAt": "2027-01-01T04:07:21.674Z",
+      "newPosts": 2,
       "lastRecentAt": "2027-01-01T02:08:57.537Z",
       "lastOlderAt": "2027-01-01T02:08:57.537Z",
       "lastReconciledAt": "2026-12-31T07:05:04.326Z",
-      "posts": 788
+      "posts": 790
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T03:44:22.967Z",
+      "checkedAt": "2027-01-01T04:07:22.282Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:11.499Z",
       "lastOlderAt": "2026-12-31T07:06:11.499Z",
       "lastReconciledAt": "2026-12-31T07:06:11.499Z",
-      "posts": 333
+      "posts": 332
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T03:44:23.848Z",
+      "checkedAt": "2027-01-01T04:07:23.151Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:42.319Z",
       "lastOlderAt": "2026-12-31T07:06:42.319Z",
@@ -50,18 +50,55 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T03:51:48Z",
-    "to": "2027-01-01T03:06:31Z",
-    "posts": 1237
+    "from": "2026-12-02T04:37:08Z",
+    "to": "2027-01-01T04:06:32Z",
+    "posts": 1238
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1237,
+    "posts": 1238,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yylm08",
+      "title": "Any recommended video tutorial?",
+      "authorHash": "aa0b69d0c195be21",
+      "externalUrl": null,
+      "body": "Hi guys! I have two Nintendo Switch 2 consoles running firmware version 23.0.1, and I’m interested in jailbreaking them. However, I’m not sure where to start or which guide to follow. I also have a Civilization VII cartridge. Do I need an ESP32 as well? Can anyone recommend a YouTube tutorial that I can follow step by step? Thanks in advance!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yylm08/any_recommended_video_tutorial/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T04:06:32Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yylbrv",
+      "title": "questions about scarlet and violet for those wondering",
+      "authorHash": "5dabb959299168c3",
+      "externalUrl": null,
+      "body": "preface DO NOT DO THIS DO NOT DO THIS DO NOT DO THIS DO NOT DO THIS im not saying that its safe to do this i dont fully know why this is the case for me i heard pokemon scarlet and violet were added to the blacklist so i was going to test this myself but for some reason i dont appear to be getting the supernag at all (i have 90dns disabled and im connected directly to my network with nothing in between it) ive been waiting for awhile, i think somethings wrong with my console the weirdest thing is i got a firmware update notification and pre-download but i didnt get a block on running my game and it still gave me an option to run it (i tried it with civ7, sb, and sv) the only thing i can think of is that i got banned for installing titles to the home screen that i dont own and that bcats arent sent to banned switches (which is how the \"supernag\" is applied) either that or me fully wiping the blacklist via blacklist-tool made it so i dont get it now ( i cant confirm DO NOT DO TRUST THIS AS GOSPEL ) im not connected to any bridge or anything and in the past it would give me the nag immediately after a connection test so i was going to confirm this (i have alot of backup entrypoints th",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yylbrv/questions_about_scarlet_and_violet_for_those/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T03:48:40Z",
+      "score": 3,
+      "comments": 2,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "again i am highly advising not to do stuff like this i just like tinkering a little too much (one day at my own detriment im sure)"
+        },
+        {
+          "score": 1,
+          "body": "If you were banned you’d know it, because an error will popup when you attempt to use any online function."
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yykmyl",
       "title": "Can I run KaiHen if My switch:2 is banned?",
@@ -72,8 +109,13 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T03:06:31Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "yes"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -21314,24 +21356,10 @@
       "comments": 3,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yaodiv",
-      "title": "Ocarina of time remake rom",
-      "authorHash": "a58cd228e1bd3c9b",
-      "externalUrl": null,
-      "body": "Where can I get the ocarina of time rom I’m new to pirating so sorry if this is annoying",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yaodiv/ocarina_of_time_remake_rom/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T03:51:48Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T03:44:26Z",
+    "at": "2027-01-01T04:07:27Z",
     "threads": 30,
     "observations": []
   }
