@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T05:22:15Z",
-  "collectedAt": "2027-01-01T05:05:05Z",
+  "updatedAt": "2027-01-01T05:53:38Z",
+  "collectedAt": "2027-01-01T05:38:31Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 792
+      "posts": 793
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,31 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-12-02T05:54:31Z",
-    "to": "2027-01-01T04:28:18Z",
-    "posts": 1237
+    "to": "2027-01-01T05:25:58Z",
+    "posts": 1238
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1237,
+    "posts": 1238,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yymw6d",
+      "title": "I made a site to check if games play in English on a Japanese-model Nintendo Switch 2.",
+      "authorHash": "69e719046b10fab5",
+      "externalUrl": null,
+      "body": "I bought the Japanese model Switch 2 and quickly ran into a problem: some games let you switch to English in the settings, but others just follow the console language, so they stay in Japanese no matter what. The eShop listing doesn't really tell you which one it'll be either. I kept searching Reddit threads before buying anything. So I made a small site to keep track of it in one place: Will it play in English? Basically each game gets marked as plays in English, locked to Japanese, Japanese only, or not sure yet. There's also info on whether English covers text, voice, or both. A couple of rules I set so the list stays reliable: You need a screenshot of the game's language options to add it Anyone can verify or dispute an entry if their copy behaves differently 3+ verifications and it gets a \"community verified\" badge Full disclosure, I built it with Muse (Meta's AI). I told it what I wanted and we went back and forth on the details. No account needed to add or verify games. It's empty at the moment, which is kind of the point of this post. If you have a Japanese Switch 2 and a few minutes, adding even one game would help a lot. Verifying games you already own helps too. Also ope",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yymw6d/i_made_a_site_to_check_if_games_play_in_english/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T05:25:58Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yylyo6",
       "title": "[Release] inFAMOUS 2 running natively on Switch 2 (public beta). No emulator, built from your own PS3 copy",
@@ -50,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 3,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
