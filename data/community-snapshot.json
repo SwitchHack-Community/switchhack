@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-01T15:35:30Z",
-  "collectedAt": "2027-01-01T15:35:30Z",
+  "updatedAt": "2027-01-01T16:05:06Z",
+  "collectedAt": "2027-01-01T16:05:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-01T15:35:34.470Z",
-      "newPosts": 2,
-      "lastRecentAt": "2027-01-01T13:45:48.919Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2027-01-01T16:05:09.504Z",
+      "newPosts": 1,
+      "lastRecentAt": "2027-01-01T16:05:09.504Z",
       "lastOlderAt": "2027-01-01T13:45:48.919Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
-      "posts": 786
+      "posts": 787
     },
     {
       "name": "SwitchPirates2",
@@ -25,43 +25,57 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T15:35:35.353Z",
+      "checkedAt": "2027-01-01T16:05:14.861Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
       "lastReconciledAt": "2027-01-01T07:23:35.522Z",
-      "posts": 311
+      "posts": 310
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-01T15:35:36.490Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2027-01-01T16:05:15.691Z",
       "newPosts": 0,
-      "lastRecentAt": "2027-01-01T13:46:06.978Z",
+      "lastRecentAt": "2027-01-01T16:05:15.691Z",
       "lastOlderAt": "2027-01-01T13:46:06.978Z",
       "lastReconciledAt": "2027-01-01T07:24:03.574Z",
-      "posts": 119
+      "posts": 118
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T15:54:47Z",
-    "to": "2027-01-01T15:29:56Z",
-    "posts": 1216
+    "from": "2026-12-02T16:11:34Z",
+    "to": "2027-01-01T15:38:02Z",
+    "posts": 1215
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1216,
+    "posts": 1215,
     "gamesTracked": 41,
-    "gamingWorks": 20,
+    "gamingWorks": 23,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yyx286",
+      "title": "Buying a new Switch 2 with homebrew in mind, what are my best options right now?",
+      "authorHash": "87413d4d106b9b0d",
+      "externalUrl": null,
+      "body": "I'm planning to buy a new Switch 2 to homebrew, so I'm trying to figure out the best approach with my current setup. I have a homebrewed Switch 1 (unbanned) and I can grab a Switch 1 Civ 7 cartridge. I'm wondering if adding my Switch 1 as a friend could work or if I can't connect to Nintendo servers to do it anymore? I also haven't been able to find info on what firmware new Switch 2 units are shipping with right now, or if they're coming out of the box supernagged, so what's the smartest play here?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyx286/buying_a_new_switch_2_with_homebrew_in_mind_what/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T15:38:02Z",
+      "score": 0,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yywvw2",
       "title": "Waiting for some web exploit without a cartridge?",
@@ -71,8 +85,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yywvw2/waiting_for_some_web_exploit_without_a_cartridge/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T15:29:56Z",
-      "score": 1,
-      "comments": 2,
+      "score": 0,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,7 +100,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T15:29:30Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -100,7 +114,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T14:18:58Z",
       "score": 5,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [
         {
           "score": 2,
@@ -127,7 +141,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T13:43:13Z",
       "score": 0,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [],
       "depth": "full"
     },
@@ -141,7 +155,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
       "score": 5,
-      "comments": 9,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -155,7 +169,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T11:47:08Z",
       "score": 2,
-      "comments": 15,
+      "comments": 19,
       "topReplies": [
         {
           "score": 6,
@@ -181,8 +195,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 40,
-      "comments": 4,
+      "score": 62,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -209,7 +223,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 37,
+      "score": 42,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -287,7 +301,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 11,
+      "score": 10,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -327,7 +341,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyka81/anyone_tried_the_new_scarletviolet_entry_point/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:45:17Z",
-      "score": 22,
+      "score": 23,
       "comments": 16,
       "topReplies": [
         {
@@ -368,8 +382,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 101,
-      "comments": 45,
+      "score": 121,
+      "comments": 47,
       "topReplies": [],
       "depth": "full"
     },
@@ -385,8 +399,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyig9j/svchain_load_kaihen_through_pokemon_scarlet_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
-      "score": 97,
-      "comments": 35,
+      "score": 100,
+      "comments": 40,
       "topReplies": [],
       "depth": "full"
     },
@@ -414,10 +428,10 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:07:15Z",
       "score": 0,
-      "comments": 52,
+      "comments": 58,
       "topReplies": [
         {
-          "score": 20,
+          "score": 21,
           "body": "Wait for other exploits, what can I say"
         },
         {
@@ -540,7 +554,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyan5j/gravity_rush_remastered_switch_2_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:24:29Z",
-      "score": 10,
+      "score": 9,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -554,7 +568,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyae56/huge_thanks_to_the_community/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:13:07Z",
-      "score": 15,
+      "score": 16,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -568,8 +582,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 57,
-      "comments": 38,
+      "score": 59,
+      "comments": 40,
       "topReplies": [],
       "depth": "full"
     },
@@ -882,7 +896,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 376,
+      "score": 380,
       "comments": 101,
       "topReplies": [],
       "depth": "full"
@@ -980,7 +994,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 61,
+      "score": 64,
       "comments": 10,
       "topReplies": [],
       "depth": "body"
@@ -1021,7 +1035,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -1299,7 +1313,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T14:45:42Z",
-      "score": 17,
+      "score": 23,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -1535,8 +1549,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T06:27:49Z",
-      "score": 29,
-      "comments": 2,
+      "score": 39,
+      "comments": 6,
       "topReplies": [],
       "depth": "body"
     },
@@ -1712,7 +1726,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywyhpj/i_ported_nunholy_and_dual_family_18_to_the/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T02:28:09Z",
-      "score": 17,
+      "score": 18,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -1788,7 +1802,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywu6gj/animal_crossing_new_leaf_port_to_ns/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T23:10:22Z",
-      "score": 40,
+      "score": 41,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -2107,7 +2121,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 134,
+      "score": 136,
       "comments": 16,
       "topReplies": [],
       "depth": "body"
@@ -3464,7 +3478,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 387,
+      "score": 391,
       "comments": 62,
       "topReplies": [],
       "depth": "body"
@@ -3785,7 +3799,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ytq76k/compendium_006_the_persona_5_royal_mod_manager/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T02:50:25Z",
-      "score": 6,
+      "score": 7,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -12051,7 +12065,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 166,
-      "comments": 264,
+      "comments": 265,
       "topReplies": [
         {
           "score": 54,
@@ -21028,38 +21042,10 @@
         }
       ],
       "depth": "full"
-    },
-    {
-      "id": "1yb27qh",
-      "title": "[Release] DualCFW-NX v0.3.6 — Pre-boot TegraScript switcher to keep sysMMC CFW and emuMMC CFW strictly isolated on one SD card",
-      "authorHash": "cd624405f32334d2",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yb27qh/release_dualcfwnx_v036_preboot_tegrascript/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-02T15:55:18Z",
-      "score": 23,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1yb2788",
-      "title": "is there a way so i can add longshot to my steam library? and take screenshots and such?",
-      "authorHash": "f1fb0afbf4d481d3",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb2788/is_there_a_way_so_i_can_add_longshot_to_my_steam/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T15:54:47Z",
-      "score": 1,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T15:35:39Z",
+    "at": "2027-01-01T16:05:26Z",
     "threads": 30,
     "observations": []
   }
