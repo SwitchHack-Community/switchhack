@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2027-01-01T13:13:34Z",
+  "updatedAt": "2027-01-01T13:45:59Z",
   "collectedAt": "2027-01-01T13:07:21Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 786
+      "posts": 785
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 317
+      "posts": 315
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 120
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-12-02T13:18:06Z",
+    "from": "2026-12-02T14:13:54Z",
     "to": "2027-01-01T12:05:49Z",
-    "posts": 1223
+    "posts": 1220
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1223,
+    "posts": 1220,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
@@ -21095,48 +21095,6 @@
       "createdAt": "2026-12-02T14:13:54Z",
       "score": 8,
       "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yayti7",
-      "title": "Best homebrew apps for transfering big files",
-      "authorHash": "734356d4788f6ee7",
-      "externalUrl": null,
-      "body": "Recently i have succesfully installed kaihen on my switch 2. However i was thinking that each i want to put new nro update or game dump files i have to turn it off, put out the sd card and then run the exploit again from start. Is there any homebrew apps to transfer big game dump files safely and fast ? Also is it recommended to transfer FTP via ethernet cable or with wifi bridge like pico 2w / esp32 ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yayti7/best_homebrew_apps_for_transfering_big_files/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T13:39:54Z",
-      "score": 3,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yayf6l",
-      "title": "Sooo apparently the Mario kart 1.9.0 version has been dumped somehow??",
-      "authorHash": "53cc54e7b2b0bab6",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayf6l/sooo_apparently_the_mario_kart_190_version_has/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T13:21:56Z",
-      "score": 656,
-      "comments": 160,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yayc80",
-      "title": "Is there a way to prevent Longshot from creating shader cache files on C:?",
-      "authorHash": "51894be538fb7c8c",
-      "externalUrl": null,
-      "body": "Is there a way to prevent Longshot from creating shader cache files on C:\\Users\\UserName\\AppData\\Local?Bro, I have a dedicated SSD for the damn port, so I don't want it creating files inside the SSD that I use for Windows! The Windows SSD is way too important for the PC to work, so it should not be filled with files that are not meant to be storaged there.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yayc80/is_there_a_way_to_prevent_longshot_from_creating/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T13:18:06Z",
-      "score": 0,
-      "comments": 34,
       "topReplies": [],
       "depth": "full"
     }
