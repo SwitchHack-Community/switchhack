@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T04:23:42Z",
-  "collectedAt": "2027-01-01T04:07:19Z",
+  "updatedAt": "2027-01-01T04:43:39Z",
+  "collectedAt": "2027-01-01T04:35:06Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 790
+      "posts": 792
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 332
+      "posts": 331
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,46 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T04:37:08Z",
-    "to": "2027-01-01T04:06:32Z",
-    "posts": 1238
+    "from": "2026-12-02T04:44:40Z",
+    "to": "2027-01-01T04:28:18Z",
+    "posts": 1239
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1238,
+    "posts": 1239,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yylyo6",
+      "title": "[Release] inFAMOUS 2 running natively on Switch 2 (public beta). No emulator, built from your own PS3 copy",
+      "authorHash": "d365563386cbb20a",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T04:28:18Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yylshz",
+      "title": "Tanks! Wii play",
+      "authorHash": "464a0c46eadda5d7",
+      "externalUrl": null,
+      "body": "Anybody tried wii play with dolphin on switch 2?For new years i was playing some sports resort and other games with some friends and we had a real blast - but i missed some of those nostalgic games, especially wii sports and wii play games. Just curious if anyone has tried them with emulator. :)",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yylshz/tanks_wii_play/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T04:17:30Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yylm08",
       "title": "Any recommended video tutorial?",
@@ -51,8 +79,13 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:06:32Z",
       "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 0,
+          "body": "I fully jailbroken my switch 2 with Gemini, used civautoloader 1.7.7 (now on 1.7.8) and no problem at all."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -64,8 +97,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylbrv/questions_about_scarlet_and_violet_for_those/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T03:48:40Z",
-      "score": 3,
-      "comments": 2,
+      "score": 2,
+      "comments": 5,
       "topReplies": [
         {
           "score": 1,
@@ -73,7 +106,11 @@
         },
         {
           "score": 1,
-          "body": "If you were banned you’d know it, because an error will popup when you attempt to use any online function."
+          "body": "If you were banned you’d know it, because an error will popup when you attempt to use any online function. Edit: Actually this might only happen when you’re banned and on the latest firmware. On a lower fw you may only receive the ‘you need to update to use this service message’ instead"
+        },
+        {
+          "score": 1,
+          "body": "yea i get the second message but also its in waves so it might be a later thing but im genuinely curious why i didmt get any blacklist update.."
         }
       ],
       "depth": "full"
@@ -87,7 +124,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yykmyl/can_i_run_kaihen_if_my_switch2_is_banned/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T03:06:31Z",
-      "score": 1,
+      "score": 0,
       "comments": 1,
       "topReplies": [
         {
@@ -109,11 +146,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyka81/anyone_tried_the_new_scarletviolet_entry_point/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:45:17Z",
-      "score": 7,
-      "comments": 3,
+      "score": 10,
+      "comments": 5,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "23.0.1"
         },
         {
@@ -137,7 +174,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:37:23Z",
       "score": 1,
-      "comments": 0,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -150,8 +187,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 19,
-      "comments": 9,
+      "score": 36,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -167,8 +204,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyig9j/svchain_load_kaihen_through_pokemon_scarlet_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
-      "score": 45,
-      "comments": 17,
+      "score": 60,
+      "comments": 22,
       "topReplies": [],
       "depth": "full"
     },
@@ -181,8 +218,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyhail/jksv_bacan_for_switch_2_back_up_and_move_your/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:53:33Z",
-      "score": 7,
-      "comments": 5,
+      "score": 9,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -196,19 +233,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:07:15Z",
       "score": 0,
-      "comments": 48,
+      "comments": 50,
       "topReplies": [
         {
-          "score": 17,
+          "score": 18,
           "body": "Wait for other exploits, what can I say"
         },
         {
-          "score": 5,
+          "score": 6,
           "body": "It’s called a blacklist/supernag, Nintendo pushed this \"block\" so that Civ7 and SmileBasic 4 cannot be opened without an update, even if you have the correct firmware, you still can't use them. Any sw2 that connected to the internet after November 10th has this block. I see that you have accounts added, if you have at least one friend on your list, you can use the bedrop (Minecraft) method to perform a jailbreak. If you don’t have any friends added, you’ll have to wait for a different entry poin"
         },
         {
-          "score": 4,
-          "body": "Your system is nagged. Use a different entry point to load kaihen, and modify your blacklist."
+          "score": 5,
+          "body": "It's called Super Nag."
         }
       ],
       "depth": "full"
@@ -304,8 +341,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyb894/oqb_updater_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
-      "score": 16,
-      "comments": 24,
+      "score": 17,
+      "comments": 27,
       "topReplies": [],
       "depth": "full"
     },
@@ -350,8 +387,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 43,
-      "comments": 37,
+      "score": 45,
+      "comments": 38,
       "topReplies": [],
       "depth": "full"
     },
@@ -519,7 +556,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 90,
+      "score": 91,
       "comments": 10,
       "topReplies": [],
       "depth": "full"
@@ -537,8 +574,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxyal4/news_it_seems_that_nora_princess_2_just_got_an/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:37:05Z",
-      "score": 25,
-      "comments": 35,
+      "score": 26,
+      "comments": 41,
       "topReplies": [
         {
           "score": 5,
@@ -564,7 +601,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxws92/how_to_avoid_supernag_while_jailbreaking/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T06:08:21Z",
-      "score": 8,
+      "score": 9,
       "comments": 12,
       "topReplies": [
         {
@@ -591,7 +628,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxwmdy/can_someone_port_this_release_of_mario64_its_like/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T05:59:53Z",
-      "score": 2,
+      "score": 3,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -605,7 +642,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxubjd/kaihen_gameshare/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T03:57:41Z",
-      "score": 2,
+      "score": 3,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -620,7 +657,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T02:45:55Z",
       "score": 12,
-      "comments": 34,
+      "comments": 35,
       "topReplies": [],
       "depth": "full"
     },
@@ -664,8 +701,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 354,
-      "comments": 89,
+      "score": 358,
+      "comments": 90,
       "topReplies": [],
       "depth": "full"
     },
@@ -753,7 +790,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:31:53Z",
       "score": 23,
-      "comments": 5,
+      "comments": 6,
       "topReplies": [
         {
           "score": 2,
@@ -943,7 +980,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxds5m/what_does_this_mean/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:01:03Z",
-      "score": 7,
+      "score": 8,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -957,7 +994,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxd28b/n_launcher_switch_2_version/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:32:30Z",
-      "score": 8,
+      "score": 9,
       "comments": 7,
       "topReplies": [
         {
@@ -984,7 +1021,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 103,
+      "score": 104,
       "comments": 17,
       "topReplies": [],
       "depth": "full"
@@ -998,7 +1035,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc8oj/switch_2_soc_has_about_roughly_38_gpu_clock_70/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T14:59:15Z",
-      "score": 31,
+      "score": 32,
       "comments": 26,
       "topReplies": [],
       "depth": "full"
@@ -1094,7 +1131,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx9p2a/bypass_system_update_for_games/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T13:03:14Z",
-      "score": 1,
+      "score": 0,
       "comments": 22,
       "topReplies": [],
       "depth": "full"
@@ -1278,8 +1315,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx1kr1/n_launcher_v0053_57_confirmed_working_games_36/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T05:04:04Z",
-      "score": 98,
-      "comments": 23,
+      "score": 99,
+      "comments": 24,
       "topReplies": [
         {
           "score": 6,
@@ -1545,7 +1582,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywu0us/retro_online_v10_14_systems_nsostyle_ui_2p/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T23:03:29Z",
-      "score": 44,
+      "score": 45,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -1608,7 +1645,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:40:31Z",
       "score": 6,
-      "comments": 26,
+      "comments": 27,
       "topReplies": [
         {
           "score": 25,
@@ -1889,7 +1926,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:17:16Z",
       "score": 0,
-      "comments": 27,
+      "comments": 28,
       "topReplies": [],
       "depth": "full"
     },
@@ -21319,20 +21356,6 @@
       "createdAt": "2026-12-02T04:44:40Z",
       "score": 0,
       "comments": 9,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yap9wm",
-      "title": "How can I make Rivatuner recognize Longshot?",
-      "authorHash": "e579a65478d7e585",
-      "externalUrl": null,
-      "body": "I want to limit it to 45 FPS since that's the average for most of the game (excluding dungeons around 60fps) but it doesn't activate.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yap9wm/how_can_i_make_rivatuner_recognize_longshot/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T04:37:08Z",
-      "score": 1,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }

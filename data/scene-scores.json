@@ -800,10 +800,10 @@
       "attempts": [
         "https://lichii.zortos.me/games/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-5483965"
       ],
-      "pc": "unknown",
+      "pc": "playable",
       "console": "yes",
       "conflict": false,
-      "pcSource": null,
+      "pcSource": "https://lichii.zortos.me/games/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-5483965",
       "consoleSources": [
         "https://raw.githubusercontent.com/superzeldalink/nx2-over-civ7/main/README.md",
         "https://raw.githubusercontent.com/v0lumehi/kanso/main/docs/compatibility.md"
@@ -964,20 +964,20 @@
   ],
   "attention": {
     "titles": 46,
-    "reports": 1025,
+    "reports": 1026,
     "mostReported": {
       "name": "The Legend of Zelda: Ocarina of Time",
       "count": 575,
       "covered": true
     },
-    "coveredTitles": 6,
-    "coveredReports": 737
+    "coveredTitles": 7,
+    "coveredReports": 742
   },
   "bars": [
     {
       "id": "pc",
       "title": "On PC",
-      "points": 39.75,
+      "points": 40,
       "parts": [
         {
           "id": "setup",
@@ -1030,13 +1030,13 @@
             {
               "id": "breadth",
               "name": "Breadth of working results",
-              "credit": 0.18,
-              "demonstrated": 9,
+              "credit": 0.2,
+              "demonstrated": 10,
               "attempted": 50,
               "eligible": true
             }
           ],
-          "points": 14.75,
+          "points": 15,
           "weight": 25
         },
         {
@@ -1172,6 +1172,24 @@
     }
   ],
   "history": [
+    {
+      "at": "2027-01-01T04:44:29Z",
+      "version": 2,
+      "scores": {
+        "pc": 40,
+        "console": 45.02164502164503
+      },
+      "moves": [
+        {
+          "bar": "pc",
+          "part": "play",
+          "id": "breadth",
+          "name": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition · unknown → playable",
+          "kind": "result",
+          "delta": 0.25
+        }
+      ]
+    },
     {
       "at": "2026-12-30T04:44:03Z",
       "version": 2,

@@ -1,6 +1,6 @@
 {
   "wiki": {
-    "verifiedAt": "2027-01-01T04:24:02Z",
+    "verifiedAt": "2027-01-01T04:44:02Z",
     "rows": [
       {
         "slug": "donkey-kong-bananza",
@@ -61,7 +61,7 @@
     ]
   },
   "native": {
-    "verifiedAt": "2027-01-01T04:24:16Z",
+    "verifiedAt": "2027-01-01T04:44:18Z",
     "versions": [
       "1.0.0",
       "1.8.0",
@@ -721,7 +721,7 @@
       ]
     },
     "donkey-kong-bananza": {
-      "verifiedAt": "2026-12-31T16:43:57Z",
+      "verifiedAt": "2027-01-01T04:44:18Z",
       "stamp": "https://lichii.zortos.me/games/donkey-kong-bananza-5483961|2026-12-28T14:38:33.483Z|40|Unplayable|Runs",
       "rows": [
         {
@@ -1891,7 +1891,7 @@
       ]
     },
     "xenoblade-chronicles-2": {
-      "verifiedAt": "2026-12-31T16:43:57Z",
+      "verifiedAt": "2027-01-01T04:44:18Z",
       "stamp": "https://lichii.zortos.me/games/xenoblade-chronicles-2-nintendo-switch-2-edition-5248288|2026-12-21T21:18:49.696Z|17|Playable|Runs",
       "rows": [
         {
@@ -2504,6 +2504,47 @@
           "caution": null
         }
       ]
+    },
+    "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition": {
+      "verifiedAt": "2027-01-01T04:44:18Z",
+      "stamp": "https://lichii.zortos.me/games/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-5483965|2027-01-01T04:31:33.193Z|5|Playable|Playable",
+      "rows": [
+        {
+          "id": "b329f7c9-c56f-4ac6-a628-c8222df3f9af",
+          "status": "Playable",
+          "build": null,
+          "date": "2027-01-01",
+          "caution": "performance"
+        },
+        {
+          "id": "c0a59b29-2209-4b33-a39c-f03d7d5d0a82",
+          "status": "Playable",
+          "build": "817",
+          "date": "2026-12-29",
+          "caution": null
+        },
+        {
+          "id": "b3c60f8b-a65a-46d2-a6a8-cd67837ae779",
+          "status": "Unplayable",
+          "build": "457",
+          "date": "2026-12-08",
+          "caution": "stability"
+        },
+        {
+          "id": "b7559782-ddd1-4d3a-bac0-54169ef4977f",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-06",
+          "caution": null
+        },
+        {
+          "id": "cc96a648-4850-4b99-bded-232d44def95f",
+          "status": "Playable",
+          "build": "457",
+          "date": "2026-12-05",
+          "caution": null
+        }
+      ]
     }
   },
   "signals": [
@@ -2527,12 +2568,10 @@
     }
   ],
   "feeds": {
-    "reddit": "2027-01-01T04:07:19Z",
-    "forum": "2027-01-01T04:07:27.000Z",
-    "forumViaCollector": true,
+    "reddit": "2027-01-01T04:35:06Z",
+    "forum": "2027-01-01T04:43:39Z",
+    "forumViaCollector": false,
     "discord": false,
-    "degraded": [
-      "gbatempRss"
-    ]
+    "degraded": []
   }
 }
