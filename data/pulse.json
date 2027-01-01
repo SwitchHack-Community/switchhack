@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T09:58:49Z",
+  "updatedAt": "2027-01-01T10:17:44Z",
   "sourceTimes": {
-    "community": "2027-01-01T09:41:44Z",
+    "community": "2027-01-01T10:10:19Z",
     "gbatemp": "2027-01-01T06:53:28Z",
-    "discords": "2027-01-01T09:58:40Z"
+    "discords": "2027-01-01T10:17:35Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T10:03:14Z",
+    "from": "2026-12-02T10:17:03Z",
     "to": "2027-01-01T05:25:58Z"
   },
   "stats": {
-    "posts": 1226,
+    "posts": 1225,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338267,
-    "online": 48259
+    "members": 338266,
+    "online": 47605
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 98,
-    "score": 10593,
-    "weightedScore": 5296.5,
+    "mentions": 97,
+    "score": 10592,
+    "weightedScore": 5296,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 98,
-      "score": 10593,
-      "comments": 3018,
-      "firstSeen": "2026-12-02T10:17:03Z",
+      "mentions": 97,
+      "score": 10592,
+      "comments": 3015,
+      "firstSeen": "2026-12-02T13:18:06Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1ye3xic",
@@ -89,7 +89,7 @@
       "key": "port",
       "name": "port",
       "mentions": 60,
-      "score": 1762,
+      "score": 1763,
       "comments": 296,
       "firstSeen": "2026-12-02T16:11:34Z",
       "lastSeen": "2027-01-01T03:42:46Z",
@@ -1242,7 +1242,7 @@
           "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
           "createdAt": "2027-01-01T03:42:46Z",
-          "score": 3,
+          "score": 4,
           "verdict": "asked",
           "quote": "eX's rules, on the console with no PC needed * Make legal: suggests a legal version and shows every change first * PKHeX's event collection, plus bag and trainer editing * FlagBrew's scripts for the older games **Games** * Edit: Scarlet/Vio"
         },
@@ -1604,19 +1604,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T09:58:40Z",
+    "updatedAt": "2027-01-01T10:17:35Z",
     "servers": 6,
-    "members": 338267,
-    "online": 48259,
+    "members": 338266,
+    "online": 47605,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277757,
-        "online": 38155,
-        "change7d": 0.002363750532294967
+        "members": 277756,
+        "online": 37535,
+        "change7d": 0.002360141752856349
       },
       {
         "name": "r/switch2hacks",
@@ -1624,7 +1624,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19606,
-        "online": 3563,
+        "online": 3539,
         "change7d": 0.006726572528883184
       },
       {
@@ -1633,7 +1633,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15815,
-        "online": 3344,
+        "online": 3390,
         "change7d": 0.004126984126984127
       },
       {
@@ -1641,18 +1641,18 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13533,
-        "online": 1741,
-        "change7d": 0.004378803621790114
+        "members": 13534,
+        "online": 1689,
+        "change7d": 0.00445302063232893
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5930,
-        "online": 778,
-        "change7d": 0.002705444707473791
+        "members": 5929,
+        "online": 780,
+        "change7d": 0.002536354413256679
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1660,7 +1660,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5626,
-        "online": 678,
+        "online": 672,
         "change7d": 0.013146047181703584
       }
     ],
