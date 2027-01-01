@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T16:05:06Z",
-  "collectedAt": "2027-01-01T16:05:06Z",
+  "updatedAt": "2027-01-01T16:35:50Z",
+  "collectedAt": "2027-01-01T16:35:50Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2027-01-01T16:05:09.504Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-01T16:35:54.403Z",
+      "newPosts": 0,
       "lastRecentAt": "2027-01-01T16:05:09.504Z",
       "lastOlderAt": "2027-01-01T13:45:48.919Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T16:05:14.861Z",
+      "checkedAt": "2027-01-01T16:35:55.011Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
       "lastReconciledAt": "2027-01-01T07:23:35.522Z",
-      "posts": 310
+      "posts": 309
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2027-01-01T16:05:15.691Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-01T16:35:55.857Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T16:05:15.691Z",
       "lastOlderAt": "2027-01-01T13:46:06.978Z",
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T16:11:34Z",
+    "from": "2026-12-02T17:24:19Z",
     "to": "2027-01-01T15:38:02Z",
-    "posts": 1215
+    "posts": 1214
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1215,
+    "posts": 1214,
     "gamesTracked": 41,
-    "gamingWorks": 23,
+    "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
@@ -71,9 +71,14 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyx286/buying_a_new_switch_2_with_homebrew_in_mind_what/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T15:38:02Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
+      "score": 1,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 2,
+          "body": "Addings friends wont work because you need to Connect too Nintendo Servers for that. As soon your S2 is calling home its over. But Civ7 dont need any friends in your Profil so as long you stay offline with your s2 you are fine."
+        }
+      ],
       "depth": "full"
     },
     {
@@ -86,7 +91,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T15:29:56Z",
       "score": 0,
-      "comments": 5,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -994,8 +999,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 64,
-      "comments": 10,
+      "score": 65,
+      "comments": 11,
       "topReplies": [],
       "depth": "body"
     },
@@ -1035,7 +1040,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -12065,7 +12070,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 166,
-      "comments": 265,
+      "comments": 266,
       "topReplies": [
         {
           "score": 54,
@@ -21015,37 +21020,10 @@
       "comments": 8,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yb2nt9",
-      "title": "Primoid VR is ready for your testing, its my free fork of PrimedGun, the native PC VR port of Metroid Prime by Nobbie and iChris4 (built on the PrimeDecomp decompilation)",
-      "authorHash": "bd799e2d1524578c",
-      "externalUrl": null,
-      "body": "What it adds: - A full first-person body (Samus from Metroid Dread, imported from your own files), driven by the headset and both controllers - A left hand that grabs scenery to hang and climb, and grabs enemies to throw them - Both hands on the cannon, and a trigger that reads how far you pull it: one shot, autofire, charge - New skills that unlock with the game's own items: dash (Boost Ball), left-hand grapple (Grapple Beam), stomp bombs (Morph Ball Bomb), a Wave Beam blast on kicks (Wave Beam), endless wall kick climbing (Space Jump Boots), a charge-ball mace (Charge Beam) - Drain enemies with your hand to fill a Metroid DNA bar, then turn into Metroid Samus: Phazon Beam, plasma swords, ragdolls - A 3D helmet with its own HUD (energy, missiles, radar, threat bar), visor cracks as your health drops, energy shields, a laser pointer and flashlight - Fixes for the Remastered models in VR: invisible models, black rooms, missing effects, load freezes No game files are included. You need your own Metroid Prime disc image (GameCube, USA; PAL is experimental). The Remastered models and the body are imported on your PC from your own Metroid Prime Remastered and Metroid Dread dumps and you",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb2nt9/primoid_vr_is_ready_for_your_testing_its_my_free/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T16:11:34Z",
-      "score": 40,
-      "comments": 22,
-      "topReplies": [
-        {
-          "score": 9,
-          "body": "It's a shame I have but one upvote to offer for such an incredible project. Nevertheless, it is yours."
-        },
-        {
-          "score": 5,
-          "body": "slow pacing, amazing atmosphereThis game will be great in VRAmazing job man"
-        },
-        {
-          "score": 5,
-          "body": "it is the gamecube game, but with the switch (Prime Remastered) assets ported to it, including lighting, particles, room geometry and creature meshes"
-        }
-      ],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T16:05:26Z",
+    "at": "2027-01-01T16:36:00Z",
     "threads": 30,
     "observations": []
   }
