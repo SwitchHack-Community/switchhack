@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T18:17:50Z",
-  "collectedAt": "2027-01-01T18:17:50Z",
+  "updatedAt": "2027-01-01T18:40:48Z",
+  "collectedAt": "2027-01-01T18:40:48Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2027-01-01T18:17:53.688Z",
-      "newPosts": 2,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-01T18:40:51.555Z",
+      "newPosts": 1,
       "lastRecentAt": "2027-01-01T18:17:53.688Z",
       "lastOlderAt": "2027-01-01T13:45:48.919Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
@@ -25,43 +25,57 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T18:17:59.093Z",
+      "checkedAt": "2027-01-01T18:40:52.155Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
       "lastReconciledAt": "2027-01-01T07:23:35.522Z",
-      "posts": 308
+      "posts": 307
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2027-01-01T18:17:59.947Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-01T18:40:53.007Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T18:17:59.947Z",
       "lastOlderAt": "2027-01-01T13:46:06.978Z",
       "lastReconciledAt": "2027-01-01T07:24:03.574Z",
-      "posts": 118
+      "posts": 117
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T18:26:17Z",
-    "to": "2027-01-01T18:14:14Z",
-    "posts": 1217
+    "from": "2026-12-02T19:16:38Z",
+    "to": "2027-01-01T18:35:42Z",
+    "posts": 1215
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1217,
+    "posts": 1215,
     "gamesTracked": 41,
-    "gamingWorks": 23,
+    "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yz19zq",
+      "title": "Can you play Switch 2 games using Switch 1 games as donors?",
+      "authorHash": "ce7cfd152a6aca47",
+      "externalUrl": null,
+      "body": "Hi everyone, I'm trying to launch my backup of The Legend of Zelda: Ocarina of Time (Switch 2 remake) on my console, which is completely offline. Right now, I only have physical cartridges: Civilization VII (which I use as my entry point to launch the hbmenu/kaiHEN), Mario Kart 8 Deluxe (Switch 1), and Kirby and the Forgotten Land (Switch 1). I don't have any digital games or other native Switch 2 cartridges. I've already tried using Kanso, NUPlay, and N Launcher (both Direct loader from Civ VII and LayeredFS using MK8D), but the game keeps crashing with a software closed error. Is there any way or workaround to run a Switch 2 .nup like Ocarina of Time using one of my Switch 1 cartridges as a donor, or directly over Civilization VII without needing to buy another native Switch 2 cartridge? Thanks in advance for any help!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz19zq/can_you_play_switch_2_games_using_switch_1_games/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T18:35:42Z",
+      "score": 2,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yz0rc4",
       "title": "Buying a brand new Switch 2 for jailbreaking – is this serial number likely to be on firmware below 23.0.1?",
@@ -72,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:14:14Z",
       "score": 1,
-      "comments": 0,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -1107,7 +1121,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 76,
+      "score": 78,
       "comments": 15,
       "topReplies": [],
       "depth": "body"
@@ -1148,7 +1162,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -21035,61 +21049,10 @@
       "comments": 4,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yb6s6o",
-      "title": "Minecraft 26.3 \"Java\" On switch.",
-      "authorHash": "eb2f175e47f91a63",
-      "externalUrl": null,
-      "body": "Minecraft Java 26.3 Rust rewrite switch port. Multiplayer with Java servers, rust shaders, rust mods, and split screen available. Runs at stable 60 with no OC, without shaders. https://github.com/JohnUzoka/horizon-nx",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yb6s6o/minecraft_263_java_on_switch/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-02T18:39:42Z",
-      "score": 42,
-      "comments": 4,
-      "topReplies": [
-        {
-          "score": 1,
-          "body": "Awesome have you tried any mods"
-        },
-        {
-          "score": 1,
-          "body": "Or found any bugs"
-        }
-      ],
-      "depth": "body"
-    },
-    {
-      "id": "1yb6lqx",
-      "title": "What should I do?",
-      "authorHash": "ce336bdee8ce69fc",
-      "externalUrl": null,
-      "body": "Hello, I’ve just acquired a brand-new Switch 2. I powered it on without connecting it to the internet. It’s running firmware 22.5.0; in practical terms, what steps should I take to perform a clean jailbreak? Thanks in advance.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yb6lqx/what_should_i_do/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T18:32:48Z",
-      "score": 0,
-      "comments": 12,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb6f6o",
-      "title": "Minecraft 26.3 on Switch",
-      "authorHash": "eb2f175e47f91a63",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yb6f6o/minecraft_263_on_switch/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T18:26:17Z",
-      "score": 6,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T18:18:14Z",
+    "at": "2027-01-01T18:40:53Z",
     "threads": 30,
     "observations": []
   }
