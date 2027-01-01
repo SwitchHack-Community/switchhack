@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2027-01-01T22:19:59Z",
+  "updatedAt": "2027-01-01T22:43:29Z",
   "collectedAt": "2027-01-01T22:09:54Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 792
+      "posts": 791
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 302
+      "posts": 301
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 117
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-12-02T22:28:50Z",
+    "from": "2026-12-02T22:44:02Z",
     "to": "2027-01-01T21:58:13Z",
-    "posts": 1211
+    "posts": 1209
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1211,
+    "posts": 1209,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
@@ -20955,47 +20955,6 @@
       "score": 0,
       "comments": 2,
       "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybcz1r",
-      "title": "Decisions, decisions...",
-      "authorHash": "51ddc9b25afe07f5",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybcz1r/decisions_decisions/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T22:37:22Z",
-      "score": 664,
-      "comments": 122,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybcrmg",
-      "title": "Seedsow demo \"The software could not be started.\"",
-      "authorHash": "8d1e7d78f54a6a7d",
-      "externalUrl": null,
-      "body": "EDIT: Resolved. It turned out to he corrupted game files. This is happens to my second switch that I use to play online on 23.5.0. I was able to grab Seedsow demo a couple of months ago so I thought wouldn't hurt if I transfer the alula saves. Everything works (eshop, NSO, my other virtual game cards) but I can't get it to start. All other Artimes demos also face the same issue. Anyone experience the same?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybcrmg/seedsow_demo_the_software_could_not_be_started/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T22:28:50Z",
-      "score": 23,
-      "comments": 30,
-      "topReplies": [
-        {
-          "score": 67,
-          "body": "https://preview.redd.it/2k42l58v785i1.jpeg?width=1280&format=pjpg&auto=webp&s=0c9d606b83c51951f1d0d4e7dc6d1ba110c42fdd"
-        },
-        {
-          "score": 15,
-          "body": "Your on 23.5.0 I wouldn't be surprised if Nintendo straight up blacklisted the game from launching."
-        },
-        {
-          "score": 4,
-          "body": "So you have the modified save already set up on this console? It would be interesting to see if it would launch if you wiped the game and save entirely, then reinstalled just the game. Either they blacklisted all lua games, which seems crazy for the devs, or they can detect the modified save and block it from launching."
-        }
-      ],
       "depth": "full"
     }
   ]
