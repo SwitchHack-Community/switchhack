@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T08:45:02Z",
-  "collectedAt": "2027-01-01T08:44:46Z",
+  "updatedAt": "2027-01-01T09:25:45Z",
+  "collectedAt": "2027-01-01T09:09:21Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 787
+      "posts": 786
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 323
+      "posts": 320
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T08:51:37Z",
+    "from": "2026-12-02T10:03:14Z",
     "to": "2027-01-01T05:25:58Z",
-    "posts": 1230
+    "posts": 1226
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1230,
+    "posts": 1226,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
@@ -64,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 20,
+      "score": 23,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -142,7 +142,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -831,7 +831,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 8,
+      "score": 13,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -21162,65 +21162,6 @@
       "createdAt": "2026-12-02T10:03:14Z",
       "score": 0,
       "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yau7qe",
-      "title": "Ocarina Journal: a free, read-only companion app for the Ocarina of Time PC recompilation (Longshot), with no Nintendo assets",
-      "authorHash": "2f933488a85f3c0b",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yau7qe/ocarina_journal_a_free_readonly_companion_app_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T09:25:29Z",
-      "score": 139,
-      "comments": 43,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yatzou",
-      "title": "Has anyone here updated their Lua editor save from the very first one to the Alula's Artemis launcher?",
-      "authorHash": "03518b524a221da5",
-      "sourceLinks": [
-        "https://github.com/DialingSpoon527/seedsow-lua-editor"
-      ],
-      "externalUrl": null,
-      "body": "I transferred the save from my modded switch on day 1 done 90dns ect and turned off my switch and left it alone for the scene to mature a bit more. I still need to update it to Alula's Artemis launcher which I am in no rush to do but I thought gathering some information for when I do do it would be good so I make no mistakes. Have any of you done this yet and what method did you use? I have the original lua editor save from day 1, 90dns set up, I also done the SD card update method with a standard micro SD card so I believe that update is already done. I also have a Pico 2 W which as far as the research I have done is all I need so I will be going for the Pico method in the read me HERE for updating",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yatzou/has_anyone_here_updated_their_lua_editor_save/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T09:11:24Z",
-      "score": 2,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yatx8o",
-      "title": "Help",
-      "authorHash": "457ff679f05d160f",
-      "externalUrl": null,
-      "body": "Where I can find pokopia dump? Heeeelllllp",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yatx8o/help/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T09:07:11Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yato3u",
-      "title": "Need help with nsp",
-      "authorHash": "fbb71ae817641bc7",
-      "externalUrl": null,
-      "body": "Hey Guys, so I got a lot of claude tokens I can use, my plan was to create a better Pokemon for switch by mixing couple games like arceus legends, legends z-a, scarlet violet and so on together.But Claude is blocking to use the nsp files that I got, I tried to do it with the GitHub REA and craftanything.Does anyone know how I could achieve working on it with claude? Is there any useful GitHub repo out there you know of? thanks in advance :)",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yato3u/need_help_with_nsp/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T08:51:37Z",
-      "score": 0,
-      "comments": 4,
       "topReplies": [],
       "depth": "full"
     }
