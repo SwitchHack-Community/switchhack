@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2027-01-01T23:16:25Z",
+  "updatedAt": "2027-01-01T23:48:03Z",
   "collectedAt": "2027-01-01T23:16:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 790
+      "posts": 789
     },
     {
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 297
     },
@@ -22,20 +22,20 @@
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 116
+      "posts": 115
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-12-02T23:19:19Z",
+    "from": "2026-12-03T00:03:45Z",
     "to": "2027-01-01T22:57:10Z",
-    "posts": 1203
+    "posts": 1201
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1203,
+    "posts": 1201,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
@@ -20866,38 +20866,6 @@
       "comments": 1,
       "topReplies": [],
       "depth": "body"
-    },
-    {
-      "id": "1ybei4d",
-      "title": "I ported Call of Duty: Modern Warfare 3 (Xbox 360) natively to the Switch – campaign, Spec Ops and multiplayer",
-      "authorHash": "2eb1c24deff78cb0",
-      "sourceLinks": [
-        "https://github.com/kyokoxdev/mw2nx",
-        "https://github.com/dxmxlxtxxn/mw3nx"
-      ],
-      "externalUrl": null,
-      "body": "Hey everyone! I'm really excited to finally share something I've been working on: MW3NX, a native port of Call of Duty: Modern Warfare 3 (Xbox 360) to the Nintendo Switch. It's not emulation. The game's code is statically recompiled to C++ and built for the Switch's ARM cores, with a native Vulkan renderer on top. Everything comes in a single NSP: campaign, Special Ops and multiplayer, and you switch between modes from the in-game menus just like on the 360. What works right now: Multiplayer at ~55-60 fps, with bots (Bot Warfare) Campaign and Spec Ops: cutscenes at 60 fps, missions around 45-60 fps Saves and achievements A PC installer (Windows/Linux) that builds everything from your own copy of the game No game files are included. You need your own MW3 Xbox 360 disc (USA) and Title Update 24. This project stands on the shoulders of mw2nx by kyokoxdev, the MW2 port that made all of this possible. Huge thanks to them, and please go give their project a star. It's an early release, so expect some bugs. If you try it, I'd love to hear how it runs for you, and bug reports with logs are super welcome. 🔗 https://github.com/dxmxlxtxxn/mw3nx",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ybei4d/i_ported_call_of_duty_modern_warfare_3_xbox_360/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-02T23:41:01Z",
-      "score": 27,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1ybdzxo",
-      "title": "CivSwitch / kaiHEN race condition keeps failing – any suggestions?",
-      "authorHash": "b4256dadaeddf9de",
-      "externalUrl": null,
-      "body": "Hi everyone,I’m trying to launch kaiHEN on my Nintendo Switch 2 using the Civilization VII exploit, but I keep running into issues with the race condition. My current setup:Nintendo Switch 2 – firmware 23.0.1Civilization VII 1.0.0Semi-untethered exploit working through “Load Game”CivSwitch 1.0CivSwitchFS-kaiHEN payload v6Latest available kaiHEN releasemicroSD 256gb express FAT32 The initial exploit works correctly, but kaiHEN consistently fails with two different scenarios:Scenario 1:Could not prepare temporary save data.No valid canary window was found.STATE IS UNKNOWN.Scenario 2:Canary did not flip.Stopped after 10 attempts; user storage access was not verified.Qualified windows: 41/53 (77%).In both cases, the final result is:CHAIN: promotion did not retain a session — kaiHEN not startedI’ve already tried multiple full power cycles, but I keep getting the same results.Has anyone experienced this issue? Is there a known cause or workaround? Could it be related to the save data, firmware version or something specific to my console?I’ve attached screenshots of both scenarios.Any help would be appreciated. Thanks!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybdzxo/civswitch_kaihen_race_condition_keeps_failing_any/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T23:19:19Z",
-      "score": 3,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
     }
   ]
 }
