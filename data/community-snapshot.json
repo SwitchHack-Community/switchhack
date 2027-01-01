@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T14:14:34Z",
-  "collectedAt": "2027-01-01T14:14:19Z",
+  "updatedAt": "2027-01-01T14:45:14Z",
+  "collectedAt": "2027-01-01T14:44:38Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 785
+      "posts": 786
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 315
+      "posts": 314
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,42 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 120
+      "posts": 119
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T14:26:35Z",
-    "to": "2027-01-01T13:43:13Z",
-    "posts": 1220
+    "from": "2026-12-02T14:53:59Z",
+    "to": "2027-01-01T14:18:58Z",
+    "posts": 1219
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1220,
+    "posts": 1219,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
+    {
+      "id": "1yyvdzg",
+      "title": "How to update civ autoloader and kaihen?",
+      "authorHash": "9712ea3c07f3d572",
+      "externalUrl": null,
+      "body": "Can someone provide me a step-by-step on how to update both? For context, here is my setup a. I'm currently on Kaihen (latest version before 1.0.0 b. I activated kaihen via my modded switch 1 using s1 nro. I was at 1.7.5 when I successfully did it. c. I'm still at kaihen right now. I have MTP enabled on my console. So what would be my steps here? I assume I would need to: update the civ autoloader s2 nro Overwrite kaihen to 1.0.0 via mtp Restart(?) Run Civ7 and load game",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yyvdzg/how_to_update_civ_autoloader_and_kaihen/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-01T14:18:58Z",
+      "score": 3,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Yes, you basically have the right idea! Here is the exact step-by-step process to update both safely: Update Civ-Autoloader: Go to the GitHub repository and download the latest release (which already supports kaiHEN 1.0.0). You can use the Switch 1 NRO on your modded Switch, or even easier since you still have kaiHEN active, just grab the Switch 2 NRO. Copy it over via MTP, open the Homebrew Menu, and run it. This will update your save file to the latest version. Once it's done, close the app. U"
+        }
+      ],
+      "depth": "full"
+    },
     {
       "id": "1yyuo8z",
       "title": "Confused about which bootstrap file to replace",
@@ -51,7 +70,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T13:43:13Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -65,7 +84,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
       "score": 5,
-      "comments": 6,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -211,7 +230,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 9,
+      "score": 11,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -904,7 +923,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 54,
+      "score": 61,
       "comments": 8,
       "topReplies": [],
       "depth": "body"
@@ -21052,47 +21071,6 @@
       "score": 0,
       "comments": 8,
       "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yb0b60",
-      "title": "Nintendo switch Dev Menu",
-      "authorHash": "90560502b5b469ba",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yb0b60/nintendo_switch_dev_menu/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-02T14:41:04Z",
-      "score": 10,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "body"
-    },
-    {
-      "id": "1yazy6g",
-      "title": "Oot remake finished Steamdeck",
-      "authorHash": "49f088b77fd6446e",
-      "externalUrl": null,
-      "body": "Thank you longshoot 😁 #deck",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yazy6g/oot_remake_finished_steamdeck/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T14:26:35Z",
-      "score": 131,
-      "comments": 30,
-      "topReplies": [
-        {
-          "score": 20,
-          "body": "Is nobody gonna mention the screenshot"
-        },
-        {
-          "score": 11,
-          "body": "What was the performance like?"
-        },
-        {
-          "score": 11,
-          "body": "Hyrule field 20-25fps without framegen,other place and dungeon 30fps+ without framegen or sable 60fps+lsfg 2x"
-        }
-      ],
       "depth": "full"
     }
   ]

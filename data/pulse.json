@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T14:15:13Z",
+  "updatedAt": "2027-01-01T14:45:48Z",
   "sourceTimes": {
-    "community": "2027-01-01T14:14:19Z",
-    "gbatemp": "2027-01-01T06:53:28Z",
-    "discords": "2027-01-01T14:15:04Z"
+    "community": "2027-01-01T14:44:38Z",
+    "gbatemp": "2027-01-01T14:45:14Z",
+    "discords": "2027-01-01T14:45:40Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T14:26:35Z",
-    "to": "2027-01-01T13:43:13Z"
+    "from": "2026-12-02T14:53:59Z",
+    "to": "2027-01-01T14:18:58Z"
   },
   "stats": {
-    "posts": 1220,
+    "posts": 1219,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338267,
-    "online": 52572
+    "members": 338268,
+    "online": 54371
   },
   "lead": {
     "name": "Longshot",
@@ -63,11 +63,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 68,
-      "score": 1785,
-      "comments": 896,
+      "mentions": 69,
+      "score": 1788,
+      "comments": 897,
       "firstSeen": "2026-12-02T23:02:36Z",
-      "lastSeen": "2027-01-01T03:06:31Z",
+      "lastSeen": "2027-01-01T14:18:58Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -89,7 +89,7 @@
       "key": "port",
       "name": "port",
       "mentions": 61,
-      "score": 1835,
+      "score": 1837,
       "comments": 300,
       "firstSeen": "2026-12-02T16:11:34Z",
       "lastSeen": "2027-01-01T10:30:04Z",
@@ -168,10 +168,10 @@
     {
       "key": "oot",
       "name": "OOT",
-      "mentions": 36,
-      "score": 905,
-      "comments": 785,
-      "firstSeen": "2026-12-02T14:26:35Z",
+      "mentions": 35,
+      "score": 774,
+      "comments": 755,
+      "firstSeen": "2026-12-02T14:53:59Z",
       "lastSeen": "2026-12-24T04:37:41Z",
       "sample": {
         "id": "1yg0doh",
@@ -187,6 +187,31 @@
         "slug": "the-legend-of-zelda-ocarina-of-time",
         "name": "The Legend of Zelda: Ocarina of Time",
         "href": "/games/the-legend-of-zelda-ocarina-of-time/"
+      },
+      "theme": false
+    },
+    {
+      "key": "civ",
+      "name": "Civ",
+      "mentions": 31,
+      "score": 292,
+      "comments": 481,
+      "firstSeen": "2026-12-02T21:10:21Z",
+      "lastSeen": "2027-01-01T14:18:58Z",
+      "sample": {
+        "id": "1ydecge",
+        "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-05",
+        "score": 65,
+        "comments": 31
+      },
+      "match": {
+        "type": "game",
+        "slug": "civilization-vii",
+        "name": "Sid Meier's Civilization VII",
+        "href": "/games/civilization-vii/"
       },
       "theme": false
     },
@@ -209,31 +234,6 @@
       },
       "match": null,
       "theme": true
-    },
-    {
-      "key": "civ",
-      "name": "Civ",
-      "mentions": 30,
-      "score": 289,
-      "comments": 480,
-      "firstSeen": "2026-12-02T21:10:21Z",
-      "lastSeen": "2026-12-31T23:07:15Z",
-      "sample": {
-        "id": "1ydecge",
-        "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-05",
-        "score": 65,
-        "comments": 31
-      },
-      "match": {
-        "type": "game",
-        "slug": "civilization-vii",
-        "name": "Sid Meier's Civilization VII",
-        "href": "/games/civilization-vii/"
-      },
-      "theme": false
     },
     {
       "key": "bedrop",
@@ -753,10 +753,10 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 46,
+      "mentions": 45,
       "works": 14,
       "issues": 8,
-      "asks": 30,
+      "asks": 29,
       "samples": [
         {
           "id": "1ybr8c2",
@@ -1228,7 +1228,7 @@
           "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
           "createdAt": "2027-01-01T03:42:46Z",
-          "score": 9,
+          "score": 11,
           "verdict": "asked",
           "quote": "eX's rules, on the console with no PC needed * Make legal: suggests a legal version and shows every change first * PKHeX's event collection, plus bag and trainer editing * FlagBrew's scripts for the older games **Games** * Edit: Scarlet/Vio"
         },
@@ -1547,62 +1547,62 @@
   ],
   "threads": [
     {
-      "title": "Ounce-clk - Overclocking tool for Switch 2",
-      "url": "https://gbatemp.net/threads/ounce-clk-overclocking-tool-for-switch-2.688276/",
-      "replies": 0,
-      "lastPostAt": "2027-01-01T05:27:13Z",
-      "relevant": true
-    },
-    {
       "title": "sv-chain: Load kaiHEN through Pokemon Scarlet & Violet Cartridge",
       "url": "https://gbatemp.net/threads/sv-chain-load-kaihen-through-pokemon-scarlet-violet-cartridge.688274/",
       "replies": 0,
-      "lastPostAt": "2027-01-01T01:52:09Z",
+      "lastPostAt": "2027-01-01T14:32:16Z",
       "relevant": true
     },
     {
-      "title": "NX2-Cheat Switch 2 Compatible with all shell-strapping games (seedswap/nx2-flow, etc.), and supports Atmosphere/Lichii cheat files of the same format",
-      "url": "https://gbatemp.net/threads/nx2-cheat-switch-2-compatible-with-all-shell-strapping-games-seedswap-nx2-flow-etc-and-supports-atmosphere-lichii-cheat-files-of-the-same-format.688266/",
+      "title": "Switch 2 jailbreak",
+      "url": "https://gbatemp.net/threads/switch-2-jailbreak.685692/",
       "replies": 0,
-      "lastPostAt": "2026-12-31T23:04:28Z",
+      "lastPostAt": "2027-01-01T13:08:32Z",
+      "relevant": true
+    },
+    {
+      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
+      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
+      "replies": 0,
+      "lastPostAt": "2027-01-01T12:12:00Z",
+      "relevant": true
+    },
+    {
+      "title": "A new contender for hacking the switch 2! BedROP!",
+      "url": "https://gbatemp.net/threads/a-new-contender-for-hacking-the-switch-2-bedrop.687418/",
+      "replies": 0,
+      "lastPostAt": "2027-01-01T11:10:05Z",
       "relevant": true
     },
     {
       "title": "MiG Switch Flash bootloader/firmware dump",
       "url": "https://gbatemp.net/threads/mig-switch-flash-bootloader-firmware-dump.674798/",
       "replies": 0,
-      "lastPostAt": "2026-12-31T17:25:55Z",
+      "lastPostAt": "2027-01-01T07:44:53Z",
       "relevant": true
     },
     {
-      "title": "[Release] NX2Phone 0.1.0 – Android 17 (LineageOS 24.0) natively on Nintendo Switch 2",
-      "url": "https://gbatemp.net/threads/release-nx2phone-0-1-0-android-17-lineageos-24-0-natively-on-nintendo-switch-2.688225/",
+      "title": "Ounce-clk - Overclocking tool for Switch 2",
+      "url": "https://gbatemp.net/threads/ounce-clk-overclocking-tool-for-switch-2.688276/",
       "replies": 0,
-      "lastPostAt": "2026-12-31T17:24:20Z",
-      "relevant": false
-    },
-    {
-      "title": "Updating a Switch 2 to 23.0.1 from a modded Switch 1",
-      "url": "https://gbatemp.net/threads/updating-a-switch-2-to-23-0-1-from-a-modded-switch-1.686892/",
-      "replies": 0,
-      "lastPostAt": "2026-12-31T15:07:34Z",
+      "lastPostAt": "2027-01-01T05:27:13Z",
       "relevant": true
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T14:15:04Z",
+    "updatedAt": "2027-01-01T14:45:40Z",
     "servers": 6,
-    "members": 338267,
-    "online": 52572,
+    "members": 338268,
+    "online": 54371,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277755,
-        "online": 41045,
-        "change7d": 0.0023565329734177307
+        "members": 277757,
+        "online": 42568,
+        "change7d": 0.002363750532294967
       },
       {
         "name": "r/switch2hacks",
@@ -1610,7 +1610,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19607,
-        "online": 4195,
+        "online": 4315,
         "change7d": 0.006777920410783055
       },
       {
@@ -1619,7 +1619,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15814,
-        "online": 3796,
+        "online": 3905,
         "change7d": 0.004063492063492063
       },
       {
@@ -1627,9 +1627,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13534,
-        "online": 1903,
-        "change7d": 0.00445302063232893
+        "members": 13533,
+        "online": 1929,
+        "change7d": 0.004378803621790114
       },
       {
         "name": "SwitchModders",
@@ -1637,7 +1637,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5930,
-        "online": 879,
+        "online": 894,
         "change7d": 0.002705444707473791
       },
       {
@@ -1646,7 +1646,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5627,
-        "online": 754,
+        "online": 760,
         "change7d": 0.013326130019809113
       }
     ],
