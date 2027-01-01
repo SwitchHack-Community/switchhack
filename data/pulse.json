@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T20:43:59Z",
+  "updatedAt": "2027-01-01T21:13:49Z",
   "sourceTimes": {
-    "community": "2027-01-01T20:36:11Z",
+    "community": "2027-01-01T21:05:05Z",
     "gbatemp": "2027-01-01T19:13:38Z",
-    "discords": "2027-01-01T20:43:49Z"
+    "discords": "2027-01-01T21:13:41Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T21:07:29Z",
+    "from": "2026-12-02T21:17:28Z",
     "to": "2027-01-01T19:29:42Z"
   },
   "stats": {
-    "posts": 1214,
+    "posts": 1212,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338282,
-    "online": 77046
+    "members": 338288,
+    "online": 78417
   },
   "lead": {
     "name": "Longshot",
@@ -191,31 +191,6 @@
       "theme": false
     },
     {
-      "key": "civ",
-      "name": "Civ",
-      "mentions": 31,
-      "score": 295,
-      "comments": 497,
-      "firstSeen": "2026-12-02T21:10:21Z",
-      "lastSeen": "2027-01-01T14:18:58Z",
-      "sample": {
-        "id": "1ydecge",
-        "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-05",
-        "score": 65,
-        "comments": 31
-      },
-      "match": {
-        "type": "game",
-        "slug": "civilization-vii",
-        "name": "Sid Meier's Civilization VII",
-        "href": "/games/civilization-vii/"
-      },
-      "theme": false
-    },
-    {
       "key": "recomp",
       "name": "Recomp",
       "mentions": 30,
@@ -234,6 +209,31 @@
       },
       "match": null,
       "theme": true
+    },
+    {
+      "key": "civ",
+      "name": "Civ",
+      "mentions": 30,
+      "score": 294,
+      "comments": 494,
+      "firstSeen": "2026-12-03T22:32:29Z",
+      "lastSeen": "2027-01-01T14:18:58Z",
+      "sample": {
+        "id": "1ydecge",
+        "title": "What actually puts a Switch 2 at risk during the kaiHEN / Civ VII jailbreak",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1ydecge/what_actually_puts_a_switch_2_at_risk_during_the/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-05",
+        "score": 65,
+        "comments": 31
+      },
+      "match": {
+        "type": "game",
+        "slug": "civilization-vii",
+        "name": "Sid Meier's Civilization VII",
+        "href": "/games/civilization-vii/"
+      },
+      "theme": false
     },
     {
       "key": "bedrop",
@@ -261,26 +261,6 @@
       "theme": false
     },
     {
-      "key": "jailbreak",
-      "name": "jailbreak",
-      "mentions": 26,
-      "score": 388,
-      "comments": 440,
-      "firstSeen": "2026-12-02T21:10:21Z",
-      "lastSeen": "2026-12-31T22:28:19Z",
-      "sample": {
-        "id": "1yvghhs",
-        "title": "Run PC Games Directly on Switch 2 Jailbreak (WIP)",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
-        "where": "r/switch2hacks",
-        "date": "2026-12-28",
-        "score": 130,
-        "comments": 20
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 25,
@@ -296,6 +276,26 @@
         "date": "2026-12-10",
         "score": 219,
         "comments": 14
+      },
+      "match": null,
+      "theme": true
+    },
+    {
+      "key": "jailbreak",
+      "name": "jailbreak",
+      "mentions": 25,
+      "score": 387,
+      "comments": 437,
+      "firstSeen": "2026-12-02T21:47:15Z",
+      "lastSeen": "2026-12-31T22:28:19Z",
+      "sample": {
+        "id": "1yvghhs",
+        "title": "Run PC Games Directly on Switch 2 Jailbreak (WIP)",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
+        "where": "r/switch2hacks",
+        "date": "2026-12-28",
+        "score": 130,
+        "comments": 20
       },
       "match": null,
       "theme": true
@@ -1590,28 +1590,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T20:43:49Z",
+    "updatedAt": "2027-01-01T21:13:41Z",
     "servers": 6,
-    "members": 338282,
-    "online": 77046,
+    "members": 338288,
+    "online": 78417,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277769,
-        "online": 62031,
-        "change7d": 0.0024070558855583866
+        "members": 277773,
+        "online": 63183,
+        "change7d": 0.0024214910033128595
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19609,
-        "online": 5394,
-        "change7d": 0.006880616174582799
+        "members": 19610,
+        "online": 5466,
+        "change7d": 0.00693196405648267
       },
       {
         "name": "ReSwitched",
@@ -1619,7 +1619,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15812,
-        "online": 4900,
+        "online": 4935,
         "change7d": 0.003936507936507937
       },
       {
@@ -1627,27 +1627,27 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13534,
-        "online": 2575,
-        "change7d": 0.00445302063232893
+        "members": 13535,
+        "online": 2659,
+        "change7d": 0.004527237642867745
       },
       {
         "name": "SwitchModders",
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5929,
-        "online": 1101,
-        "change7d": 0.002536354413256679
+        "members": 5928,
+        "online": 1122,
+        "change7d": 0.0023672641190395673
       },
       {
         "name": "r/NintendoSwitch2",
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5629,
-        "online": 1045,
-        "change7d": 0.01368629569602017
+        "members": 5630,
+        "online": 1052,
+        "change7d": 0.013866378534125697
       }
     ],
     "announcements": []

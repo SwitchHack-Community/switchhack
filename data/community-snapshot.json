@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:43:17Z",
-  "collectedAt": "2027-01-01T20:36:11Z",
+  "updatedAt": "2027-01-01T21:13:16Z",
+  "collectedAt": "2027-01-01T21:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 793
+      "posts": 792
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 304
+      "posts": 303
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T21:07:29Z",
+    "from": "2026-12-02T21:17:28Z",
     "to": "2027-01-01T19:29:42Z",
-    "posts": 1214
+    "posts": 1212
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1214,
+    "posts": 1212,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 0
@@ -65,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:18:38Z",
       "score": 6,
-      "comments": 4,
+      "comments": 5,
       "topReplies": [
         {
           "score": 2,
@@ -76,8 +76,8 @@
           "body": "I have one for switch 2 already in console."
         },
         {
-          "score": 0,
-          "body": "https://github.com/Simonko-912/CivSwitchFS-kaiHEN/tree/slop Thats a way as far as I know, never have done it myself Just following what options I would have since I have the same setup as you have"
+          "score": 1,
+          "body": "Is civ 7 autoloader relatively safe? I've been holding off due to brick risks"
         }
       ],
       "depth": "full"
@@ -92,7 +92,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:57:53Z",
       "score": 4,
-      "comments": 6,
+      "comments": 7,
       "topReplies": [
         {
           "score": 2,
@@ -1195,8 +1195,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 93,
-      "comments": 16,
+      "score": 95,
+      "comments": 17,
       "topReplies": [],
       "depth": "body"
     },
@@ -21005,47 +21005,6 @@
       "createdAt": "2026-12-02T21:17:28Z",
       "score": 0,
       "comments": 13,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybas32",
-      "title": "Is it possible to jailbreak a new switch 2 locally upgraded on firmware 23.0.1, With card sd not activated the Support → “③ A”) ??, Is the brick risk is higher ? i already have the pico 2 w and civ 7 switch 1 cartridge",
-      "authorHash": "3f1519b6c281cd17",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybas32/is_it_possible_to_jailbreak_a_new_switch_2/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T21:10:21Z",
-      "score": 1,
-      "comments": 3,
-      "topReplies": [
-        {
-          "score": 3,
-          "body": "Brick risk should be the same. The brick is caused by the FS cache dumping itself to the NAND after the exploit has written to the cache. The console dumps the FS cache to NAND regularly, but nobody is sure how to predict when it will happen. If you want to avoid the brick risk then just don't exploit right now."
-        },
-        {
-          "score": 1,
-          "body": "Yes, just format the card as FAT32. There is no good evidence at all suggesting brick risk depends on SD."
-        },
-        {
-          "score": 1,
-          "body": "You can also activate exfat driver if that's what you want. There is a link on gbatemp"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1ybapet",
-      "title": "Nx2apple",
-      "authorHash": "58a309f56a003be5",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybapet/nx2apple/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T21:07:29Z",
-      "score": 0,
-      "comments": 5,
       "topReplies": [],
       "depth": "full"
     }
