@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T07:57:35Z",
-  "collectedAt": "2027-01-01T07:39:45Z",
+  "updatedAt": "2027-01-01T08:27:35Z",
+  "collectedAt": "2027-01-01T08:08:19Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 326
+      "posts": 324
     },
     {
       "name": "SwitchHacks",
@@ -24,20 +24,20 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 121
+      "posts": 120
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-02T08:02:17Z",
+    "from": "2026-12-02T08:33:47Z",
     "to": "2027-01-01T05:25:58Z",
-    "posts": 1237
+    "posts": 1234
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1237,
+    "posts": 1234,
     "gamesTracked": 41,
-    "gamingWorks": 19,
+    "gamingWorks": 20,
     "gamingIssues": 0
   },
   "posts": [
@@ -64,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 14,
+      "score": 17,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -142,7 +142,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T03:42:46Z",
-      "score": 2,
+      "score": 3,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -831,7 +831,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 3,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -14960,11 +14960,11 @@
         },
         {
           "score": 5,
-          "body": "Do you have numbers for Linux vs windows on longshot?"
+          "body": "Do you have numbers for Linux vs windows on longshot ?"
         },
         {
           "score": 5,
-          "body": "Apart from some rare stutters, I actually think Longshot is there now. Upscaling in it is also really good (native support for FSR 4.1!) and accuracy (you mean visual?) is perfect or as close as it gets. I didn't notice any glitch, missing or distorted texture or any other problem visually in Longshot. And if by shimmering you mean the alias on the edges, there is some negligeable minor alias in upscaled 1080p, but if you go 2K (native or upscaled) or even FSR 4 Native AA 1080p they mainly go aw"
+          "body": "Apart from some rare stutters, I actually think Longshot is there now. Upscaling in it is also really good (native support for FSR 4.1 !) and accuracy (you mean visual?) is perfect or as close as it gets. I didn't notice any glitch, missing or distorted texture or any other problem visually in Longshot. And if by shimmering you mean the alias on the edges, there is some negligeable minor alias in upscaled 1080p, but if you go 2K (native or upscaled) or even FSR 4 Native AA 1080p they mainly go a"
         }
       ],
       "depth": "full"
@@ -18357,8 +18357,8 @@
           "body": "Yup almost finished the game on the last quest!"
         },
         {
-          "score": 1,
-          "body": "Si también a mí si lo tienes porfavor"
+          "score": 3,
+          "body": "Yes"
         }
       ],
       "depth": "full"
@@ -21279,61 +21279,6 @@
       "comments": 31,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yat2bq",
-      "title": "Xenoblade 2 Switch 2 Version RECOMP issue",
-      "authorHash": "9517fa3582136c4f",
-      "externalUrl": null,
-      "body": "At the start of chapter 2 having an issue where the settings map etc don't line up with the full screen size and becomes really destorted any ideas on how to fix?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat2bq/xenoblade_2_switch_2_version_recomp_issue/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T08:12:28Z",
-      "score": 0,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yat0w9",
-      "title": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builder AppImage)",
-      "authorHash": "5901c702614bf028",
-      "externalUrl": null,
-      "body": "Legal Notice: This repository and its AppImage release contain ZERO copyrighted game files, Nintendo Switch 2 binaries, encryption keys (prod.keys), pre-built eboot.bin, or pre-translated shaders. You must supply your own legally dumped (decrypted) Update 196608 copy of the game. 15-Minute Real PS5 Hardware Gameplay (YouTube): https://www.youtube.com/watch?v=C5QcrYLld-0GitHub Repository: https://github.com/Cloudiny/hwai-ps5-recomp**First Release (**v0.2.0 — Linux Builder AppImage): https://github.com/Cloudiny/hwai-ps5-recomp/releases/tag/v0.2.0 Following up on my earlier WIP post — hwai-ps5-recomp is now open-source and publicly released! It is a native PlayStation 5 static recompilation port of Hyrule Warriors: Age of Imprisonment (built on top of Alano6678/hwaoi-recomp, GPL-3.0-or-later) running directly on PS5 Mesa RADV + VK_KHR_display (no Linux or emulator needed). What's Included in v0.2.0 Performance (Verified on Real PS5 Fat/Slim): Runs at 1080p @ 60 FPS across menus, 1080p VP9 cutscenes, and 3D gameplay (with zero-copy UMA and 16 KiB hardware write-watch). In heavy areas with large enemy hordes, framerate can dip to ~40 FPS and recovers cleanly back to 60 FPS. Native PlayS",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat0w9/release_hyrule_warriors_age_of_imprisonment/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-02T08:10:00Z",
-      "score": 41,
-      "comments": 23,
-      "topReplies": [
-        {
-          "score": 5,
-          "body": "People should stop calling these things “Recomp”. They are basically fully emulated GPU side. They are not realy native by any means."
-        },
-        {
-          "score": 4,
-          "body": "If they convert the arm instructions into x86 instructions before run time that is a recomp."
-        },
-        {
-          "score": 2,
-          "body": "no. The gpu isnt emulated at all. its the same instructions. the gpu is nvidia. Same as a pc."
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1yasweg",
-      "title": "PS Vita Games Now Run Natively on Switch – Vista 1.0 (16 Games Tested)",
-      "authorHash": "4f8ced493f2083ce",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yasweg/ps_vita_games_now_run_natively_on_switch_vista_10/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-02T08:02:17Z",
-      "score": 83,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }

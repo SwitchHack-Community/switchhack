@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-01T07:58:09Z",
+  "updatedAt": "2027-01-01T08:28:22Z",
   "sourceTimes": {
-    "community": "2027-01-01T07:39:45Z",
+    "community": "2027-01-01T08:08:19Z",
     "gbatemp": "2027-01-01T06:53:28Z",
-    "discords": "2027-01-01T07:58:01Z"
+    "discords": "2027-01-01T08:28:12Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-02T08:02:17Z",
+    "from": "2026-12-02T08:33:47Z",
     "to": "2027-01-01T05:25:58Z"
   },
   "stats": {
-    "posts": 1237,
+    "posts": 1234,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 338260,
-    "online": 54719
+    "online": 52788
   },
   "lead": {
     "name": "Longshot",
@@ -88,10 +88,10 @@
     {
       "key": "port",
       "name": "port",
-      "mentions": 61,
-      "score": 1795,
-      "comments": 317,
-      "firstSeen": "2026-12-02T08:10:00Z",
+      "mentions": 60,
+      "score": 1755,
+      "comments": 294,
+      "firstSeen": "2026-12-02T16:11:34Z",
       "lastSeen": "2027-01-01T03:42:46Z",
       "sample": {
         "id": "1ykygt4",
@@ -108,10 +108,10 @@
     {
       "key": "fps",
       "name": "FPS",
-      "mentions": 45,
-      "score": 6128,
-      "comments": 1225,
-      "firstSeen": "2026-12-02T08:10:00Z",
+      "mentions": 44,
+      "score": 6087,
+      "comments": 1202,
+      "firstSeen": "2026-12-03T06:30:31Z",
       "lastSeen": "2026-12-31T02:17:58Z",
       "sample": {
         "id": "1ye3xic",
@@ -121,26 +121,6 @@
         "date": "2026-12-06",
         "score": 2544,
         "comments": 472
-      },
-      "match": null,
-      "theme": true
-    },
-    {
-      "key": "native",
-      "name": "native",
-      "mentions": 37,
-      "score": 1167,
-      "comments": 243,
-      "firstSeen": "2026-12-02T08:10:00Z",
-      "lastSeen": "2026-12-30T22:00:46Z",
-      "sample": {
-        "id": "1yhrbzv",
-        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
-        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
-        "where": "r/SwitchHacks",
-        "date": "2026-12-10",
-        "score": 219,
-        "comments": 14
       },
       "match": null,
       "theme": true
@@ -191,21 +171,21 @@
       "theme": true
     },
     {
-      "key": "recomp",
-      "name": "Recomp",
-      "mentions": 32,
-      "score": 2342,
-      "comments": 739,
-      "firstSeen": "2026-12-02T08:12:28Z",
-      "lastSeen": "2026-12-29T07:53:30Z",
+      "key": "native",
+      "name": "native",
+      "mentions": 36,
+      "score": 1126,
+      "comments": 220,
+      "firstSeen": "2026-12-02T16:11:34Z",
+      "lastSeen": "2026-12-30T22:00:46Z",
       "sample": {
-        "id": "1ye72cq",
-        "title": "Star Fox Recomp Ultrawide",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/star_fox_recomp_ultrawide/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-06",
-        "score": 810,
-        "comments": 55
+        "id": "1yhrbzv",
+        "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps",
+        "url": "https://www.reddit.com/r/SwitchHacks/comments/1yhrbzv/release_3dsnx_your_own_3ds_game_backups_as_native/",
+        "where": "r/SwitchHacks",
+        "date": "2026-12-10",
+        "score": 219,
+        "comments": 14
       },
       "match": null,
       "theme": true
@@ -234,6 +214,26 @@
         "href": "/games/civilization-vii/"
       },
       "theme": false
+    },
+    {
+      "key": "recomp",
+      "name": "Recomp",
+      "mentions": 31,
+      "score": 2342,
+      "comments": 736,
+      "firstSeen": "2026-12-02T12:12:27Z",
+      "lastSeen": "2026-12-29T07:53:30Z",
+      "sample": {
+        "id": "1ye72cq",
+        "title": "Star Fox Recomp Ultrawide",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/star_fox_recomp_ultrawide/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-06",
+        "score": 810,
+        "comments": 55
+      },
+      "match": null,
+      "theme": true
     },
     {
       "key": "bedrop",
@@ -804,10 +804,10 @@
     {
       "slug": "xenoblade-chronicles-3-nintendo-switch-2-edition",
       "name": "Xenoblade Chronicles 3 - Nintendo Switch 2 Edition",
-      "signal": "mixed",
-      "mentions": 7,
+      "signal": "works",
+      "mentions": 6,
       "works": 5,
-      "issues": 3,
+      "issues": 2,
       "asks": 1,
       "samples": [
         {
@@ -1242,7 +1242,7 @@
           "title": "[Release] PKSM-NX 0.10.2 (beta): an unofficial port of PKSM to the Switch, with PKHeX legality checks running on the console",
           "url": "https://www.reddit.com/r/SwitchHacks/comments/1yyl8e3/release_pksmnx_0102_beta_an_unofficial_port_of/",
           "createdAt": "2027-01-01T03:42:46Z",
-          "score": 2,
+          "score": 3,
           "verdict": "asked",
           "quote": "eX's rules, on the console with no PC needed * Make legal: suggests a legal version and shows every change first * PKHeX's event collection, plus bag and trainer editing * FlagBrew's scripts for the older games **Games** * Edit: Scarlet/Vio"
         },
@@ -1312,26 +1312,6 @@
           "score": 2,
           "verdict": "asked",
           "quote": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder"
-        }
-      ]
-    },
-    {
-      "slug": "hyrule-warriors-age-of-imprisonment",
-      "name": "Hyrule Warriors: Age of Imprisonment",
-      "signal": "works",
-      "mentions": 1,
-      "works": 1,
-      "issues": 0,
-      "asks": 0,
-      "samples": [
-        {
-          "id": "1yat0w9",
-          "title": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builde",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yat0w9/release_hyrule_warriors_age_of_imprisonment/",
-          "createdAt": "2026-12-02T08:10:00Z",
-          "score": 41,
-          "verdict": "works",
-          "quote": "[Release] Hyrule Warriors: Age of Imprisonment — Native PS5 Static Recompilation Port (PPSA99202 | 1080p @ 60 FPS | DualSense Icons | Builder AppImage)"
         }
       ]
     },
@@ -1624,28 +1604,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-01T07:58:01Z",
+    "updatedAt": "2027-01-01T08:28:12Z",
     "servers": 6,
     "members": 338260,
-    "online": 54719,
+    "online": 52788,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277758,
-        "online": 44019,
-        "change7d": 0.0023673593117335854
+        "members": 277757,
+        "online": 42365,
+        "change7d": 0.002363750532294967
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19602,
-        "online": 3741,
-        "change7d": 0.006521181001283697
+        "members": 19603,
+        "online": 3657,
+        "change7d": 0.006572528883183569
       },
       {
         "name": "ReSwitched",
@@ -1653,7 +1633,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15814,
-        "online": 3537,
+        "online": 3438,
         "change7d": 0.004063492063492063
       },
       {
@@ -1661,9 +1641,9 @@
         "note": "largest piracy/CFW room; renamed Switch Perfect",
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
-        "members": 13533,
-        "online": 1818,
-        "change7d": 0.004378803621790114
+        "members": 13532,
+        "online": 1788,
+        "change7d": 0.004304586611251299
       },
       {
         "name": "SwitchModders",
@@ -1671,7 +1651,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5929,
-        "online": 844,
+        "online": 816,
         "change7d": 0.002536354413256679
       },
       {
@@ -1679,9 +1659,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5624,
-        "online": 760,
-        "change7d": 0.012785881505492527
+        "members": 5625,
+        "online": 724,
+        "change7d": 0.012965964343598054
       }
     ],
     "announcements": []
