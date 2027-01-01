@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T05:38:31Z",
-  "collectedAt": "2027-01-01T05:38:31Z",
+  "updatedAt": "2027-01-01T06:11:59Z",
+  "collectedAt": "2027-01-01T06:11:59Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T05:38:33.944Z",
-      "newPosts": 1,
+      "checkedAt": "2027-01-01T06:12:04.145Z",
+      "newPosts": 0,
       "lastRecentAt": "2027-01-01T04:35:09.032Z",
       "lastOlderAt": "2027-01-01T02:08:57.537Z",
       "lastReconciledAt": "2026-12-31T07:05:04.326Z",
-      "posts": 793
+      "posts": 792
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T05:38:34.563Z",
+      "checkedAt": "2027-01-01T06:12:04.762Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:11.499Z",
       "lastOlderAt": "2026-12-31T07:06:11.499Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-01T05:38:35.905Z",
+      "checkedAt": "2027-01-01T06:12:05.614Z",
       "newPosts": 0,
       "lastRecentAt": "2026-12-31T07:06:42.319Z",
       "lastOlderAt": "2026-12-31T07:06:42.319Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-02T05:54:31Z",
+    "from": "2026-12-02T06:14:07Z",
     "to": "2027-01-01T05:25:58Z",
-    "posts": 1238
+    "posts": 1237
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1238,
+    "posts": 1237,
     "gamesTracked": 41,
     "gamingWorks": 19,
     "gamingIssues": 0
@@ -72,7 +72,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T05:25:58Z",
       "score": 1,
-      "comments": 0,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -85,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 5,
+      "score": 6,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -21351,24 +21351,10 @@
       "comments": 7,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yaqqye",
-      "title": "ELI5 why switch emulation needs prod keys and switch 2 doesn't",
-      "authorHash": "7a305900c6ec2016",
-      "externalUrl": null,
-      "body": "i can't understand why the emulation of a newer console is less troublesome to emulate than the gen before. We had more time to have the switch emulator more mature and make the emulation running smoothly. I know ai has a huge part of this for switch 2 and i know switch 2 emulators runs switch 1 as well. The same happens with 3ds, it. uses a decrypted version of the rom to be played on citra. what's the contraint of switch 1 that doesn't allow us to do the same as switch 2 and 3ds?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yaqqye/eli5_why_switch_emulation_needs_prod_keys_and/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-02T05:54:31Z",
-      "score": 24,
-      "comments": 9,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-01T05:38:36Z",
+    "at": "2027-01-01T06:12:06Z",
     "threads": 30,
     "observations": []
   }
