@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T14:05:05Z",
-  "collectedAt": "2027-01-02T14:05:05Z",
+  "updatedAt": "2027-01-02T14:35:03Z",
+  "collectedAt": "2027-01-02T14:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T14:05:07.576Z",
-      "newPosts": 0,
+      "checkedAt": "2027-01-02T14:35:06.314Z",
+      "newPosts": 2,
       "lastRecentAt": "2027-01-02T13:05:05.560Z",
       "lastOlderAt": "2027-01-02T13:05:05.560Z",
       "lastReconciledAt": "2027-01-02T07:05:03.186Z",
-      "posts": 797
+      "posts": 799
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T14:05:08.187Z",
+      "checkedAt": "2027-01-02T14:35:06.922Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T07:06:06.284Z",
       "lastOlderAt": "2027-01-02T07:06:06.284Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T14:05:09.040Z",
+      "checkedAt": "2027-01-02T14:35:07.765Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T13:35:05.965Z",
       "lastOlderAt": "2027-01-02T13:35:05.965Z",
@@ -51,17 +51,45 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-12-03T15:09:42Z",
-    "to": "2027-01-02T12:38:43Z",
-    "posts": 1191
+    "to": "2027-01-02T14:27:46Z",
+    "posts": 1193
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1191,
+    "posts": 1193,
     "gamesTracked": 41,
     "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yzocus",
+      "title": "Switch 2 Remote play PS5 and protect from updates",
+      "authorHash": "c794e0598a9c9d7a",
+      "externalUrl": null,
+      "body": "I have a jailbroken Switch 2, and I wanted to protect it from updates while connecting it to the internet so I can play PS5 games remotely. What are the best methods, aside from the obvious option of staying offline? Also, what program do you use for remote play, and how well does it work for you?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzocus/switch_2_remote_play_ps5_and_protect_from_updates/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T14:27:46Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yzobcg",
+      "title": "Been passively watching, curious about status.",
+      "authorHash": "ea8f506e98727aa4",
+      "externalUrl": null,
+      "body": "I put my original S2 aside after getting the Zelda edition. But desperate to keep my Pokémon saves, i updated the original one to 23.6.0 to transfer saves over the new one. So, this version, is still not \"ready\" right?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzobcg/been_passively_watching_curious_about_status/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T14:25:47Z",
+      "score": 2,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzm6hh",
       "title": "QuickROP = good ~ bad?",
@@ -72,7 +100,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T12:38:43Z",
       "score": 1,
-      "comments": 6,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -12842,7 +12870,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 168,
+      "score": 169,
       "comments": 276,
       "topReplies": [
         {
@@ -20790,7 +20818,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T14:05:09Z",
+    "at": "2027-01-02T14:35:08Z",
     "threads": 30,
     "observations": []
   }
