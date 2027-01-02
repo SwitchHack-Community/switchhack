@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-02T01:41:07Z",
-  "collectedAt": "2027-01-02T01:41:07Z",
+  "updatedAt": "2027-01-02T02:16:19Z",
+  "collectedAt": "2027-01-02T02:16:19Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-02T01:41:11.927Z",
-      "newPosts": 0,
-      "lastRecentAt": "2027-01-02T00:11:36.803Z",
-      "lastOlderAt": "2027-01-01T20:05:06.883Z",
+      "fresh": 177,
+      "mode": "week",
+      "pages": 8,
+      "checkedAt": "2027-01-02T02:16:22.491Z",
+      "newPosts": 3,
+      "lastRecentAt": "2027-01-02T02:16:22.491Z",
+      "lastOlderAt": "2027-01-02T02:16:22.491Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
-      "posts": 791
+      "posts": 794
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T01:41:13.074Z",
+      "checkedAt": "2027-01-02T02:16:39.884Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
@@ -37,13 +37,13 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-02T01:41:13.898Z",
+      "fresh": 52,
+      "mode": "week",
+      "pages": 3,
+      "checkedAt": "2027-01-02T02:16:40.898Z",
       "newPosts": 0,
-      "lastRecentAt": "2027-01-02T00:11:43.086Z",
-      "lastOlderAt": "2027-01-01T20:05:25.416Z",
+      "lastRecentAt": "2027-01-02T02:16:40.898Z",
+      "lastOlderAt": "2027-01-02T02:16:40.898Z",
       "lastReconciledAt": "2027-01-01T07:24:03.574Z",
       "posts": 118
     }
@@ -51,17 +51,62 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-12-03T02:27:43Z",
-    "to": "2027-01-02T00:51:07Z",
-    "posts": 1203
+    "to": "2027-01-02T02:08:38Z",
+    "posts": 1206
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1203,
-    "gamesTracked": 41,
-    "gamingWorks": 20,
+    "posts": 1206,
+    "gamesTracked": 43,
+    "gamingWorks": 26,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yzbdbw",
+      "title": "Scarlet kaiHEN",
+      "authorHash": "861f5db17afdf77c",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzbdbw/scarlet_kaihen/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T02:08:38Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yzb1ak",
+      "title": "Loading times are an invention of the CIA",
+      "authorHash": "ebf0acd6c864ba63",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzb1ak/loading_times_are_an_invention_of_the_cia/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T01:51:50Z",
+      "score": 5,
+      "comments": 6,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yzax0o",
+      "title": "Introducing NS2 Whitelist AP: A Self-Hosted, Kernel-Level 90DNS Alternative for Docker and Home Assistant",
+      "authorHash": "4d1e4060b6702659",
+      "sourceLinks": [
+        "https://github.com/not-spectre/ns2-whitelist-ap"
+      ],
+      "externalUrl": null,
+      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your ",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T01:45:41Z",
+      "score": 4,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yz9u3j",
       "title": "Retro Online v1.1.0 — RetroAchievements on Switch 1 & 2, plus ACH Sync for consoles kept offline",
@@ -71,7 +116,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz9u3j/retro_online_v110_retroachievements_on_switch_1_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:51:07Z",
-      "score": 4,
+      "score": 6,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -85,7 +130,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz903q/wip_skate_3_port_60fps_1080p/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:10:55Z",
-      "score": 9,
+      "score": 10,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -118,11 +163,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:57:10Z",
-      "score": 47,
-      "comments": 23,
+      "score": 66,
+      "comments": 47,
       "topReplies": [
         {
-          "score": 10,
+          "score": 11,
           "body": "Wait, no friend required anymore on the Switch2? So we just need a Minecraft Switch 1 cartridge and a modded Switch with CFW? Is that real?"
         },
         {
@@ -130,8 +175,8 @@
           "body": "Yes, it's real. It's has been in the works for the past few weeks"
         },
         {
-          "score": 2,
-          "body": "Thnks !!"
+          "score": 7,
+          "body": "Is there a way to find such an old nsp for 1.18.12?"
         }
       ],
       "depth": "full"
@@ -148,7 +193,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6zfw/release_kaihen_reload_reload_kaihen_from_an/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:41:52Z",
-      "score": 23,
+      "score": 27,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -195,20 +240,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6lcy/when_was_pokémon_sv_added_to_the_functionblacklist/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:23:58Z",
-      "score": 1,
-      "comments": 4,
+      "score": 3,
+      "comments": 9,
       "topReplies": [
+        {
+          "score": 3,
+          "body": "You just need a minecraft cart (sw1 version) and a modded switch 1. Check QuickROP https://github.com/Luminger/QuickROP"
+        },
         {
           "score": 2,
           "body": "If you have friends added, you don’t need a Switch1 for Bedrop. A PC can impersonate your friend’s ID and host the Minecraft world."
         },
         {
-          "score": 1,
-          "body": "You just need a minecraft cart (sw1 version) and a modded switch 1. Check QuickROP https://github.com/Luminger/QuickROP"
-        },
-        {
-          "score": 1,
-          "body": "Why and how is your Civ7 supernaged?"
+          "score": 2,
+          "body": "https://github.com/Belopode/bedROPldn/ Bedropldn, pc + Linux. There is also a version for Windows; I don’t remember the name. I’ve never seen QuickROP, it’s new."
         }
       ],
       "depth": "full"
@@ -242,7 +287,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:58:13Z",
       "score": 0,
-      "comments": 22,
+      "comments": 23,
       "topReplies": [],
       "depth": "full"
     },
@@ -255,7 +300,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz5ujp/sw2xbox_xbox_emulation_on_switch_2_early_alpha/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:50:36Z",
-      "score": 20,
+      "score": 21,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -269,7 +314,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz5rai/does_anyone_know_if_theres_any_homebrew_that_does/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:46:32Z",
-      "score": 3,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -310,20 +355,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2bo1/civ7_question/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:18:38Z",
-      "score": 11,
-      "comments": 12,
+      "score": 13,
+      "comments": 17,
       "topReplies": [
         {
-          "score": 6,
+          "score": 7,
           "body": "Start to read through Sean's Autoloader instructions. U need an SD Card aswell. Express Card would be my recommendation. But reading is key."
         },
         {
-          "score": 2,
-          "body": "Sb just got a semi untethered save, so they are equal now."
+          "score": 3,
+          "body": "Requirements: Console should never have been connected to N servers for the last 2 months or civ is blocked. micro SD card should be formatted in exFat Console in English Airplane mode or wifi configured with 90dns Firmware must be 23.0.1. Need a sd card reader to write files on sd card. A hacked Switch 1 OR ESP32-S3 OR Linux PC Then you can follow https://github.com/SeanHeuc/Civ-Autoloader tutorial."
         },
         {
-          "score": 1,
-          "body": "I have one for switch 2 already in console."
+          "score": 3,
+          "body": "Sb just got a semi untethered save, so they are equal now."
         }
       ],
       "depth": "full"
@@ -337,8 +382,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz1tg3/civautoloader_178_beta_works_great/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:57:53Z",
-      "score": 5,
-      "comments": 9,
+      "score": 6,
+      "comments": 11,
       "topReplies": [
         {
           "score": 3,
@@ -346,11 +391,11 @@
         },
         {
           "score": 2,
-          "body": "Hold power button while in the game. Do not close the game like normal, do not shut down or restart like normal. Only hold power button until backlight turns off and you hear speaker pop."
+          "body": "1.7.8 works pretty good with MIG Flash. its not first try but never took more then 3 too 4 attemps."
         },
         {
-          "score": 1,
-          "body": "*Grumble* I have the same card bought at launch with the NSW2 and was about to try try the jailbreak now that it feels like things are starting to mature, but it sounds like it might not work with this type of microSD card :-( Does anyone have any positive stories of using this micro sd card successfully?"
+          "score": 2,
+          "body": "Hold power button while in the game. Do not close the game like normal, do not shut down or restart like normal. Only hold power button until backlight turns off and you hear speaker pop."
         }
       ],
       "depth": "full"
@@ -365,19 +410,19 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:35:42Z",
       "score": 0,
-      "comments": 9,
+      "comments": 10,
       "topReplies": [
         {
           "score": 2,
           "body": "Use the add to home feature instead of using a donor. That way you won’t need a cartridge at all"
         },
         {
-          "score": 1,
-          "body": "I've never tried it, but try seedswap."
+          "score": 2,
+          "body": "There is a solution for you. You ll need those 3 apps, Kaidump, Seedswap, and Chiral FTP. Use the Zelda to get to homebrew. From there, use kaidump to dump the zelda game as a nup, and make sure it also downloads the icon. Locate the dump from by using chiral (file manager option) to move the dump to the nsp folder inside of seedswap folder. Then, go to seedswap and navigate to HOME menu from the left side of the screen, locate the zelda game, select by pressing A, then install it by clicking on"
         },
         {
-          "score": 1,
-          "body": "Still not working... Thank you"
+          "score": 2,
+          "body": "Oh my bad… I misread the first couple sentences. I thought he had a physical copy of the zelda. He should have been able to install the nup he had, but I wouldn’t recommend it to be honest. I trust my own dumps that I made myself better."
         }
       ],
       "depth": "full"
@@ -543,11 +588,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyvdzg/how_to_update_civ_autoloader_and_kaihen/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T14:18:58Z",
-      "score": 6,
-      "comments": 9,
+      "score": 7,
+      "comments": 13,
       "topReplies": [
         {
-          "score": 4,
+          "score": 5,
           "body": "Yes, you basically have the right idea! Here is the exact step-by-step process to update both safely: Update Civ-Autoloader: Go to the GitHub repository and download the latest release (which already supports kaiHEN 1.0.0). You can use the Switch 1 NRO on your modded Switch, or even easier since you still have kaiHEN active, just grab the Switch 2 NRO. Copy it over via MTP, open the Homebrew Menu, and run it. This will update your save file to the latest version. Once it's done, close the app. U"
         },
         {
@@ -634,7 +679,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
       "score": 7,
-      "comments": 27,
+      "comments": 28,
       "topReplies": [],
       "depth": "full"
     },
@@ -674,7 +719,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 103,
+      "score": 106,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -702,7 +747,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 51,
+      "score": 52,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -824,7 +869,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:45:17Z",
       "score": 30,
-      "comments": 18,
+      "comments": 19,
       "topReplies": [
         {
           "score": 9,
@@ -864,7 +909,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 174,
+      "score": 180,
       "comments": 56,
       "topReplies": [],
       "depth": "full"
@@ -882,7 +927,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
       "score": 117,
-      "comments": 46,
+      "comments": 47,
       "topReplies": [],
       "depth": "full"
     },
@@ -1018,8 +1063,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyb894/oqb_updater_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
-      "score": 25,
-      "comments": 43,
+      "score": 26,
+      "comments": 44,
       "topReplies": [],
       "depth": "full"
     },
@@ -1065,7 +1110,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
       "score": 68,
-      "comments": 41,
+      "comments": 42,
       "topReplies": [],
       "depth": "full"
     },
@@ -1151,7 +1196,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:47:51Z",
       "score": 26,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -1164,7 +1209,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy2zbl/has_someone_tested_the_new_civautoloader_v178_beta/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T12:31:05Z",
-      "score": 11,
+      "score": 10,
       "comments": 35,
       "topReplies": [],
       "depth": "full"
@@ -1233,7 +1278,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 103,
+      "score": 104,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -1378,7 +1423,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 399,
+      "score": 404,
       "comments": 105,
       "topReplies": [],
       "depth": "full"
@@ -1476,7 +1521,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 105,
+      "score": 109,
       "comments": 19,
       "topReplies": [],
       "depth": "body"
@@ -1517,7 +1562,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -1795,7 +1840,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T14:45:42Z",
-      "score": 32,
+      "score": 35,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -1947,7 +1992,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T09:17:48Z",
       "score": 3,
-      "comments": 8,
+      "comments": 12,
       "topReplies": [
         {
           "score": 3,
@@ -1976,7 +2021,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx5ixa/release_ultrahand_overlay_270/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T08:57:15Z",
-      "score": 52,
+      "score": 53,
       "comments": 8,
       "topReplies": [],
       "depth": "full"
@@ -2031,8 +2076,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T06:27:49Z",
-      "score": 53,
-      "comments": 8,
+      "score": 58,
+      "comments": 10,
       "topReplies": [],
       "depth": "body"
     },
@@ -2074,12 +2119,12 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
       "score": 10,
-      "comments": 7,
+      "comments": 8,
       "topReplies": [
         {
           "score": 3,
@@ -2253,7 +2298,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywx1zd/rayman_3_hd_now_runs_natively_on_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T01:17:43Z",
-      "score": 4,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -2284,7 +2329,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywu6gj/animal_crossing_new_leaf_port_to_ns/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T23:10:22Z",
-      "score": 43,
+      "score": 44,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -2315,8 +2360,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywu0us/retro_online_v10_14_systems_nsostyle_ui_2p/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T23:03:29Z",
-      "score": 45,
-      "comments": 2,
+      "score": 46,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -2603,7 +2648,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 144,
+      "score": 146,
       "comments": 17,
       "topReplies": [],
       "depth": "body"
@@ -2617,7 +2662,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywauh7/cooking_up_something_good_for_yall/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:28:32Z",
-      "score": 88,
+      "score": 89,
       "comments": 13,
       "topReplies": [],
       "depth": "full"
@@ -2687,7 +2732,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -2845,7 +2890,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 130,
+      "score": 132,
       "comments": 18,
       "topReplies": [],
       "depth": "body"
@@ -2936,7 +2981,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T17:11:24Z",
       "score": 4,
-      "comments": 85,
+      "comments": 87,
       "topReplies": [],
       "depth": "full"
     },
@@ -2949,7 +2994,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvqesl/release_kaidockperf_v1015oc_ingame_ultrahand/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:48:22Z",
-      "score": 53,
+      "score": 54,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -2980,7 +3025,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvpjzv/def_jam_fight_for_ny_remastered_nintendo_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T16:14:12Z",
-      "score": 31,
+      "score": 33,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -2994,8 +3039,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvp9sr/drunken_goddess_reflux_running_at_60_fps_on_a/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T16:02:55Z",
-      "score": 88,
-      "comments": 32,
+      "score": 89,
+      "comments": 33,
       "topReplies": [],
       "depth": "full"
     },
@@ -3067,7 +3112,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yviqgt/i_just_ported_driver2_to_the_switch_1/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T10:49:00Z",
-      "score": 18,
+      "score": 19,
       "comments": 0,
       "topReplies": [],
       "depth": "body"
@@ -3135,7 +3180,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T08:28:32Z",
-      "score": 130,
+      "score": 131,
       "comments": 20,
       "topReplies": [],
       "depth": "full"
@@ -3246,7 +3291,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv5wgr/switch2homebrew_v3_big_update/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T23:18:36Z",
-      "score": 127,
+      "score": 128,
       "comments": 40,
       "topReplies": [],
       "depth": "full"
@@ -3347,7 +3392,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yv49ga/android_running_natively_on_s2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-27T22:03:50Z",
-      "score": 190,
+      "score": 191,
       "comments": 37,
       "topReplies": [],
       "depth": "full"
@@ -3886,7 +3931,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yub8gn/kaihen_thanks_and_some_early_troubleshooting/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T21:38:52Z",
-      "score": 60,
+      "score": 61,
       "comments": 21,
       "topReplies": [],
       "depth": "full"
@@ -3904,7 +3949,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
-      "score": 19,
+      "score": 21,
       "comments": 7,
       "topReplies": [],
       "depth": "body"
@@ -3960,7 +4005,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 402,
+      "score": 403,
       "comments": 62,
       "topReplies": [],
       "depth": "body"
@@ -4025,7 +4070,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -4056,7 +4101,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu4bj3/why_a_modded_switch_2_could_change_handheld/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T16:32:44Z",
-      "score": 58,
+      "score": 59,
       "comments": 27,
       "topReplies": [],
       "depth": "full"
@@ -4223,7 +4268,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T04:34:28Z",
-      "score": 454,
+      "score": 455,
       "comments": 168,
       "topReplies": [],
       "depth": "full"
@@ -4928,7 +4973,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yt412w/release_swiscord_a_discord_client_as_a_sysmodule/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-25T05:44:58Z",
-      "score": 79,
+      "score": 80,
       "comments": 13,
       "topReplies": [],
       "depth": "body"
@@ -5236,7 +5281,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysmmoh/port_gow_ascension/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T14:14:28Z",
-      "score": 26,
+      "score": 27,
       "comments": 5,
       "topReplies": [],
       "depth": "body"
@@ -5278,7 +5323,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ysj2sc/mortal_kombatdeadly_alliance_gamecube_port_for/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-24T10:51:54Z",
-      "score": 14,
+      "score": 15,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -12547,7 +12592,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 166,
-      "comments": 275,
+      "comments": 273,
       "topReplies": [
         {
           "score": 55,
@@ -20945,7 +20990,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T01:41:16Z",
+    "at": "2027-01-02T02:16:57Z",
     "threads": 30,
     "observations": []
   }
