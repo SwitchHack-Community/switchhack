@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-02T02:17:09Z",
+  "updatedAt": "2027-01-02T02:50:14Z",
   "sourceTimes": {
-    "community": "2027-01-02T01:41:07Z",
+    "community": "2027-01-02T02:37:03Z",
     "gbatemp": "2027-01-01T19:13:38Z",
-    "discords": "2027-01-02T02:17:02Z"
+    "discords": "2027-01-02T02:50:05Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-03T02:27:43Z",
-    "to": "2027-01-02T00:51:07Z"
+    "from": "2026-12-03T03:33:12Z",
+    "to": "2027-01-02T02:23:00Z"
   },
   "stats": {
-    "posts": 1203,
+    "posts": 1206,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338294,
-    "online": 75783
+    "members": 338298,
+    "online": 74860
   },
   "lead": {
     "name": "Longshot",
@@ -63,11 +63,11 @@
     {
       "key": "kaihen",
       "name": "kaihen",
-      "mentions": 68,
-      "score": 1831,
-      "comments": 902,
+      "mentions": 69,
+      "score": 1841,
+      "comments": 908,
       "firstSeen": "2026-12-03T09:31:12Z",
-      "lastSeen": "2027-01-01T22:41:52Z",
+      "lastSeen": "2027-01-02T02:08:38Z",
       "sample": {
         "id": "1ybpuyc",
         "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
@@ -89,8 +89,8 @@
       "key": "port",
       "name": "port",
       "mentions": 65,
-      "score": 1925,
-      "comments": 310,
+      "score": 1943,
+      "comments": 312,
       "firstSeen": "2026-12-03T21:08:15Z",
       "lastSeen": "2027-01-02T00:10:55Z",
       "sample": {
@@ -109,8 +109,8 @@
       "key": "fps",
       "name": "FPS",
       "mentions": 45,
-      "score": 6102,
-      "comments": 1205,
+      "score": 6106,
+      "comments": 1207,
       "firstSeen": "2026-12-03T06:30:31Z",
       "lastSeen": "2027-01-02T00:10:55Z",
       "sample": {
@@ -129,8 +129,8 @@
       "key": "exploit",
       "name": "exploit",
       "mentions": 38,
-      "score": 1949,
-      "comments": 1060,
+      "score": 1950,
+      "comments": 1066,
       "firstSeen": "2026-12-04T22:55:32Z",
       "lastSeen": "2027-01-01T16:57:25Z",
       "sample": {
@@ -149,7 +149,7 @@
       "key": "native",
       "name": "native",
       "mentions": 35,
-      "score": 1173,
+      "score": 1178,
       "comments": 220,
       "firstSeen": "2026-12-03T06:30:31Z",
       "lastSeen": "2027-01-01T10:30:04Z",
@@ -214,8 +214,8 @@
       "key": "civ",
       "name": "Civ",
       "mentions": 30,
-      "score": 294,
-      "comments": 496,
+      "score": 295,
+      "comments": 500,
       "firstSeen": "2026-12-03T22:32:29Z",
       "lastSeen": "2027-01-01T14:18:58Z",
       "sample": {
@@ -239,8 +239,8 @@
       "key": "bedrop",
       "name": "BedROP",
       "mentions": 28,
-      "score": 1034,
-      "comments": 706,
+      "score": 1053,
+      "comments": 734,
       "firstSeen": "2026-12-09T17:10:37Z",
       "lastSeen": "2027-01-01T22:57:10Z",
       "sample": {
@@ -264,7 +264,7 @@
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 27,
-      "score": 847,
+      "score": 853,
       "comments": 311,
       "firstSeen": "2026-12-03T15:29:05Z",
       "lastSeen": "2027-01-01T22:08:14Z",
@@ -545,7 +545,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ytrzuo/the_karnel_exploit_might_just_be_real/",
       "where": "r/switch2hacks",
       "date": "2026-12-26",
-      "score": 454,
+      "score": 455,
       "comments": 168,
       "topic": "exploit",
       "theme": true,
@@ -1098,11 +1098,20 @@
       "slug": "civilization-vii",
       "name": "Sid Meier's Civilization VII",
       "signal": "works",
-      "mentions": 8,
+      "mentions": 9,
       "works": 1,
       "issues": 0,
-      "asks": 7,
+      "asks": 8,
       "samples": [
+        {
+          "id": "1yz2bo1",
+          "title": "Civ7 question",
+          "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2bo1/civ7_question/",
+          "createdAt": "2027-01-01T19:18:38Z",
+          "score": 13,
+          "verdict": "asked",
+          "quote": "Civ7 question"
+        },
         {
           "id": "1ykgq09",
           "title": "Guide to Mod Switch 2",
@@ -1120,15 +1129,6 @@
           "score": 2,
           "verdict": "asked",
           "quote": "I have a Switch 2 on 23.0.1 (offline), Civ 7, ESP32-S3, MacBook and Windows 11. Planning to try the exploit tomorrow. Is my regular Samsung EVO Plus 1TB microSD safe to use? I've never used an Express card, so I don't have the exFAT update "
-        },
-        {
-          "id": "1yx54xl",
-          "title": "Civ 7 and SP32 Help",
-          "url": "https://www.reddit.com/r/switch2hacks/comments/1yx54xl/civ_7_and_sp32_help/",
-          "createdAt": "2026-12-30T08:32:16Z",
-          "score": 1,
-          "verdict": "asked",
-          "quote": "Civ 7 and SP32 Help"
         }
       ]
     },
@@ -1595,28 +1595,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-02T02:17:02Z",
+    "updatedAt": "2027-01-02T02:50:05Z",
     "servers": 6,
-    "members": 338294,
-    "online": 75783,
+    "members": 338298,
+    "online": 74860,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277770,
-        "online": 61843,
-        "change7d": 0.0019912126918165485
+        "members": 277773,
+        "online": 61119,
+        "change7d": 0.002002034499924247
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19617,
-        "online": 4929,
-        "change7d": 0.0066711140760507
+        "members": 19616,
+        "online": 4815,
+        "change7d": 0.006619797813927234
       },
       {
         "name": "ReSwitched",
@@ -1624,7 +1624,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15810,
-        "online": 4460,
+        "online": 4421,
         "change7d": 0.0030452988199467074
       },
       {
@@ -1633,7 +1633,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13534,
-        "online": 2466,
+        "online": 2429,
         "change7d": 0.003931459090571916
       },
       {
@@ -1641,18 +1641,18 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5929,
-        "online": 1073,
-        "change7d": 0.0021974306964164976
+        "members": 5930,
+        "online": 1091,
+        "change7d": 0.0023664638269100743
       },
       {
         "name": "r/NintendoSwitch2",
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5634,
-        "online": 1012,
-        "change7d": 0.012580877066858375
+        "members": 5635,
+        "online": 985,
+        "change7d": 0.012760603882099208
       }
     ],
     "announcements": []

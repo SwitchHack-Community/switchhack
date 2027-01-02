@@ -1,13 +1,33 @@
 {
-  "updatedAt": "2027-01-02T01:43:55Z",
+  "updatedAt": "2027-01-02T02:50:07Z",
   "windowDays": 60,
   "counts": {
     "tracked": 24,
-    "seen": 176,
-    "newThisRun": 0,
-    "stored": 193
+    "seen": 177,
+    "newThisRun": 1,
+    "stored": 194
   },
   "items": [
+    {
+      "host": "github",
+      "repo": "not-spectre/ns2-whitelist-ap",
+      "url": "https://github.com/not-spectre/ns2-whitelist-ap",
+      "description": "Self-hosted 90DNS alternative: fail-closed Nintendo Switch 2 Wi-Fi AP & kernel nftables domain allowlist for Home Assistant OS & Docker (Linux / Raspberry Pi)",
+      "stars": 1,
+      "pushedAt": "2027-01-02",
+      "pushedAtIso": "2027-01-02T01:38:40Z",
+      "archived": false,
+      "fork": false,
+      "mentions": 1,
+      "firstSeen": "2027-01-02T02:50:07Z",
+      "lastSeen": "2027-01-02T02:50:07Z",
+      "sample": {
+        "title": "Introducing NS2 Whitelist AP: A Self-Hosted, Kernel-Level 90DNS Alternative for Docker and Home Assistant",
+        "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
+        "where": "r/switch2hacks"
+      },
+      "reason": "candidate"
+    },
     {
       "host": "github",
       "repo": "semikmakesstuff/Nobyrune-NX",
