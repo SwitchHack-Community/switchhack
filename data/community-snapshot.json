@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-02T04:35:02Z",
-  "collectedAt": "2027-01-02T04:35:02Z",
+  "updatedAt": "2027-01-02T05:05:05Z",
+  "collectedAt": "2027-01-02T05:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 52,
-      "mode": "recent",
-      "pages": 3,
-      "checkedAt": "2027-01-02T04:35:05.082Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-02T05:05:08.512Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T04:35:05.082Z",
       "lastOlderAt": "2027-01-02T02:16:22.491Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
-      "posts": 793
+      "posts": 792
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T04:35:10.755Z",
+      "checkedAt": "2027-01-02T05:05:09.191Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
@@ -37,10 +37,10 @@
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2027-01-02T04:35:11.634Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-02T05:05:10.306Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T04:35:11.634Z",
       "lastOlderAt": "2027-01-02T02:16:40.898Z",
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-03T04:55:11Z",
+    "from": "2026-12-03T05:17:02Z",
     "to": "2027-01-02T03:54:41Z",
-    "posts": 1203
+    "posts": 1202
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1203,
+    "posts": 1202,
     "gamesTracked": 42,
-    "gamingWorks": 20,
+    "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
@@ -126,7 +126,7 @@
         "https://github.com/not-spectre/ns2-whitelist-ap"
       ],
       "externalUrl": null,
-      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your ",
+      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:45:41Z",
@@ -921,8 +921,8 @@
           "body": "i plan to in a little bit i just need to play through the game a bit"
         },
         {
-          "score": 5,
-          "body": "23.0.1"
+          "score": 4,
+          "body": "if you cant already access kaihen youll have to go through the ~30m-45m of gameplay before hitting the first pokemon center (union circle is the yellow thing on the side of the building SAVE BEFORE) these saves simply have autosave turned off and saved in front of the union circle you still have to do the exploit step troubleshooting steps: make sure your game and update is on the system memory and not sdcard ( https://github.com/itsneeku/sv-chain/issues/7 ) make sure your game version is 4.0.0 "
         }
       ],
       "depth": "full"
@@ -20944,24 +20944,10 @@
       "comments": 13,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ybl6vr",
-      "title": "Lost save",
-      "authorHash": "f5c5bda9053d883d",
-      "externalUrl": null,
-      "body": "So i did something dumb today. I've been attempting the civswitch exploit on my sw2. After a few failed attempts i decided to format my sd card and start all over again. I didn't bother to check what was on that card and i lost my save file for OOT. Now i can't launch the game either without updating. What are my options? I don't want to connect to the internet or update my switch. Is there a way i could still launch the game? Or preferably recover the safe file?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybl6vr/lost_save/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T04:55:11Z",
-      "score": 2,
-      "comments": 13,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T04:35:27Z",
+    "at": "2027-01-02T05:05:15Z",
     "threads": 30,
     "observations": []
   }
