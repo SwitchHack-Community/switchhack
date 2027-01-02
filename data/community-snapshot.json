@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T07:43:26Z",
-  "collectedAt": "2027-01-02T07:35:05Z",
+  "updatedAt": "2027-01-02T08:13:19Z",
+  "collectedAt": "2027-01-02T08:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 795
+      "posts": 796
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 287
+      "posts": 286
     },
     {
       "name": "SwitchHacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-03T07:55:24Z",
-    "to": "2027-01-02T07:08:36Z",
+    "from": "2026-12-03T08:36:06Z",
+    "to": "2027-01-02T07:55:25Z",
     "posts": 1200
   },
   "windowDays": 30,
@@ -42,6 +42,20 @@
   },
   "posts": [
     {
+      "id": "1yzhm0b",
+      "title": "Sons of Sparta on Switch 2 v0.2.3 is out! 38~52 FPS ON BATTERY (full 1700 MHz unlocked!)",
+      "authorHash": "e01af6d1c8d758d6",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzhm0b/sons_of_sparta_on_switch_2_v023_is_out_3852_fps/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T07:55:25Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
       "id": "1yzguny",
       "title": "Transferring NUP files over - keeps failing",
       "authorHash": "861f5db17afdf77c",
@@ -51,7 +65,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T07:08:36Z",
       "score": 1,
-      "comments": 0,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,8 +78,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzghqv/zelda_3_hd2d_nx_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T06:47:41Z",
-      "score": 6,
-      "comments": 1,
+      "score": 8,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -286,7 +300,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yz6yke/tu94114_minecraft_port_on_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
-      "score": 7,
+      "score": 8,
       "comments": 2,
       "topReplies": [
         {
@@ -20870,20 +20884,6 @@
           "body": "I'll be getting mine later today so I can test it when I get home if nobody else answers in the meantime, though that'll probably be a bit after 11 PM EST. "
         }
       ],
-      "depth": "full"
-    },
-    {
-      "id": "1ybockv",
-      "title": "How do I dump Switch 2 cartridges?",
-      "authorHash": "d65aa5ee1da4263f",
-      "externalUrl": null,
-      "body": "I've been trying to dump Ocarina of Time for the Nintendo Switch 2 (which I own on cartridge) to play the recomp on my PC but couldn't find any reliable way to do so for Switch 2 cartridges. If anyone knows how to do it please attach a tutorial.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybockv/how_do_i_dump_switch_2_cartridges/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T07:55:24Z",
-      "score": 2,
-      "comments": 8,
-      "topReplies": [],
       "depth": "full"
     }
   ]
