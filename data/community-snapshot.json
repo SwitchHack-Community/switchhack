@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-02T15:05:01Z",
-  "collectedAt": "2027-01-02T15:05:01Z",
+  "updatedAt": "2027-01-02T15:35:05Z",
+  "collectedAt": "2027-01-02T15:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-02T15:05:03.920Z",
-      "newPosts": 1,
-      "lastRecentAt": "2027-01-02T13:05:05.560Z",
+      "fresh": 77,
+      "mode": "recent",
+      "pages": 4,
+      "checkedAt": "2027-01-02T15:35:07.386Z",
+      "newPosts": 0,
+      "lastRecentAt": "2027-01-02T15:35:07.386Z",
       "lastOlderAt": "2027-01-02T13:05:05.560Z",
       "lastReconciledAt": "2027-01-02T07:05:03.186Z",
-      "posts": 800
+      "posts": 798
     },
     {
       "name": "SwitchPirates2",
@@ -25,24 +25,24 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T15:05:05.011Z",
+      "checkedAt": "2027-01-02T15:35:14.868Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T07:06:06.284Z",
       "lastOlderAt": "2027-01-02T07:06:06.284Z",
       "lastReconciledAt": "2027-01-02T07:06:06.284Z",
-      "posts": 277
+      "posts": 276
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-02T15:05:06.158Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2027-01-02T15:35:16.212Z",
       "newPosts": 0,
-      "lastRecentAt": "2027-01-02T13:35:05.965Z",
+      "lastRecentAt": "2027-01-02T15:35:16.212Z",
       "lastOlderAt": "2027-01-02T13:35:05.965Z",
       "lastReconciledAt": "2027-01-02T07:06:30.759Z",
       "posts": 117
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-03T15:09:42Z",
+    "from": "2026-12-03T16:14:15Z",
     "to": "2027-01-02T15:04:13Z",
-    "posts": 1194
+    "posts": 1191
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1194,
+    "posts": 1191,
     "gamesTracked": 41,
-    "gamingWorks": 18,
+    "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
@@ -71,9 +71,14 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzp5hc/which_firmware_version_is_on_each_switch_2_game/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T15:04:13Z",
-      "score": 1,
-      "comments": 0,
-      "topReplies": [],
+      "score": 0,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 0,
+          "body": "0.67.3"
+        }
+      ],
       "depth": "full"
     },
     {
@@ -86,7 +91,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T14:27:46Z",
       "score": 1,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -99,7 +104,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzobcg/been_passively_watching_curious_about_status/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T14:25:47Z",
-      "score": 4,
+      "score": 3,
       "comments": 5,
       "topReplies": [],
       "depth": "full"
@@ -114,7 +119,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T12:38:43Z",
       "score": 1,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -128,7 +133,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T11:16:17Z",
       "score": 8,
-      "comments": 12,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -141,8 +146,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzkpx5/zelda_3_hd2d_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T11:10:53Z",
-      "score": 26,
-      "comments": 6,
+      "score": 32,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -155,8 +160,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzjxzm/should_i_wait_for_smash_bros_entry_exploit_or/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T10:22:31Z",
-      "score": 2,
-      "comments": 6,
+      "score": 1,
+      "comments": 7,
       "topReplies": [
         {
           "score": 3,
@@ -196,7 +201,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yziijm/does_updating_switch_2_to_2301_using_switch_1/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T08:51:52Z",
-      "score": 2,
+      "score": 3,
       "comments": 3,
       "topReplies": [
         {
@@ -223,7 +228,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzi3vy/request_regarding_quickrop_and_a_community_polled/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T08:25:51Z",
-      "score": 5,
+      "score": 6,
       "comments": 16,
       "topReplies": [
         {
@@ -250,7 +255,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzhm0b/sons_of_sparta_on_switch_2_v023_is_out_3852_fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T07:55:25Z",
-      "score": 24,
+      "score": 29,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -310,7 +315,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T05:36:43Z",
       "score": 4,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -365,8 +370,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzb1ak/loading_times_are_an_invention_of_the_cia/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:51:50Z",
-      "score": 100,
-      "comments": 35,
+      "score": 123,
+      "comments": 34,
       "topReplies": [],
       "depth": "full"
     },
@@ -378,11 +383,11 @@
         "https://github.com/not-spectre/ns2-whitelist-ap"
       ],
       "externalUrl": null,
-      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your",
+      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:45:41Z",
-      "score": 25,
+      "score": 26,
       "comments": 6,
       "topReplies": [
         {
@@ -409,8 +414,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz9u3j/retro_online_v110_retroachievements_on_switch_1_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:51:07Z",
-      "score": 18,
-      "comments": 2,
+      "score": 20,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -423,7 +428,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz903q/wip_skate_3_port_60fps_1080p/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:10:55Z",
-      "score": 21,
+      "score": 25,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -437,7 +442,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz870i/muanx2_mua2nx2_2016_pc_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T23:37:00Z",
-      "score": 7,
+      "score": 8,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -456,7 +461,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:57:10Z",
-      "score": 104,
+      "score": 106,
       "comments": 115,
       "topReplies": [
         {
@@ -486,7 +491,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6zfw/release_kaihen_reload_reload_kaihen_from_an/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:41:52Z",
-      "score": 29,
+      "score": 30,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -500,7 +505,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yz6yke/tu94114_minecraft_port_on_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
-      "score": 8,
+      "score": 7,
       "comments": 4,
       "topReplies": [
         {
@@ -534,15 +539,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:23:58Z",
       "score": 5,
-      "comments": 10,
+      "comments": 11,
       "topReplies": [
         {
-          "score": 4,
-          "body": "https://github.com/Belopode/bedROPldn/ Bedropldn, pc + Linux. There is also a version for Windows; I don’t remember the name. I’ve never seen QuickROP, it’s new."
+          "score": 5,
+          "body": "You just need a minecraft cart (sw1 version) and a modded switch 1. Check QuickROP https://github.com/Luminger/QuickROP"
         },
         {
           "score": 4,
-          "body": "You just need a minecraft cart (sw1 version) and a modded switch 1. Check QuickROP https://github.com/Luminger/QuickROP"
+          "body": "https://github.com/Belopode/bedROPldn/ Bedropldn, pc + Linux. There is also a version for Windows; I don’t remember the name. I’ve never seen QuickROP, it’s new."
         },
         {
           "score": 3,
@@ -593,7 +598,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz5ujp/sw2xbox_xbox_emulation_on_switch_2_early_alpha/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:50:36Z",
-      "score": 32,
+      "score": 33,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -648,7 +653,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2bo1/civ7_question/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:18:38Z",
-      "score": 15,
+      "score": 16,
       "comments": 20,
       "topReplies": [
         {
@@ -882,7 +887,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T14:18:58Z",
       "score": 7,
-      "comments": 14,
+      "comments": 16,
       "topReplies": [
         {
           "score": 5,
@@ -890,11 +895,11 @@
         },
         {
           "score": 3,
-          "body": "Yes"
+          "body": "It works fine. Im a Mig user."
         },
         {
-          "score": 2,
-          "body": "btw for newer versions of kaihen past 1.0.0 you can update and reload them using this: https://github.com/ouncebrew/kaihen-updater"
+          "score": 3,
+          "body": "Yes"
         }
       ],
       "depth": "full"
@@ -1012,7 +1017,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 112,
+      "score": 113,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -1202,7 +1207,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 202,
+      "score": 206,
       "comments": 60,
       "topReplies": [],
       "depth": "full"
@@ -1219,8 +1224,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyig9j/svchain_load_kaihen_through_pokemon_scarlet_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
-      "score": 120,
-      "comments": 52,
+      "score": 121,
+      "comments": 53,
       "topReplies": [],
       "depth": "full"
     },
@@ -1233,7 +1238,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyhail/jksv_bacan_for_switch_2_back_up_and_move_your/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T23:53:33Z",
-      "score": 16,
+      "score": 15,
       "comments": 8,
       "topReplies": [],
       "depth": "full"
@@ -1357,7 +1362,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
       "score": 25,
-      "comments": 47,
+      "comments": 48,
       "topReplies": [],
       "depth": "full"
     },
@@ -1388,7 +1393,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyae56/huge_thanks_to_the_community/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:13:07Z",
-      "score": 16,
+      "score": 17,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -1403,7 +1408,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
       "score": 72,
-      "comments": 43,
+      "comments": 44,
       "topReplies": [],
       "depth": "full"
     },
@@ -1571,7 +1576,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 110,
+      "score": 111,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -1589,7 +1594,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxyal4/news_it_seems_that_nora_princess_2_just_got_an/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:37:05Z",
-      "score": 27,
+      "score": 28,
       "comments": 60,
       "topReplies": [
         {
@@ -1716,8 +1721,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 414,
-      "comments": 105,
+      "score": 415,
+      "comments": 106,
       "topReplies": [],
       "depth": "full"
     },
@@ -1814,7 +1819,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 123,
+      "score": 124,
       "comments": 22,
       "topReplies": [],
       "depth": "body"
@@ -1855,7 +1860,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -1954,7 +1959,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxf4wc/is_a_regular_microsd_card_safe_for_the_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:55:14Z",
-      "score": 2,
+      "score": 3,
       "comments": 15,
       "topReplies": [
         {
@@ -2023,7 +2028,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxds5m/what_does_this_mean/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:01:03Z",
-      "score": 9,
+      "score": 10,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -2133,7 +2138,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T14:45:42Z",
-      "score": 41,
+      "score": 47,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -2369,7 +2374,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T06:27:49Z",
-      "score": 76,
+      "score": 79,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -2941,7 +2946,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 151,
+      "score": 152,
       "comments": 17,
       "topReplies": [],
       "depth": "body"
@@ -3183,7 +3188,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 141,
+      "score": 142,
       "comments": 18,
       "topReplies": [],
       "depth": "body"
@@ -20787,52 +20792,10 @@
       "comments": 30,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ybwvuv",
-      "title": "The road to Homebrew/NS2JB without random bricks",
-      "authorHash": "56b7667f673ab873",
-      "externalUrl": null,
-      "body": "TL;DR: With kaiHEN's new henGetFilesystemProcess, already-modded consoles can safely log which background services actually touch the risky parts of fsp-srv and when. Once we see what's actually hitting those areas, we can turn that into real steps to avoid them and make running the FS exploit way safer. Right now, the general consensus on the FS exploit is basically \"it's RNG, any run can randomly brick you if a background OS service hits fsp-srv at the wrong time.\" But that can VERY LIKELY BE FIXED. Or at least the chance can be reduced significantly. Basically, the exploit temporarily puts fsp-srv's memory into a broken state while it runs, so any unexpected background writes happening during that window are what can actually cause a brick. Look at what actually hits fsp-srv offline: launching your game makes ns/pdm write metadata and playtime, erpt/srepo flush error logs after crashes or on a timer, time/ptm save clock/battery state, and fsp-srv itself may flush dirty cache. If any of those touch the same memory pool or cache during a wave, corrupted data can end up on NAND. That isn't really random though, it's just specific triggers and timers. With the new kaiHEN 20261201.1,",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybwvuv/the_road_to_homebrewns2jb_without_random_bricks/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T15:29:05Z",
-      "score": 90,
-      "comments": 16,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybwvig",
-      "title": "Orbitals help",
-      "authorHash": "fb7ff59ae8e11f3c",
-      "externalUrl": null,
-      "body": "Can anyone dm me a link , the links from nx aren’t working at all , sorry if it’s against the rule I just wanna play this game with my girlfriend",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybwvig/orbitals_help/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T15:28:41Z",
-      "score": 0,
-      "comments": 10,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybwf08",
-      "title": "It’s actually a very nice looking case",
-      "authorHash": "7d65402c7cb8b4fa",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybwf08/its_actually_a_very_nice_looking_case/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T15:09:42Z",
-      "score": 0,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T15:05:06Z",
+    "at": "2027-01-02T15:35:27Z",
     "threads": 30,
     "observations": []
   }
