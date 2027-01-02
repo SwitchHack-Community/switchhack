@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T02:37:03Z",
-  "collectedAt": "2027-01-02T02:37:03Z",
+  "updatedAt": "2027-01-02T03:14:32Z",
+  "collectedAt": "2027-01-02T03:14:32Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,8 +10,8 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T02:37:07.072Z",
-      "newPosts": 1,
+      "checkedAt": "2027-01-02T03:14:37.273Z",
+      "newPosts": 0,
       "lastRecentAt": "2027-01-02T02:16:22.491Z",
       "lastOlderAt": "2027-01-02T02:16:22.491Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T02:37:07.713Z",
+      "checkedAt": "2027-01-02T03:14:37.905Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T02:37:08.585Z",
+      "checkedAt": "2027-01-02T03:14:38.760Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T02:16:40.898Z",
       "lastOlderAt": "2027-01-02T02:16:40.898Z",
@@ -71,8 +71,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzbnge/how_to_safely_ftp/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T02:23:00Z",
-      "score": 1,
-      "comments": 4,
+      "score": 2,
+      "comments": 10,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T02:08:38Z",
       "score": 3,
-      "comments": 0,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -99,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzb1ak/loading_times_are_an_invention_of_the_cia/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:51:50Z",
-      "score": 10,
-      "comments": 14,
+      "score": 26,
+      "comments": 26,
       "topReplies": [],
       "depth": "full"
     },
@@ -679,7 +679,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T13:03:28Z",
       "score": 0,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [],
       "depth": "body"
     },
@@ -2133,7 +2133,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -12605,7 +12605,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 166,
+      "score": 167,
       "comments": 273,
       "topReplies": [
         {
@@ -20990,7 +20990,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T02:37:17Z",
+    "at": "2027-01-02T03:14:39Z",
     "threads": 30,
     "observations": []
   }
