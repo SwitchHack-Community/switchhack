@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T12:43:19Z",
-  "collectedAt": "2027-01-02T12:35:05Z",
+  "updatedAt": "2027-01-02T13:13:19Z",
+  "collectedAt": "2027-01-02T13:05:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 799
+      "posts": 800
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 281
+      "posts": 280
     },
     {
       "name": "SwitchHacks",
@@ -24,23 +24,37 @@
       "depth": "body",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 118
+      "posts": 117
     }
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-03T12:48:45Z",
-    "to": "2027-01-02T11:16:17Z",
-    "posts": 1198
+    "from": "2026-12-03T13:16:02Z",
+    "to": "2027-01-02T12:38:43Z",
+    "posts": 1197
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1198,
+    "posts": 1197,
     "gamesTracked": 41,
     "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yzm6hh",
+      "title": "QuickROP = good ~ bad?",
+      "authorHash": "bb2a61f4d026a059",
+      "externalUrl": null,
+      "body": "Has someone tried out quickrop? How many attempts until jailbreak is completed? Any Bricks?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzm6hh/quickrop_good_bad/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T12:38:43Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzkt1k",
       "title": "Is it worth it staying below 23.0.1",
@@ -50,8 +64,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzkt1k/is_it_worth_it_staying_below_2301/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T11:16:17Z",
-      "score": 4,
-      "comments": 10,
+      "score": 7,
+      "comments": 11,
       "topReplies": [],
       "depth": "full"
     },
@@ -64,8 +78,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzkpx5/zelda_3_hd2d_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T11:10:53Z",
-      "score": 11,
-      "comments": 3,
+      "score": 15,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -78,7 +92,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzjxzm/should_i_wait_for_smash_bros_entry_exploit_or/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T10:22:31Z",
-      "score": 1,
+      "score": 2,
       "comments": 6,
       "topReplies": [
         {
@@ -119,16 +133,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yziijm/does_updating_switch_2_to_2301_using_switch_1/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T08:51:52Z",
-      "score": 1,
-      "comments": 2,
+      "score": 2,
+      "comments": 3,
       "topReplies": [
         {
-          "score": 2,
+          "score": 3,
           "body": "Use bedrop to fix the super nag"
         },
         {
-          "score": 1,
+          "score": 3,
           "body": "Seems like QuickROP could be easier to use. Thanks for the suggestion! But I actually think that I haven't popped a Switch 1 cartridge in my Switch 2 before either. Every Switch 1 cartridge pops a \"A software update is required\" message :S"
+        },
+        {
+          "score": 1,
+          "body": "Yeah absolutely :D just came out hah"
         }
       ],
       "depth": "full"
@@ -143,7 +161,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T08:25:51Z",
       "score": 5,
-      "comments": 15,
+      "comments": 16,
       "topReplies": [
         {
           "score": 1,
@@ -169,7 +187,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzhm0b/sons_of_sparta_on_switch_2_v023_is_out_3852_fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T07:55:25Z",
-      "score": 18,
+      "score": 24,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -183,7 +201,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzguny/transferring_nup_files_over_keeps_failing/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T07:08:36Z",
-      "score": 1,
+      "score": 0,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -243,7 +261,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T03:54:41Z",
       "score": 0,
-      "comments": 14,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -284,8 +302,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzb1ak/loading_times_are_an_invention_of_the_cia/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:51:50Z",
-      "score": 90,
-      "comments": 31,
+      "score": 100,
+      "comments": 35,
       "topReplies": [],
       "depth": "full"
     },
@@ -301,11 +319,11 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:45:41Z",
-      "score": 23,
-      "comments": 5,
+      "score": 25,
+      "comments": 6,
       "topReplies": [
         {
-          "score": 3,
+          "score": 4,
           "body": "90dns already had multiple options for self-hosting but this does make the process easier for the average user"
         },
         {
@@ -328,7 +346,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz9u3j/retro_online_v110_retroachievements_on_switch_1_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:51:07Z",
-      "score": 16,
+      "score": 18,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -342,7 +360,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz903q/wip_skate_3_port_60fps_1080p/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:10:55Z",
-      "score": 19,
+      "score": 21,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -356,7 +374,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz870i/muanx2_mua2nx2_2016_pc_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T23:37:00Z",
-      "score": 6,
+      "score": 7,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -375,8 +393,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:57:10Z",
-      "score": 99,
-      "comments": 108,
+      "score": 104,
+      "comments": 115,
       "topReplies": [
         {
           "score": 20,
@@ -387,8 +405,8 @@
           "body": "Yes, it's real. It's has been in the works for the past few weeks"
         },
         {
-          "score": 9,
-          "body": "Is there a way to find such an old nsp for 1.18.12? Update: it was posted below after many people started asking"
+          "score": 6,
+          "body": "ahhh I just purchased Pokemon Scarlet for that exploit."
         }
       ],
       "depth": "full"
@@ -420,7 +438,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
       "score": 9,
-      "comments": 3,
+      "comments": 4,
       "topReplies": [
         {
           "score": 1,
@@ -499,7 +517,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:58:13Z",
       "score": 0,
-      "comments": 24,
+      "comments": 25,
       "topReplies": [],
       "depth": "full"
     },
@@ -567,7 +585,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz2bo1/civ7_question/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:18:38Z",
-      "score": 13,
+      "score": 15,
       "comments": 20,
       "topReplies": [
         {
@@ -622,7 +640,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:35:42Z",
       "score": 0,
-      "comments": 21,
+      "comments": 32,
       "topReplies": [
         {
           "score": 3,
@@ -703,7 +721,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyzdkw/bedroo_windows_esp32_persistence_issue/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T17:16:54Z",
-      "score": 1,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -801,7 +819,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T14:18:58Z",
       "score": 7,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [
         {
           "score": 5,
@@ -890,7 +908,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyszj8/prevent_transfer_interruptions_when_using_mtp/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
-      "score": 8,
+      "score": 9,
       "comments": 28,
       "topReplies": [],
       "depth": "full"
@@ -904,7 +922,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yysohl/switch_2_civ7_error/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T11:47:08Z",
-      "score": 2,
+      "score": 3,
       "comments": 19,
       "topReplies": [
         {
@@ -959,7 +977,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 55,
+      "score": 58,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -1139,7 +1157,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
       "score": 120,
-      "comments": 51,
+      "comments": 52,
       "topReplies": [],
       "depth": "full"
     },
@@ -1321,7 +1339,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 71,
+      "score": 72,
       "comments": 43,
       "topReplies": [],
       "depth": "full"
@@ -1490,7 +1508,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 109,
+      "score": 110,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -1590,7 +1608,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxswbm/trying_to_update_to_2301/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T02:45:55Z",
-      "score": 13,
+      "score": 14,
       "comments": 35,
       "topReplies": [],
       "depth": "full"
@@ -1779,7 +1797,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
       "score": 3,
-      "comments": 8,
+      "comments": 9,
       "topReplies": [
         {
           "score": 4,
@@ -1928,7 +1946,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxehap/nx2flow_problem/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T16:28:55Z",
-      "score": 7,
+      "score": 8,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -1983,7 +2001,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 113,
+      "score": 114,
       "comments": 17,
       "topReplies": [],
       "depth": "full"
@@ -2011,7 +2029,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxc7lf/yargnx2_stepmanianx2_ports/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T14:57:58Z",
-      "score": 6,
+      "score": 7,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -2204,7 +2222,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T09:17:48Z",
       "score": 3,
-      "comments": 12,
+      "comments": 13,
       "topReplies": [
         {
           "score": 3,
@@ -2385,7 +2403,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx03cc/kaihen_manager_update_kaihen_and_install_the/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T03:47:54Z",
-      "score": 52,
+      "score": 53,
       "comments": 7,
       "topReplies": [],
       "depth": "full"
@@ -2524,7 +2542,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywutzm/civautoloader_v177_beta_always_fails_at_94_state/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T23:39:49Z",
-      "score": 14,
+      "score": 15,
       "comments": 59,
       "topReplies": [],
       "depth": "full"
@@ -2635,7 +2653,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T20:40:31Z",
       "score": 6,
-      "comments": 27,
+      "comments": 29,
       "topReplies": [
         {
           "score": 25,
@@ -2874,7 +2892,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywauh7/cooking_up_something_good_for_yall/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T08:28:32Z",
-      "score": 89,
+      "score": 90,
       "comments": 14,
       "topReplies": [],
       "depth": "full"
@@ -3003,7 +3021,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yw452h/nx2imgui_an_overlay_with_an_fps_counter_cheats/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T02:27:15Z",
-      "score": 31,
+      "score": 32,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -3392,7 +3410,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yvghhs/run_pc_games_directly_on_switch_2_jailbreak_wip/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-28T08:28:32Z",
-      "score": 131,
+      "score": 133,
       "comments": 20,
       "topReplies": [],
       "depth": "full"
@@ -4313,7 +4331,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu4bj3/why_a_modded_switch_2_could_change_handheld/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T16:32:44Z",
-      "score": 60,
+      "score": 63,
       "comments": 28,
       "topReplies": [],
       "depth": "full"
@@ -20832,34 +20850,6 @@
       "comments": 37,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ybtp19",
-      "title": "Finding dumps og updates.",
-      "authorHash": "c247a0ff22de7e40",
-      "externalUrl": null,
-      "body": "Hi. Where do I find dumps and upgrades. The usual places I go don't have them (usenet) Thanks",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybtp19/finding_dumps_og_updates/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T13:09:51Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybt9dk",
-      "title": "[Update] [v1.1.0] NX Title Editor - Now with Backups and Auto-Fill icons from SteamGridDB",
-      "authorHash": "e2625d6b6a18ff36",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchHacks/comments/1ybt9dk/update_v110_nx_title_editor_now_with_backups_and/",
-      "subreddit": "SwitchHacks",
-      "createdAt": "2026-12-03T12:48:45Z",
-      "score": 12,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "body"
     }
   ]
 }
