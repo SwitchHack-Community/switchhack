@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-02T13:13:59Z",
+  "updatedAt": "2027-01-02T13:43:56Z",
   "sourceTimes": {
-    "community": "2027-01-02T13:05:02Z",
+    "community": "2027-01-02T13:35:01Z",
     "gbatemp": "2027-01-02T08:43:39Z",
-    "discords": "2027-01-02T13:13:50Z"
+    "discords": "2027-01-02T13:43:48Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-03T13:16:02Z",
+    "from": "2026-12-03T13:57:04Z",
     "to": "2027-01-02T12:38:43Z"
   },
   "stats": {
-    "posts": 1197,
+    "posts": 1192,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338314,
-    "online": 51628
+    "members": 338315,
+    "online": 53052
   },
   "lead": {
     "name": "Longshot",
@@ -26,9 +26,9 @@
       "name": "Longshot",
       "href": "/projects/longshot/"
     },
-    "mentions": 88,
-    "score": 10588,
-    "weightedScore": 5294,
+    "mentions": 87,
+    "score": 9722,
+    "weightedScore": 4861,
     "lastSeen": "2026-12-09T16:55:28Z",
     "sample": {
       "date": "2026-12-09"
@@ -38,10 +38,10 @@
     {
       "key": "longshot",
       "name": "Longshot",
-      "mentions": 88,
-      "score": 10588,
-      "comments": 2930,
-      "firstSeen": "2026-12-03T13:37:08Z",
+      "mentions": 87,
+      "score": 9722,
+      "comments": 2813,
+      "firstSeen": "2026-12-03T17:07:23Z",
       "lastSeen": "2026-12-09T16:55:28Z",
       "sample": {
         "id": "1ye3xic",
@@ -89,7 +89,7 @@
       "key": "port",
       "name": "port",
       "mentions": 65,
-      "score": 1994,
+      "score": 2002,
       "comments": 319,
       "firstSeen": "2026-12-03T21:08:15Z",
       "lastSeen": "2027-01-02T00:10:55Z",
@@ -149,7 +149,7 @@
       "key": "native",
       "name": "native",
       "mentions": 33,
-      "score": 1177,
+      "score": 1179,
       "comments": 222,
       "firstSeen": "2026-12-04T06:32:14Z",
       "lastSeen": "2027-01-01T10:30:04Z",
@@ -191,26 +191,6 @@
       "theme": false
     },
     {
-      "key": "recomp",
-      "name": "Recomp",
-      "mentions": 30,
-      "score": 2343,
-      "comments": 736,
-      "firstSeen": "2026-12-03T13:18:10Z",
-      "lastSeen": "2026-12-29T07:53:30Z",
-      "sample": {
-        "id": "1ye72cq",
-        "title": "Star Fox Recomp Ultrawide",
-        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/star_fox_recomp_ultrawide/",
-        "where": "r/SwitchPirates2",
-        "date": "2026-12-06",
-        "score": 810,
-        "comments": 55
-      },
-      "match": null,
-      "theme": true
-    },
-    {
       "key": "civ",
       "name": "Civ",
       "mentions": 30,
@@ -234,6 +214,26 @@
         "href": "/games/civilization-vii/"
       },
       "theme": false
+    },
+    {
+      "key": "recomp",
+      "name": "Recomp",
+      "mentions": 29,
+      "score": 2343,
+      "comments": 725,
+      "firstSeen": "2026-12-03T21:47:07Z",
+      "lastSeen": "2026-12-29T07:53:30Z",
+      "sample": {
+        "id": "1ye72cq",
+        "title": "Star Fox Recomp Ultrawide",
+        "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ye72cq/star_fox_recomp_ultrawide/",
+        "where": "r/SwitchPirates2",
+        "date": "2026-12-06",
+        "score": 810,
+        "comments": 55
+      },
+      "match": null,
+      "theme": true
     },
     {
       "key": "bedrop",
@@ -361,23 +361,6 @@
       "date": "2026-12-08",
       "score": 1490,
       "comments": 270,
-      "topic": "Longshot",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "longshot",
-        "name": "Longshot",
-        "href": "/projects/longshot/"
-      }
-    },
-    {
-      "id": "1ybu9za",
-      "title": "I'm so happy that I can finally play this game at a comfortable frame rate. Gratitude for the Devs of Longshot for their amazing work!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybu9za/im_so_happy_that_i_can_finally_play_this_game_at/",
-      "where": "r/SwitchPirates2",
-      "date": "2026-12-03",
-      "score": 866,
-      "comments": 117,
       "topic": "Longshot",
       "theme": false,
       "match": {
@@ -596,12 +579,24 @@
       "topic": "Android",
       "theme": false,
       "match": null
+    },
+    {
+      "id": "1yj78v6",
+      "title": "I got Arch Linux ARM and KDE Plasma running locally on the Nintendo Switch 2!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yj78v6/i_got_arch_linux_arm_and_kde_plasma_running/",
+      "where": "r/switch2hacks",
+      "date": "2026-12-12",
+      "score": 413,
+      "comments": 98,
+      "topic": "Linux",
+      "theme": false,
+      "match": null
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 40,
+      "mentions": 39,
       "tracked": true,
       "match": {
         "type": "project",
@@ -758,10 +753,10 @@
       "slug": "the-legend-of-zelda-ocarina-of-time",
       "name": "The Legend of Zelda: Ocarina of Time",
       "signal": "mixed",
-      "mentions": 38,
+      "mentions": 37,
       "works": 12,
       "issues": 7,
-      "asks": 25,
+      "asks": 24,
       "samples": [
         {
           "id": "1yfba1v",
@@ -1566,28 +1561,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-02T13:13:50Z",
+    "updatedAt": "2027-01-02T13:43:48Z",
     "servers": 6,
-    "members": 338314,
-    "online": 51628,
+    "members": 338315,
+    "online": 53052,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277775,
-        "online": 40235,
-        "change7d": 0.002009249038662713
+        "members": 277773,
+        "online": 41376,
+        "change7d": 0.002002034499924247
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19622,
-        "online": 4177,
-        "change7d": 0.0069276953866680355
+        "members": 19623,
+        "online": 4273,
+        "change7d": 0.006979011648791502
       },
       {
         "name": "ReSwitched",
@@ -1595,7 +1590,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15810,
-        "online": 3778,
+        "online": 3859,
         "change7d": 0.0030452988199467074
       },
       {
@@ -1604,7 +1599,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13535,
-        "online": 1876,
+        "online": 1941,
         "change7d": 0.004005637563978933
       },
       {
@@ -1612,18 +1607,18 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5933,
-        "online": 835,
-        "change7d": 0.0028735632183908046
+        "members": 5934,
+        "online": 851,
+        "change7d": 0.0030425963488843813
       },
       {
         "name": "r/NintendoSwitch2",
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5639,
-        "online": 727,
-        "change7d": 0.013479511143062546
+        "members": 5640,
+        "online": 752,
+        "change7d": 0.013659237958303379
       }
     ],
     "announcements": []
