@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-02T10:13:49Z",
+  "updatedAt": "2027-01-02T10:43:50Z",
   "sourceTimes": {
-    "community": "2027-01-02T10:05:03Z",
+    "community": "2027-01-02T10:35:02Z",
     "gbatemp": "2027-01-02T08:43:39Z",
-    "discords": "2027-01-02T10:13:41Z"
+    "discords": "2027-01-02T10:43:42Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-03T10:20:00Z",
-    "to": "2027-01-02T08:51:52Z"
+    "from": "2026-12-03T10:56:28Z",
+    "to": "2027-01-02T10:22:31Z"
   },
   "stats": {
     "posts": 1199,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338314,
-    "online": 49089
+    "members": 338315,
+    "online": 48534
   },
   "lead": {
     "name": "Longshot",
@@ -128,11 +128,11 @@
     {
       "key": "exploit",
       "name": "exploit",
-      "mentions": 38,
+      "mentions": 39,
       "score": 1954,
-      "comments": 1066,
+      "comments": 1067,
       "firstSeen": "2026-12-04T22:55:32Z",
-      "lastSeen": "2027-01-01T16:57:25Z",
+      "lastSeen": "2027-01-02T10:22:31Z",
       "sample": {
         "id": "1yt1a3a",
         "title": "Apparently, someone has found a kernel exploit",
@@ -148,10 +148,10 @@
     {
       "key": "native",
       "name": "native",
-      "mentions": 34,
-      "score": 1175,
+      "mentions": 33,
+      "score": 1173,
       "comments": 222,
-      "firstSeen": "2026-12-03T10:20:00Z",
+      "firstSeen": "2026-12-04T06:32:14Z",
       "lastSeen": "2027-01-01T10:30:04Z",
       "sample": {
         "id": "1yhrbzv",
@@ -1503,26 +1503,6 @@
           "quote": "I'm on a desperate search to find the .nup dump for title \"0400341027E14000\" Stellar Blade Complete Edition."
         }
       ]
-    },
-    {
-      "slug": "zelda-echoes-of-wisdom",
-      "name": "The Legend of Zelda: Echoes of Wisdom",
-      "signal": "asked",
-      "mentions": 1,
-      "works": 0,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1ybqn7h",
-          "title": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybqn7h/release_the_legend_of_zelda_echoes_of_wisdom/",
-          "createdAt": "2026-12-03T10:20:00Z",
-          "score": 2,
-          "verdict": "asked",
-          "quote": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder"
-        }
-      ]
     }
   ],
   "blindSpots": [
@@ -1586,37 +1566,37 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-02T10:13:41Z",
+    "updatedAt": "2027-01-02T10:43:42Z",
     "servers": 6,
-    "members": 338314,
-    "online": 49089,
+    "members": 338315,
+    "online": 48534,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277779,
-        "online": 38641,
-        "change7d": 0.0020236781161396445
+        "members": 277780,
+        "online": 38109,
+        "change7d": 0.0020272853855088776
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19623,
-        "online": 3747,
-        "change7d": 0.006979011648791502
+        "members": 19624,
+        "online": 3735,
+        "change7d": 0.007030327910914969
       },
       {
         "name": "ReSwitched",
         "note": "exploit research, preserved since 2019",
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
-        "members": 15809,
-        "online": 3455,
-        "change7d": 0.002981855094531151
+        "members": 15807,
+        "online": 3491,
+        "change7d": 0.002854967643700038
       },
       {
         "name": "SwitchPirates (Switch Perfect)",
@@ -1624,7 +1604,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13534,
-        "online": 1757,
+        "online": 1720,
         "change7d": 0.003931459090571916
       },
       {
@@ -1632,9 +1612,9 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5930,
-        "online": 796,
-        "change7d": 0.0023664638269100743
+        "members": 5931,
+        "online": 809,
+        "change7d": 0.002535496957403651
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1642,7 +1622,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5639,
-        "online": 693,
+        "online": 670,
         "change7d": 0.013479511143062546
       }
     ],
