@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-02T17:14:15Z",
+  "updatedAt": "2027-01-02T17:43:47Z",
   "sourceTimes": {
-    "community": "2027-01-02T17:05:03Z",
+    "community": "2027-01-02T17:35:02Z",
     "gbatemp": "2027-01-02T17:13:34Z",
-    "discords": "2027-01-02T17:14:05Z"
+    "discords": "2027-01-02T17:43:39Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-03T17:14:57Z",
-    "to": "2027-01-02T16:25:29Z"
+    "from": "2026-12-03T17:46:56Z",
+    "to": "2027-01-02T17:31:02Z"
   },
   "stats": {
-    "posts": 1185,
+    "posts": 1184,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
-    "members": 338341,
-    "online": 65658
+    "members": 338342,
+    "online": 67340
   },
   "lead": {
     "name": "Longshot",
@@ -470,23 +470,6 @@
       }
     },
     {
-      "id": "1ybzk3w",
-      "title": "NS2 Loader (unreleased) Launching Game From External Nvme Drive Over USB",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybzk3w/ns2_loader_unreleased_launching_game_from/",
-      "where": "r/switch2hacks",
-      "date": "2026-12-03",
-      "score": 527,
-      "comments": 61,
-      "topic": "NS2",
-      "theme": false,
-      "match": {
-        "type": "project",
-        "slug": "xc3-ns2-recomp",
-        "name": "Xc3 Ns2 Recomp",
-        "href": "/projects/xc3-ns2-recomp/"
-      }
-    },
-    {
       "id": "1yf17d3",
       "title": "Lonshot 4.0 en gtx 1060 6gb",
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yf17d3/lonshot_40_en_gtx_1060_6gb/",
@@ -591,12 +574,24 @@
       "topic": "Linux",
       "theme": false,
       "match": null
+    },
+    {
+      "id": "1yu7p90",
+      "title": "Chrysalis-NX — a custom Switch HOME menu with built-in YouTube Music, Discord, RetroAchievements, Tico ROMs, Chromium NX support & OTA updates",
+      "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
+      "where": "r/SwitchHacks",
+      "date": "2026-12-26",
+      "score": 409,
+      "comments": 64,
+      "topic": "ROMs",
+      "theme": false,
+      "match": null
     }
   ],
   "tools": [
     {
       "name": "seedsow",
-      "mentions": 39,
+      "mentions": 40,
       "tracked": true,
       "match": {
         "type": "project",
@@ -705,25 +700,6 @@
         "where": "Reddit",
         "date": "2026-12-10",
         "score": 76,
-        "comments": 0
-      }
-    },
-    {
-      "name": "kaivesper",
-      "mentions": 3,
-      "tracked": true,
-      "match": {
-        "type": "project",
-        "slug": "kaivesper",
-        "name": "KaiVesper",
-        "href": "/projects/kaivesper/"
-      },
-      "sample": {
-        "title": "In a spectacular fashion, I BRICKED my switch attempting the SEEDSOW EXPLOIT SAVE",
-        "url": "https://www.reddit.com/r/switch2hacks/comments/1yjlfs6/in_a_spectacular_fashion_i_bricked_my_switch/",
-        "where": "Reddit",
-        "date": "2026-12-13",
-        "score": 26,
         "comments": 0
       }
     },
@@ -1541,28 +1517,28 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-02T17:14:05Z",
+    "updatedAt": "2027-01-02T17:43:39Z",
     "servers": 6,
-    "members": 338341,
-    "online": 65658,
+    "members": 338342,
+    "online": 67340,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277789,
-        "online": 51932,
-        "change7d": 0.0020597508098319736
+        "members": 277790,
+        "online": 53486,
+        "change7d": 0.0020633580792012063
       },
       {
         "name": "r/switch2hacks",
         "note": "the subreddit's Discord",
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
-        "members": 19627,
-        "online": 5045,
-        "change7d": 0.00718427669728537
+        "members": 19626,
+        "online": 5062,
+        "change7d": 0.007132960435161903
       },
       {
         "name": "ReSwitched",
@@ -1570,7 +1546,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15813,
-        "online": 4420,
+        "online": 4485,
         "change7d": 0.0032356299961933763
       },
       {
@@ -1579,7 +1555,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13534,
-        "online": 2323,
+        "online": 2350,
         "change7d": 0.003931459090571916
       },
       {
@@ -1587,9 +1563,9 @@
         "note": "hardware modding and modchips",
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
-        "members": 5935,
-        "online": 1018,
-        "change7d": 0.003211629479377958
+        "members": 5936,
+        "online": 1028,
+        "change7d": 0.0033806626098715348
       },
       {
         "name": "r/NintendoSwitch2",
@@ -1597,7 +1573,7 @@
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
         "members": 5643,
-        "online": 920,
+        "online": 929,
         "change7d": 0.014198418404025881
       }
     ],
