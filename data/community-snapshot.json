@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T16:35:02Z",
-  "collectedAt": "2027-01-02T16:35:02Z",
+  "updatedAt": "2027-01-02T17:05:03Z",
+  "collectedAt": "2027-01-02T17:05:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T16:35:05.492Z",
-      "newPosts": 2,
+      "checkedAt": "2027-01-02T17:05:06.194Z",
+      "newPosts": 0,
       "lastRecentAt": "2027-01-02T15:35:07.386Z",
       "lastOlderAt": "2027-01-02T13:05:05.560Z",
       "lastReconciledAt": "2027-01-02T07:05:03.186Z",
-      "posts": 797
+      "posts": 795
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T16:35:06.085Z",
+      "checkedAt": "2027-01-02T17:05:06.808Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T07:06:06.284Z",
       "lastOlderAt": "2027-01-02T07:06:06.284Z",
       "lastReconciledAt": "2027-01-02T07:06:06.284Z",
-      "posts": 275
+      "posts": 274
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T16:35:07.224Z",
+      "checkedAt": "2027-01-02T17:05:07.971Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T15:35:16.212Z",
       "lastOlderAt": "2027-01-02T13:35:05.965Z",
@@ -50,15 +50,15 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-03T16:42:43Z",
+    "from": "2026-12-03T17:07:23Z",
     "to": "2027-01-02T16:25:29Z",
-    "posts": 1189
+    "posts": 1186
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1189,
-    "gamesTracked": 41,
-    "gamingWorks": 18,
+    "posts": 1186,
+    "gamesTracked": 40,
+    "gamingWorks": 17,
     "gamingIssues": 1
   },
   "posts": [
@@ -71,7 +71,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzr16x/any_homebrew_to_force_vrr_on_unsupported_titles/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T16:25:29Z",
-      "score": 1,
+      "score": 4,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -88,8 +88,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzqsrt/release_makofgoverlay_framegen_for_ffvii/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T16:15:38Z",
-      "score": 3,
-      "comments": 0,
+      "score": 7,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -20717,61 +20717,10 @@
         }
       ],
       "depth": "full"
-    },
-    {
-      "id": "1ybzafm",
-      "title": "oboromi now runs the startup loader from Welcome Tour, CPU coverage up to 230 A64 instruction forms.",
-      "authorHash": "95d7393e7b98fc48",
-      "externalUrl": null,
-      "body": "small update, but I've been waiting to share this one, even on reddit so now many people can know this. oboromi is now executing the startup loader from Nintendo Switch 2 Welcome Tour. I tested both the base game and the 1.1.1 update, and both hit the same blocker in rtld: `RETAB`, an ARM instruction the CPU core doesn't handle yet. Also, thanks to vrtgs' rapid-arm, rapid updates, lol, the CPU map went from 166 to 230 A64 instruction forms with JIT support. The image shows the current coverage, and the up-to-date map is in the README. First frame is still the big goal. For now, we have an actual game telling us what to fix next. repo: https://github.com/0xNikilite/oboromi *(Not affiliated with Nintendo. No keys, firmware or game files are distributed with the project.)*",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybzafm/oboromi_now_runs_the_startup_loader_from_welcome/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T17:04:22Z",
-      "score": 32,
-      "comments": 2,
-      "topReplies": [
-        {
-          "score": 2,
-          "body": "Oh that's great! I did sort of assume that with the Eden forks the dedicated Switch 2 emulators wouldn't progress much, so this is great to see."
-        },
-        {
-          "score": -1,
-          "body": "[deleted]"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1ybz9u6",
-      "title": "Anyone got a save before/in Jabu-Jabu's Belly?",
-      "authorHash": "beb55895aedb6af9",
-      "externalUrl": null,
-      "body": "Sorry for the post, i lost my save and no way i'm playing all of it back, i tried googling for one but found nothing but found similar posts in this sub, so i'm giving it a try!",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybz9u6/anyone_got_a_save_beforein_jabujabus_belly/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T17:03:42Z",
-      "score": 3,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybyqcw",
-      "title": "Got a blank title to appear on HOME via kaiHEN",
-      "authorHash": "f2d8ca742ffcfcc0",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybyqcw/got_a_blank_title_to_appear_on_home_via_kaihen/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T16:42:43Z",
-      "score": 79,
-      "comments": 19,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T16:35:07Z",
+    "at": "2027-01-02T17:05:08Z",
     "threads": 30,
     "observations": []
   }
