@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T13:35:01Z",
-  "collectedAt": "2027-01-02T13:35:01Z",
+  "updatedAt": "2027-01-02T14:05:05Z",
+  "collectedAt": "2027-01-02T14:05:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,7 +10,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T13:35:04.255Z",
+      "checkedAt": "2027-01-02T14:05:07.576Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T13:05:05.560Z",
       "lastOlderAt": "2027-01-02T13:05:05.560Z",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T13:35:04.854Z",
+      "checkedAt": "2027-01-02T14:05:08.187Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T07:06:06.284Z",
       "lastOlderAt": "2027-01-02T07:06:06.284Z",
       "lastReconciledAt": "2027-01-02T07:06:06.284Z",
-      "posts": 279
+      "posts": 277
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "week",
-      "pages": 2,
-      "checkedAt": "2027-01-02T13:35:05.965Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-02T14:05:09.040Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T13:35:05.965Z",
       "lastOlderAt": "2027-01-02T13:35:05.965Z",
@@ -50,13 +50,13 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-03T13:37:08Z",
+    "from": "2026-12-03T15:09:42Z",
     "to": "2027-01-02T12:38:43Z",
-    "posts": 1193
+    "posts": 1191
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1193,
+    "posts": 1191,
     "gamesTracked": 41,
     "gamingWorks": 18,
     "gamingIssues": 1
@@ -71,7 +71,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzm6hh/quickrop_good_bad/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T12:38:43Z",
-      "score": 0,
+      "score": 1,
       "comments": 6,
       "topReplies": [],
       "depth": "full"
@@ -85,7 +85,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzkt1k/is_it_worth_it_staying_below_2301/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T11:16:17Z",
-      "score": 7,
+      "score": 8,
       "comments": 12,
       "topReplies": [],
       "depth": "full"
@@ -99,8 +99,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzkpx5/zelda_3_hd2d_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T11:10:53Z",
-      "score": 19,
-      "comments": 4,
+      "score": 26,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -458,7 +458,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yz6yke/tu94114_minecraft_port_on_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
-      "score": 9,
+      "score": 8,
       "comments": 4,
       "topReplies": [
         {
@@ -1813,7 +1813,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -20787,38 +20787,10 @@
       "comments": 6,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ybupkf",
-      "title": "The E3 demo battle we've all been waiting for",
-      "authorHash": "7e255ed10e6cb000",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybupkf/the_e3_demo_battle_weve_all_been_waiting_for/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T13:57:04Z",
-      "score": 4,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybu9za",
-      "title": "I'm so happy that I can finally play this game at a comfortable frame rate. Gratitude for the Devs of Longshot for their amazing work!",
-      "authorHash": "5c3b46476407a136",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybu9za/im_so_happy_that_i_can_finally_play_this_game_at/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T13:37:08Z",
-      "score": 866,
-      "comments": 117,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T13:35:14Z",
+    "at": "2027-01-02T14:05:09Z",
     "threads": 30,
     "observations": []
   }
