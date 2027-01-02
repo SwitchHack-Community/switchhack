@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T10:43:16Z",
-  "collectedAt": "2027-01-02T10:35:02Z",
+  "updatedAt": "2027-01-02T11:13:15Z",
+  "collectedAt": "2027-01-02T11:05:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 284
+      "posts": 283
     },
     {
       "name": "SwitchHacks",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-03T10:56:28Z",
+    "from": "2026-12-03T11:25:28Z",
     "to": "2027-01-02T10:22:31Z",
-    "posts": 1199
+    "posts": 1198
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1199,
+    "posts": 1198,
     "gamesTracked": 41,
     "gamingWorks": 18,
     "gamingIssues": 1
@@ -50,12 +50,16 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzjxzm/should_i_wait_for_smash_bros_entry_exploit_or/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T10:22:31Z",
-      "score": 0,
-      "comments": 1,
+      "score": 1,
+      "comments": 2,
       "topReplies": [
         {
           "score": 2,
           "body": "I did minecraft bedROP just in case. Its not expensive at all, just buy it second hand and u wont have to spend that much. I got it for 15 bucks"
+        },
+        {
+          "score": 1,
+          "body": "scarlet and violet are much easier to succeed with minecraft is faster to install tho success rate for minecraft quickrop appears to be very bad tho in my testing i havent had it work a single time while scarlet and violet works at least once every 5 or so times that aside minecraft is really cheap second hand and all (switch 1) carts carry the same version"
         }
       ],
       "depth": "full"
@@ -70,7 +74,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T10:19:51Z",
       "score": 0,
-      "comments": 7,
+      "comments": 9,
       "topReplies": [],
       "depth": "full"
     },
@@ -12768,7 +12772,7 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 168,
-      "comments": 274,
+      "comments": 275,
       "topReplies": [
         {
           "score": 55,
@@ -20851,36 +20855,6 @@
       "score": 2,
       "comments": 3,
       "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybr8c2",
-      "title": "DO NOT DOWNLOAD TRIFORCE",
-      "authorHash": "505849f5f96d8b9d",
-      "sourceLinks": [
-        "https://github.com/tangerineturtle1/NX2navi"
-      ],
-      "externalUrl": null,
-      "body": "This might be repetitive because some of you guys are seeing people complain that there’s malware on this recomp and others claiming there isn’t. I’m here to tell you that there 100% is. I downloaded Triforce to play ocarina of Time, and the same night after I closed the application, my GPU was running in 100%. When I opened task manager, it drops to zero and when I close it, it goes back to 100%. Triforce has crypto mining malware on it. I was able to spot it because my temps were reaching 165°, which is not normal idol for my 4090 GPU. I did some digging in task manager by holding the control key and they had put a python script that would run official Windows files at maximum capacity to farm crypto. Since Python was manipulating REAL Windows files, the official Windows virus defender would not recognize it even with a full scan, targeted scan, and an offline scan. I deleted the Python file, (Python 399) and my GPU stopped running at 100%. I thought everything was good until the files came back. Then I realized that wasn’t the root of the malware. I have spent HOURS trying to dig up where it’s originating from, but I could not in my only solution of getting rid of the malware, w",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybr8c2/do_not_download_triforce/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T10:56:28Z",
-      "score": 205,
-      "comments": 364,
-      "topReplies": [
-        {
-          "score": 70,
-          "body": "Longshot runs an absolute treat on my Steam Machine."
-        },
-        {
-          "score": 41,
-          "body": "You probably downloaded Triforce from a malicious site. I use Triforce and nothing is wrong with my computer. My temps are fine. You're on a good one yo."
-        },
-        {
-          "score": 26,
-          "body": "Op never mentioned where he download Triforce from. Pretty sus"
-        }
-      ],
       "depth": "full"
     }
   ]
