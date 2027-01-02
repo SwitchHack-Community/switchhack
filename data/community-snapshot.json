@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T00:16:50Z",
-  "collectedAt": "2027-01-02T00:11:32Z",
+  "updatedAt": "2027-01-02T00:56:09Z",
+  "collectedAt": "2027-01-02T00:40:07Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -29,8 +29,8 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-03T00:51:17Z",
-    "to": "2027-01-01T23:37:00Z",
+    "from": "2026-12-03T00:56:20Z",
+    "to": "2027-01-02T00:10:55Z",
     "posts": 1205
   },
   "windowDays": 30,
@@ -38,9 +38,23 @@
     "posts": 1205,
     "gamesTracked": 41,
     "gamingWorks": 20,
-    "gamingIssues": 0
+    "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yz903q",
+      "title": "[WIP] Skate 3 port 60fps 1080p",
+      "authorHash": "d05da59a0a138292",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yz903q/wip_skate_3_port_60fps_1080p/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T00:10:55Z",
+      "score": 4,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yz870i",
       "title": "MUA-NX2 & MUA2-NX2 (2016 PC Port)!!",
@@ -50,7 +64,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz870i/muanx2_mua2nx2_2016_pc_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T23:37:00Z",
-      "score": 4,
+      "score": 5,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -69,15 +83,15 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:57:10Z",
-      "score": 36,
-      "comments": 20,
+      "score": 47,
+      "comments": 23,
       "topReplies": [
         {
-          "score": 8,
+          "score": 10,
           "body": "Wait, no friend required anymore on the Switch2? So we just need a Minecraft Switch 1 cartridge and a modded Switch with CFW? Is that real?"
         },
         {
-          "score": 5,
+          "score": 8,
           "body": "Yes, it's real. It's has been in the works for the past few weeks"
         },
         {
@@ -109,13 +123,18 @@
       "title": "tu94/1.14 Minecraft port on switch",
       "authorHash": "8bdfe769b72e6033",
       "externalUrl": null,
-      "body": "",
+      "body": "I managed to backport Minecraft Legacy Console Edition TU95 from PS4 to Nintendo Switch!Never thought I’d actually get this working. Still have some things to polish, but seeing it running on Switch is crazy.",
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yz6yke/tu94114_minecraft_port_on_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
       "score": 2,
       "comments": 1,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Do you have more to share? Does this install as a title update for the Switch LCE version or is it separate homebrew?"
+        }
+      ],
       "depth": "body"
     },
     {
@@ -170,7 +189,12 @@
       "createdAt": "2027-01-01T22:08:14Z",
       "score": 4,
       "comments": 0,
-      "topReplies": [],
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Link plz ?"
+        }
+      ],
       "depth": "body"
     },
     {
@@ -434,7 +458,7 @@
       "topReplies": [
         {
           "score": 2,
-          "body": "Addings friends wont work because you need to Connect too Nintendo Servers for that. As soon your S2 is calling home its over. But Civ7 dont need any friends in your Profil so as long you stay offline with your s2 you are fine."
+          "body": "friends are no longer required to add bedrop see: https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/"
         },
         {
           "score": 2,
@@ -488,7 +512,7 @@
       "comments": 9,
       "topReplies": [
         {
-          "score": 3,
+          "score": 4,
           "body": "Yes, you basically have the right idea! Here is the exact step-by-step process to update both safely: Update Civ-Autoloader: Go to the GitHub repository and download the latest release (which already supports kaiHEN 1.0.0). You can use the Switch 1 NRO on your modded Switch, or even easier since you still have kaiHEN active, just grab the Switch 2 NRO. Copy it over via MTP, open the Homebrew Menu, and run it. This will update your save file to the latest version. Once it's done, close the app. U"
         },
         {
@@ -497,7 +521,7 @@
         },
         {
           "score": 2,
-          "body": "I'm not completely sure about the MIG Switch—I think someone made a separate fork/build specifically to improve the success rate on those, though I don't know if there are any version mismatch issues with the new release. I personally use the original cartridge, and even then, changing the size or brand of the microSD card changes the timing, so you have to adjust how long you wait before triggering it. In fact, my regular (non-Express) SD card never managed to trigger it at all, even after more"
+          "body": "btw for newer versions of kaihen past 1.0.0 you can update and reload them using this: https://github.com/ouncebrew/kaihen-updater"
         }
       ],
       "depth": "full"
@@ -12488,19 +12512,19 @@
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
       "score": 166,
-      "comments": 272,
+      "comments": 273,
       "topReplies": [
         {
-          "score": 54,
+          "score": 55,
           "body": "Download from here. Base64-decode.(3.0.0)NUP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC95UGoyVG1DaQ== DLC NSP: aHR0cHM6Ly9nb2ZpbGUuaW8vZC8yZ3dKZlk1UA=="
         },
         {
-          "score": 4,
-          "body": "Yes, I am currently playing Part 2 Dazzling Decorations."
+          "score": 17,
+          "body": "we are all looking right now hope someone finds it"
         },
         {
-          "score": 4,
-          "body": "I generally don't post links because I saw someone get bombed by mods on one subreddit. So if you have a link, you can encode it using any online base64 encoder, or you can give it to ChatGPT."
+          "score": 11,
+          "body": "Wtf happened to this subreddit. They locked out people from posting and now nothing is coming out of this subreddit."
         }
       ],
       "depth": "full"
@@ -20926,20 +20950,6 @@
       "createdAt": "2026-12-03T00:56:20Z",
       "score": 257,
       "comments": 41,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybg5wr",
-      "title": "Updating a switch 1 game locally to a Switch 2 on 23.0.1 via Switch 1 on 23.5.0",
-      "authorHash": "1451542427d7caa4",
-      "externalUrl": null,
-      "body": "Hello guys, if I have a stock Switch 1 with the updated Pokémon Violet game on 23.5.0 can I safely update locally that game to my stock Switch 2 on 23.0.1 (without getting the update firmware message)? I have the game phisically but it doesn't have the update required to launch on Switch 2. I also wonder if this method would be useful to update Silksong with the Sea of Sorrow DLC soon. Thanks in advance! EDIT: tried it with a downgraded emunand to 23.0.1 after downloading the Silksong DLC and it didn't work for both games. Got error 2211-05XX For Silksong, I made this guide to manually replicate your save and play it elsewhere.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybg5wr/updating_a_switch_1_game_locally_to_a_switch_2_on/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T00:51:17Z",
-      "score": 5,
-      "comments": 7,
       "topReplies": [],
       "depth": "full"
     }
