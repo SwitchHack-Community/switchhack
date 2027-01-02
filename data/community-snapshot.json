@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T18:05:00Z",
-  "collectedAt": "2027-01-02T18:05:00Z",
+  "updatedAt": "2027-01-02T18:35:05Z",
+  "collectedAt": "2027-01-02T18:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 77,
-      "mode": "recent",
-      "pages": 4,
-      "checkedAt": "2027-01-02T18:05:03.279Z",
-      "newPosts": 2,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-02T18:35:07.661Z",
+      "newPosts": 1,
       "lastRecentAt": "2027-01-02T18:05:03.279Z",
       "lastOlderAt": "2027-01-02T13:05:05.560Z",
       "lastReconciledAt": "2027-01-02T07:05:03.186Z",
@@ -25,22 +25,22 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T18:05:11.036Z",
+      "checkedAt": "2027-01-02T18:35:08.273Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T07:06:06.284Z",
       "lastOlderAt": "2027-01-02T07:06:06.284Z",
       "lastReconciledAt": "2027-01-02T07:06:06.284Z",
-      "posts": 272
+      "posts": 270
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 27,
-      "mode": "recent",
-      "pages": 2,
-      "checkedAt": "2027-01-02T18:05:11.878Z",
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-02T18:35:09.621Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T18:05:11.878Z",
       "lastOlderAt": "2027-01-02T13:35:05.965Z",
@@ -50,18 +50,35 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-03T18:11:53Z",
-    "to": "2027-01-02T17:51:36Z",
-    "posts": 1184
+    "from": "2026-12-03T18:36:07Z",
+    "to": "2027-01-02T18:07:39Z",
+    "posts": 1182
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1184,
+    "posts": 1182,
     "gamesTracked": 39,
-    "gamingWorks": 20,
+    "gamingWorks": 17,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yztjy7",
+      "title": "Khtools - a big CLI / plugin to help you develop your homebrews",
+      "authorHash": "5c4fa8afc454bec9",
+      "sourceLinks": [
+        "https://github.com/ItsNerisma/kaihen-remote-devtools"
+      ],
+      "externalUrl": "https://github.com/ItsNerisma/kaihen-remote-devtools",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yztjy7/khtools_a_big_cli_plugin_to_help_you_develop_your/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T18:07:39Z",
+      "score": 4,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzt5as",
       "title": "Linux vs M1 Mac for CIV Switch?",
@@ -88,8 +105,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzsrqw/release_ounce_kvm_see_and_control_your_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T17:36:37Z",
-      "score": 10,
-      "comments": 0,
+      "score": 14,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -476,7 +493,7 @@
         "https://github.com/not-spectre/ns2-whitelist-ap"
       ],
       "externalUrl": null,
-      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your ",
+      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:45:41Z",
@@ -598,7 +615,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yz6yke/tu94114_minecraft_port_on_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
-      "score": 6,
+      "score": 7,
       "comments": 6,
       "topReplies": [
         {
@@ -1953,7 +1970,7 @@
       "title": "Switch 2 on 23.0.1 with a staged OTA update — can I still use the Civ exploit, and is auto-update still a risk?",
       "authorHash": "b17d54e1f11a9225",
       "externalUrl": null,
-      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the ",
+      "body": "Haven't touched my Switch 2 much lately, so I wasn't actively holding it for a specific entry point. Recently saw people talking about the Civilization exploit and felt like the scene is starting to mature a bit. When I woke the console up, it prompted me that an update had already downloaded and asked if I wanted to install it. I declined, turned off Wi-Fi, and checked System Settings — I'm currently on 23.0.1. Now, whenever I try to launch a game or app offline, it keeps nagging me to update. A few more specific questions for anyone tracking the current scene: Staged update vs. exploitability: Since it already pulled a newer firmware package in the background while on 23.0.1, does having a cached/staged update break or interfere with the Civilization exploit, or is the actual blocker just whether the active firmware/patches on 23.0.1 are still vulnerable? Auto-update / forced install risk: With Wi-Fi off, am I actually safe from a silent install, or can the OS still trigger a reboot/apply from the staged package (e.g., on sleep/wake, dock events, or via gamecard/system update prompts)? Clearing the nag / staged payload: Is there any safe, non-destructive way to wipe or block the",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxifco/switch_2_on_2301_with_a_staged_ota_update_can_i/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T19:03:58Z",
@@ -20634,65 +20651,10 @@
       "comments": 4,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yc1flu",
-      "title": "My civilization 7 game is laggy",
-      "authorHash": "c8cf68fd9d7e9cab",
-      "externalUrl": null,
-      "body": "Hello Do you why my civilization 7 game is so laggy/slow ? Do you have the same issue ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc1flu/my_civilization_7_game_is_laggy/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T18:26:57Z",
-      "score": 5,
-      "comments": 10,
-      "topReplies": [
-        {
-          "score": 10,
-          "body": "happens to me only when i try to use it without being connected to any network. "
-        },
-        {
-          "score": 4,
-          "body": "the game is tired after carrying so many hax "
-        },
-        {
-          "score": 2,
-          "body": "Yes fully offline switch 2 here with laggy game"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1yc19aa",
-      "title": "Searching for compiled IPA of oot remake",
-      "authorHash": "c133cea5d4ba9f35",
-      "externalUrl": null,
-      "body": "I want to play that game so bad, bad I don't have macros 26.6 on my MacBook, maybe someone can share they're IPA with me?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yc19aa/searching_for_compiled_ipa_of_oot_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T18:20:11Z",
-      "score": 0,
-      "comments": 1,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yc11q7",
-      "title": "Longshot menu button swap.",
-      "authorHash": "265db8a10b26501d",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yc11q7/longshot_menu_button_swap/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T18:11:53Z",
-      "score": 3,
-      "comments": 21,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T18:05:24Z",
+    "at": "2027-01-02T18:35:10Z",
     "threads": 30,
     "observations": []
   }
