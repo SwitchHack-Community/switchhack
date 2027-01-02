@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T08:43:39Z",
-  "collectedAt": "2027-01-02T08:35:04Z",
+  "updatedAt": "2027-01-02T09:13:20Z",
+  "collectedAt": "2027-01-02T09:05:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 796
+      "posts": 797
     },
     {
       "name": "SwitchPirates2",
@@ -30,28 +30,47 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-12-03T09:31:12Z",
-    "to": "2027-01-02T08:25:51Z",
-    "posts": 1200
+    "to": "2027-01-02T08:51:52Z",
+    "posts": 1201
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1200,
+    "posts": 1201,
     "gamesTracked": 42,
     "gamingWorks": 19,
     "gamingIssues": 1
   },
   "posts": [
     {
+      "id": "1yziijm",
+      "title": "Does updating Switch 2 to 23.0.1. using Switch 1 allow the usage of Switch 1 cartridges?",
+      "authorHash": "32598bbdf237a490",
+      "externalUrl": null,
+      "body": "So I just found out my console on 23.0.1. is nagged/ supernagged. I bought a 2nd Switch 2 at the launch but never connected it to the Internet. From what I understand you can't use Switch 1 cartridges with Switch 2 without some kind of update, correct? So can I just update my out of the box Switch 2 manually using the \"Match Version with Local Users\" feature and pop in my Civ7?",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yziijm/does_updating_switch_2_to_2301_using_switch_1/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T08:51:52Z",
+      "score": 0,
+      "comments": 1,
+      "topReplies": [
+        {
+          "score": 1,
+          "body": "Use bedrop to fix the super nag"
+        }
+      ],
+      "depth": "full"
+    },
+    {
       "id": "1yzi3vy",
       "title": "[request] regarding quickrop and a community polled list of minecraft carts revisions and their base updates",
       "authorHash": "5dabb959299168c3",
       "externalUrl": null,
-      "body": "given bedrop and everything 1.18.2 is a very VERY specific number (its several years old) there is likely a specific cart that has this on it so i want to see if we can track that down (it would also help people get the update) two things are needed: the revision the base game version to check the revision: there is a code written on the back of your cart you may need to shine a light on it to see it should look like this: AEUCA15B001 the last 3 digits are the revision (in this example 001) to check the version number: first delete the game from the home menu to reset the version displayed (press + and then goto manage software and then delete software, the cart cant be in the system during this) next reinsert the cart and press + and note the version number next to Ver. here is the list so far: REV 001 - v1.2.12.0",
+      "body": "given bedrop and everything 1.18.2 is a very VERY specific number (its several years old) there is likely a specific cart that has this on it so i want to see if we can track that down (it would also help people get the update) two things are needed: the revision the base game version to check the revision: there is a code written on the back of your cart you may need to shine a light on it to see it should look like this: AEUCA15B001 the last 3 digits are the revision (in this example 001) to check the version number: first delete the game from the home menu to reset the version displayed (press + and then goto manage software and then delete software, the cart cant be in the system during this) next reinsert the cart and press + and note the version number next to Ver. here is the list so far: REV 001 - v1.2.12.0 edit: okay looking into it more it seems that this version is always rev 001 the only thing i can think of is that the newer version that looks like this may be it for anyone who has a cart thats the second one can you check?",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzi3vy/request_regarding_quickrop_and_a_community_polled/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T08:25:51Z",
-      "score": 1,
-      "comments": 2,
+      "score": 4,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
@@ -60,6 +79,10 @@
         {
           "score": 1,
           "body": "cant find what? the revision is on the back of the cart (the long string, the last 3 digits are the revision) and the version you can find in the plus menu"
+        },
+        {
+          "score": 1,
+          "body": "decided to order the second card (same day delivery from gamestop) to check it out and see what it is to report back"
         }
       ],
       "depth": "full"
@@ -73,7 +96,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzhm0b/sons_of_sparta_on_switch_2_v023_is_out_3852_fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T07:55:25Z",
-      "score": 7,
+      "score": 9,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -102,7 +125,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T06:47:41Z",
       "score": 8,
-      "comments": 2,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -116,7 +139,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T06:05:32Z",
       "score": 0,
-      "comments": 6,
+      "comments": 8,
       "topReplies": [],
       "depth": "full"
     },
@@ -147,7 +170,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T03:54:41Z",
       "score": 0,
-      "comments": 11,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -160,8 +183,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzbnge/how_to_safely_ftp/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T02:23:00Z",
-      "score": 2,
-      "comments": 13,
+      "score": 1,
+      "comments": 15,
       "topReplies": [],
       "depth": "full"
     },
@@ -188,8 +211,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzb1ak/loading_times_are_an_invention_of_the_cia/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:51:50Z",
-      "score": 50,
-      "comments": 27,
+      "score": 68,
+      "comments": 29,
       "topReplies": [],
       "depth": "full"
     },
@@ -205,7 +228,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:45:41Z",
-      "score": 16,
+      "score": 21,
       "comments": 4,
       "topReplies": [
         {
@@ -232,7 +255,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz9u3j/retro_online_v110_retroachievements_on_switch_1_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:51:07Z",
-      "score": 11,
+      "score": 13,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -246,7 +269,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz903q/wip_skate_3_port_60fps_1080p/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:10:55Z",
-      "score": 16,
+      "score": 17,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -260,8 +283,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz870i/muanx2_mua2nx2_2016_pc_port/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T23:37:00Z",
-      "score": 5,
-      "comments": 0,
+      "score": 6,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -279,15 +302,15 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:57:10Z",
-      "score": 84,
-      "comments": 76,
+      "score": 87,
+      "comments": 88,
       "topReplies": [
         {
           "score": 16,
           "body": "Wait, no friend required anymore on the Switch2? So we just need a Minecraft Switch 1 cartridge and a modded Switch with CFW? Is that real?"
         },
         {
-          "score": 11,
+          "score": 12,
           "body": "Yes, it's real. It's has been in the works for the past few weeks"
         },
         {
@@ -324,7 +347,7 @@
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
       "score": 8,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [
         {
           "score": 1,
@@ -356,7 +379,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6lcy/when_was_pokémon_sv_added_to_the_functionblacklist/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:23:58Z",
-      "score": 3,
+      "score": 4,
       "comments": 10,
       "topReplies": [
         {
@@ -416,8 +439,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz5ujp/sw2xbox_xbox_emulation_on_switch_2_early_alpha/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:50:36Z",
-      "score": 27,
-      "comments": 2,
+      "score": 28,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -607,7 +630,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyzdkw/bedroo_windows_esp32_persistence_issue/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T17:16:54Z",
-      "score": 2,
+      "score": 1,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -649,7 +672,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyx286/buying_a_new_switch_2_with_homebrew_in_mind_what/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T15:38:02Z",
-      "score": 1,
+      "score": 0,
       "comments": 12,
       "topReplies": [
         {
@@ -753,7 +776,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T13:51:36Z",
       "score": 3,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -767,7 +790,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T13:43:13Z",
       "score": 0,
-      "comments": 7,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -794,7 +817,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyszj8/prevent_transfer_interruptions_when_using_mtp/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T12:05:49Z",
-      "score": 7,
+      "score": 8,
       "comments": 28,
       "topReplies": [],
       "depth": "full"
@@ -877,7 +900,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylshz/tanks_wii_play/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:17:30Z",
-      "score": 3,
+      "score": 2,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -1025,8 +1048,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 191,
-      "comments": 59,
+      "score": 196,
+      "comments": 60,
       "topReplies": [],
       "depth": "full"
     },
@@ -1180,7 +1203,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
       "score": 26,
-      "comments": 46,
+      "comments": 47,
       "topReplies": [],
       "depth": "full"
     },
@@ -1225,7 +1248,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 68,
+      "score": 69,
       "comments": 43,
       "topReplies": [],
       "depth": "full"
@@ -1394,7 +1417,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 105,
+      "score": 108,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -1539,7 +1562,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 410,
+      "score": 411,
       "comments": 105,
       "topReplies": [],
       "depth": "full"
@@ -1887,7 +1910,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxcoih/logo_for_rswitch2hacks_i_did/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T15:16:59Z",
-      "score": 112,
+      "score": 113,
       "comments": 17,
       "topReplies": [],
       "depth": "full"
