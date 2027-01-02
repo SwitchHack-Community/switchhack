@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T00:56:09Z",
+  "updatedAt": "2027-01-02T01:13:19Z",
   "collectedAt": "2027-01-02T00:40:07Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 790
     },
@@ -14,28 +14,28 @@
       "name": "SwitchPirates2",
       "url": "https://www.reddit.com/r/SwitchPirates2/",
       "depth": "full",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
-      "posts": 297
+      "posts": 295
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
-      "transport": "snapshot",
+      "transport": "none",
       "fresh": 0,
       "posts": 118
     }
   ],
-  "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
+  "transport": "switch2hacks:none, SwitchPirates2:none, SwitchHacks:none",
   "coverage": {
-    "from": "2026-12-03T00:56:20Z",
+    "from": "2026-12-03T01:16:44Z",
     "to": "2027-01-02T00:10:55Z",
-    "posts": 1205
+    "posts": 1203
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1205,
+    "posts": 1203,
     "gamesTracked": 41,
     "gamingWorks": 20,
     "gamingIssues": 1
@@ -20922,34 +20922,6 @@
       "createdAt": "2026-12-03T01:16:44Z",
       "score": 0,
       "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybgest",
-      "title": "Lichii 457 never launches.",
-      "authorHash": "b5a1258e71e31761",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybgest/lichii_457_never_launches/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T01:02:46Z",
-      "score": 2,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybg9nr",
-      "title": "Navi voiced as Patrick Stewart - Mod",
-      "authorHash": "268cfaa6c97866e1",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybg9nr/navi_voiced_as_patrick_stewart_mod/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T00:56:20Z",
-      "score": 257,
-      "comments": 41,
       "topReplies": [],
       "depth": "full"
     }
