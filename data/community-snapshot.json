@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T05:35:05Z",
-  "collectedAt": "2027-01-02T05:35:05Z",
+  "updatedAt": "2027-01-02T06:05:01Z",
+  "collectedAt": "2027-01-02T06:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T05:35:07.471Z",
-      "newPosts": 0,
+      "checkedAt": "2027-01-02T06:05:03.614Z",
+      "newPosts": 1,
       "lastRecentAt": "2027-01-02T04:35:05.082Z",
       "lastOlderAt": "2027-01-02T02:16:22.491Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
-      "posts": 792
+      "posts": 793
     },
     {
       "name": "SwitchPirates2",
@@ -25,7 +25,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T05:35:08.174Z",
+      "checkedAt": "2027-01-02T06:05:04.226Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T05:35:09.124Z",
+      "checkedAt": "2027-01-02T06:05:05.347Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T04:35:11.634Z",
       "lastOlderAt": "2027-01-02T02:16:40.898Z",
@@ -51,17 +51,34 @@
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
     "from": "2026-12-03T06:20:52Z",
-    "to": "2027-01-02T03:54:41Z",
-    "posts": 1200
+    "to": "2027-01-02T05:36:43Z",
+    "posts": 1201
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1200,
+    "posts": 1201,
     "gamesTracked": 42,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yzf8l4",
+      "title": "FTP wirelessly to Switch2 SD card",
+      "authorHash": "31f0c8288c3d8de2",
+      "sourceLinks": [
+        "https://github.com/Nm12-GH/SimpleFTP-Ounce"
+      ],
+      "externalUrl": null,
+      "body": "Hope this might be useful to other noobs like myself who are encountering issues with wireless FTP into jailbroken SW2 SD card. Problem: I couldn't get OunceShell & SW2Transfer to work for my network / PC / SW2. Solution: Use SimpleFTP-Ounce + Filezilla , works without any complex setup. Thanks to the dev Nm12-GH !",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzf8l4/ftp_wirelessly_to_switch2_sd_card/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T05:36:43Z",
+      "score": 3,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzddq4",
       "title": "they said it was fake lol",
@@ -86,7 +103,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T02:23:00Z",
       "score": 2,
-      "comments": 12,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
@@ -20906,7 +20923,7 @@
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T05:35:09Z",
+    "at": "2027-01-02T06:05:05Z",
     "threads": 30,
     "observations": []
   }
