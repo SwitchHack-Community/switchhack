@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-02T06:05:01Z",
-  "collectedAt": "2027-01-02T06:05:01Z",
+  "updatedAt": "2027-01-02T06:35:04Z",
+  "collectedAt": "2027-01-02T06:35:04Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-02T06:05:03.614Z",
+      "fresh": 52,
+      "mode": "recent",
+      "pages": 3,
+      "checkedAt": "2027-01-02T06:35:06.541Z",
       "newPosts": 1,
-      "lastRecentAt": "2027-01-02T04:35:05.082Z",
+      "lastRecentAt": "2027-01-02T06:35:06.541Z",
       "lastOlderAt": "2027-01-02T02:16:22.491Z",
       "lastReconciledAt": "2027-01-01T07:39:48.928Z",
-      "posts": 793
+      "posts": 794
     },
     {
       "name": "SwitchPirates2",
@@ -25,24 +25,24 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T06:05:04.226Z",
+      "checkedAt": "2027-01-02T06:35:11.558Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-01T07:23:35.522Z",
       "lastOlderAt": "2027-01-01T07:23:35.522Z",
       "lastReconciledAt": "2027-01-01T07:23:35.522Z",
-      "posts": 290
+      "posts": 287
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-02T06:05:05.347Z",
+      "fresh": 27,
+      "mode": "recent",
+      "pages": 2,
+      "checkedAt": "2027-01-02T06:35:12.449Z",
       "newPosts": 0,
-      "lastRecentAt": "2027-01-02T04:35:11.634Z",
+      "lastRecentAt": "2027-01-02T06:35:12.449Z",
       "lastOlderAt": "2027-01-02T02:16:40.898Z",
       "lastReconciledAt": "2027-01-01T07:24:03.574Z",
       "posts": 118
@@ -50,18 +50,32 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-03T06:20:52Z",
-    "to": "2027-01-02T05:36:43Z",
-    "posts": 1201
+    "from": "2026-12-03T07:04:19Z",
+    "to": "2027-01-02T06:05:32Z",
+    "posts": 1199
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1201,
+    "posts": 1199,
     "gamesTracked": 42,
-    "gamingWorks": 21,
+    "gamingWorks": 20,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yzfr5z",
+      "title": "What you wanted 1.18.2",
+      "authorHash": "970040c790973b23",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzfr5z/what_you_wanted_1182/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T06:05:32Z",
+      "score": 0,
+      "comments": 4,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzf8l4",
       "title": "FTP wirelessly to Switch2 SD card",
@@ -74,7 +88,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzf8l4/ftp_wirelessly_to_switch2_sd_card/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T05:36:43Z",
-      "score": 3,
+      "score": 4,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -130,7 +144,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzb1ak/loading_times_are_an_invention_of_the_cia/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:51:50Z",
-      "score": 43,
+      "score": 50,
       "comments": 27,
       "topReplies": [],
       "depth": "full"
@@ -143,11 +157,11 @@
         "https://github.com/not-spectre/ns2-whitelist-ap"
       ],
       "externalUrl": null,
-      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your",
+      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your ",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:45:41Z",
-      "score": 11,
+      "score": 15,
       "comments": 4,
       "topReplies": [
         {
@@ -174,8 +188,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz9u3j/retro_online_v110_retroachievements_on_switch_1_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:51:07Z",
-      "score": 9,
-      "comments": 0,
+      "score": 11,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -188,7 +202,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz903q/wip_skate_3_port_60fps_1080p/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:10:55Z",
-      "score": 13,
+      "score": 16,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -221,15 +235,15 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:57:10Z",
-      "score": 77,
-      "comments": 69,
+      "score": 79,
+      "comments": 75,
       "topReplies": [
         {
-          "score": 14,
+          "score": 15,
           "body": "Wait, no friend required anymore on the Switch2? So we just need a Minecraft Switch 1 cartridge and a modded Switch with CFW? Is that real?"
         },
         {
-          "score": 9,
+          "score": 10,
           "body": "Yes, it's real. It's has been in the works for the past few weeks"
         },
         {
@@ -358,7 +372,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz5ujp/sw2xbox_xbox_emulation_on_switch_2_early_alpha/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:50:36Z",
-      "score": 24,
+      "score": 25,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -694,7 +708,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyutxs/nx2upload_016/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T13:51:36Z",
-      "score": 2,
+      "score": 3,
       "comments": 1,
       "topReplies": [],
       "depth": "full"
@@ -777,7 +791,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 108,
+      "score": 109,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -967,8 +981,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 184,
-      "comments": 58,
+      "score": 189,
+      "comments": 59,
       "topReplies": [],
       "depth": "full"
     },
@@ -985,7 +999,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
       "score": 118,
-      "comments": 48,
+      "comments": 50,
       "topReplies": [],
       "depth": "full"
     },
@@ -1168,7 +1182,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
       "score": 68,
-      "comments": 42,
+      "comments": 43,
       "topReplies": [],
       "depth": "full"
     },
@@ -1336,7 +1350,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 104,
+      "score": 105,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -1579,8 +1593,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 112,
-      "comments": 19,
+      "score": 115,
+      "comments": 20,
       "topReplies": [],
       "depth": "body"
     },
@@ -1898,7 +1912,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T14:45:42Z",
-      "score": 36,
+      "score": 37,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -2134,8 +2148,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T06:27:49Z",
-      "score": 65,
-      "comments": 11,
+      "score": 68,
+      "comments": 12,
       "topReplies": [],
       "depth": "body"
     },
@@ -2948,7 +2962,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 134,
+      "score": 135,
       "comments": 18,
       "topReplies": [],
       "depth": "body"
@@ -3563,7 +3577,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yux3hv/prime_trilogy_recompport/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T16:58:25Z",
-      "score": 25,
+      "score": 26,
       "comments": 7,
       "topReplies": [],
       "depth": "body"
@@ -4063,7 +4077,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 406,
+      "score": 407,
       "comments": 62,
       "topReplies": [],
       "depth": "body"
@@ -12649,7 +12663,7 @@
       "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ygwdz3/pokopia_30_and_dlc/",
       "subreddit": "SwitchPirates2",
       "createdAt": "2026-12-09T17:58:15Z",
-      "score": 167,
+      "score": 168,
       "comments": 273,
       "topReplies": [
         {
@@ -20878,52 +20892,10 @@
       "comments": 9,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ybmzqd",
-      "title": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)",
-      "authorHash": "5f96555708d654e3",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmzqd/mkwrecomp_nonstop_stuttering_during_races_on/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T06:32:32Z",
-      "score": 2,
-      "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybmyj8",
-      "title": "[WIP] The Legend of Zelda: Echoes of Wisdom [PPSA99203] — Native PS5 Static Recompilation running at 1440p / 60 FPS on real hardware",
-      "authorHash": "5901c702614bf028",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmyj8/wip_the_legend_of_zelda_echoes_of_wisdom/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T06:30:31Z",
-      "score": 8,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybmsng",
-      "title": "Question about OOT Remake DLC files",
-      "authorHash": "2e0fbda0a1698366",
-      "externalUrl": null,
-      "body": "So if OOT gets a master quest dlc etc, will we be able to play it? I am asking because they fixed the exploit to dump games so I'm guessing we will have to wait for a new exploit, right?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmsng/question_about_oot_remake_dlc_files/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T06:20:52Z",
-      "score": 0,
-      "comments": 7,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T06:05:05Z",
+    "at": "2027-01-02T06:35:17Z",
     "threads": 30,
     "observations": []
   }
