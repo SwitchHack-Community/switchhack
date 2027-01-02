@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T16:05:01Z",
-  "collectedAt": "2027-01-02T16:05:01Z",
+  "updatedAt": "2027-01-02T16:35:02Z",
+  "collectedAt": "2027-01-02T16:35:02Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -10,12 +10,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T16:05:03.627Z",
-      "newPosts": 0,
+      "checkedAt": "2027-01-02T16:35:05.492Z",
+      "newPosts": 2,
       "lastRecentAt": "2027-01-02T15:35:07.386Z",
       "lastOlderAt": "2027-01-02T13:05:05.560Z",
       "lastReconciledAt": "2027-01-02T07:05:03.186Z",
-      "posts": 798
+      "posts": 797
     },
     {
       "name": "SwitchPirates2",
@@ -25,12 +25,12 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T16:05:04.248Z",
+      "checkedAt": "2027-01-02T16:35:06.085Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T07:06:06.284Z",
       "lastOlderAt": "2027-01-02T07:06:06.284Z",
       "lastReconciledAt": "2027-01-02T07:06:06.284Z",
-      "posts": 276
+      "posts": 275
     },
     {
       "name": "SwitchHacks",
@@ -40,7 +40,7 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T16:05:05.090Z",
+      "checkedAt": "2027-01-02T16:35:07.224Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T15:35:16.212Z",
       "lastOlderAt": "2027-01-02T13:35:05.965Z",
@@ -50,18 +50,49 @@
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-03T16:14:15Z",
-    "to": "2027-01-02T15:04:13Z",
-    "posts": 1191
+    "from": "2026-12-03T16:42:43Z",
+    "to": "2027-01-02T16:25:29Z",
+    "posts": 1189
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1191,
+    "posts": 1189,
     "gamesTracked": 41,
     "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yzr16x",
+      "title": "Any homebrew to force VRR on unsupported titles?",
+      "authorHash": "6ef37414cc389ecf",
+      "externalUrl": null,
+      "body": "Is that possible? O something like fps locker to set 40fps on 120hz output",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzr16x/any_homebrew_to_force_vrr_on_unsupported_titles/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T16:25:29Z",
+      "score": 1,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yzqsrt",
+      "title": "[Release] Mako-FG-Overlay : FrameGen for FFVII Remake/Rebirth and more",
+      "authorHash": "656c828c5b48a65f",
+      "sourceLinks": [
+        "https://github.com/ocheanlab/mako-fg-overlay"
+      ],
+      "externalUrl": null,
+      "body": "I wanted to have the best possible experience for FFVII Remake/Rebirth that are particular better in 60 fps. And I felt other might be interesting by that as well. Few keypoints were done to achieve it : Achieving a stable 60 fps : Frame Generation and extensive testing to avoid text on screen issues A more acceptable visual for Rebirth in handheld : this could be achieved by having docked frequencies in handheld. Needs the console to be charging (or with a good powerbank) Auto switch to the best parameters with Auto Mode. You give base FPS (e.g. 30) and target FPS (e.g. 60) and the overlay will change dynamically the settings to try to achieve it and handle switch between handheld/boost mode I am also used to swap A/B buttons and have PS5 layout and that's now an option. Additionally, the PC version of parameters are also enabled in the menu of the game and accessible in the overlay. I also extended it to FC 27 with 60 fps and 2X FrameGen that achieve stable 120 fps in boost mode (docked or handheld while charging) and ~100 fps in handheld with VRR. For Other games, the overalys display fps and additional information such Battery level, frequency, etc. How to install it : Github :",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzqsrt/release_makofgoverlay_framegen_for_ffvii/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T16:15:38Z",
+      "score": 3,
+      "comments": 0,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzp5hc",
       "title": "Which firmware version is on each Switch 2 game card?",
@@ -509,7 +540,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yz6yke/tu94114_minecraft_port_on_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
-      "score": 7,
+      "score": 6,
       "comments": 5,
       "topReplies": [
         {
@@ -20737,69 +20768,10 @@
       "comments": 19,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1yby98y",
-      "title": "Alguien me ayuda tengo un inconveniente con una NINTENDO SWITCH OLED",
-      "authorHash": "4b0635e7b883bf6c",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yby98y/alguien_me_ayuda_tengo_un_inconveniente_con_una/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T16:23:58Z",
-      "score": 0,
-      "comments": 2,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yby5fl",
-      "title": "I replaced my ESP32 bridge with a spare Wi-Fi router and a Python script",
-      "authorHash": "60e73ae3f9d0087c",
-      "sourceLinks": [
-        "https://github.com/Smoka99/fakenet-switch"
-      ],
-      "externalUrl": null,
-      "body": "I wanted to send homebrew payloads from my PC to my Nintendo Switch over Wi-Fi while keeping the console offline. My setup uses a second router with no internet uplink. It just links the PC and the Switch over a local Wi-Fi network. My PC can still get online over Ethernet through my main router, with internet sharing turned off. Where FakeNet Switch comes in fakenet.py runs on the PC and answers the Switch’s DNS and HTTP connectivity checks locally. I set the Switch’s manual DNS to the PC’s Wi-Fi IP, and the connection test passed even though the second router was offline. send_payload.py sends a payload over that same Wi-Fi network to a compatible homebrew loader already listening on the Switch. So the spare router provides the Wi-Fi link, and the PC handles the connectivity check and payload transfer. No ESP32 needed. The offline setup comes from the second router having no path to the internet. The DNS setting just tells the Switch where to send its connectivity queries. It runs on Python 3.8+ with no extra packages. If you try it, I’d love to hear which loader you used and how it went. FakeNet Switch on GitHub · MIT license · English and Italian setup guides P.S. I mainly buil",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yby5fl/i_replaced_my_esp32_bridge_with_a_spare_wifi/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T16:19:59Z",
-      "score": 16,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yby2av",
-      "title": "Switch 2 Editions Question!",
-      "authorHash": "659830300f80b0b4",
-      "externalUrl": null,
-      "body": "This has probably ask and answered many times but here i am asking the question, are Switch 2 edition playable or dumpable from the versions that you own? Like NUP files?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yby2av/switch_2_editions_question/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T16:16:31Z",
-      "score": 4,
-      "comments": 8,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yby0ai",
-      "title": "will there be a jb for 23.5.0 or its impossible?",
-      "authorHash": "58b25469a2525650",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yby0ai/will_there_be_a_jb_for_2350_or_its_impossible/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T16:14:15Z",
-      "score": 0,
-      "comments": 30,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T16:05:07Z",
+    "at": "2027-01-02T16:35:07Z",
     "threads": 30,
     "observations": []
   }
