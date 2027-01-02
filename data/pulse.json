@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2027-01-02T06:13:58Z",
+  "updatedAt": "2027-01-02T06:43:44Z",
   "sourceTimes": {
-    "community": "2027-01-02T06:05:01Z",
+    "community": "2027-01-02T06:35:04Z",
     "gbatemp": "2027-01-02T04:13:31Z",
-    "discords": "2027-01-02T06:13:49Z"
+    "discords": "2027-01-02T06:43:36Z"
   },
   "window": {
     "days": 30,
-    "from": "2026-12-03T06:20:52Z",
-    "to": "2027-01-02T05:36:43Z"
+    "from": "2026-12-03T07:04:19Z",
+    "to": "2027-01-02T06:05:32Z"
   },
   "stats": {
-    "posts": 1201,
+    "posts": 1199,
     "subreddits": 3,
     "threads": 30,
     "servers": 6,
     "members": 338315,
-    "online": 64468
+    "online": 61914
   },
   "lead": {
     "name": "Longshot",
@@ -65,7 +65,7 @@
       "name": "kaihen",
       "mentions": 69,
       "score": 1844,
-      "comments": 910,
+      "comments": 912,
       "firstSeen": "2026-12-03T09:31:12Z",
       "lastSeen": "2027-01-02T02:08:38Z",
       "sample": {
@@ -89,8 +89,8 @@
       "key": "port",
       "name": "port",
       "mentions": 65,
-      "score": 1961,
-      "comments": 313,
+      "score": 1970,
+      "comments": 314,
       "firstSeen": "2026-12-03T21:08:15Z",
       "lastSeen": "2027-01-02T00:10:55Z",
       "sample": {
@@ -108,10 +108,10 @@
     {
       "key": "fps",
       "name": "FPS",
-      "mentions": 45,
-      "score": 6109,
+      "mentions": 44,
+      "score": 6104,
       "comments": 1207,
-      "firstSeen": "2026-12-03T06:30:31Z",
+      "firstSeen": "2026-12-04T06:32:14Z",
       "lastSeen": "2027-01-02T00:10:55Z",
       "sample": {
         "id": "1ye3xic",
@@ -148,10 +148,10 @@
     {
       "key": "native",
       "name": "native",
-      "mentions": 35,
-      "score": 1181,
+      "mentions": 34,
+      "score": 1174,
       "comments": 220,
-      "firstSeen": "2026-12-03T06:30:31Z",
+      "firstSeen": "2026-12-03T10:20:00Z",
       "lastSeen": "2027-01-01T10:30:04Z",
       "sample": {
         "id": "1yhrbzv",
@@ -168,10 +168,10 @@
     {
       "key": "oot",
       "name": "OOT",
-      "mentions": 32,
+      "mentions": 31,
       "score": 772,
-      "comments": 742,
-      "firstSeen": "2026-12-03T06:20:52Z",
+      "comments": 735,
+      "firstSeen": "2026-12-03T18:20:11Z",
       "lastSeen": "2026-12-24T04:37:41Z",
       "sample": {
         "id": "1yg0doh",
@@ -194,7 +194,7 @@
       "key": "recomp",
       "name": "Recomp",
       "mentions": 30,
-      "score": 2341,
+      "score": 2342,
       "comments": 736,
       "firstSeen": "2026-12-03T13:18:10Z",
       "lastSeen": "2026-12-29T07:53:30Z",
@@ -239,8 +239,8 @@
       "key": "bedrop",
       "name": "BedROP",
       "mentions": 28,
-      "score": 1064,
-      "comments": 756,
+      "score": 1066,
+      "comments": 762,
       "firstSeen": "2026-12-09T17:10:37Z",
       "lastSeen": "2027-01-01T22:57:10Z",
       "sample": {
@@ -264,8 +264,8 @@
       "key": "homebrew",
       "name": "homebrew",
       "mentions": 27,
-      "score": 857,
-      "comments": 314,
+      "score": 862,
+      "comments": 315,
       "firstSeen": "2026-12-03T15:29:05Z",
       "lastSeen": "2027-01-01T22:08:14Z",
       "sample": {
@@ -937,9 +937,9 @@
       "slug": "mario-kart-world",
       "name": "Mario Kart World",
       "signal": "mixed",
-      "mentions": 8,
+      "mentions": 7,
       "works": 2,
-      "issues": 3,
+      "issues": 2,
       "asks": 5,
       "samples": [
         {
@@ -950,15 +950,6 @@
           "score": 6,
           "verdict": "mixed",
           "quote": "Seems wild to not use that recomp. This runs perfect in the recomp.... Had massive texture problems with the recomp, but lichii runs fine for me."
-        },
-        {
-          "id": "1ybmzqd",
-          "title": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmzqd/mkwrecomp_nonstop_stuttering_during_races_on/",
-          "createdAt": "2026-12-03T06:32:32Z",
-          "score": 2,
-          "verdict": "issues",
-          "quote": "[mkw-recomp] Non-stop stuttering during races on adriadam10 build (v0.1.21-Linux-x86_64)"
         },
         {
           "id": "1yf6qe9",
@@ -1278,35 +1269,6 @@
       ]
     },
     {
-      "slug": "zelda-echoes-of-wisdom",
-      "name": "The Legend of Zelda: Echoes of Wisdom",
-      "signal": "works",
-      "mentions": 2,
-      "works": 1,
-      "issues": 0,
-      "asks": 1,
-      "samples": [
-        {
-          "id": "1ybmyj8",
-          "title": "[WIP] The Legend of Zelda: Echoes of Wisdom [PPSA99203] — Native PS5 Static Recompilation running at 1440p / 60 FPS on real hardware",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybmyj8/wip_the_legend_of_zelda_echoes_of_wisdom/",
-          "createdAt": "2026-12-03T06:30:31Z",
-          "score": 8,
-          "verdict": "works",
-          "quote": "[WIP] The Legend of Zelda: Echoes of Wisdom [PPSA99203] — Native PS5 Static Recompilation running at 1440p / 60 FPS on real hardware"
-        },
-        {
-          "id": "1ybqn7h",
-          "title": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder",
-          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybqn7h/release_the_legend_of_zelda_echoes_of_wisdom/",
-          "createdAt": "2026-12-03T10:20:00Z",
-          "score": 2,
-          "verdict": "asked",
-          "quote": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder"
-        }
-      ]
-    },
-    {
       "slug": "nintendo-switch-2-welcome-tour",
       "name": "Nintendo Switch 2 Welcome Tour",
       "signal": "works",
@@ -1532,6 +1494,26 @@
           "quote": "I'm on a desperate search to find the .nup dump for title \"0400341027E14000\" Stellar Blade Complete Edition."
         }
       ]
+    },
+    {
+      "slug": "zelda-echoes-of-wisdom",
+      "name": "The Legend of Zelda: Echoes of Wisdom",
+      "signal": "asked",
+      "mentions": 1,
+      "works": 0,
+      "issues": 0,
+      "asks": 1,
+      "samples": [
+        {
+          "id": "1ybqn7h",
+          "title": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder",
+          "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybqn7h/release_the_legend_of_zelda_echoes_of_wisdom/",
+          "createdAt": "2026-12-03T10:20:00Z",
+          "score": 2,
+          "verdict": "asked",
+          "quote": "[Release] The Legend of Zelda: Echoes of Wisdom (PPSA99203) v0.1.0 — Native PS5 Static Recompilation + Linux AppImage Builder"
+        }
+      ]
     }
   ],
   "blindSpots": [
@@ -1595,19 +1577,19 @@
     }
   ],
   "discord": {
-    "updatedAt": "2027-01-02T06:13:49Z",
+    "updatedAt": "2027-01-02T06:43:36Z",
     "servers": 6,
     "members": 338315,
-    "online": 64468,
+    "online": 61914,
     "rooms": [
       {
         "name": "Nintendo Homebrew",
         "note": "nh-server / switch-guide, the widest Switch homebrew room",
         "logo": "/assets/rooms/auto-nintendo-homebrew-291a25f24c.png",
         "invite": "https://discord.gg/C29hYvh",
-        "members": 277778,
-        "online": 52479,
-        "change7d": 0.0020200708467704117
+        "members": 277779,
+        "online": 50344,
+        "change7d": 0.0020236781161396445
       },
       {
         "name": "r/switch2hacks",
@@ -1615,7 +1597,7 @@
         "logo": "/assets/rooms/auto-switch2hacks-c4535946e8.png",
         "invite": "https://discord.gg/switch2hacks",
         "members": 19625,
-        "online": 4192,
+        "online": 4001,
         "change7d": 0.007081644173038436
       },
       {
@@ -1624,7 +1606,7 @@
         "logo": "/assets/rooms/auto-reswitched-7d71540b1b.png",
         "invite": "https://discord.gg/ZdqEhed",
         "members": 15810,
-        "online": 3844,
+        "online": 3741,
         "change7d": 0.0030452988199467074
       },
       {
@@ -1633,7 +1615,7 @@
         "logo": "/assets/rooms/auto-switchpirates-5f0e0baeb3.png",
         "invite": "https://discord.gg/NKxpPjGpx5",
         "members": 13534,
-        "online": 2109,
+        "online": 2061,
         "change7d": 0.003931459090571916
       },
       {
@@ -1642,7 +1624,7 @@
         "logo": "/assets/rooms/auto-switchmodders-08c6b4e89b.png",
         "invite": "https://discord.gg/xnSUeETRTf",
         "members": 5930,
-        "online": 985,
+        "online": 937,
         "change7d": 0.0023664638269100743
       },
       {
@@ -1650,9 +1632,9 @@
         "note": "general console room",
         "logo": "/assets/rooms/auto-nintendoswitch2-7e3951008b.png",
         "invite": "https://discord.gg/r-nintendoswitch2-1354108819432673322",
-        "members": 5638,
-        "online": 859,
-        "change7d": 0.013299784327821711
+        "members": 5637,
+        "online": 830,
+        "change7d": 0.013120057512580876
       }
     ],
     "announcements": []
