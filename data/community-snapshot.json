@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T09:13:20Z",
-  "collectedAt": "2027-01-02T09:05:04Z",
+  "updatedAt": "2027-01-02T09:43:14Z",
+  "collectedAt": "2027-01-02T09:35:00Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 797
+      "posts": 796
     },
     {
       "name": "SwitchPirates2",
@@ -29,13 +29,13 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-03T09:31:12Z",
+    "from": "2026-12-03T09:44:37Z",
     "to": "2027-01-02T08:51:52Z",
-    "posts": 1201
+    "posts": 1200
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1201,
+    "posts": 1200,
     "gamesTracked": 42,
     "gamingWorks": 19,
     "gamingIssues": 1
@@ -51,11 +51,15 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T08:51:52Z",
       "score": 0,
-      "comments": 1,
+      "comments": 2,
       "topReplies": [
         {
-          "score": 1,
+          "score": 2,
           "body": "Use bedrop to fix the super nag"
+        },
+        {
+          "score": 1,
+          "body": "Seems like QuickROP could be easier to use. Thanks for the suggestion! But I actually think that I haven't popped a Switch 1 cartridge in my Switch 2 before either. Every Switch 1 cartridge pops a \"A software update is required\" message :S"
         }
       ],
       "depth": "full"
@@ -96,7 +100,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzhm0b/sons_of_sparta_on_switch_2_v023_is_out_3852_fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T07:55:25Z",
-      "score": 9,
+      "score": 13,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -346,7 +350,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yz6yke/tu94114_minecraft_port_on_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
-      "score": 8,
+      "score": 9,
       "comments": 3,
       "topReplies": [
         {
@@ -1660,8 +1664,8 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 115,
-      "comments": 20,
+      "score": 120,
+      "comments": 22,
       "topReplies": [],
       "depth": "body"
     },
@@ -1979,7 +1983,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T14:45:42Z",
-      "score": 38,
+      "score": 39,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -2215,7 +2219,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T06:27:49Z",
-      "score": 68,
+      "score": 69,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -2468,7 +2472,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywu6gj/animal_crossing_new_leaf_port_to_ns/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T23:10:22Z",
-      "score": 44,
+      "score": 45,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -2787,7 +2791,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 148,
+      "score": 150,
       "comments": 17,
       "topReplies": [],
       "depth": "body"
@@ -3029,7 +3033,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 135,
+      "score": 138,
       "comments": 18,
       "topReplies": [],
       "depth": "body"
@@ -20888,20 +20892,6 @@
       "createdAt": "2026-12-03T09:44:37Z",
       "score": 2,
       "comments": 6,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybpuyc",
-      "title": "USB Tool: USB drives on Switch 2, copy files to microSD without any network setup (kaiHEN)",
-      "authorHash": "7a4c37e50ab50cb9",
-      "externalUrl": null,
-      "body": "",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybpuyc/usb_tool_usb_drives_on_switch_2_copy_files_to/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T09:31:12Z",
-      "score": 323,
-      "comments": 34,
       "topReplies": [],
       "depth": "full"
     }
