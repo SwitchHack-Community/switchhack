@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T05:43:16Z",
-  "collectedAt": "2027-01-02T05:35:05Z",
+  "updatedAt": "2027-01-02T06:13:19Z",
+  "collectedAt": "2027-01-02T06:05:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 792
+      "posts": 793
     },
     {
       "name": "SwitchPirates2",
@@ -30,17 +30,34 @@
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
     "from": "2026-12-03T06:20:52Z",
-    "to": "2027-01-02T03:54:41Z",
-    "posts": 1200
+    "to": "2027-01-02T05:36:43Z",
+    "posts": 1201
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1200,
+    "posts": 1201,
     "gamesTracked": 42,
     "gamingWorks": 21,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yzf8l4",
+      "title": "FTP wirelessly to Switch2 SD card",
+      "authorHash": "31f0c8288c3d8de2",
+      "sourceLinks": [
+        "https://github.com/Nm12-GH/SimpleFTP-Ounce"
+      ],
+      "externalUrl": null,
+      "body": "Hope this might be useful to other noobs like myself who are encountering issues with wireless FTP into jailbroken SW2 SD card. Problem: I couldn't get OunceShell & SW2Transfer to work for my network / PC / SW2. Solution: Use SimpleFTP-Ounce + Filezilla , works without any complex setup. Thanks to the dev Nm12-GH !",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzf8l4/ftp_wirelessly_to_switch2_sd_card/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T05:36:43Z",
+      "score": 3,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzddq4",
       "title": "they said it was fake lol",
@@ -65,7 +82,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T02:23:00Z",
       "score": 2,
-      "comments": 12,
+      "comments": 13,
       "topReplies": [],
       "depth": "full"
     },
