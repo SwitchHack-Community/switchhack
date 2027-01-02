@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T11:13:15Z",
-  "collectedAt": "2027-01-02T11:05:00Z",
+  "updatedAt": "2027-01-02T11:43:17Z",
+  "collectedAt": "2027-01-02T11:35:03Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 797
+      "posts": 799
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 283
+      "posts": 282
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,46 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-03T11:25:28Z",
-    "to": "2027-01-02T10:22:31Z",
-    "posts": 1198
+    "from": "2026-12-03T12:39:43Z",
+    "to": "2027-01-02T11:16:17Z",
+    "posts": 1199
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1198,
+    "posts": 1199,
     "gamesTracked": 41,
     "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yzkt1k",
+      "title": "Is it worth it staying below 23.0.1",
+      "authorHash": "ed504d32a00acd7f",
+      "externalUrl": null,
+      "body": "How more likely is that kernel exploit will be found for versions below 23.0.1 over 23.0.1? Is there actually a realistic added chance for lower versions? I'm sitting on 22.1.0 waiting and wondering what's best. Thanks!",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzkt1k/is_it_worth_it_staying_below_2301/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T11:16:17Z",
+      "score": 2,
+      "comments": 3,
+      "topReplies": [],
+      "depth": "full"
+    },
+    {
+      "id": "1yzkpx5",
+      "title": "Zelda 3 HD-2D for Switch 2",
+      "authorHash": "558596bf2522f609",
+      "externalUrl": null,
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yzkpx5/zelda_3_hd2d_for_switch_2/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T11:10:53Z",
+      "score": 0,
+      "comments": 2,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzjxzm",
       "title": "Should I wait for Smash bros entry exploit or just buy Minecraft for QuickROP?",
@@ -110,8 +138,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzi3vy/request_regarding_quickrop_and_a_community_polled/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T08:25:51Z",
-      "score": 4,
-      "comments": 3,
+      "score": 5,
+      "comments": 15,
       "topReplies": [
         {
           "score": 1,
@@ -137,7 +165,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzhm0b/sons_of_sparta_on_switch_2_v023_is_out_3852_fps/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T07:55:25Z",
-      "score": 14,
+      "score": 18,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -152,7 +180,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T07:08:36Z",
       "score": 1,
-      "comments": 5,
+      "comments": 7,
       "topReplies": [],
       "depth": "full"
     },
@@ -211,7 +239,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T03:54:41Z",
       "score": 0,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [],
       "depth": "full"
     },
@@ -225,7 +253,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T02:23:00Z",
       "score": 1,
-      "comments": 15,
+      "comments": 16,
       "topReplies": [],
       "depth": "full"
     },
@@ -252,8 +280,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzb1ak/loading_times_are_an_invention_of_the_cia/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:51:50Z",
-      "score": 68,
-      "comments": 29,
+      "score": 90,
+      "comments": 31,
       "topReplies": [],
       "depth": "full"
     },
@@ -269,19 +297,19 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:45:41Z",
-      "score": 21,
-      "comments": 4,
+      "score": 23,
+      "comments": 5,
       "topReplies": [
+        {
+          "score": 3,
+          "body": "90dns already had multiple options for self-hosting but this does make the process easier for the average user"
+        },
         {
           "score": 2,
           "body": "just updated https://www.reddit.com/r/switch2hacks/comments/1xzx300/request_pinned_faq_containing_a_list_of_questions/ to contain yours linked for linux and home assistant versions"
         },
         {
-          "score": 1,
-          "body": "90dns already had multiple options for self-hosting but this does make the process easier for the average user"
-        },
-        {
-          "score": 1,
+          "score": 2,
           "body": "this is cool, waiting for some testing. kinda sad i can't use internet cus im worried about supernag for civ7"
         }
       ],
@@ -296,8 +324,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz9u3j/retro_online_v110_retroachievements_on_switch_1_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:51:07Z",
-      "score": 13,
-      "comments": 1,
+      "score": 16,
+      "comments": 2,
       "topReplies": [],
       "depth": "full"
     },
@@ -310,7 +338,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz903q/wip_skate_3_port_60fps_1080p/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T00:10:55Z",
-      "score": 17,
+      "score": 19,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -343,20 +371,20 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz7bq8/introducing_quickrop_democratizing_bedrop_for/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:57:10Z",
-      "score": 87,
-      "comments": 88,
+      "score": 99,
+      "comments": 108,
       "topReplies": [
         {
-          "score": 16,
+          "score": 20,
           "body": "Wait, no friend required anymore on the Switch2? So we just need a Minecraft Switch 1 cartridge and a modded Switch with CFW? Is that real?"
         },
         {
-          "score": 12,
+          "score": 14,
           "body": "Yes, it's real. It's has been in the works for the past few weeks"
         },
         {
           "score": 9,
-          "body": "Is there a way to find such an old nsp for 1.18.12?"
+          "body": "Is there a way to find such an old nsp for 1.18.12? Update: it was posted below after many people started asking"
         }
       ],
       "depth": "full"
@@ -373,7 +401,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6zfw/release_kaihen_reload_reload_kaihen_from_an/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:41:52Z",
-      "score": 27,
+      "score": 29,
       "comments": 0,
       "topReplies": [],
       "depth": "full"
@@ -420,7 +448,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz6lcy/when_was_pokémon_sv_added_to_the_functionblacklist/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T22:23:58Z",
-      "score": 4,
+      "score": 5,
       "comments": 10,
       "topReplies": [
         {
@@ -480,8 +508,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yz5ujp/sw2xbox_xbox_emulation_on_switch_2_early_alpha/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T21:50:36Z",
-      "score": 28,
-      "comments": 3,
+      "score": 32,
+      "comments": 4,
       "topReplies": [],
       "depth": "full"
     },
@@ -536,7 +564,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T19:18:38Z",
       "score": 13,
-      "comments": 19,
+      "comments": 20,
       "topReplies": [
         {
           "score": 7,
@@ -563,7 +591,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:57:53Z",
       "score": 6,
-      "comments": 13,
+      "comments": 14,
       "topReplies": [
         {
           "score": 3,
@@ -590,7 +618,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T18:35:42Z",
       "score": 0,
-      "comments": 12,
+      "comments": 21,
       "topReplies": [
         {
           "score": 3,
@@ -598,11 +626,11 @@
         },
         {
           "score": 2,
-          "body": "Nflow is running oot remake fine without a donor"
+          "body": "You can try to use a demo if You have one allready instaled"
         },
         {
           "score": 2,
-          "body": "There is a solution for you. You ll need those 3 apps, Kaidump, Seedswap, and Chiral FTP. Use the Zelda to get to homebrew. From there, use kaidump to dump the zelda game as a nup, and make sure it also downloads the icon. Locate the dump from by using chiral (file manager option) to move the dump to the nsp folder inside of seedswap folder. Then, go to seedswap and navigate to HOME menu from the left side of the screen, locate the zelda game, select by pressing A, then install it by clicking on"
+          "body": "Nflow is running oot remake fine without a donor"
         }
       ],
       "depth": "full"
@@ -817,7 +845,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T13:51:36Z",
       "score": 3,
-      "comments": 2,
+      "comments": 3,
       "topReplies": [],
       "depth": "full"
     },
@@ -899,7 +927,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyrhvj/emerald_nx2_pokémon_emerald_native_port_voxel_3d/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T10:30:04Z",
-      "score": 109,
+      "score": 112,
       "comments": 23,
       "topReplies": [],
       "depth": "full"
@@ -913,7 +941,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yymw6d/i_made_a_site_to_check_if_games_play_in_english/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T05:25:58Z",
-      "score": 5,
+      "score": 4,
       "comments": 2,
       "topReplies": [],
       "depth": "full"
@@ -927,7 +955,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yylyo6/release_infamous_2_running_natively_on_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T04:28:18Z",
-      "score": 54,
+      "score": 55,
       "comments": 9,
       "topReplies": [],
       "depth": "full"
@@ -1049,7 +1077,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:45:17Z",
       "score": 31,
-      "comments": 20,
+      "comments": 21,
       "topReplies": [
         {
           "score": 10,
@@ -1075,7 +1103,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyk5ha/unmodded_switch_1_v2_system_data_transfer_to/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:37:23Z",
-      "score": 1,
+      "score": 0,
       "comments": 3,
       "topReplies": [],
       "depth": "full"
@@ -1089,7 +1117,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyjzgv/beyond_backups_what_would_you_like_to_see_from/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T02:27:12Z",
-      "score": 196,
+      "score": 202,
       "comments": 60,
       "topReplies": [],
       "depth": "full"
@@ -1106,8 +1134,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyig9j/svchain_load_kaihen_through_pokemon_scarlet_and/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-01T00:55:30Z",
-      "score": 118,
-      "comments": 50,
+      "score": 120,
+      "comments": 51,
       "topReplies": [],
       "depth": "full"
     },
@@ -1243,7 +1271,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yyb894/oqb_updater_for_nintendo_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T18:50:19Z",
-      "score": 26,
+      "score": 25,
       "comments": 47,
       "topReplies": [],
       "depth": "full"
@@ -1289,7 +1317,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yy9e2k/update_2_i_finally_managed_to_jailbreak_my_switch/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T17:28:29Z",
-      "score": 69,
+      "score": 71,
       "comments": 43,
       "topReplies": [],
       "depth": "full"
@@ -1458,7 +1486,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T07:40:02Z",
-      "score": 108,
+      "score": 109,
       "comments": 11,
       "topReplies": [],
       "depth": "full"
@@ -1503,8 +1531,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxws92/how_to_avoid_supernag_while_jailbreaking/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-31T06:08:21Z",
-      "score": 9,
-      "comments": 12,
+      "score": 10,
+      "comments": 13,
       "topReplies": [
         {
           "score": 6,
@@ -1603,7 +1631,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yxogdu/i_got_android_17_lineageos_240_running_natively/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T23:19:24Z",
-      "score": 411,
+      "score": 414,
       "comments": 105,
       "topReplies": [],
       "depth": "full"
@@ -1701,7 +1729,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 120,
+      "score": 121,
       "comments": 22,
       "topReplies": [],
       "depth": "body"
@@ -2020,7 +2048,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T14:45:42Z",
-      "score": 39,
+      "score": 40,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -2256,7 +2284,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T06:27:49Z",
-      "score": 69,
+      "score": 72,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -2371,7 +2399,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywzqjq/release_geometry_wars_retro_evolved_2_native/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T03:29:38Z",
-      "score": 10,
+      "score": 11,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -3070,7 +3098,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 138,
+      "score": 139,
       "comments": 18,
       "topReplies": [],
       "depth": "body"
@@ -4185,7 +4213,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 407,
+      "score": 408,
       "comments": 64,
       "topReplies": [],
       "depth": "body"
@@ -20840,20 +20868,6 @@
       "createdAt": "2026-12-03T12:39:43Z",
       "score": 0,
       "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybrqlb",
-      "title": "Longshot Shader Pipelines (Linux - CachyOS)",
-      "authorHash": "071580c476f83ec7",
-      "externalUrl": null,
-      "body": "Seeking help on fastening the shader pipeline step in Linux (CachyOS). I have came across a bunch of reddit posts on how we can increase the shader cache size in windows and this largely solves the shader pipeline build on each load in longshot. Can anyone help me on how we can solve that in linux ? System Longshot stable 3.2.0 Ryzen 7 7435HS Rtx 4050 24GB DDR5 Appreciate all the inputs and guidance in advance.",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybrqlb/longshot_shader_pipelines_linux_cachyos/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T11:25:28Z",
-      "score": 2,
-      "comments": 3,
       "topReplies": [],
       "depth": "full"
     }
