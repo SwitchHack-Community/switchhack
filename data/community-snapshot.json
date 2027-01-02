@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-02T13:05:02Z",
-  "collectedAt": "2027-01-02T13:05:02Z",
+  "updatedAt": "2027-01-02T13:35:01Z",
+  "collectedAt": "2027-01-02T13:35:01Z",
   "subreddits": [
     {
       "name": "switch2hacks",
       "url": "https://www.reddit.com/r/switch2hacks/",
       "depth": "full",
       "transport": "browser-dom",
-      "fresh": 177,
-      "mode": "week",
-      "pages": 8,
-      "checkedAt": "2027-01-02T13:05:05.560Z",
-      "newPosts": 1,
+      "fresh": 3,
+      "mode": "latest",
+      "pages": 1,
+      "checkedAt": "2027-01-02T13:35:04.255Z",
+      "newPosts": 0,
       "lastRecentAt": "2027-01-02T13:05:05.560Z",
       "lastOlderAt": "2027-01-02T13:05:05.560Z",
       "lastReconciledAt": "2027-01-02T07:05:03.186Z",
-      "posts": 800
+      "posts": 797
     },
     {
       "name": "SwitchPirates2",
@@ -25,40 +25,40 @@
       "fresh": 3,
       "mode": "latest",
       "pages": 1,
-      "checkedAt": "2027-01-02T13:05:22.274Z",
+      "checkedAt": "2027-01-02T13:35:04.854Z",
       "newPosts": 0,
       "lastRecentAt": "2027-01-02T07:06:06.284Z",
       "lastOlderAt": "2027-01-02T07:06:06.284Z",
       "lastReconciledAt": "2027-01-02T07:06:06.284Z",
-      "posts": 281
+      "posts": 279
     },
     {
       "name": "SwitchHacks",
       "url": "https://www.reddit.com/r/SwitchHacks/",
       "depth": "body",
       "transport": "browser-dom",
-      "fresh": 3,
-      "mode": "latest",
-      "pages": 1,
-      "checkedAt": "2027-01-02T13:05:23.155Z",
+      "fresh": 27,
+      "mode": "week",
+      "pages": 2,
+      "checkedAt": "2027-01-02T13:35:05.965Z",
       "newPosts": 0,
-      "lastRecentAt": "2027-01-02T11:35:14.251Z",
-      "lastOlderAt": "2027-01-02T07:06:30.759Z",
+      "lastRecentAt": "2027-01-02T13:35:05.965Z",
+      "lastOlderAt": "2027-01-02T13:35:05.965Z",
       "lastReconciledAt": "2027-01-02T07:06:30.759Z",
       "posts": 117
     }
   ],
   "transport": "switch2hacks:browser-dom, SwitchPirates2:browser-dom, SwitchHacks:browser-dom",
   "coverage": {
-    "from": "2026-12-03T13:09:51Z",
+    "from": "2026-12-03T13:37:08Z",
     "to": "2027-01-02T12:38:43Z",
-    "posts": 1198
+    "posts": 1193
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1198,
-    "gamesTracked": 42,
-    "gamingWorks": 24,
+    "posts": 1193,
+    "gamesTracked": 41,
+    "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
@@ -72,7 +72,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T12:38:43Z",
       "score": 0,
-      "comments": 2,
+      "comments": 6,
       "topReplies": [],
       "depth": "full"
     },
@@ -86,7 +86,7 @@
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T11:16:17Z",
       "score": 7,
-      "comments": 11,
+      "comments": 12,
       "topReplies": [],
       "depth": "full"
     },
@@ -99,7 +99,7 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzkpx5/zelda_3_hd2d_for_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T11:10:53Z",
-      "score": 15,
+      "score": 19,
       "comments": 4,
       "topReplies": [],
       "depth": "full"
@@ -336,7 +336,7 @@
         "https://github.com/not-spectre/ns2-whitelist-ap"
       ],
       "externalUrl": null,
-      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your ",
+      "body": "If you don't want to rely on 90DNS and have a Linux machine with Docker or a Home Assistant OS setup, I put together NS2 Whitelist AP—a tool that turns an unused Wi-Fi radio (wlan0 or a USB Wi-Fi adapter) into a fail-closed, kernel-level whitelist Access Point for your Switch 2. Why use this over 90DNS? Default-deny allowlist instead of a blocklist: Everything returns NXDOMAIN unless you explicitly allow it (e.g. ouncebrew.org, github.com, etc.). Blocks raw IPs & DNS bypasses at the kernel (nftables): Public DNS blockers can't stop hardcoded IPs or homebrew that queries 1.1.1.1 / 8.8.8.8 directly. NS2 Whitelist AP drops all outbound traffic on wlan0 except IPv4 addresses dynamically resolved for your allowed_domains (via dnsmasq nftset), and hard-blocks forwarded ports 53/853. IPv6 completely disabled & dropped: Disabled on wlan0, AAAA queries filtered, and all IPv6 packets dropped in nftables (without touching IPv6 on your host's Ethernet interface, so Matter/Thread and normal LAN services keep working). 100% local Switch 2 connectivity check: Spoofs ctest.p01.ctest.srv.nintendo.net (plus Switch 1 ctest domains) locally on your host with 200 OK (X-Organization: Nintendo), so your",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzax0o/introducing_ns2_whitelist_ap_a_selfhosted/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T01:45:41Z",
@@ -915,7 +915,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yytyq5/stripped_backplate_screws/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T13:03:28Z",
-      "score": 1,
+      "score": 2,
       "comments": 4,
       "topReplies": [],
       "depth": "body"
@@ -1772,7 +1772,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxk9yh/cachalote_recompiles_gamecube_and_wii_games_right/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T20:17:42Z",
-      "score": 121,
+      "score": 123,
       "comments": 22,
       "topReplies": [],
       "depth": "body"
@@ -2091,7 +2091,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yxbxdt/razornx_need_for_speed_most_wanted_2005_xbox_og/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T14:45:42Z",
-      "score": 40,
+      "score": 41,
       "comments": 1,
       "topReplies": [],
       "depth": "body"
@@ -2327,7 +2327,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yx33f6/showcase_beat_saber_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T06:27:49Z",
-      "score": 72,
+      "score": 76,
       "comments": 12,
       "topReplies": [],
       "depth": "body"
@@ -2370,7 +2370,7 @@
         "https://github.com/GabrielDZN/fc27-switch2-60fps"
       ],
       "externalUrl": null,
-      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in ",
+      "body": "Hey everyone! I just made a 60 FPS patch for the Switch 2 version of FC 27, together with Claude. I was tired of playing at 30 FPS, so I used Claude to help me build it. It has been working perfectly in my tests. I recommend **version B**, which uses dynamic resolution, so the image still looks good. **Game version:** it only works on **v1.8f.d0b6**, the update that came out a few weeks ago. If your dump is up to date, it should be the same one. The script checks your version and stops if it doesn't match. if you don't have the dump, search on internet, its easy to find. **How to install:** follow the README. You need the `main` file from the ExeFS of your own dump. A Python script applies the patch to it and creates the right folders for kaiHEN or SeedSwap. I didn't have much luck with plain .ips patches on seedswap, which is why the `main` has to be converted. **Good to know:**- Gameplay targets 60 FPS, cutscenes stay at 30- The game's VRR limit is also raised to 60. I haven't tested VRR on a TV- Play offline only- No game files are included **GitHub:** https://github.com/GabrielDZN/fc27-switch2-60fps Please try it on your own dump and let me know if it works, and how it runs in",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yx0x12/i_made_a_60_fps_patch_for_ea_sports_fc_27_on/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-30T04:29:28Z",
@@ -2442,7 +2442,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywzqjq/release_geometry_wars_retro_evolved_2_native/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-30T03:29:38Z",
-      "score": 11,
+      "score": 12,
       "comments": 3,
       "topReplies": [],
       "depth": "body"
@@ -2681,11 +2681,11 @@
           "body": "I would suggest you to learn the meaning of anecdotal evidence. Stating facts that you don’t like isn’t trashing. Just because your switch wasn’t bricked doesn’t mean it can’t brick. The author themselves put a big warning to let you know it can brick your console. It also caution you that installing on home screen add another potential risk of getting your switch 2 ban, on top of using the fs exploit. It’s also not specific to seedswap. The exploit is still in the experimental stage for all lau"
         },
         {
-          "score": 9,
+          "score": 10,
           "body": "Hacking with the hope to avoid a ban is mentally ill. The second you play random internet games on your Nintendo console, its an offline device or on the ban hammer list. Playstation doesnt care so you can do it there, or on PC. But the big N? Even on the switch 1 its a thin layer and requires safeguards. Still a lot of people got banned. My switch 2 is an offline device, and when i play enough games to get its worth back (so around 7 big games) its a free gaming console in my opinion"
         },
         {
-          "score": 7,
+          "score": 8,
           "body": "Pretty sure most people mistake seedswap for seedsow entry point as it is statically the biggest reason for bricks. Im using it for switch 1 games and its great, nx flow did not work for them."
         }
       ],
@@ -2899,7 +2899,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1ywav2v/psvita_style_frontend_for_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-29T08:29:39Z",
-      "score": 150,
+      "score": 151,
       "comments": 17,
       "topReplies": [],
       "depth": "body"
@@ -2983,7 +2983,7 @@
         "https://github.com/RAM-1EL/gungnir"
       ],
       "externalUrl": null,
-      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by ",
+      "body": "Final Fantasy XIII-2 (Xbox 360) running natively on the Switch 2. Bring your own game: no game files are included. GitHub page: https://github.com/wesleyxdz/ffxiii-2-switch2 Download version 1.0 (choose \"Source code (zip)\", that is the build kit): https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0 Instructions, from your disc to the SD card: https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/INSTRUCTIONS.txt PLEASE READ FIRST: THIS IS THE FIRST RELEASE Expect bugs. It was tested by one person, on one console, and only in the first part of the game. It can crash, freeze or stop loading, and you may see graphics or sound errors, slowdowns and stutter. Cutscenes can stutter and show screen tearing. Later areas, DLC and a full playthrough are untested, so you could get stuck. Save often, in more than one slot, and back up your saves. If it crashes, copy the logs before you start the game again and open an issue on my GitHub page. WHAT IT IS Gungnir brought Final Fantasy XIII to the Switch 2. I wanted the sequel too, so I combined two existing projects: FNXF XIII-2 by recomp-nx, the static recompilation of the Xbox 360 version, made for the original Switch. Gungnir by",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1ywa9qd/ff_xiii2_recomp_final_fantasy_xiii2_running/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-29T07:53:30Z",
@@ -3141,7 +3141,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yvzvpv/announcement_infamous_2_switch_port/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-28T23:13:20Z",
-      "score": 139,
+      "score": 141,
       "comments": 18,
       "topReplies": [],
       "depth": "body"
@@ -3698,7 +3698,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yv0knj/update_swiscord_120_private_calls_pictures_and/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-27T19:22:56Z",
-      "score": 37,
+      "score": 39,
       "comments": 2,
       "topReplies": [],
       "depth": "body"
@@ -4200,7 +4200,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yub2tp/release_familyguynx_v010_a_native_switch_port_of/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T21:31:36Z",
-      "score": 21,
+      "score": 22,
       "comments": 7,
       "topReplies": [],
       "depth": "body"
@@ -4256,7 +4256,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yu7p90/chrysalisnx_a_custom_switch_home_menu_with/",
       "subreddit": "SwitchHacks",
       "createdAt": "2026-12-26T18:59:51Z",
-      "score": 408,
+      "score": 409,
       "comments": 64,
       "topReplies": [],
       "depth": "body"
@@ -4321,7 +4321,7 @@
       "title": "Success booting kaiHEN on Switch 2 (FW 23.0.1) using Mig Switch + Civ-Autoloader 1.6.1!",
       "authorHash": "c86bb9c8076d0356",
       "externalUrl": null,
-      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once ",
+      "body": "Just wanted to share my setup and what finally got kaiHEN booting reliably on a Mig Switch, since a lot of people seem to struggle with timing issues (pin state frozen / user storage access was not verified). My Setup Console: Nintendo Switch 2 on Firmware 23.0.1 Game: Civilization VII v1.0.0 running on a Mig Switch with a Samsung EVO microSD card (I previously tested a SanDisk Extreme*, which didn't work for me)* Switch 2 microSD: Cleanly formatted to FAT32 (using KDE Partition Manager on SteamOS) kaiHEN Build: SeanHeuc's forked kaiHEN 20261208.1 (bootstrap.bin placed in both /kaihen/bootstrap.bin and /kaihen/bin/bootstrap.bin) Loader / Installer: Civ-Autoloader v1.6.1 installed via Civ-Autoloader-S1.nro on a modded Switch 1 What Worked for Me The Mig Switch microSD card matters a lot: I originally tried a SanDisk Extreme inside the Mig Switch with no success at all. Switching to a Samsung EVO microSD immediately eliminated the early pin state frozen errors and provided much more consistent read timings. Moving from 1.6.0-beta (54%) to 1.6.1**:** With the Samsung EVO installed, 1.6.0-beta consistently reached 54% on every run, showing that the read timing was finally stable. Once",
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yu5zjf/success_booting_kaihen_on_switch_2_fw_2301_using/",
       "subreddit": "switch2hacks",
       "createdAt": "2026-12-26T17:45:26Z",
@@ -20815,80 +20815,10 @@
       "comments": 117,
       "topReplies": [],
       "depth": "full"
-    },
-    {
-      "id": "1ybtwrj",
-      "title": "Are Game-Key Cards the next major challenge for NUP compatibility on Switch 2?",
-      "authorHash": "8747870a23fdafba",
-      "externalUrl": null,
-      "body": "With the current progress of kaiHEN and NUP support, I've been wondering about the situation with games released exclusively as Game-Key Cards. Since these cartridges don't contain the actual game data and require a download from Nintendo's servers, wouldn't obtaining a complete NUP from these titles present a new technical challenge? For example, Rayman Legends Retold is apparently going to be released as a Game-Key Card only Today. Does this mean we probably won't see it running on kaiHEN anytime soon? Is anyone currently researching how to handle Game-Key Card titles, or will this require further developments in the Switch 2 homebrew scene? I'm curious to hear what the community thinks about the future of Game-Key Card compatibility, especially considering how many third-party publishers are adopting this distribution format.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybtwrj/are_gamekey_cards_the_next_major_challenge_for/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T13:20:11Z",
-      "score": 0,
-      "comments": 29,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybtv75",
-      "title": "Triforce malware and which recomp",
-      "authorHash": "b01cf8b85aa8b6a5",
-      "externalUrl": null,
-      "body": "So i heard from someone triforce was a malware and if i need to play oot without emulator which recomp can i use?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybtv75/triforce_malware_and_which_recomp/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T13:18:10Z",
-      "score": 0,
-      "comments": 11,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybtu8j",
-      "title": "Anyone managed to get blooddusk working?",
-      "authorHash": "21a6d7a7b929d53b",
-      "externalUrl": null,
-      "body": "As per the title, anyone know which loader works with blooddusk?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybtu8j/anyone_managed_to_get_blooddusk_working/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T13:16:53Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybttm4",
-      "title": "Was fun while it lasted 🙃",
-      "authorHash": "2bbf18785953b51a",
-      "externalUrl": null,
-      "body": "So far I guess I am taking big risk and experimenting at this point, if needed please take this knowledge and note for figuring out future releases or a way to do more on higher firmware. So far my switch 2 is updated to 23.5.0 and still has seedsow lullaby, I know its a big mistake but I take the fault, I still have the artemis launcher when starting up game (demo) but says failed which i was expecting to not work on latest firmware. On top of that still can press the Y button for http and a for no rpc/pc but like I said it wont work. Good news is that, I am not banned or bricked, so thats why I wanted to post this, I wanted to know how some were able to get banned or bricked. Its also funny cause I did the http under nintendos servers the first before the no pc/rpc method so I was scared too if I ever turned wifi back on 😅 Bad news for me is that I am gonna have to wait now for future exploits access for 23.5.0 but I dont have expensive waste atleast.",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1ybttm4/was_fun_while_it_lasted/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T13:16:02Z",
-      "score": 73,
-      "comments": 37,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1ybtp19",
-      "title": "Finding dumps og updates.",
-      "authorHash": "c247a0ff22de7e40",
-      "externalUrl": null,
-      "body": "Hi. Where do I find dumps and upgrades. The usual places I go don't have them (usenet) Thanks",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1ybtp19/finding_dumps_og_updates/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T13:09:51Z",
-      "score": 0,
-      "comments": 0,
-      "topReplies": [],
-      "depth": "full"
     }
   ],
   "forumObservations": {
-    "at": "2027-01-02T13:05:36Z",
+    "at": "2027-01-02T13:35:14Z",
     "threads": 30,
     "observations": []
   }
