@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T18:13:18Z",
-  "collectedAt": "2027-01-02T18:05:00Z",
+  "updatedAt": "2027-01-02T18:43:12Z",
+  "collectedAt": "2027-01-02T18:35:05Z",
   "subreddits": [
     {
       "name": "switch2hacks",
@@ -8,7 +8,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 795
+      "posts": 794
     },
     {
       "name": "SwitchPirates2",
@@ -16,7 +16,7 @@
       "depth": "full",
       "transport": "snapshot",
       "fresh": 0,
-      "posts": 271
+      "posts": 269
     },
     {
       "name": "SwitchHacks",
@@ -29,18 +29,35 @@
   ],
   "transport": "switch2hacks:snapshot, SwitchPirates2:snapshot, SwitchHacks:snapshot",
   "coverage": {
-    "from": "2026-12-03T18:20:11Z",
-    "to": "2027-01-02T17:51:36Z",
-    "posts": 1183
+    "from": "2026-12-03T19:11:23Z",
+    "to": "2027-01-02T18:07:39Z",
+    "posts": 1180
   },
   "windowDays": 30,
   "summary": {
-    "posts": 1183,
+    "posts": 1180,
     "gamesTracked": 39,
-    "gamingWorks": 17,
+    "gamingWorks": 18,
     "gamingIssues": 1
   },
   "posts": [
+    {
+      "id": "1yztjy7",
+      "title": "Khtools - a big CLI / plugin to help you develop your homebrews",
+      "authorHash": "5c4fa8afc454bec9",
+      "sourceLinks": [
+        "https://github.com/ItsNerisma/kaihen-remote-devtools"
+      ],
+      "externalUrl": "https://github.com/ItsNerisma/kaihen-remote-devtools",
+      "body": "",
+      "url": "https://www.reddit.com/r/switch2hacks/comments/1yztjy7/khtools_a_big_cli_plugin_to_help_you_develop_your/",
+      "subreddit": "switch2hacks",
+      "createdAt": "2027-01-02T18:07:39Z",
+      "score": 4,
+      "comments": 1,
+      "topReplies": [],
+      "depth": "full"
+    },
     {
       "id": "1yzt5as",
       "title": "Linux vs M1 Mac for CIV Switch?",
@@ -67,8 +84,8 @@
       "url": "https://www.reddit.com/r/switch2hacks/comments/1yzsrqw/release_ounce_kvm_see_and_control_your_switch_2/",
       "subreddit": "switch2hacks",
       "createdAt": "2027-01-02T17:36:37Z",
-      "score": 10,
-      "comments": 0,
+      "score": 14,
+      "comments": 1,
       "topReplies": [],
       "depth": "full"
     },
@@ -577,7 +594,7 @@
       "url": "https://www.reddit.com/r/SwitchHacks/comments/1yz6yke/tu94114_minecraft_port_on_switch/",
       "subreddit": "SwitchHacks",
       "createdAt": "2027-01-01T22:40:47Z",
-      "score": 6,
+      "score": 7,
       "comments": 6,
       "topReplies": [
         {
@@ -20584,75 +20601,6 @@
           "body": "Imagine what the mods (and ports) for this game are gonna look like in a year. Kind of exciting to think about."
         }
       ],
-      "depth": "full"
-    },
-    {
-      "id": "1yc1soj",
-      "title": "Xenoblade chronicles DE switch 2 edition",
-      "authorHash": "cdeb75250e2f55b8",
-      "externalUrl": null,
-      "body": "Every usual site has a corrupted archive and other one I tried works but it is 30 GB and it still shows switch 1 version when I tried running it on eglantine emulator. So anyone got any ideas why this was the case and if anyone has the switch 2 edition? Thanks in advance",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yc1soj/xenoblade_chronicles_de_switch_2_edition/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T18:40:50Z",
-      "score": 1,
-      "comments": 3,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yc1o4u",
-      "title": "[HELP] Regarding the update process from 23.0.0 to 23.0.1 for Mario Kart 8 Deluxe",
-      "authorHash": "2dbdf16b4db75f0b",
-      "externalUrl": null,
-      "body": "Hello. First of all, thank you for reading, and thanks to anyone who can offer some help. I have a \"hacked\" (soft-modded) Switch 1 (V1) that works perfectly; it has games like *Mario Kart 8 Deluxe* installed. I want to update my Switch 2 to firmware 23.0.1 (it’s currently on 23.0.0) using the same method I used for my Switch 1—the one involving *Mario Kart 8 Deluxe*. I just received a copy of *Mario Kart 8 Deluxe* (the same one I use on my Switch 1), and it works perfectly on that console, but when I insert it into my Switch 2, it tells me that... \"The software must be updated. The data will now be downloaded.\" Why doesn't it work directly on the Switch 2? I haven't connected it to the internet for months, and it’s running firmware 23.0.0. If I can't run this game, I won't be able to update the console to firmware 23.0.1, which is required for the jailbreaks designed for that version. Any advice or help? Thanks!",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc1o4u/help_regarding_the_update_process_from_2300_to/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T18:36:07Z",
-      "score": 1,
-      "comments": 4,
-      "topReplies": [],
-      "depth": "full"
-    },
-    {
-      "id": "1yc1flu",
-      "title": "My civilization 7 game is laggy",
-      "authorHash": "c8cf68fd9d7e9cab",
-      "externalUrl": null,
-      "body": "Hello Do you why my civilization 7 game is so laggy/slow ? Do you have the same issue ?",
-      "url": "https://www.reddit.com/r/switch2hacks/comments/1yc1flu/my_civilization_7_game_is_laggy/",
-      "subreddit": "switch2hacks",
-      "createdAt": "2026-12-03T18:26:57Z",
-      "score": 5,
-      "comments": 10,
-      "topReplies": [
-        {
-          "score": 10,
-          "body": "happens to me only when i try to use it without being connected to any network. "
-        },
-        {
-          "score": 4,
-          "body": "the game is tired after carrying so many hax "
-        },
-        {
-          "score": 2,
-          "body": "Yes fully offline switch 2 here with laggy game"
-        }
-      ],
-      "depth": "full"
-    },
-    {
-      "id": "1yc19aa",
-      "title": "Searching for compiled IPA of oot remake",
-      "authorHash": "c133cea5d4ba9f35",
-      "externalUrl": null,
-      "body": "I want to play that game so bad, bad I don't have macros 26.6 on my MacBook, maybe someone can share they're IPA with me?",
-      "url": "https://www.reddit.com/r/SwitchPirates2/comments/1yc19aa/searching_for_compiled_ipa_of_oot_remake/",
-      "subreddit": "SwitchPirates2",
-      "createdAt": "2026-12-03T18:20:11Z",
-      "score": 0,
-      "comments": 1,
-      "topReplies": [],
       "depth": "full"
     }
   ]
